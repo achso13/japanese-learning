@@ -1,0 +1,518 @@
+{
+  "id": "bab-29",
+  "number": 29,
+  "level": "N4",
+  "title": "Keadaan Hasil & Penyesalan",
+  "titleJp": "状態の結果と～てしまう",
+  "summary": "Mempelajari pola kata kerja intransitif + ～ています untuk menyatakan keadaan hasil suatu kejadian, ～てしまいました / ～ちゃった untuk tuntas atau penyesalan, serta ekspresi ありました.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-29-v01",
+      "jp": "開[あ]きます",
+      "reading": "あきます",
+      "romaji": "akimasu",
+      "meaning": "terbuka (intransitif)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "窓[まど]が開[あ]いていますね。",
+        "romaji": "Mado ga aite imasu ne.",
+        "meaning": "Jendelanya dalam keadaan terbuka ya."
+      }
+    },
+    {
+      "id": "bab-29-v02",
+      "jp": "閉[し]まります",
+      "reading": "しまります",
+      "romaji": "shimarimasu",
+      "meaning": "tertutup (intransitif)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "ドアが閉[し]まっているので、ノックしましょう。",
+        "romaji": "Doa ga shimatte iru node, nokku shimashou.",
+        "meaning": "Karena pintunya tertutup, ayo kita ketuk."
+      }
+    },
+    {
+      "id": "bab-29-v03",
+      "jp": "壊[こわ]れます",
+      "reading": "こわれます",
+      "romaji": "kowaremasu",
+      "meaning": "rusak (intransitif)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "このエレベーターは壊[こわ]れています。",
+        "romaji": "Kono erebeetaa wa kowarete imasu.",
+        "meaning": "Lift ini sedang rusak."
+      }
+    },
+    {
+      "id": "bab-29-v04",
+      "jp": "割[わ]れます",
+      "reading": "われます",
+      "romaji": "waremasu",
+      "meaning": "pecah / retak (kaca/piring)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "床[ゆか]に落[お]として、皿[さら]が割[わ]れてしまいました。",
+        "romaji": "Yuka ni otoshite, sara ga warete shimaimashita.",
+        "meaning": "Jatuh ke lantai, lalu piringnya jadi pecah."
+      }
+    },
+    {
+      "id": "bab-29-v05",
+      "jp": "折[お]れます",
+      "reading": "おれます",
+      "romaji": "oremasu",
+      "meaning": "patah (ranting/tulang/kayu)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "台風[たいふう]で木[き]の枝[えだ]が折[お]れています。",
+        "romaji": "Taifuu de ki no eda ga orete imasu.",
+        "meaning": "Karena topan, dahan pohonnya patah."
+      }
+    },
+    {
+      "id": "bab-29-v06",
+      "jp": "破[やぶ]れます",
+      "reading": "やぶれます",
+      "romaji": "yaburemasu",
+      "meaning": "robek (kertas/kain)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "紙袋[かみぶくろ]が破[やぶ]れてしまいました。",
+        "romaji": "Kamibukuro ga yaburete shimaimashita.",
+        "meaning": "Kantong kertasnya terlanjur robek."
+      }
+    },
+    {
+      "id": "bab-29-v07",
+      "jp": "汚[よご]れます",
+      "reading": "よごれます",
+      "romaji": "yogoremasu",
+      "meaning": "menjadi kotor",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "雨[あめ]のせいで靴[くつ]が汚[よご]れています。",
+        "romaji": "Ame no sei de kutsu ga yogorete imasu.",
+        "meaning": "Gara-gara hujan, sepatu saya jadi kotor."
+      }
+    },
+    {
+      "id": "bab-29-v08",
+      "jp": "落[お]ちます",
+      "reading": "おちます",
+      "romaji": "ochimasu",
+      "meaning": "jatuh (intransitif)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "机[つくえ]の下[した]に鍵[かぎ]が落[お]ちていますよ。",
+        "romaji": "Tsukue no shita ni kagi ga ochite imasu yo.",
+        "meaning": "Di bawah meja ada kunci yang terjatuh, lho."
+      }
+    },
+    {
+      "id": "bab-29-v09",
+      "jp": "掛[か]かります",
+      "reading": "かかります",
+      "romaji": "kakarimasu",
+      "meaning": "terkunci (dengan 鍵)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "門[もん]に鍵[かぎ]が掛[か]かっています。",
+        "romaji": "Mon ni kagi ga kakatte imasu.",
+        "meaning": "Gerbangnya dalam keadaan terkunci."
+      }
+    },
+    {
+      "id": "bab-29-v10",
+      "jp": "消[き]えます",
+      "reading": "きえます",
+      "romaji": "kiemasu",
+      "meaning": "padam / mati / menghilang",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "会議室[かいぎしつ]の電気[でんき]が消[き]えています。",
+        "romaji": "Kaigishitsu no denki ga kiete imasu.",
+        "meaning": "Lampu ruang rapat sedang mati."
+      }
+    },
+    {
+      "id": "bab-29-v11",
+      "jp": "間違[まちが]えます",
+      "reading": "まちがえます",
+      "romaji": "machigaemasu",
+      "meaning": "melakukan kesalahan",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "電車[でんしゃ]を間違[まちが]えてしまいました。",
+        "romaji": "Densha o machigaete shimaimashita.",
+        "meaning": "Aduh, saya salah naik kereta."
+      }
+    },
+    {
+      "id": "bab-29-v12",
+      "jp": "忘[わす]れ物[もの]",
+      "reading": "わすれもの",
+      "romaji": "wasuremono",
+      "meaning": "barang tertinggal",
+      "pos": "kata benda",
+      "example": {
+        "jp": "バスの中[なか]に忘[わす]れ物[もの]をしてしまいました。",
+        "romaji": "Basu no naka ni wasuremono o shite shimaimashita.",
+        "meaning": "Saya kelupaan barang di dalam bus."
+      }
+    },
+    {
+      "id": "bab-29-v13",
+      "jp": "財布[さいふ]",
+      "reading": "さいふ",
+      "romaji": "saifu",
+      "meaning": "dompet",
+      "pos": "kata benda",
+      "example": {
+        "jp": "あっ、財布[さいふ]がポケットにありました！",
+        "romaji": "A', saifu ga poketto ni arimashita!",
+        "meaning": "Ah, dompetnya ketemu di saku!"
+      }
+    },
+    {
+      "id": "bab-29-v14",
+      "jp": "鍵[かぎ]",
+      "reading": "かぎ",
+      "romaji": "kagi",
+      "meaning": "kunci",
+      "pos": "kata benda",
+      "example": {
+        "jp": "出[で]かける前[まえ]に鍵[かぎ]を確認[かくにん]しました。",
+        "romaji": "Dekakeru mae ni kagi o kakunin shimashita.",
+        "meaning": "Saya sudah memeriksa kunci sebelum pergi."
+      }
+    },
+    {
+      "id": "bab-29-v15",
+      "jp": "眼鏡[めがね]",
+      "reading": "めがね",
+      "romaji": "megane",
+      "meaning": "kacamata",
+      "pos": "kata benda",
+      "example": {
+        "jp": "かばんの隅[すみ]に眼鏡[めがね]がありました。",
+        "romaji": "Kaban no sumi ni megane ga arimashita.",
+        "meaning": "Kacamatanya ketemu di sudut tas."
+      }
+    },
+    {
+      "id": "bab-29-v16",
+      "jp": "皿[さら]",
+      "reading": "さら",
+      "romaji": "sara",
+      "meaning": "piring",
+      "pos": "kata benda",
+      "example": {
+        "jp": "白[しろ]い皿[さら]が一枚[いちまい]割[わ]れています。",
+        "romaji": "Shiroi sara ga ichimai warete imasu.",
+        "meaning": "Satu buah piring putih dalam keadaan pecah."
+      }
+    },
+    {
+      "id": "bab-29-v17",
+      "jp": "枝[えだ]",
+      "reading": "えだ",
+      "romaji": "eda",
+      "meaning": "dahan / ranting",
+      "pos": "kata benda",
+      "example": {
+        "jp": "強[つよ]い風[かぜ]で枝[えだ]がたくさん折[お]れました。",
+        "romaji": "Tsuyoi kaze de eda ga takusan oremashita.",
+        "meaning": "Banyak dahan patah akibat angin kencang."
+      }
+    },
+    {
+      "id": "bab-29-v18",
+      "jp": "困[こま]ります",
+      "reading": "こまります",
+      "romaji": "komarimasu",
+      "meaning": "repot / bingung / kesulitan",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "パソコンが動[うご]かなくて困[こま]っています。",
+        "romaji": "Pasokon ga ugokanakute komatte imasu.",
+        "meaning": "Saya kerepotan karena laptopnya tidak mau menyala."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-29-g1",
+      "title": "自動詞 + ています (Keadaan Hasil Saat Ini)",
+      "formula": "KB + が + 自動詞 (kata kerja intransitif) bentuk て + います",
+      "explanation": "Menggambarkan keadaan saat ini sebagai hasil dari suatu perubahan atau kejadian yang sudah terjadi sebelumnya. Tidak fokus pada siapa pelakunya, melainkan kondisi yang terlihat mata sekarang.",
+      "nuanceOrTrap": "Bedakan dengan kata kerja transitif: ドアを閉めています artinya 'sedang menutup pintu' (aksi berlangsung), sedangkan ドアが閉まっています artinya 'pintu dalam keadaan tertutup' (hasil).",
+      "examples": [
+        {
+          "jp": "教室[きょうしつ]のエアコンが{{ついています}}。",
+          "romaji": "Kyoushitsu no eakon ga tsuite imasu.",
+          "meaning": "AC ruang kelas sedang menyala."
+        },
+        {
+          "jp": "あのコップは少[すこ]し{{割[わ]れています}}よ。",
+          "romaji": "Ano koppu wa sukoshi warete imasu yo.",
+          "meaning": "Gelas itu agak retak/pecah, lho."
+        },
+        {
+          "jp": "玄関[げんかん]に鍵[かぎ]が{{掛[か]かっています}}。",
+          "romaji": "Genkan ni kagi ga kakatte imasu.",
+          "meaning": "Pintu depan dalam keadaan terkunci."
+        }
+      ]
+    },
+    {
+      "id": "bab-29-g2",
+      "title": "Vてしまいました (Selesai Tuntas / Penyesalan)",
+      "formula": "KK bentuk て + しまいました / しまいます",
+      "explanation": "Memiliki dua fungsi utama: (1) menyatakan sesuatu telah selesai sepenuhnya tanpa sisa, atau (2) mengungkapkan penyesalan, kecelakaan, atau kejadian yang tidak diinginkan.",
+      "nuanceOrTrap": "Konteks kalimat sangat menentukan maknanya: 本を読んでしまいました bernuansa puas/tuntas, sedangkan 電車に乗り遅れてしまいました bernuansa menyesal.",
+      "examples": [
+        {
+          "jp": "昨日[きのう]のうちに宿題[しゅくだい]を全部[ぜんぶ]{{してしまいました}}。",
+          "romaji": "Kinou no uchi ni shukudai o zenbu shite shimaimashita.",
+          "meaning": "Seluruh PR sudah saya selesaikan kemarin."
+        },
+        {
+          "jp": "うっかりパスポートを忘[わす]れて{{しまいました}}。",
+          "romaji": "Ukkari pasupooto o wasurete shimaimashita.",
+          "meaning": "Aduh, saya tidak sengaja meninggalkan paspor."
+        }
+      ]
+    },
+    {
+      "id": "bab-29-g3",
+      "title": "Bentuk Kasual ～ちゃった / ～じゃった",
+      "formula": "～てしまった → ～ちゃった ・ ～でしまった → ～じゃった",
+      "explanation": "Dalam percakapan sehari-hari dengan teman dekat atau keluarga, ～てしまう disingkat menjadi ～ちゃう dan ～でしまう disingkat menjadi ～じゃう.",
+      "nuanceOrTrap": "Jangan gunakan ～ちゃった kepada atasan atau guru di situasi formal; pakai ～てしまいました.",
+      "examples": [
+        {
+          "jp": "ごめん、ケーキを全部[ぜんぶ]{{食[た]べちゃった}}！",
+          "romaji": "Gomen, keeki o zenbu tabechatta!",
+          "meaning": "Maaf, kuenya sudah kumakan habis semua!"
+        },
+        {
+          "jp": "冷[つめ]たいジュースを{{飲[の]んじゃった}}。",
+          "romaji": "Tsumetai juusu o nonjatta.",
+          "meaning": "Aku terlanjur minum jus dingin."
+        }
+      ]
+    },
+    {
+      "id": "bab-29-g4",
+      "title": "ありました! (Benda yang Dicari Akhirnya Ketemu)",
+      "formula": "Objek + が + (tempat) + に + ありました",
+      "explanation": "Ketika mencari benda mati yang sempat dikira hilang lalu berhasil ditemukan, orang Jepang memakai bentuk lampau ありました! (untuk orang/hewan: いました!).",
+      "nuanceOrTrap": "Penggunaan bentuk lampau ありました di sini tidak berarti 'dulu ada', melainkan menunjukkan momen 'ketemu!' saat pencarian berakhir.",
+      "examples": [
+        {
+          "jp": "あっ、探[さが]していたノート、棚[たな]の上[うえ]に{{ありました}}！",
+          "romaji": "A', sagashite ita nooto, tana no ue ni arimashita!",
+          "meaning": "Ah, buku catatan yang kucari ketemu di atas rak!"
+        },
+        {
+          "jp": "すみません、眼鏡[めがね]はコートのポケットに{{ありました}}。",
+          "romaji": "Sumimasen, megane wa kooto no poketto ni arimashita.",
+          "meaning": "Maaf, kacamatanya ternyata ketemu di saku mantel."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Kunci yang Sempat Hilang",
+    "context": "Budi dan Nadia bersiap keluar dari ruang belajar bersama, lalu Budi panik karena tidak menemukan kuncinya.",
+    "lines": [
+      {
+        "speaker": "ブディ",
+        "jp": "あれ、自転車[じてんしゃ]の鍵[かぎ]がない。どこかで落[お]としてしまったみたいだ。",
+        "romaji": "Are, jitensha no kagi ga nai. Dokoka de otoshite shimatta mitai da.",
+        "meaning": "Loh, kunci sepedaku tidak ada. Sepertinya terjatuh di suatu tempat."
+      },
+      {
+        "speaker": "ナディア",
+        "jp": "えっ、大変[たいへん]だね。かばんの中[なか]はちゃんと見[み]た？",
+        "romaji": "E', taihen da ne. Kaban no naka wa chanto mita?",
+        "meaning": "Hah, gawat ya. Sudah benar-benar dicek di dalam tas?"
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "ううん、もう一回[いっかい]探[さが]してみる。あっ、その前[まえ]に窓[まど]が開[あ]いてるよ。",
+        "romaji": "Uun, mou ikkai sagashite miru. A', sono mae ni mado ga aiteru yo.",
+        "meaning": "Belum, coba kucari sekali lagi. Oh, sebelum itu jendelanya masih terbuka, lho."
+      },
+      {
+        "speaker": "ナディア",
+        "jp": "じゃあ、私[わたし]が閉[し]めてくるね。あ、窓[まど]の近[ちか]くの床[ゆか]に鍵[かぎ]が落[お]ちているよ！",
+        "romaji": "Jaa, watashi ga shimete kuru ne. A, mado no chikaku no yuka ni kagi ga ochite iru yo!",
+        "meaning": "Kalau begitu aku tutupkan dulu ya. Eh, kuncinya jatuh di lantai dekat jendela, lho!"
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "本当[ほんとう]だ、ありました！よかった、なくしちゃったかと思[おも]ったよ。",
+        "romaji": "Hontou da, arimashita! Yokatta, nakushichatta ka to omotta yo.",
+        "meaning": "Benar, ketemu! Syukurlah, kukira sudah hilang."
+      },
+      {
+        "speaker": "ナディア",
+        "jp": "電気[でんき]も消[き]えているし、これで帰[かえ]れるね。",
+        "romaji": "Denki mo kiete iru shi, kore de kaereru ne.",
+        "meaning": "Lampunya juga sudah mati, jadi sekarang kita bisa pulang."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-29-mc1",
+      "question": "Pilih kalimat yang tepat untuk menggambarkan keadaan \"Lampu ruangan sedang mati\".",
+      "options": [
+        "部屋の電気を消しています。",
+        "部屋の電気が消えています。",
+        "部屋の電気が消しました。",
+        "部屋の電気を消えます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keadaan hasil memakai partikel が + kata kerja intransitif (消えます) bentuk ています → 電気が消えています."
+    },
+    {
+      "id": "bab-29-mc2",
+      "question": "Apa bentuk kasual dari 「飲んでしまいました」?",
+      "options": [
+        "飲んちゃった",
+        "飲みちゃった",
+        "飲んじゃった",
+        "飲でじゃった"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena bentuk て dari 飲む adalah 飲んで (memakai で), maka ～でしまった disingkat menjadi ～じゃった → 飲んじゃった."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-29-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "kosakata",
+      "prompt": "Kata kerja yang tepat untuk gelas kaca yang pecah adalah...",
+      "promptJp": "コップが{{割[わ]れて}}しまいました。",
+      "promptRomaji": "Koppu ga warete shimaimashita.",
+      "options": [
+        "折れました (oremashita)",
+        "破れました (yaburemashita)",
+        "汚れました (yogoremashita)",
+        "割れました (waremashita)"
+      ],
+      "answerIndex": 3,
+      "explanation": "割れます digunakan untuk benda keras yang mudah pecah seperti kaca, gelas, atau piring. 折れます untuk batang/dahan, 破れます untuk kertas/kain."
+    },
+    {
+      "id": "bab-29-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「財布」?",
+      "promptJp": "バスに財布を忘れてしまいました。",
+      "promptRomaji": "Basu ni ____ o wasurete shimaimashita.",
+      "options": [
+        "さいぶ",
+        "さいふ",
+        "ざいふ",
+        "たからぬの"
+      ],
+      "answerIndex": 1,
+      "explanation": "財布 dibaca さいふ (saifu) yang artinya dompet."
+    },
+    {
+      "id": "bab-29-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "tata-bahasa",
+      "prompt": "Saat baru sampai di depan toko dan melihat pintunya tertutup, kalimat mana yang benar?",
+      "options": [
+        "ドアを閉まっています。",
+        "ドアが閉めています。",
+        "ドアが閉まっています。",
+        "ドアを閉めっています。"
+      ],
+      "answerIndex": 2,
+      "explanation": "閉まります adalah kata kerja intransitif untuk menyatakan pintu dalam keadaan tertutup: ドアが閉まっています."
+    },
+    {
+      "id": "bab-29-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "tata-bahasa",
+      "prompt": "Manakah ungkapan yang paling natural ketika buku yang dicari akhirnya ditemukan di dalam laci?",
+      "options": [
+        "あっ、本がありました！",
+        "あっ、本がありますよ！",
+        "あっ、本にありました！",
+        "あっ、本をしてしまいました！"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bentuk lampau ありました digunakan saat menemukan benda yang sedang dicari ('ketemu!')."
+    },
+    {
+      "id": "bab-29-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang mengungkapkan penyesalan dengan benar.",
+      "options": [
+        "時間を間違えておきます。",
+        "時間を間違えています。",
+        "時間が間違えてください。",
+        "時間を間違えてしまいました。"
+      ],
+      "answerIndex": 3,
+      "explanation": "～てしまいました menyatakan kejadian yang disesali atau tidak diinginkan (keliru soal waktu)."
+    },
+    {
+      "id": "bab-29-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat tentang keadaan hasil!",
+      "meaningHint": "Gerbang belakang dalam keadaan terkunci.",
+      "tokens": [
+        "裏[うら]の",
+        "門[もん]に",
+        "鍵[かぎ]が",
+        "掛[か]かっています。"
+      ],
+      "answerJp": "裏[うら]の門[もん]に鍵[かぎ]が掛[か]かっています。",
+      "answerRomaji": "Ura no mon ni kagi ga kakatte imasu.",
+      "explanation": "Lokasi (裏の門に), subjek keadaan (鍵が), diikuti 掛かっています."
+    },
+    {
+      "id": "bab-29-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-29",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat yang mengungkapkan ketidaksengajaan!",
+      "meaningHint": "Saya kelupaan payung di dalam kereta.",
+      "tokens": [
+        "電車[でんしゃ]に",
+        "傘[かさ]を",
+        "忘[わす]れて",
+        "しまいました。"
+      ],
+      "answerJp": "電車[でんしゃ]に傘[かさ]を忘[わす]れてしまいました。",
+      "answerRomaji": "Densha ni kasa o wasurete shimaimashita.",
+      "explanation": "Tempat tertinggal (電車に), objek (傘を), lalu 忘れてしまいました."
+    }
+  ]
+}

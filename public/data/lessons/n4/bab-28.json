@@ -1,0 +1,514 @@
+{
+  "id": "bab-28",
+  "number": 28,
+  "level": "N4",
+  "title": "Melakukan Bersamaan & Kebiasaan",
+  "titleJp": "ながら・習慣・し～し",
+  "summary": "Belajar menyatakan dua kegiatan bersamaan dengan ～ながら, kebiasaan dengan ～ています, daftar alasan dengan ～し～し, dan kata sambung それから.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-28-v01",
+      "jp": "通[かよ]います",
+      "reading": "かよいます",
+      "romaji": "kayoimasu",
+      "meaning": "pergi-pulang secara rutin",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "毎週[まいしゅう]、日本語学校[にほんごがっこう]に通[かよ]っています。",
+        "romaji": "Maishuu, Nihongo gakkou ni kayotte imasu.",
+        "meaning": "Setiap minggu saya rutin datang ke sekolah bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-28-v02",
+      "jp": "売[う]れます",
+      "reading": "うれます",
+      "romaji": "uremasu",
+      "meaning": "laku terjual",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "このパンは安[やす]いし、おいしいし、よく売[う]れています。",
+        "romaji": "Kono pan wa yasui shi, oishii shi, yoku urete imasu.",
+        "meaning": "Roti ini murah dan enak, jadi sangat laku."
+      }
+    },
+    {
+      "id": "bab-28-v03",
+      "jp": "踊[おど]ります",
+      "reading": "おどります",
+      "romaji": "odorimasu",
+      "meaning": "menari",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "歌[うた]いながら踊[おど]るのは楽[たの]しいです。",
+        "romaji": "Utainagara odoru no wa tanoshii desu.",
+        "meaning": "Menari sambil bernyanyi itu menyenangkan."
+      }
+    },
+    {
+      "id": "bab-28-v04",
+      "jp": "歌[うた]います",
+      "reading": "うたいます",
+      "romaji": "utaimasu",
+      "meaning": "bernyanyi",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "シャワーを浴[あ]びながら歌[うた]うのが好[す]きです。",
+        "romaji": "Shawaa o abinagara utau no ga suki desu.",
+        "meaning": "Saya suka bernyanyi sambil mandi."
+      }
+    },
+    {
+      "id": "bab-28-v05",
+      "jp": "選[えら]びます",
+      "reading": "えらびます",
+      "romaji": "erabimasu",
+      "meaning": "memilih",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "デザインもいいし、丈夫[じょうぶ]だし、この靴[くつ]を選[えら]びました。",
+        "romaji": "Dezain mo ii shi, joubu da shi, kono kutsu o erabimashita.",
+        "meaning": "Desainnya bagus dan kuat, jadi saya memilih sepatu ini."
+      }
+    },
+    {
+      "id": "bab-28-v06",
+      "jp": "払[はら]います",
+      "reading": "はらいます",
+      "romaji": "haraimasu",
+      "meaning": "membayar",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "いつもカードで払[はら]っています。",
+        "romaji": "Itsumo kaado de haratte imasu.",
+        "meaning": "Saya selalu membayar dengan kartu."
+      }
+    },
+    {
+      "id": "bab-28-v07",
+      "jp": "給料[きゅうりょう]",
+      "reading": "きゅうりょう",
+      "romaji": "kyuuryou",
+      "meaning": "gaji",
+      "pos": "kata benda",
+      "example": {
+        "jp": "給料[きゅうりょう]も悪[わる]くないし、残業[ざんぎょう]も少[すく]ないです。",
+        "romaji": "Kyuuryou mo warukunai shi, zangyou mo sukunai desu.",
+        "meaning": "Gajinya lumayan bagus, lemburnya juga sedikit."
+      }
+    },
+    {
+      "id": "bab-28-v08",
+      "jp": "経験[けいけん]",
+      "reading": "けいけん",
+      "romaji": "keiken",
+      "meaning": "pengalaman",
+      "pos": "kata benda",
+      "example": {
+        "jp": "留学[りゅうがく]はいい経験[けいけん]になりました。",
+        "romaji": "Ryuugaku wa ii keiken ni narimashita.",
+        "meaning": "Kuliah di luar negeri menjadi pengalaman yang berharga."
+      }
+    },
+    {
+      "id": "bab-28-v09",
+      "jp": "習慣[しゅうかん]",
+      "reading": "しゅうかん",
+      "romaji": "shuukan",
+      "meaning": "kebiasaan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "寝[ね]る前[まえ]に日記[にっき]を書[か]くのが習慣[しゅうかん]です。",
+        "romaji": "Neru mae ni nikki o kaku no ga shuukan desu.",
+        "meaning": "Menulis buku harian sebelum tidur adalah kebiasaan saya."
+      }
+    },
+    {
+      "id": "bab-28-v10",
+      "jp": "値段[ねだん]",
+      "reading": "ねだん",
+      "romaji": "nedan",
+      "meaning": "harga",
+      "pos": "kata benda",
+      "example": {
+        "jp": "この店[みせ]は値段[ねだん]が手[て]ごろで人気[にんき]があります。",
+        "romaji": "Kono mise wa nedan ga tegoro de ninki ga arimasu.",
+        "meaning": "Toko ini populer karena harganya terjangkau."
+      }
+    },
+    {
+      "id": "bab-28-v11",
+      "jp": "味[あじ]",
+      "reading": "あじ",
+      "romaji": "aji",
+      "meaning": "rasa",
+      "pos": "kata benda",
+      "example": {
+        "jp": "ラーメンの味[あじ]もいいし、店[みせ]も清潔[せいけつ]です。",
+        "romaji": "Raamen no aji mo ii shi, mise mo seiketsu desu.",
+        "meaning": "Rasa ramennya enak dan tokonya juga bersih."
+      }
+    },
+    {
+      "id": "bab-28-v12",
+      "jp": "サービス",
+      "reading": "サービス",
+      "romaji": "saabisu",
+      "meaning": "pelayanan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "あのホテルはサービスが丁寧[ていねい]です。",
+        "romaji": "Ano hoteru wa saabisu ga teinei desu.",
+        "meaning": "Hotel itu pelayanannya ramah dan rapi."
+      }
+    },
+    {
+      "id": "bab-28-v13",
+      "jp": "雰囲気[ふんいき]",
+      "reading": "ふんいき",
+      "romaji": "fun'iki",
+      "meaning": "suasana",
+      "pos": "kata benda",
+      "example": {
+        "jp": "喫茶店[きっさてん]の雰囲気[ふんいき]が落[お]ち着[つ]いています。",
+        "romaji": "Kissaten no fun'iki ga ochitsuite imasu.",
+        "meaning": "Suasana kedai kopinya tenang dan nyaman."
+      }
+    },
+    {
+      "id": "bab-28-v14",
+      "jp": "まじめな",
+      "reading": "まじめな",
+      "romaji": "majime na",
+      "meaning": "serius / tekun",
+      "pos": "kata sifat-na",
+      "example": {
+        "jp": "彼[かれ]はまじめだし、時間[じかん]も守[まも]ります。",
+        "romaji": "Kare wa majime da shi, jikan mo mamorimasu.",
+        "meaning": "Dia tekun dan juga tepat waktu."
+      }
+    },
+    {
+      "id": "bab-28-v15",
+      "jp": "親切[しんせつ]な",
+      "reading": "しんせつな",
+      "romaji": "shinsetsu na",
+      "meaning": "baik hati / ramah",
+      "pos": "kata sifat-na",
+      "example": {
+        "jp": "店長[てんちょう]は親切[しんせつ]だし、話[はな]しやすいです。",
+        "romaji": "Tenchou wa shinsetsu da shi, hanashiyasui desu.",
+        "meaning": "Manajer tokonya ramah dan mudah diajak bicara."
+      }
+    },
+    {
+      "id": "bab-28-v16",
+      "jp": "熱心[ねっしん]な",
+      "reading": "ねっしんな",
+      "romaji": "nesshin na",
+      "meaning": "antusias / rajin",
+      "pos": "kata sifat-na",
+      "example": {
+        "jp": "サリさんは毎日[まいにち]、熱心[ねっしん]に練習[れんしゅう]しています。",
+        "romaji": "Sari-san wa mainichi, nesshin ni renshuu shite imasu.",
+        "meaning": "Sari berlatih dengan antusias setiap hari."
+      }
+    },
+    {
+      "id": "bab-28-v17",
+      "jp": "いつも",
+      "reading": "いつも",
+      "romaji": "itsumo",
+      "meaning": "selalu",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "いつも電車[でんしゃ]で本[ほん]を読[よ]んでいます。",
+        "romaji": "Itsumo densha de hon o yonde imasu.",
+        "meaning": "Saya selalu membaca buku di kereta."
+      }
+    },
+    {
+      "id": "bab-28-v18",
+      "jp": "それから",
+      "reading": "それから",
+      "romaji": "sorekara",
+      "meaning": "lalu / selain itu",
+      "pos": "konjungsi",
+      "example": {
+        "jp": "朝[あさ]ご飯[はん]を食[た]べて、それから新聞[しんぶん]を読[よ]みます。",
+        "romaji": "Asagohan o tabete, sorekara shinbun o yomimasu.",
+        "meaning": "Saya sarapan, lalu membaca koran."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-28-g1",
+      "title": "Vます-stem + ながら (Melakukan Dua Hal Bersamaan)",
+      "formula": "KK bentuk ます (hapus ます) + ながら + KK utama",
+      "explanation": "Menyatakan satu subjek yang melakukan dua tindakan pada waktu yang sama. Tindakan utama dan fokus kalimat selalu berada di kata kerja kedua (di belakang).",
+      "nuanceOrTrap": "Kedua tindakan harus dilakukan oleh orang yang sama. Hati-hati menempatkan kata kerja utama: 'belajar sambil mendengarkan musik' adalah 音楽を聞きながら勉強します, bukan sebaliknya.",
+      "examples": [
+        {
+          "jp": "音楽[おんがく]を{{聞[き]きながら}}、レポートを書[か]いています。",
+          "romaji": "Ongaku o kikinagara, repooto o kaite imasu.",
+          "meaning": "Saya sedang menulis laporan sambil mendengarkan musik."
+        },
+        {
+          "jp": "コーヒーを{{飲[の]みながら}}、友[とも]だちと旅行[りょこう]の計画[けいかく]を話[はな]しました。",
+          "romaji": "Koohii o nominagara, tomodachi to ryokou no keikaku o hanashimashita.",
+          "meaning": "Saya berbincang soal rencana liburan dengan teman sambil minum kopi."
+        }
+      ]
+    },
+    {
+      "id": "bab-28-g2",
+      "title": "Vています untuk Kebiasaan & Aktivitas Rutin",
+      "formula": "Kata keterangan frekuensi + KK bentuk て + います",
+      "explanation": "Selain menyatakan kegiatan yang sedang berlangsung sekarang, ～ています juga dipakai untuk kebiasaan rutin yang dilakukan berulang-ulang dalam kehidupan sehari-hari.",
+      "nuanceOrTrap": "Sering muncul bersama penanda waktu rutin seperti 毎朝 (setiap pagi), 毎週 (setiap minggu), いつも (selalu), atau 週に三回 (seminggu tiga kali).",
+      "examples": [
+        {
+          "jp": "毎朝[まいあさ]、三十分[さんじゅっぷん]ジョギング{{しています}}。",
+          "romaji": "Maiasa, sanjuppun jogingu shite imasu.",
+          "meaning": "Setiap pagi saya rutin jogging selama 30 menit."
+        },
+        {
+          "jp": "最近[さいきん]、寝[ね]る前[まえ]に漢字[かんじ]を十[じゅう]個[こ]覚[おぼ]えるように{{しています}}。",
+          "romaji": "Saikin, neru mae ni kanji o juukko oboeru you ni shite imasu.",
+          "meaning": "Belakangan ini saya membiasakan diri menghafal 10 kanji sebelum tidur."
+        }
+      ]
+    },
+    {
+      "id": "bab-28-g3",
+      "title": "普通形 + し、普通形 + し (Menyebutkan Beberapa Alasan)",
+      "formula": "Klausa 1 (普通形) + し、Klausa 2 (普通形) + し (+ kesimpulan)",
+      "explanation": "Dipakai untuk mendaftarkan dua atau lebih alasan, keunggulan, atau ciri yang sejalan. Partikel も sering dipakai untuk memberi kesan 'juga' pada setiap poinnya.",
+      "nuanceOrTrap": "Untuk kata sifat-na dan kata benda non-lampau positif, wajib memakai だ sebelum し (contoh: 静かだし、便利だし). Jika hanya satu alasan disebut dengan ～し, tetap terasa menyiratkan masih ada alasan lain.",
+      "examples": [
+        {
+          "jp": "このカフェは雰囲気[ふんいき]も{{いいし}}、コーヒーも{{おいしいし}}、よく来[き]ます。",
+          "romaji": "Kono kafe wa fun'iki mo ii shi, koohii mo oishii shi, yoku kimasu.",
+          "meaning": "Suasana kafe ini bagus dan kopinya juga enak, jadi saya sering datang."
+        },
+        {
+          "jp": "森[もり]さんはまじめ{{だし}}、経験[けいけん]も{{あるし}}、安心[あんしん]して任[まか]せられます。",
+          "romaji": "Mori-san wa majime da shi, keiken mo aru shi, anshin shite makaseraremasu.",
+          "meaning": "Pak Mori tekun dan juga berpengalaman, jadi bisa dipercaya sepenuhnya."
+        }
+      ]
+    },
+    {
+      "id": "bab-28-g4",
+      "title": "それから (Lalu / Selain Itu)",
+      "formula": "Kalimat 1。それから、Kalimat 2。",
+      "explanation": "Kata sambung serbaguna yang berarti 'lalu / setelah itu' untuk urutan kejadian, sekaligus 'selain itu' untuk menambahkan poin atau informasi baru ke pernyataan sebelumnya.",
+      "nuanceOrTrap": "Saat menyebut urutan tindakan dalam satu kalimat panjang, それから sering diletakkan tepat setelah bentuk て (mis. 洗って、それから切ります).",
+      "examples": [
+        {
+          "jp": "まず野菜[やさい]を切[き]ります。{{それから}}、フライパンで炒[いた]めます。",
+          "romaji": "Mazu yasai o kirimasu. Sorekara, furaipan de itamemasu.",
+          "meaning": "Pertama-tama potong sayuran. Setelah itu, tumis di wajan."
+        },
+        {
+          "jp": "このアパートは広[ひろ]いです。{{それから}}、駅[えき]まで歩[ある]いて五分[ごふん]です。",
+          "romaji": "Kono apaato wa hiroi desu. Sorekara, eki made aruite gofun desu.",
+          "meaning": "Apartemen ini luas. Selain itu, ke stasiun cuma jalan kaki 5 menit."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Rekomendasi Tempat Kerja Paruh Waktu",
+    "context": "Sari sedang mencari kerja paruh waktu dan bertanya kepada Tama tentang kafe tempat Tama bekerja.",
+    "lines": [
+      {
+        "speaker": "サリ",
+        "jp": "タマさん、週末[しゅうまつ]はいつもあの喫茶店[きっさてん]でアルバイトをしているんですか。",
+        "romaji": "Tama-san, shuumatsu wa itsumo ano kissaten de arubaito o shite iru n desu ka.",
+        "meaning": "Tama, apakah setiap akhir pekan kamu rutin kerja paruh waktu di kedai kopi itu?"
+      },
+      {
+        "speaker": "タマ",
+        "jp": "ええ、もう半年[はんとし]ぐらい通[かよ]っていますよ。サリさんも働[はたら]いてみませんか。",
+        "romaji": "Ee, mou hantoshi gurai kayotte imasu yo. Sari-san mo hataraite mimasen ka.",
+        "meaning": "Ya, saya sudah rutin ke sana sekitar setengah tahun. Sari mau coba bekerja di sana juga?"
+      },
+      {
+        "speaker": "サリ",
+        "jp": "そうですね。どんなお店[みせ]ですか。",
+        "romaji": "Sou desu ne. Donna omise desu ka.",
+        "meaning": "Hmm, kedainya seperti apa?"
+      },
+      {
+        "speaker": "タマ",
+        "jp": "雰囲気[ふんいき]もいいし、店長[てんちょう]も親切[しんせつ]だし、とても働[はたら]きやすいですよ。",
+        "romaji": "Fun'iki mo ii shi, tenchou mo shinsetsu da shi, totemo hatarakiyasui desu yo.",
+        "meaning": "Suasananya enak dan manajernya juga ramah, jadi sangat nyaman buat bekerja."
+      },
+      {
+        "speaker": "サリ",
+        "jp": "いいですね！それから、勉強[べんきょう]も続[つづ]けたいんですが、シフトは相談[そうだん]できますか。",
+        "romaji": "Ii desu ne! Sorekara, benkyou mo tsuzuketai n desu ga, shifuto wa soudan dekimasu ka.",
+        "meaning": "Bagus sekali! Selain itu, saya juga ingin lanjut belajar, apakah jadwal shift-nya bisa didiskusikan?"
+      },
+      {
+        "speaker": "タマ",
+        "jp": "もちろん。私[わたし]も学校[がっこう]に通[かよ]いながら働[はたら]いていますから、大丈夫[だいじょうぶ]ですよ。",
+        "romaji": "Mochiron. Watashi mo gakkou ni kayoinagara hataraite imasu kara, daijoubu desu yo.",
+        "meaning": "Tentu saja. Saya juga bekerja sambil kuliah kok, jadi aman."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-28-mc1",
+      "question": "Arti yang paling tepat dari 「テレビを見ながらご飯を食べます」 adalah...",
+      "options": [
+        "Makan sambil menonton TV",
+        "Setelah menonton TV lalu makan",
+        "Menonton TV karena lapar",
+        "Sebelum makan, menonton TV dulu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vます-stem + ながら menunjukkan dua kegiatan yang dilakukan bersamaan; kata kerja belakang (ご飯を食べます) adalah aksi utamanya."
+    },
+    {
+      "id": "bab-28-mc2",
+      "question": "Lengkapi kalimat: 「この町は静か＿＿、空気もきれいだし、住みやすいです。」",
+      "options": [
+        "なだし",
+        "し",
+        "でし",
+        "だし"
+      ],
+      "answerIndex": 3,
+      "explanation": "静か adalah kata sifat-na, sehingga sebelum し wajib menggunakan bentuk biasa だ → 静かだし."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-28-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「習慣」?",
+      "promptJp": "毎日[まいにち]読書[どくしょ]するのが私[わたし]の{{習慣[しゅうかん]}}です。",
+      "promptRomaji": "Mainichi dokusho suru no ga watashi no shuukan desu.",
+      "options": [
+        "Kebiasaan",
+        "Pengalaman",
+        "Pekerjaan",
+        "Suasana"
+      ],
+      "answerIndex": 0,
+      "explanation": "習慣 (しゅうかん) berarti kebiasaan rutin sehari-hari."
+    },
+    {
+      "id": "bab-28-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「雰囲気」?",
+      "promptJp": "この店の雰囲気がとても好きです。",
+      "promptRomaji": "Kono mise no ____ ga totemo suki desu.",
+      "options": [
+        "ふいんき",
+        "ぶんいき",
+        "ふんいき",
+        "ふんき"
+      ],
+      "answerIndex": 2,
+      "explanation": "雰囲気 dibaca ふんいき (fun'iki), bukan ふいんき meskipun sering salah diucapkan."
+    },
+    {
+      "id": "bab-28-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk menyatakan 'membuat catatan sambil mendengarkan penjelasan guru'.",
+      "options": [
+        "先生の説明を聞いているながら、メモを取ります。",
+        "先生の説明を聞きながら、メモを取ります。",
+        "先生の説明を聞いてながら、メモを取ります。",
+        "先生の説明を聞くながら、メモを取ります。"
+      ],
+      "answerIndex": 1,
+      "explanation": "ながら selalu menempel pada Vます-stem (聞きます → 聞きながら)."
+    },
+    {
+      "id": "bab-28-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "tata-bahasa",
+      "prompt": "Fungsi 「ています」 dalam kalimat 「毎朝七時に起きて、コーヒーを飲んでいます」 adalah...",
+      "options": [
+        "Sedang berlangsung tepat sekarang",
+        "Larangan sopan",
+        "Keadaan hasil perubahan",
+        "Kebiasaan yang dilakukan rutin"
+      ],
+      "answerIndex": 3,
+      "explanation": "Dipasangkan dengan penanda rutin 毎朝, ～ています menyatakan kebiasaan sehari-hari."
+    },
+    {
+      "id": "bab-28-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「この本は説明も＿＿、例も多いし、とてもわかりやすいです。」",
+      "options": [
+        "親切だし",
+        "親切し",
+        "親切なし",
+        "親切ですだし"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata sifat-na sebelum し memakai だ → 親切だし."
+    },
+    {
+      "id": "bab-28-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat dengan pola ～ながら!",
+      "meaningHint": "Saya pulang sambil berjalan dan mengobrol dengan teman.",
+      "tokens": [
+        "友[とも]だちと",
+        "話[はな]しながら",
+        "歩[ある]いて",
+        "帰[かえ]りました。"
+      ],
+      "answerJp": "友[とも]だちと話[はな]しながら歩[ある]いて帰[かえ]りました。",
+      "answerRomaji": "Tomodachi to hanashinagara aruite kaerimashita.",
+      "explanation": "Aksi pendamping (友達と話しながら) diletakkan sebelum aksi utama (歩いて帰りました)."
+    },
+    {
+      "id": "bab-28-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-28",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat yang menyebutkan dua alasan memakai ～し～し!",
+      "meaningHint": "Restoran ini rasanya enak dan harganya juga murah.",
+      "tokens": [
+        "この店[みせ]は",
+        "味[あじ]も",
+        "いいし、",
+        "値段[ねだん]も",
+        "安[やす]いし。"
+      ],
+      "answerJp": "この店[みせ]は味[あじ]もいいし、値段[ねだん]も安[やす]いし。",
+      "answerRomaji": "Kono mise wa aji mo ii shi, nedan mo yasui shi.",
+      "explanation": "Setiap alasan ditulis dalam bentuk biasa + し dengan partikel も."
+    }
+  ]
+}

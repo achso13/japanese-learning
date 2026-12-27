@@ -1,0 +1,510 @@
+{
+  "id": "bab-40",
+  "number": 40,
+  "level": "N4",
+  "title": "Pertanyaan Tersemat & Mencoba",
+  "titleJp": "疑問文の埋め込みと「てみる」",
+  "summary": "Mempelajari cara menyisipkan pertanyaan dengan kata tanya (普通形 + か) dan pertanyaan ya/tidak (普通形 + かどうか), mencoba melakukan sesuatu dengan Vてみます, serta penggunaan kata sifat dengan のは (seperti いいのは・悪いのは).",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-40-v01",
+      "jp": "数える",
+      "reading": "かぞえる",
+      "romaji": "kazoeru",
+      "meaning": "menghitung (jumlah barang/orang)",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "参加者[さんかしゃ]が 何人[なんにん] いるか 数[かぞ]えてください。",
+        "romaji": "Sankasha ga nannin iru ka kazoete kudasai.",
+        "meaning": "Tolong hitung ada berapa orang peserta."
+      }
+    },
+    {
+      "id": "bab-40-v02",
+      "jp": "測る",
+      "reading": "はかる",
+      "romaji": "hakaru",
+      "meaning": "mengukur (panjang/berat/suhu)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "荷物[にもつ]の 重[おも]さを 測[はか]ってみます。",
+        "romaji": "Nimotsu no omosa o hakatte mimasu.",
+        "meaning": "Saya akan mencoba menimbang berat barang bawaan."
+      }
+    },
+    {
+      "id": "bab-40-v03",
+      "jp": "確かめる",
+      "reading": "たしかめる",
+      "romaji": "tashikameru",
+      "meaning": "memastikan; mengecek ulang",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "飛行機[ひこうき]が 何時[なんじ]に 出発[しゅっぱつ]するか 確[たし]かめます。",
+        "romaji": "Hikouki ga nanji ni shuppatsu suru ka tashikamemasu.",
+        "meaning": "Saya akan memastikan jam berapa pesawat berangkat."
+      }
+    },
+    {
+      "id": "bab-40-v04",
+      "jp": "合う",
+      "reading": "あう",
+      "romaji": "au",
+      "meaning": "cocok; pas (ukuran/selera)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "サイズが 合[あ]うかどうか 着[き]てみます。",
+        "romaji": "Saizu ga au ka dou ka kite mimasu.",
+        "meaning": "Saya akan mencoba memakainya untuk melihat apakah ukurannya pas."
+      }
+    },
+    {
+      "id": "bab-40-v05",
+      "jp": "出発する",
+      "reading": "しゅっぱつする",
+      "romaji": "shuppatsu suru",
+      "meaning": "berangkat",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "バスは 朝[あさ]七時[しちじ]に 出発[しゅっぱつ]する 予定[よてい]です。",
+        "romaji": "Basu wa asa shichi-ji ni shuppatsu suru yotei desu.",
+        "meaning": "Bus dijadwalkan berangkat jam 7 pagi."
+      }
+    },
+    {
+      "id": "bab-40-v06",
+      "jp": "到着する",
+      "reading": "とうちゃくする",
+      "romaji": "touchaku suru",
+      "meaning": "tiba; sampai di tujuan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "荷物[にもつ]が いつ 到着[とうちゃく]するか まだ 分[わ]かりません。",
+        "romaji": "Nimotsu ga itsu touchaku suru ka mada wakarimasen.",
+        "meaning": "Saya belum tahu kapan paketnya tiba."
+      }
+    },
+    {
+      "id": "bab-40-v07",
+      "jp": "申し込む",
+      "reading": "もうしこむ",
+      "romaji": "moushikomu",
+      "meaning": "mendaftar; mengajukan",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "試験[しけん]に 申[もう]し込[こ]む 方法[ほうほう]を 調[しら]べます。",
+        "romaji": "Shiken ni moushikomu houhou o shirabemasu.",
+        "meaning": "Saya akan mengecek cara mendaftar ujian."
+      }
+    },
+    {
+      "id": "bab-40-v08",
+      "jp": "相談する",
+      "reading": "そうだんする",
+      "romaji": "soudan suru",
+      "meaning": "berkonsultasi; berdiskusi",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "どちらの コースがいいか、先生[せんせい]に 相談[そうだん]してみます。",
+        "romaji": "Dochira no koosu ga ii ka, sensei ni soudan shite mimasu.",
+        "meaning": "Saya akan coba berkonsultasi dengan guru mengenai kelas mana yang cocok."
+      }
+    },
+    {
+      "id": "bab-40-v09",
+      "jp": "味",
+      "reading": "あじ",
+      "romaji": "aji",
+      "meaning": "rasa (makanan/minuman)",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "この スープ、味[あじ]が どうか 食[た]べてみてください。",
+        "romaji": "Kono suupu, aji ga dou ka tabete mite kudasai.",
+        "meaning": "Tolong cicipi sup ini bagaimana rasanya."
+      }
+    },
+    {
+      "id": "bab-40-v10",
+      "jp": "サイズ",
+      "reading": "さいず",
+      "romaji": "saizu",
+      "meaning": "ukuran (pakaian/sepatu)",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "Lサイズと Mサイズ、どちらが いいですか。",
+        "romaji": "Eru-saizu to emu-saizu, dochira ga ii desu ka.",
+        "meaning": "Ukuran L dan M, mana yang lebih bagus?"
+      }
+    },
+    {
+      "id": "bab-40-v11",
+      "jp": "値段",
+      "reading": "ねだん",
+      "romaji": "nedan",
+      "meaning": "harga",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "この 靴[くつ]の 値段[ねだん]が いくらか 聞[き]いてみます。",
+        "romaji": "Kono kutsu no nedan ga ikura ka kiite mimasu.",
+        "meaning": "Saya akan coba bertanya berapa harga sepatu ini."
+      }
+    },
+    {
+      "id": "bab-40-v12",
+      "jp": "重さ",
+      "reading": "おもさ",
+      "romaji": "omosa",
+      "meaning": "berat (benda)",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "スーツケースの 重[おも]さを 確認[かくにん]しました。",
+        "romaji": "Suutsukeesu no omosa o kakunin shimashita.",
+        "meaning": "Saya sudah memeriksa berat koper."
+      }
+    },
+    {
+      "id": "bab-40-v13",
+      "jp": "長さ",
+      "reading": "ながさ",
+      "romaji": "nagasa",
+      "meaning": "panjang (ukuran)",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "カーテンの 長[なが]さを 測[はか]ってから 買[か]います。",
+        "romaji": "Kaaten no nagasa o hakatte kara kaimasu.",
+        "meaning": "Saya akan membeli tirai setelah mengukur panjangnya."
+      }
+    },
+    {
+      "id": "bab-40-v14",
+      "jp": "間違い",
+      "reading": "まちがい",
+      "romaji": "machigai",
+      "meaning": "kesalahan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "住所[じゅうしょ]に 間違[まちが]いが ないかどうか 見[み]てください。",
+        "romaji": "Juusho ni machigai ga nai ka dou ka mite kudasai.",
+        "meaning": "Tolong periksa apakah ada kesalahan pada alamat atau tidak."
+      }
+    },
+    {
+      "id": "bab-40-v15",
+      "jp": "大切",
+      "reading": "たいせつ",
+      "romaji": "taisetsu",
+      "meaning": "penting; berharga",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "値段[ねだん]より 質[しつ]の いいものの ほうが 大切[たいせつ]です。",
+        "romaji": "Nedan yori shitsu no ii mono no hou ga taisetsu desu.",
+        "meaning": "Kualitas yang baik lebih penting daripada harga."
+      }
+    },
+    {
+      "id": "bab-40-v16",
+      "jp": "不便",
+      "reading": "ふべん",
+      "romaji": "fuben",
+      "meaning": "tidak praktis; kurang nyaman",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "バスが 少[すく]ないので、ここは 少[すこ]し 不便[ふべん]です。",
+        "romaji": "Basu ga sukunai node, koko wa sukoshi fuben desu.",
+        "meaning": "Karena bus sedikit, di sini agak kurang praktis."
+      }
+    },
+    {
+      "id": "bab-40-v17",
+      "jp": "ちゃんと",
+      "reading": "ちゃんと",
+      "romaji": "chanto",
+      "meaning": "dengan baik; dengan benar",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "送[おく]る 前[まえ]に、ファイルが 開[ひら]くか ちゃんと 確[たし]かめます。",
+        "romaji": "Okuru mae ni, fairu ga hiraku ka chanto tashikamemasu.",
+        "meaning": "Sebelum mengirim, saya memastikan dengan baik apakah filenya terbuka."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-40-g1",
+      "title": "Kata Tanya + 普通形 + か (Pertanyaan tersemat)",
+      "formula": "Kata Tanya (いつ・どこ・何・だれ・いくら・どう) + Klausa普通形 + か + V (分かりません・知っていますか・教えてください)",
+      "explanation": "Digunakan untuk menyisipkan kalimat tanya ke dalam kalimat yang lebih besar, biasanya diikuti kata kerja seperti 分かりません, 覚えていません, 聞きます, atau 確かめます.",
+      "nuanceOrTrap": "Kata benda dan kata sifat-na TIDAK memakai だ sebelum か! Contoh: いくらか 分かりません (benar), bukan いくらだか. どこが 便利か 教えてください (benar), bukan 便利だか.",
+      "examples": [
+        {
+          "jp": "次[つぎ]の バスが {{いつ 来[く]るか}} 分[わ]かりません。",
+          "romaji": "Tsugi no basu ga itsu kuru ka wakarimasen.",
+          "meaning": "Saya tidak tahu kapan bus berikutnya datang."
+        },
+        {
+          "jp": "この 建物[たてもの]を {{だれが 設計[せっけい]したか}} 知[し]っていますか。",
+          "romaji": "Kono tatemono o dare ga sekkei shita ka shitte imasu ka.",
+          "meaning": "Tahukah kamu siapa yang merancang bangunan ini?"
+        },
+        {
+          "jp": "会場[かいじょう]の 場所[ばしょ]が {{どこか}} 確認[かくにん]してください。",
+          "romaji": "Kaijou no basho ga doko ka kakunin shite kudasai.",
+          "meaning": "Tolong pastikan di mana lokasi acaranya."
+        }
+      ]
+    },
+    {
+      "id": "bab-40-g2",
+      "title": "普通形 + かどうか (Apakah ... atau tidak)",
+      "formula": "V普通形 / いAdj普通形 / なAdj (tanpa だ) / N (tanpa だ) + かどうか",
+      "explanation": "Menyisipkan pertanyaan 'ya/tidak' (tanpa kata tanya) ke dalam kalimat utama, diartikan 'apakah ... atau tidak'.",
+      "nuanceOrTrap": "Sama seperti pola ①, buang だ setelah kata benda dan kata sifat-na: 便利かどうか (benar), 休みかどうか (benar). Jangan menulis 便利だかどうか!",
+      "examples": [
+        {
+          "jp": "この ズボン、サイズが 合[あ]う{{かどうか}} 着[き]てみます。",
+          "romaji": "Kono zubon, saizu ga au ka dou ka kite mimasu.",
+          "meaning": "Saya akan mencoba celana ini untuk melihat apakah ukurannya pas atau tidak."
+        },
+        {
+          "jp": "明日[あした]の 会議[かいぎ]に 社長[しゃちょう]が 出席[しゅっせき]する{{かどうか}} 聞[き]いてみます。",
+          "romaji": "Ashita no kaigi ni shachou ga shusseki suru ka dou ka kiite mimasu.",
+          "meaning": "Saya akan coba bertanya apakah direktur hadir di rapat besok atau tidak."
+        },
+        {
+          "jp": "その 店[みせ]が 日曜日[にちようび]に 営業[えいぎょう]しているか、休[やす]み{{かどうか}} 調[しら]べます。",
+          "romaji": "Sono mise ga nichiyoubi ni eigyou shite iru ka, yasumi ka dou ka shirabemasu.",
+          "meaning": "Saya akan mencari tahu apakah toko itu buka di hari Minggu atau tutup."
+        }
+      ]
+    },
+    {
+      "id": "bab-40-g3",
+      "title": "Vて みます (Mencoba melakukan)",
+      "formula": "Vて形 + みます",
+      "explanation": "Menyatakan tindakan mencoba melakukan sesuatu untuk merasakan, melihat hasilnya, atau mengetahui apakah cocok/berhasil (bukan mencoba dengan susah payah). Sering diterjemahkan 'coba ...'.",
+      "nuanceOrTrap": "Bandingkan: 試着する / 着てみる (mencoba memakai pakaian untuk melihat pas atau tidak). Jika bentuknya ～てみました, artinya 'sudah mencoba dan mengetahui hasilnya'.",
+      "examples": [
+        {
+          "jp": "この 日本[にほん]の お菓子[かし]を 食[た]べ{{てみます}}。",
+          "romaji": "Kono Nihon no okashi o tabete mimasu.",
+          "meaning": "Saya akan mencoba makan camilan Jepang ini."
+        },
+        {
+          "jp": "分[わ]からない ことが あったら、先生[せんせい]に 相談[そうだん]し{{てみてください}}。",
+          "romaji": "Wakaranai koto ga attara, sensei ni soudan shite mite kudasai.",
+          "meaning": "Kalau ada hal yang tidak dimengerti, cobalah berkonsultasi dengan guru."
+        }
+      ]
+    },
+    {
+      "id": "bab-40-g4",
+      "title": "いい / 悪い + のは (Menunjuk hal/barang bersifat tertentu)",
+      "formula": "いAdj (seperti いい・悪い・安い・大きい) + のは / のが / のを",
+      "explanation": "Di sini の berfungsi menggantikan kata benda yang sudah jelas dari konteks (seperti 'yang'), sehingga いいのは berarti 'yang bagus adalah...' dan 悪いのは berarti 'yang jelek/buruk adalah...'. Pola ini sangat sering dipakai saat membandingkan produk atau kualitas.",
+      "nuanceOrTrap": "Kata sifat-i langsung disambung の (いいのは, 悪いのは). Untuk kata sifat-na, gunakan な sebelum の (丈夫なのは = yang awet adalah...).",
+      "examples": [
+        {
+          "jp": "この 中[なか]で 一番[いちばん] {{いいのは}} 右[みぎ]の カバンです。",
+          "romaji": "Kono naka de ichiban ii no wa migi no kaban desu.",
+          "meaning": "Di antara ini, yang paling bagus adalah tas sebelah kanan."
+        },
+        {
+          "jp": "デザインは いいですが、重[おも]くて {{悪[わる]いのは}} 電池[でんち]の 持[も]ちです。",
+          "romaji": "Dezain wa ii desu ga, omokute warui no wa denchi no mochi desu.",
+          "meaning": "Desainnya bagus, tetapi yang kurang baik adalah daya tahan baterainya."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Berbelanja Jaket di Toko",
+    "context": "Ayu menemani Yuki memilih jaket musim gugur dan menanyakan ukuran serta jadwal pengiriman.",
+    "lines": [
+      {
+        "speaker": "Ayu",
+        "jp": "ゆきさん、この 青[あお]い ジャケットはどうですか。軽[かる]くて よさそうですよ。",
+        "romaji": "Yuki-san, kono aoi jaketto wa dou desu ka. Karukute yosasou desu yo.",
+        "meaning": "Yuki, bagaimana menurutmu jaket biru ini? Kelihatannya ringan dan bagus."
+      },
+      {
+        "speaker": "Yuki",
+        "jp": "すてきですね。でも サイズが 合[あ]うかどうか 分[わ]からないから、着[き]てみます。",
+        "romaji": "Suteki desu ne. Demo saizu ga au ka dou ka wakaranai kara, kite mimasu.",
+        "meaning": "Bagus sekali ya. Tapi karena tidak tahu ukurannya pas atau tidak, saya coba pakai dulu."
+      },
+      {
+        "speaker": "Ayu",
+        "jp": "どうでしたか。色[いろ]が いいのは そちらですよね。",
+        "romaji": "Dou deshita ka. Iro ga ii no wa sochira desu yo ne.",
+        "meaning": "Bagaimana? Yang warnanya bagus memang yang itu kan."
+      },
+      {
+        "speaker": "Yuki",
+        "jp": "ぴったりです！ただ、オンラインの 在庫[ざいこ]と 値段[ねだん]が 同[おな]じかどうか 店員[てんいん]さんに 聞[き]いてみます。",
+        "romaji": "Pittari desu! Tada, onrain no zaiko to nedan ga onaji ka dou ka ten'in-san ni kiite mimasu.",
+        "meaning": "Pas sekali! Cuma, saya mau coba tanya ke pegawai toko apakah stok dan harganya sama dengan yang online atau tidak."
+      },
+      {
+        "speaker": "Ayu",
+        "jp": "いいですね。それと、家[いえ]まで 送[おく]る 場合[ばあい]に いつ 到着[とうちゃく]するかも 確[たし]かめましょう。",
+        "romaji": "Ii desu ne. Sore to, ie made okuru baai ni itsu touchaku suru ka mo tashikamemashou.",
+        "meaning": "Bagus ide itu. Sekalian kita pastikan juga kapan sampainya kalau dikirim ke rumah."
+      },
+      {
+        "speaker": "Yuki",
+        "jp": "ありがとう。あ、ポケットに 間違[まちが]いがないか ちゃんと 見[み]てから 買[か]います。",
+        "romaji": "Arigatou. A, poketto ni machigai ga nai ka chanto mite kara kaimasu.",
+        "meaning": "Terima kasih. Oh ya, saya beli setelah mengecek baik-baik tidak ada cacat di sakunya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-40-mc1",
+      "question": "Pilih kalimat tersemat yang benar untuk 'Saya tidak tahu apakah besok turun hujan atau tidak'.",
+      "options": [
+        "明日 雨かどうか 分かりません。",
+        "明日 雨だかどうか 分かりません。",
+        "明日 雨なのか 分かりません。",
+        "明日 雨か 分かりません。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata benda (雨) langsung disambung dengan かどうか tanpa だ → 雨かどうか 分かりません."
+    },
+    {
+      "id": "bab-40-mc2",
+      "question": "Apa arti dari 「この ケーキを 食べてみます」?",
+      "options": [
+        "Saya harus menghabiskan kue ini.",
+        "Saya akan mencoba makan kue ini (untuk tahu rasanya).",
+        "Saya tidak bisa makan kue ini.",
+        "Saya melihat kue ini dimakan orang lain."
+      ],
+      "answerIndex": 1,
+      "explanation": "Pola Vてみます berarti mencoba melakukan sesuatu untuk merasakan atau mengetahui hasilnya."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-40-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「確かめる」?",
+      "options": [
+        "まとめる",
+        "きわめる",
+        "たしかめる",
+        "かぞえる"
+      ],
+      "answerIndex": 2,
+      "explanation": "確かめる dibaca たしかめる (tashikameru), artinya 'memastikan / mengecek ulang'."
+    },
+    {
+      "id": "bab-40-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "kosakata",
+      "prompt": "Kata kerja mana yang berarti 'menimbang / mengukur (panjang, berat, suhu)'?",
+      "options": [
+        "数える",
+        "申し込む",
+        "相談する",
+        "測る"
+      ],
+      "answerIndex": 3,
+      "explanation": "測る (はかる) berarti mengukur panjang/berat/suhu. 数える (かぞえる) berarti menghitung jumlah barang/orang."
+    },
+    {
+      "id": "bab-40-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「この 旅館が 駅から 近いか、便利 (　　) 調べます。」",
+      "promptJp": "この 旅館[りょかん]が 駅[えき]から 近[ちか]いか、便利[べんり] (　　) 調[しら]べます。",
+      "promptRomaji": "Kono ryokan ga eki kara chikai ka, benri (  ) shirabemasu.",
+      "options": [
+        "かどうか",
+        "だかどうか",
+        "なかどうか",
+        "ですかどうか"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata sifat-na (便利) membuang だ sebelum かどうか → 便利かどうか."
+    },
+    {
+      "id": "bab-40-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk 'Tolong periksa jam berapa kereta berangkat'.",
+      "options": [
+        "電車が 何時に 出発しますか 確認してください。",
+        "電車が 何時に 出発するか 確認してください。",
+        "電車が 何時に 出発するかどうか 確認してください。",
+        "電車が 何時に 出発したの 確認してください。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pertanyaan tersemat memakai kata tanya (何時に) + bentuk biasa (出発する) + か."
+    },
+    {
+      "id": "bab-40-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "tata-bahasa",
+      "prompt": "Pilih respons yang paling alami saat teman menunjukkan 3 buah tas dan bertanya mana yang kualitasnya paling bagus.",
+      "options": [
+        "一番 いいのを あの 黒い バッグです。",
+        "一番 いいことは あの 黒い バッグです。",
+        "一番 いいのは あの 黒い バッグです。",
+        "一番 いいだから あの 黒い バッグです。"
+      ],
+      "answerIndex": 2,
+      "explanation": "いいのは dipakai untuk merujuk 'yang bagus adalah ...' dalam perbandingan barang konkret."
+    },
+    {
+      "id": "bab-40-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya belum tahu apakah minggu depan bisa datang atau tidak.",
+      "tokens": [
+        "来週[らいしゅう]",
+        "来[こ]られる",
+        "かどうか",
+        "まだ",
+        "分[わ]かりません。"
+      ],
+      "answerJp": "来週[らいしゅう] 来[こ]られる かどうか まだ 分[わ]かりません。",
+      "answerRomaji": "Raishuu korareru ka dou ka mada wakarimasen.",
+      "explanation": "Pertanyaan ya/tidak tersemat: 来週来られる + かどうか + まだ分かりません."
+    },
+    {
+      "id": "bab-40-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-40",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya akan mencoba menanyakan rasa sup ini kepada koki.",
+      "tokens": [
+        "この スープの",
+        "味[あじ]が どうか",
+        "シェフに",
+        "聞[き]いて",
+        "みます。"
+      ],
+      "answerJp": "この スープの 味[あじ]が どうか シェフに 聞[き]いて みます。",
+      "answerRomaji": "Kono suupu no aji ga dou ka shefu ni kiite mimasu.",
+      "explanation": "Gabungan pertanyaan tersemat (このスープの味がどうか) dengan tindakan mencoba (シェフに聞いてみます)."
+    }
+  ]
+}

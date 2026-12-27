@@ -1,0 +1,517 @@
+{
+  "id": "bab-36",
+  "number": 36,
+  "level": "N4",
+  "title": "Tujuan & Perubahan Kebiasaan",
+  "titleJp": "目的と習慣の変化",
+  "summary": "Mempelajari cara menyatakan tujuan atau kondisi yang diharapkan dengan ように, perubahan kemampuan atau kebiasaan dengan ようになりました, usaha membiasakan diri dengan ようにしています, serta ungkapan なるべく.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-36-v01",
+      "jp": "泳ぐ",
+      "reading": "およぐ",
+      "romaji": "oyogu",
+      "meaning": "berenang",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "夏[なつ]は プールで 1キロ 泳[およ]ぎます。",
+        "romaji": "Natsu wa puuru de ichi-kiro oyogimasu.",
+        "meaning": "Di musim panas saya berenang satu kilometer di kolam renang."
+      }
+    },
+    {
+      "id": "bab-36-v02",
+      "jp": "走る",
+      "reading": "はしる",
+      "romaji": "hashiru",
+      "meaning": "berlari",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "毎朝[まいあさ] 公園[こうえん]の 周[まわ]りを 走[はし]ります。",
+        "romaji": "Maiasa kouen no mawari o hashirimasu.",
+        "meaning": "Setiap pagi saya berlari mengelilingi taman."
+      }
+    },
+    {
+      "id": "bab-36-v03",
+      "jp": "練習する",
+      "reading": "れんしゅうする",
+      "romaji": "renshuu suru",
+      "meaning": "berlatih",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "スピーチが 上手[じょうず]になるように 毎日[まいにち] 練習[れんしゅう]します。",
+        "romaji": "Supiichi ga jouzu ni naru you ni mainichi renshuu shimasu.",
+        "meaning": "Saya berlatih setiap hari supaya pidato saya menjadi mahir."
+      }
+    },
+    {
+      "id": "bab-36-v04",
+      "jp": "届く",
+      "reading": "とどく",
+      "romaji": "todoku",
+      "meaning": "sampai; tiba (paket/surat)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "明日[あした]の 午前中[ごぜんちゅう]に 荷物[にもつ]が 届[とど]きます。",
+        "romaji": "Ashita no gozenchuu ni nimotsu ga todokimasu.",
+        "meaning": "Paket akan sampai besok pagi."
+      }
+    },
+    {
+      "id": "bab-36-v05",
+      "jp": "間に合う",
+      "reading": "まにあう",
+      "romaji": "maniau",
+      "meaning": "tepat waktu; tidak terlambat",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "早[はや]く 出[で]たので、始発[しはつ]の バスに 間[ま]に合[あ]いました。",
+        "romaji": "Hayaku deta node, shihatsu no basu ni maniaimashita.",
+        "meaning": "Karena berangkat lebih awal, saya keburu naik bus pertama."
+      }
+    },
+    {
+      "id": "bab-36-v06",
+      "jp": "貯金する",
+      "reading": "ちょきんする",
+      "romaji": "chokin suru",
+      "meaning": "menabung",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "毎月[まいつき] 給料[きゅうりょう]の 少[すこ]しずつを 貯金[ちょきん]しています。",
+        "romaji": "Maitsuki kyuuryou no sukoshi zutsu o chokin shite imasu.",
+        "meaning": "Setiap bulan saya menabung sedikit demi sedikit dari gaji."
+      }
+    },
+    {
+      "id": "bab-36-v07",
+      "jp": "遅刻する",
+      "reading": "ちこくする",
+      "romaji": "chikoku suru",
+      "meaning": "terlambat (masuk kerja/kelas)",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "授業[じゅぎょう]に 遅刻[ちこく]しないように 目覚[めざ]ましを 2つ かけます。",
+        "romaji": "Jugyou ni chikoku shinai you ni mezamashi o futatsu kakemasu.",
+        "meaning": "Saya memasang dua alarm supaya tidak terlambat ke kelas."
+      }
+    },
+    {
+      "id": "bab-36-v08",
+      "jp": "太る",
+      "reading": "ふとる",
+      "romaji": "futoru",
+      "meaning": "menjadi gemuk; naik berat badan",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "夜[よる] 遅[おそ]く 食[た]べると 太[ふと]りやすいです。",
+        "romaji": "Yoru osoku taberu to futori yasui desu.",
+        "meaning": "Kalau makan larut malam, berat badan mudah naik."
+      }
+    },
+    {
+      "id": "bab-36-v09",
+      "jp": "痩せる",
+      "reading": "やせる",
+      "romaji": "yaseru",
+      "meaning": "menjadi kurus; turun berat badan",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "半年[はんとし] 運動[うんどう]して、3キロ 痩[や]せました。",
+        "romaji": "Hantoshi undou shite, san-kiro yasemashita.",
+        "meaning": "Setelah berolahraga setengah tahun, berat badan saya turun 3 kg."
+      }
+    },
+    {
+      "id": "bab-36-v10",
+      "jp": "慣れる",
+      "reading": "なれる",
+      "romaji": "nareru",
+      "meaning": "terbiasa",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "大阪[おおさか]の 生活[せいかつ]に ずいぶん 慣[な]れました。",
+        "romaji": "Oosaka no seikatsu ni zuibun naremashita.",
+        "meaning": "Saya sudah cukup terbiasa dengan kehidupan di Osaka."
+      }
+    },
+    {
+      "id": "bab-36-v11",
+      "jp": "習慣",
+      "reading": "しゅうかん",
+      "romaji": "shuukan",
+      "meaning": "kebiasaan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "朝[あさ] 水[みず]を 一杯[いっぱい] 飲[の]むのが 習慣[しゅうかん]です。",
+        "romaji": "Asa mizu o ippai nomu no ga shuukan desu.",
+        "meaning": "Minum segelas air di pagi hari adalah kebiasaan saya."
+      }
+    },
+    {
+      "id": "bab-36-v12",
+      "jp": "目標",
+      "reading": "もくひょう",
+      "romaji": "mokuhyou",
+      "meaning": "target; tujuan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "今年[ことし]の 目標[もくひょう]は N4に 合格[ごうかく]することです。",
+        "romaji": "Kotoshi no mokuhyou wa enu-yon ni goukaku suru koto desu.",
+        "meaning": "Target tahun ini adalah lulus JLPT N4."
+      }
+    },
+    {
+      "id": "bab-36-v13",
+      "jp": "努力",
+      "reading": "どりょく",
+      "romaji": "doryoku",
+      "meaning": "usaha keras",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "毎日[まいにち]の 努力[どりょく]が 大切[たいせつ]です。",
+        "romaji": "Mainichi no doryoku ga taisetsu desu.",
+        "meaning": "Usaha keras setiap hari itu penting."
+      }
+    },
+    {
+      "id": "bab-36-v14",
+      "jp": "なるべく",
+      "reading": "なるべく",
+      "romaji": "narubeku",
+      "meaning": "sebisa mungkin; sedapat mungkin",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "なるべく 野菜[やさい]を 多[おお]く 食[た]べます。",
+        "romaji": "Narubeku yasai o ooku tabemasu.",
+        "meaning": "Saya sebisa mungkin makan banyak sayur."
+      }
+    },
+    {
+      "id": "bab-36-v15",
+      "jp": "ずいぶん",
+      "reading": "ずいぶん",
+      "romaji": "zuibun",
+      "meaning": "sangat; cukup banyak (dibanding sebelumnya)",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "日本語[にほんご]が ずいぶん 聞[き]き取[と]れるようになりました。",
+        "romaji": "Nihongo ga zuibun kikitoreru you ni narimashita.",
+        "meaning": "Bahasa Jepang sudah sangat bisa saya pahami saat mendengar."
+      }
+    },
+    {
+      "id": "bab-36-v16",
+      "jp": "最近",
+      "reading": "さいきん",
+      "romaji": "saikin",
+      "meaning": "akhir-akhir ini",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "最近[さいきん] 朝晩[あさばん]が 少[すこ]し 寒[さむ]いです。",
+        "romaji": "Saikin asaban ga sukoshi samui desu.",
+        "meaning": "Akhir-akhir ini pagi dan malam terasa agak dingin."
+      }
+    },
+    {
+      "id": "bab-36-v17",
+      "jp": "やっと",
+      "reading": "やっと",
+      "romaji": "yatto",
+      "meaning": "akhirnya (setelah berusaha lama)",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "自転車[じてんしゃ]に やっと 乗[の]れるようになりました。",
+        "romaji": "Jitensha ni yatto noreru you ni narimashita.",
+        "meaning": "Akhirnya saya bisa naik sepeda."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-36-g1",
+      "title": "V辞書形 / Vない形 ように (Supaya tercapai kondisi)",
+      "formula": "V辞書形 (non-volitional / potensial) / Vない形 + ように",
+      "explanation": "Digunakan untuk menyatakan tujuan berupa tercapainya suatu keadaan atau hasil di luar kendali langsung kehendak, seperti kemampuan (bentuk potensial), peristiwa alami (届く, 間に合う), atau pencegahan dengan bentuk negatif (～ないように). Diartikan 'supaya / agar'.",
+      "nuanceOrTrap": "Berbeda dengan ために (Bab 42) yang memakai kata kerja kehendak (volitional), ように biasanya dipasangkan dengan kata kerja potensial, kata kerja tak sengaja/kondisi (分かる, 忘れない), atau bentuk negatif ない形. Jangan memakai Vます-form sebelum ように.",
+      "examples": [
+        {
+          "jp": "漢字[かんじ]が 読[よ]める{{ように}}、毎朝[まいあさ] カードで 復習[ふくしゅう]します。",
+          "romaji": "Kanji ga yomeru you ni, maiasa kaado de fukushuu shimasu.",
+          "meaning": "Supaya bisa membaca kanji, setiap pagi saya mengulas dengan kartu."
+        },
+        {
+          "jp": "財布[さいふ]を 忘[わす]れ{{ないように}}、メモを 玄関[げんかん]に 貼[は]りました。",
+          "romaji": "Saifu o wasurenai you ni, memo o genkan ni harimashita.",
+          "meaning": "Agar tidak lupa dompet, saya menempelkan memo di pintu masuk."
+        },
+        {
+          "jp": "後[うし]ろの 人[ひと]にも 聞[き]こえる{{ように}}、大[おお]きな 声[こえ]で 話[はな]してください。",
+          "romaji": "Ushiro no hito ni mo kikoeru you ni, ookina koe de hanashite kudasai.",
+          "meaning": "Tolong bicara dengan suara keras agar terdengar oleh orang di belakang juga."
+        }
+      ]
+    },
+    {
+      "id": "bab-36-g2",
+      "title": "V辞書形 / Vない形 ようになりました (Perubahan kemampuan/kebiasaan)",
+      "formula": "V辞書形 / Vない形 + ようになりました",
+      "explanation": "Menunjukkan perubahan bertahap menuju keadaan baru dibandingkan masa lalu: dari 'tidak bisa' menjadi 'bisa' (dengan bentuk potensial), dari 'tidak melakukan' menjadi 'mulai melakukan', atau sebaliknya (dengan ない形). Sangat sering dipasangkan dengan やっと (akhirnya) atau ずいぶん (cukup banyak).",
+      "nuanceOrTrap": "Bentuk negatif ようになりました (contoh: 飲まないようになりました) berarti 'sekarang sudah tidak lagi (berhenti kebiasaan)', bukan sekadar 'tidak menjadi bisa'. Untuk perubahan sesaat pada kata benda/sifat cukup gunakan なります.",
+      "examples": [
+        {
+          "jp": "三[さん]か月[かげつ] 練習[れんしゅう]して、100メートル 泳[およ]げる{{ようになりました}}。",
+          "romaji": "San-kagetsu renshuu shite, hyaku-meetoru oyogeru you ni narimashita.",
+          "meaning": "Setelah berlatih tiga bulan, saya menjadi bisa berenang 100 meter."
+        },
+        {
+          "jp": "日本[にほん]に 来[き]てから、納豆[なっとう]が 食[た]べられる{{ようになりました}}。",
+          "romaji": "Nihon ni kite kara, nattou ga taberareru you ni narimashita.",
+          "meaning": "Sejak datang ke Jepang, saya jadi bisa makan natto."
+        },
+        {
+          "jp": "最近[さいきん]、夜[よる] 遅[おそ]くまで スマホを 見[み]ない{{ようになりました}}。",
+          "romaji": "Saikin, yoru osoku made sumaho o minai you ni narimashita.",
+          "meaning": "Akhir-akhir ini saya sudah berhenti bermain ponsel sampai larut malam."
+        }
+      ]
+    },
+    {
+      "id": "bab-36-g3",
+      "title": "V辞書形 / Vない形 ようにしています (Berusaha membiasakan diri)",
+      "formula": "V辞書形 / Vない形 + ようにしています",
+      "explanation": "Menyatakan usaha sadar dan berkelanjutan untuk menjaga kebiasaan baik atau menghindari kebiasaan buruk dalam kehidupan sehari-hari. Diartikan 'berusaha untuk (selalu/tidak)...'. Jika berbentuk ～ようにしてください, artinya permintaan sopan 'usahakanlah untuk...'.",
+      "nuanceOrTrap": "Bandingkan: ようにしました menekankan keputusan/upaya pada satu kejadian tertentu (atau baru mulai), sedangkan ようにしています menekankan kebiasaan yang terus dijaga sampai sekarang.",
+      "examples": [
+        {
+          "jp": "健康[けんこう]のため、階段[かいだん]を 使[つか]う{{ようにしています}}。",
+          "romaji": "Kenkou no tame, kaidan o tsukau you ni shite imasu.",
+          "meaning": "Demi kesehatan, saya berusaha membiasakan diri menggunakan tangga."
+        },
+        {
+          "jp": "太[ふと]らないため、甘[あま]い 飲[の]み物[もの]を 買[か]わない{{ようにしています}}。",
+          "romaji": "Futoranai tame, amai nomimono o kawanai you ni shite imasu.",
+          "meaning": "Supaya tidak gemuk, saya berusaha tidak membeli minuman manis."
+        },
+        {
+          "jp": "授業[じゅぎょう]に 遅刻[ちこく]しない{{ようにしてください}}。",
+          "romaji": "Jugyou ni chikoku shinai you ni shite kudasai.",
+          "meaning": "Usahakanlah untuk tidak terlambat masuk kelas."
+        }
+      ]
+    },
+    {
+      "id": "bab-36-g4",
+      "title": "なるべく (Sebisa mungkin)",
+      "formula": "なるべく + Kata Keterangan / Kata Kerja (sering diikuti ようにしています)",
+      "explanation": "Kata keterangan untuk menyatakan 'sebisa mungkin / sedapat mungkin' tanpa memaksakan syarat mutlak. Sangat alami digabungkan dengan ～ようにしています, ～てください, atau ～たいです.",
+      "nuanceOrTrap": "なるべく bernuansa fleksibel sesuai kondisi. Jangan menyamakannya dengan 絶対に (pasti/mutlak) yang nadanya jauh lebih keras.",
+      "examples": [
+        {
+          "jp": "{{なるべく}} 毎日[まいにち] 30分[ぷん] 走[はし]るようにしています。",
+          "romaji": "Narubeku mainichi sanjuppun hashiru you ni shite imasu.",
+          "meaning": "Saya berusaha berlari 30 menit setiap hari sebisa mungkin."
+        },
+        {
+          "jp": "会議[かいぎ]の 資料[しりょう]は {{なるべく}} 早[はや]く 送[おく]ってください。",
+          "romaji": "Kaigi no shiryou wa narubeku hayaku okutte kudasai.",
+          "meaning": "Tolong kirimkan materi rapat secepat mungkin."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Kebiasaan Lari Pagi di Taman",
+    "context": "Budi bertemu Kenji, rekan kerjanya, di taman kota saat akhir pekan dan mengobrol tentang perubahan kebiasaan hidupnya.",
+    "lines": [
+      {
+        "speaker": "Kenji",
+        "jp": "ブディさん、おはよう。最近[さいきん] よく この 公園[こうえん]で 走[はし]っていますね。",
+        "romaji": "Budi-san, ohayou. Saikin yoku kono kouen de hashitte imasu ne.",
+        "meaning": "Budi, selamat pagi. Akhir-akhir ini kamu sering berlari di taman ini ya."
+      },
+      {
+        "speaker": "Budi",
+        "jp": "ええ、今年[ことし]は 体[からだ]を 強[つよ]くしたいんです。だから なるべく 週[しゅう]に 三回[さんかい] 走[はし]るようにしています。",
+        "romaji": "Ee, kotoshi wa karada o tsuyoku shitai n desu. Dakara narubeku shuu ni san-kai hashiru you ni shite imasu.",
+        "meaning": "Ya, tahun ini saya ingin menguatkan tubuh. Jadi sebisa mungkin saya berusaha berlari tiga kali seminggu."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "すごいですね。前[まえ]は 朝[あさ] 早[はや]く 起[お]きるのが 大変[たいへん]だと 言[い]っていましたよね。",
+        "romaji": "Sugoi desu ne. Mae wa asa hayaku okiru no ga taihen da to itte imashita yo ne.",
+        "meaning": "Hebat sekali. Dulu kamu bilang bangun pagi itu berat, kan."
+      },
+      {
+        "speaker": "Budi",
+        "jp": "はい、でも 十一時[じゅういちじ]までに 寝[ね]るようにしたら、やっと 六時[ろくじ]に 起[お]きられるようになりました。",
+        "romaji": "Hai, demo juuichi-ji made ni neru you ni shitara, yatto roku-ji ni okirareru you ni narimashita.",
+        "meaning": "Benar, tapi sejak saya membiasakan tidur sebelum jam 11, akhirnya saya bisa bangun jam 6."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "ずいぶん 健康[けんこう]な 習慣[しゅうかん]ですね。私[わたし]も 夜[よる] 遅[おそ]くまで 遊[あそ]ばないようにします。",
+        "romaji": "Zuibun kenkou na shuukan desu ne. Watashi mo yoru osoku made asobanai you ni shimasu.",
+        "meaning": "Kebiasaan yang sangat sehat ya. Saya juga akan berusaha tidak begadang main sampai larut malam."
+      },
+      {
+        "speaker": "Budi",
+        "jp": "よかったら、来週[らいしゅう]の 日曜日[にちようび]に いっしょに 走[はし]りませんか。5キロ 完走[かんそう]を 目標[もくひょう]にしましょう。",
+        "romaji": "Yokattara, raishuu no nichiyoubi ni issho ni hashirimasen ka. Go-kiro kansou o mokuhyou ni shimashou.",
+        "meaning": "Kalau mau, Minggu depan kita lari bersama bagaimana? Mari jadikan target bisa menyelesaikan 5 kilometer."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-36-mc1",
+      "question": "Pilih bentuk yang tepat untuk melengkapi: 「風邪を (　　) ように、手を よく 洗います。」",
+      "options": [
+        "ひかない",
+        "ひきません",
+        "ひかなかった",
+        "ひく"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk tujuan pencegahan ('supaya tidak masuk angin'), gunakan bentuk negatif biasa (ない形) sebelum ように, yaitu ひかないように."
+    },
+    {
+      "id": "bab-36-mc2",
+      "question": "Apa perbedaan utama antara 「～ようになりました」 dan 「～ようにしています」?",
+      "options": [
+        "～ようになりました untuk perintah, ～ようにしています untuk larangan",
+        "～ようになりました untuk perubahan kondisi/kemampuan, ～ようにしています untuk usaha rutin menjaga kebiasaan",
+        "～ようになりました hanya untuk masa depan, ～ようにしています hanya untuk masa lalu",
+        "Keduanya selalu memiliki makna yang sama persis"
+      ],
+      "answerIndex": 1,
+      "explanation": "～ようになりました menyatakan hasil perubahan (sekarang jadi bisa/terbiasa), sedangkan ～ようにしています menekankan usaha sadar yang terus dilakukan."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-36-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「習慣」 dalam bahasa Indonesia?",
+      "promptJp": "習慣[しゅうかん]",
+      "promptRomaji": "shuukan",
+      "options": [
+        "Tujuan akhir",
+        "Pengalaman",
+        "Kebiasaan",
+        "Perubahan"
+      ],
+      "answerIndex": 2,
+      "explanation": "習慣 (しゅうかん) berarti 'kebiasaan'. Target/tujuan adalah 目標 (もくひょう)."
+    },
+    {
+      "id": "bab-36-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「貯金する」?",
+      "options": [
+        "ちょぎんする",
+        "しょきんする",
+        "じょきんする",
+        "ちょきんする"
+      ],
+      "answerIndex": 3,
+      "explanation": "貯金する dibaca ちょきんする (chokin suru), artinya 'menabung'."
+    },
+    {
+      "id": "bab-36-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang paling tepat untuk menyatakan 'Saya berusaha tidak terlambat ke kantor'.",
+      "options": [
+        "会社に 遅刻しない ようにしています。",
+        "会社に 遅刻しない ようになりました。",
+        "会社に 遅刻する ようにしています。",
+        "会社に 遅刻しなくて ようになっています。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk usaha berkelanjutan agar tidak melakukan sesuatu, gunakan Vない形 + ようにしています → 遅刻しないようにしています."
+    },
+    {
+      "id": "bab-36-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「1年 日本に 住んで、ずいぶん 日本語が (　　) ようになりました。」",
+      "promptJp": "一年[いちねん] 日本[にほん]に 住[す]んで、ずいぶん 日本語[にほんご]が (　　) ようになりました。",
+      "promptRomaji": "Ichi-nen Nihon ni sunde, zuibun Nihongo ga (  ) you ni narimashita.",
+      "options": [
+        "話します",
+        "話せる",
+        "話して",
+        "話した"
+      ],
+      "answerIndex": 1,
+      "explanation": "Perubahan kemampuan ('menjadi bisa berbicara') memakai bentuk potensial V辞書形 (話せる) sebelum ようになりました."
+    },
+    {
+      "id": "bab-36-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "kosakata",
+      "prompt": "Kata keterangan mana yang berarti 'sebisa mungkin'?",
+      "options": [
+        "やっと",
+        "ずいぶん",
+        "なるべく",
+        "最近"
+      ],
+      "answerIndex": 2,
+      "explanation": "なるべく berarti 'sebisa mungkin'. やっと = akhirnya, ずいぶん = sangat/cukup banyak, 最近 = akhir-akhir ini."
+    },
+    {
+      "id": "bab-36-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Akhirnya saya bisa membaca koran bahasa Jepang.",
+      "tokens": [
+        "やっと",
+        "日本語[にほんご]の 新聞[しんぶん]が",
+        "読[よ]める",
+        "ように",
+        "なりました。"
+      ],
+      "answerJp": "やっと 日本語[にほんご]の 新聞[しんぶん]が 読[よ]める ように なりました。",
+      "answerRomaji": "Yatto Nihongo no shinbun ga yomeru you ni narimashita.",
+      "explanation": "Pola perubahan kemampuan: やっと (akhirnya) + objek が + kata kerja potensial 読める + ようになりました."
+    },
+    {
+      "id": "bab-36-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-36",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Sebisa mungkin saya berusaha tidak makan larut malam.",
+      "tokens": [
+        "なるべく",
+        "夜[よる] 遅[おそ]く",
+        "食[た]べない",
+        "ように",
+        "しています。"
+      ],
+      "answerJp": "なるべく 夜[よる] 遅[おそ]く 食[た]べない ように しています。",
+      "answerRomaji": "Narubeku yoru osoku tabenai you ni shite imasu.",
+      "explanation": "Pola kebiasaan negatif: なるべく + keterangan waktu (夜遅く) + Vない形 (食べない) + ようにしています."
+    }
+  ]
+}

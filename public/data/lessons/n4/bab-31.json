@@ -1,0 +1,519 @@
+{
+  "id": "bab-31",
+  "number": 31,
+  "level": "N4",
+  "title": "Niat & Rencana",
+  "titleJp": "意向形と予定・つもり",
+  "summary": "Menguasai perubahan bentuk ajakan/niat (意向形), menyatakan rencana yang sedang dipikirkan dengan ～と思っています, niat tegas dengan ～つもりです, dan jadwal dengan ～予定です.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-31-v01",
+      "jp": "始[はじ]まります",
+      "reading": "はじまります",
+      "romaji": "hajimarimasu",
+      "meaning": "dimulai (intransitif)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "式[しき]は十時[じゅうじ]に始[はじ]まる予定[よてい]です。",
+        "romaji": "Shiki wa juuji ni hajimaru yotei desu.",
+        "meaning": "Upacaranya dijadwalkan dimulai pukul 10."
+      }
+    },
+    {
+      "id": "bab-31-v02",
+      "jp": "続[つづ]けます",
+      "reading": "つづけます",
+      "romaji": "tsuzukemasu",
+      "meaning": "melanjutkan (transitif)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "卒業[そつぎょう]しても日本語[にほんご]の勉強[べんきょう]を続[つづ]けようと思[おも]っています。",
+        "romaji": "Sotsugyou shite mo Nihongo no benkyou o tsuzukeyou to omotte imasu.",
+        "meaning": "Walaupun sudah lulus, saya berniat melanjutkan belajar bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-31-v03",
+      "jp": "受[う]けます",
+      "reading": "うけます",
+      "romaji": "ukemasu",
+      "meaning": "mengikuti (ujian / wawancara)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "今年[ことし]の冬[ふゆ]、JLPTのN4を受[う]けるつもりです。",
+        "romaji": "Kotoshi no fuyu, JLPT no N4 o ukeru tsumori desu.",
+        "meaning": "Musim dingin tahun ini saya berniat mengikuti JLPT N4."
+      }
+    },
+    {
+      "id": "bab-31-v04",
+      "jp": "卒業[そつぎょう]します",
+      "reading": "そつぎょうします",
+      "romaji": "sotsugyou shimasu",
+      "meaning": "lulus (sekolah/universitas)",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "来年[らいねん]の三月[さんがつ]に大学[だいがく]を卒業[そつぎょう]します。",
+        "romaji": "Rainen no sangatsu ni daigaku o sotsugyou shimasu.",
+        "meaning": "Bulan Maret tahun depan saya lulus kuliah."
+      }
+    },
+    {
+      "id": "bab-31-v05",
+      "jp": "入学[にゅうがく]します",
+      "reading": "にゅうがくします",
+      "romaji": "nyuugaku shimasu",
+      "meaning": "masuk (sekolah/universitas)",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "兄[あに]は来春[らいしゅん]、大学院[だいがくいん]に入学[にゅうがく]する予定[よてい]です。",
+        "romaji": "Ani wa raishun, daigakuin ni nyuugaku suru yotei desu.",
+        "meaning": "Kakak laki-laki saya dijadwalkan masuk sekolah pascasarjana musim semi depan."
+      }
+    },
+    {
+      "id": "bab-31-v06",
+      "jp": "休憩[きゅうけい]します",
+      "reading": "きゅうけいします",
+      "romaji": "kyuukei shimasu",
+      "meaning": "beristirahat sejenak",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "疲[つか]れましたね。少[すこ]し休憩[きゅうけい]しよう。",
+        "romaji": "Tsukaremashita ne. Sukoshi kyuukei shiyou.",
+        "meaning": "Capek ya. Ayo istirahat sebentar."
+      }
+    },
+    {
+      "id": "bab-31-v07",
+      "jp": "残[のこ]ります",
+      "reading": "のこります",
+      "romaji": "nokorimasu",
+      "meaning": "tinggal / tersisa",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "仕事[しごと]が終[お]わらないので、もう少[すこ]し会社[かいしゃ]に残[のこ]ります。",
+        "romaji": "Shigoto ga owaranai node, mou sukoshi kaisha ni nokorimasu.",
+        "meaning": "Karena pekerjaan belum selesai, saya tinggal di kantor sebentar lagi."
+      }
+    },
+    {
+      "id": "bab-31-v08",
+      "jp": "決[き]めます",
+      "reading": "きめます",
+      "romaji": "kimemasu",
+      "meaning": "memutuskan",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "次[つぎ]の休[やす]みの行[い]き先[さき]をもう決[き]めましたか。",
+        "romaji": "Tsugi no yasumi no ikisaki o mou kimemashita ka.",
+        "meaning": "Apakah kamu sudah memutuskan tujuan liburan berikutnya?"
+      }
+    },
+    {
+      "id": "bab-31-v09",
+      "jp": "試験[しけん]",
+      "reading": "しけん",
+      "romaji": "shiken",
+      "meaning": "ujian",
+      "pos": "kata benda",
+      "example": {
+        "jp": "週末[しゅうまつ]は試験[しけん]の勉強[べんきょう]をしようと思[おも]っています。",
+        "romaji": "Shuumatsu wa shiken no benkyou o shiyou to omotte imasu.",
+        "meaning": "Akhir pekan ini saya berencana belajar untuk ujian."
+      }
+    },
+    {
+      "id": "bab-31-v10",
+      "jp": "作文[さくぶん]",
+      "reading": "さくぶん",
+      "romaji": "sakubun",
+      "meaning": "karangan / esai",
+      "pos": "kata benda",
+      "example": {
+        "jp": "今晩[こんばん]、日本語[にほんご]の作文[さくぶん]を書[か]くつもりです。",
+        "romaji": "Konban, Nihongo no sakubun o kaku tsumori desu.",
+        "meaning": "Malam ini saya berniat menulis karangan bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-31-v11",
+      "jp": "展覧会[てんらんかい]",
+      "reading": "てんらんかい",
+      "romaji": "tenrankai",
+      "meaning": "pameran",
+      "pos": "kata benda",
+      "example": {
+        "jp": "日曜日[にちようび]に写真[しゃしん]の展覧会[てんらんかい]へ行[い]こうと思[おも]っています。",
+        "romaji": "Nichiyoubi ni shashin no tenrankai e ikou to omotte imasu.",
+        "meaning": "Hari Minggu saya berencana pergi ke pameran foto."
+      }
+    },
+    {
+      "id": "bab-31-v12",
+      "jp": "結婚式[けっこんしき]",
+      "reading": "けっこんしき",
+      "romaji": "kekkonshiki",
+      "meaning": "upacara pernikahan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "来月[らいげつ]、姉[あね]の結婚式[けっこんしき]があります。",
+        "romaji": "Raigetsu, ane no kekkonshiki ga arimasu.",
+        "meaning": "Bulan depan ada upacara pernikahan kakak perempuan saya."
+      }
+    },
+    {
+      "id": "bab-31-v13",
+      "jp": "村[むら]",
+      "reading": "むら",
+      "romaji": "mura",
+      "meaning": "desa",
+      "pos": "kata benda",
+      "example": {
+        "jp": "静[しず]かな山[やま]の村[むら]に二泊[にはく]する予定[よてい]です。",
+        "romaji": "Shizuka na yama no mura ni nihaku suru yotei desu.",
+        "meaning": "Saya dijadwalkan menginap dua malam di desa pegunungan yang tenang."
+      }
+    },
+    {
+      "id": "bab-31-v14",
+      "jp": "温泉[おんせん]",
+      "reading": "おんせん",
+      "romaji": "onsen",
+      "meaning": "pemandian air panas alami",
+      "pos": "kata benda",
+      "example": {
+        "jp": "冬休[ふゆやす]みは温泉[おんせん]に入[はい]ってゆっくりしたいです。",
+        "romaji": "Fuyuyasumi wa onsen ni haitte yukkuri shitai desu.",
+        "meaning": "Liburan musim dingin nanti saya ingin berendam di air panas dan bersantai."
+      }
+    },
+    {
+      "id": "bab-31-v15",
+      "jp": "本社[ほんしゃ]",
+      "reading": "ほんしゃ",
+      "romaji": "honsha",
+      "meaning": "kantor pusat",
+      "pos": "kata benda",
+      "example": {
+        "jp": "来週[らいしゅう]、東京[とうきょう]の本社[ほんしゃ]へ行[い]く予定[よてい]です。",
+        "romaji": "Raishuu, Toukyou no honsha e iku yotei desu.",
+        "meaning": "Minggu depan saya dijadwalkan pergi ke kantor pusat di Tokyo."
+      }
+    },
+    {
+      "id": "bab-31-v16",
+      "jp": "支店[してん]",
+      "reading": "してん",
+      "romaji": "shiten",
+      "meaning": "kantor cabang",
+      "pos": "kata benda",
+      "example": {
+        "jp": "来年[らいねん]は大阪[おおさか]の支店[してん]で働[はたら]くことになりました。",
+        "romaji": "Rainen wa Oosaka no shiten de hataraku koto ni narimashita.",
+        "meaning": "Tahun depan diputuskan saya bekerja di kantor cabang Osaka."
+      }
+    },
+    {
+      "id": "bab-31-v17",
+      "jp": "ずっと",
+      "reading": "ずっと",
+      "romaji": "zutto",
+      "meaning": "terus-menerus / jauh lebih",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "これからもずっと日本[にほん]で生活[せいかつ]するつもりです。",
+        "romaji": "Kore kara mo zutto Nihon de seikatsu suru tsumori desu.",
+        "meaning": "Ke depannya saya berniat terus tinggal di Jepang."
+      }
+    },
+    {
+      "id": "bab-31-v18",
+      "jp": "まず",
+      "reading": "まず",
+      "romaji": "mazu",
+      "meaning": "pertama-tama",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "まず計画[けいかく]を立[た]ててから、予約[よやく]しましょう。",
+        "romaji": "Mazu keikaku o tatete kara, yoyaku shimashou.",
+        "meaning": "Pertama-tama buat rencana dulu, baru melakukan reservasi."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-31-g1",
+      "title": "Perubahan Bentuk Niat / Ajakan (意向形)",
+      "formula": "Gr I: -u → -ou ・ Gr II: -ru → -you ・ Gr III: する → しよう / 来る → 来よう",
+      "explanation": "Bentuk 意向形 adalah bentuk biasa dari ～ましょう. Fungsinya mengajak teman secara akrab ('yuk / ayo!') atau menjadi dasar kalimat rencana dengan ～と思っています.",
+      "nuanceOrTrap": "Hati-hati dengan pelafalan 来る (くる): bentuk 意向形-nya dibaca こよう (koyou), bukan きよう maupun くよう.",
+      "examples": [
+        {
+          "jp": "もう時間[じかん]だから、そろそろ駅[えき]へ{{行[い]こう}}。",
+          "romaji": "Mou jikan da kara, sorosoro eki e ikou.",
+          "meaning": "Sudah waktunya, yuk kita segera berangkat ke stasiun."
+        },
+        {
+          "jp": "疲[つか]れたから、カフェで少[すこ]し{{休[やす]もう}}よ。",
+          "romaji": "Tsukareta kara, kafe de sukoshi yasumou yo.",
+          "meaning": "Capek nih, ayo istirahat sebentar di kafe."
+        },
+        {
+          "jp": "明日[あした]は早[はや]く{{起[お]きよう}}。",
+          "romaji": "Ashita wa hayaku okiyou.",
+          "meaning": "Besok aku mau bangun pagi-pagi ah."
+        }
+      ]
+    },
+    {
+      "id": "bab-31-g2",
+      "title": "意向形 + と思っています (Niat yang Sudah Dipikirkan)",
+      "formula": "KK bentuk 意向 + と思っています",
+      "explanation": "Menyatakan niat atau rencana yang sudah dipikirkan sejak beberapa waktu lalu dan masih terus ada di pikiran pembicara hingga sekarang. Berbeda dengan ～と思います yang lebih spontan.",
+      "nuanceOrTrap": "Untuk menyatakan niat orang ketiga (mis. 'Sato berniat...'), wajib gunakan と思っています (bukan と思います).",
+      "examples": [
+        {
+          "jp": "来年[らいねん]、車[くるま]を買[か]うために貯金[ちょきん]{{しようと思[おも]っています}}。",
+          "romaji": "Rainen, kuruma o kau tame ni chokin shiyou to omotte imasu.",
+          "meaning": "Saya berencana menabung untuk membeli mobil tahun depan."
+        },
+        {
+          "jp": "週末[しゅうまつ]は京都[きょうと]の展覧会[てんらんかい]へ{{行[い]こうと思[おも]っています}}。",
+          "romaji": "Shuumatsu wa Kyouto no tenrankai e ikou to omotte imasu.",
+          "meaning": "Akhir pekan ini saya berencana pergi ke pameran di Kyoto."
+        }
+      ]
+    },
+    {
+      "id": "bab-31-g3",
+      "title": "V辞書形 / Vない + つもりです (Niat Tegas)",
+      "formula": "KK bentuk kamus / KK bentuk ない + つもりです",
+      "explanation": "Menyatakan tekad atau niat pribadi yang lebih kuat daripada 意向形と思っています. Bisa berbentuk positif (berniat melakukan) maupun negatif (berniat tidak melakukan).",
+      "nuanceOrTrap": "Jangan menanyakan 「～つもりですか」 secara langsung kepada atasan atau guru karena terdengar agak menuntut; gunakan 「～予定ですか」 atau 「どうなさいますか」.",
+      "examples": [
+        {
+          "jp": "今年[ことし]は毎日[まいにち]日記[にっき]を{{書[か]くつもりです}}。",
+          "romaji": "Kotoshi wa mainichi nikki o kaku tsumori desu.",
+          "meaning": "Tahun ini saya berniat menulis buku harian setiap hari."
+        },
+        {
+          "jp": "明日[あした]は雨[あめ]なので、出[で]かけ{{ないつもりです}}。",
+          "romaji": "Ashita wa ame na node, dekakenai tsumori desu.",
+          "meaning": "Karena besok hujan, saya berniat tidak keluar rumah."
+        }
+      ]
+    },
+    {
+      "id": "bab-31-g4",
+      "title": "V辞書形 / KBの + 予定です (Jadwal / Rencana Pasti)",
+      "formula": "KK bentuk kamus + 予定です ・ KB + の + 予定です",
+      "explanation": "Menyatakan jadwal resmi, rencana yang sudah ditentukan bersama, atau perkiraan waktu berdasarkan jadwal (kereta, upacara, perjalanan dinas).",
+      "nuanceOrTrap": "Beda dengan つもりです yang murni niat pribadi, 予定です lebih objektif dan bisa dipakai untuk jadwal kantor, sekolah, maupun atasan.",
+      "examples": [
+        {
+          "jp": "会議[かいぎ]は午後[ごご]三時[さんじ]に{{終[お]わる予定[よてい]です}}。",
+          "romaji": "Kaigi wa gogo sanji ni owaru yotei desu.",
+          "meaning": "Rapat dijadwalkan selesai pukul tiga sore."
+        },
+        {
+          "jp": "来月[らいげつ]は大阪支店[おおさかしてん]へ{{出張[しゅっちょう]の予定[よてい]です}}。",
+          "romaji": "Raigetsu wa Oosaka shiten e shucchou no yotei desu.",
+          "meaning": "Bulan depan saya dijadwalkan dinas ke cabang Osaka."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Rencana Liburan Musim Dingin",
+    "context": "Putra dan Sakurai-san berbincang saat jam istirahat siang tentang rencana akhir tahun mereka.",
+    "lines": [
+      {
+        "speaker": "桜井[さくらい]",
+        "jp": "プトラさん、もう冬休[ふゆやす]みの予定[よてい]は決[き]めましたか。",
+        "romaji": "Putora-san, mou fuyuyasumi no yotei wa kimemashita ka.",
+        "meaning": "Putra, apakah kamu sudah menentukan rencana liburan musim dingin?"
+      },
+      {
+        "speaker": "プトラ",
+        "jp": "はい、友[とも]だちと山[やま]の村[むら]の温泉[おんせん]へ行[い]こうと思[おも]っています。",
+        "romaji": "Hai, tomodachi to yama no mura no onsen e ikou to omotte imasu.",
+        "meaning": "Ya, saya berencana pergi ke pemandian air panas di desa pegunungan bersama teman."
+      },
+      {
+        "speaker": "桜井[さくらい]",
+        "jp": "素敵[すてき]ですね。何日[なんにち]ぐらい泊[と]まる予定[よてい]ですか。",
+        "romaji": "Suteki desu ne. Nannichi gurai tomaru yotei desu ka.",
+        "meaning": "Asyik sekali. Dijadwalkan menginap sekitar berapa hari?"
+      },
+      {
+        "speaker": "プトラ",
+        "jp": "二泊[にはく]三日[みっか]の予定[よてい]です。スマホをあまり見[み]ないで、ゆっくり休[やす]むつもりです。",
+        "romaji": "Nihaku mikka no yotei desu. Sumaho o amari minaide, yukkuri yasumu tsumori desu.",
+        "meaning": "Jadwalnya tiga hari dua malam. Saya berniat tidak banyak melihat ponsel dan benar-benar beristirahat."
+      },
+      {
+        "speaker": "桜井[さくらい]",
+        "jp": "いいですね。私[わたし]は東京[とうきょう]の本社[ほんしゃ]へ挨拶[あいさつ]に行[い]ったあと、実家[じっか]で過[す]ごそうと思[おも]っています。",
+        "romaji": "Ii desu ne. Watashi wa Toukyou no honsha e aisatsu ni itta ato, jikka de sugosou to omotte imasu.",
+        "meaning": "Bagus sekali. Kalau saya, setelah mampir menyapa di kantor pusat Tokyo, saya berencana menghabiskan waktu di rumah orang tua."
+      },
+      {
+        "speaker": "プトラ",
+        "jp": "お互[たが]いにいい休[やす]みになりそうですね。じゃあ、そろそろ午後[ごご]の仕事[しごと]を始[はじ]めようか。",
+        "romaji": "Otagai ni ii yasumi ni narisou desu ne. Jaa, sorosoro gogo no shigoto o hajimeyou ka.",
+        "meaning": "Sepertinya liburan kita sama-sama bakal menyenangkan ya. Kalau begitu, ayo mulai kerja sorenya?"
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-31-mc1",
+      "question": "Bentuk 意向形 dari kata kerja 読みます (Golongan I) dan 来ます (Golongan III) adalah...",
+      "options": [
+        "読みよう・来ろう (kurou)",
+        "読めよう・来よう (kiyou)",
+        "読もう・来よう (koyou)",
+        "読もる・来よう (koyou)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Golongan I 読む → 読もう (u → ou), sedangkan Golongan III 来る → 来よう dibaca こよう (koyou)."
+    },
+    {
+      "id": "bab-31-mc2",
+      "question": "Lengkapi kalimat rencana resmi: 「飛行機は夕方五時に＿＿予定です。」",
+      "options": [
+        "着いた",
+        "着く",
+        "着こう",
+        "着くの"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata kerja sebelum 予定です selalu memakai bentuk kamus (辞書形): 着く予定です."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-31-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「展覧会」?",
+      "promptJp": "美術館[びじゅつかん]で絵[え]の{{展覧会[てんらんかい]}}を見[み]ました。",
+      "promptRomaji": "Bijutsukan de e no tenrankai o mimashita.",
+      "options": [
+        "Upacara kelulusan",
+        "Ujian akhir",
+        "Pameran",
+        "Rapat tahunan"
+      ],
+      "answerIndex": 2,
+      "explanation": "展覧会 (てんらんかい) artinya pameran, misalnya pameran lukisan atau foto."
+    },
+    {
+      "id": "bab-31-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「卒業」?",
+      "promptJp": "来年の春に大学を卒業します。",
+      "promptRomaji": "Rainen no haru ni daigaku o ____ shimasu.",
+      "options": [
+        "そつぎょう",
+        "そっきょう",
+        "しゅつぎょう",
+        "ぞつぎょう"
+      ],
+      "answerIndex": 0,
+      "explanation": "卒業 dibaca そつぎょう (sotsugyou) yang berarti lulus dari sekolah atau universitas."
+    },
+    {
+      "id": "bab-31-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat: 「今週末は部屋を掃除＿＿と思っています。」",
+      "options": [
+        "する",
+        "して",
+        "した",
+        "しよう"
+      ],
+      "answerIndex": 3,
+      "explanation": "～と思っています untuk niat/rencana menggunakan bentuk 意向形. Dari する menjadi しよう."
+    },
+    {
+      "id": "bab-31-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat niat negatif: 「今夜は遅いので、もう何も＿＿つもりです。」",
+      "options": [
+        "食べよう",
+        "食べない",
+        "食べなかった",
+        "食べるの"
+      ],
+      "answerIndex": 1,
+      "explanation": "Niat tegas negatif memakai KK bentuk ない + つもりです → 食べないつもりです."
+    },
+    {
+      "id": "bab-31-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "tata-bahasa",
+      "prompt": "Pernyataan mana yang paling tepat untuk menjelaskan jadwal acara kantor?",
+      "options": [
+        "説明会は二時から始まる予定です。",
+        "説明会は二時から始まろう予定です。",
+        "説明会は二時から始まるの予定です。",
+        "説明会は二時から始まって予定です。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jadwal resmi memakai KK bentuk kamus + 予定です → 始まる予定です."
+    },
+    {
+      "id": "bab-31-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat rencana dengan 意向形 + と思っています!",
+      "meaningHint": "Saya berencana mengikuti ujian bulan depan.",
+      "tokens": [
+        "来月[らいげつ]",
+        "試験[しけん]を",
+        "受[う]けようと",
+        "思[おも]っています。"
+      ],
+      "answerJp": "来月[らいげつ]試験[しけん]を受[う]けようと思[おも]っています。",
+      "answerRomaji": "Raigetsu shiken o ukeyou to omotte imasu.",
+      "explanation": "Waktu (来月), objek (試験を), lalu 意向形 + と思っています (受けようと思っています)."
+    },
+    {
+      "id": "bab-31-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-31",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat niat tegas memakai ～つもりです!",
+      "meaningHint": "Saya berniat terus tinggal di Jepang.",
+      "tokens": [
+        "これからも",
+        "ずっと",
+        "日本[にほん]に",
+        "住[す]む",
+        "つもりです。"
+      ],
+      "answerJp": "これからもずっと日本[にほん]に住[す]むつもりです。",
+      "answerRomaji": "Kore kara mo zutto Nihon ni sumu tsumori desu.",
+      "explanation": "Keterangan waktu (これからも ずっと), lokasi (日本に), lalu KK bentuk kamus + つもりです (住むつもりです)."
+    }
+  ]
+}

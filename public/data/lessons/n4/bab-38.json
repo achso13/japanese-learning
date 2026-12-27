@@ -1,0 +1,514 @@
+{
+  "id": "bab-38",
+  "number": 38,
+  "level": "N4",
+  "title": "Nominalisasi dengan の",
+  "titleJp": "「の」による名詞化",
+  "summary": "Mempelajari cara mengubah kata kerja menjadi kata benda dengan の untuk menilai suatu aktivitas (のは adj), menyatakan kesukaan atau kemampuan (のが), lupa melakukan sesuatu (のを 忘れました), penegasan fokus (のは N です), dan menanyakan pengetahuan akan fakta (のを知っていますか).",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-38-v01",
+      "jp": "育てる",
+      "reading": "そだてる",
+      "romaji": "sodateru",
+      "meaning": "merawat; membesarkan (tanaman/anak)",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "ベランダで 小[ちい]さい 花[はな]を 育[そだ]てるのが 好[す]きです。",
+        "romaji": "Beranda de chiisai hana o sodateru no ga suki desu.",
+        "meaning": "Saya suka merawat bunga kecil di balkon."
+      }
+    },
+    {
+      "id": "bab-38-v02",
+      "jp": "運ぶ",
+      "reading": "はこぶ",
+      "romaji": "hakobu",
+      "meaning": "mengangkut; membawa barang",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "一人[ひとり]で 大[おお]きい 箱[はこ]を 運[はこ]ぶのは 重[おも]くて 大変[たいへん]です。",
+        "romaji": "Hitori de ookii hako o hakobu no wa omokute taihen desu.",
+        "meaning": "Mengangkut kotak besar sendirian itu berat dan melelahkan."
+      }
+    },
+    {
+      "id": "bab-38-v03",
+      "jp": "拾う",
+      "reading": "ひろう",
+      "romaji": "hirou",
+      "meaning": "memungut",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "道[みち]の ごみを 拾[ひろ]って 袋[ふくろ]に 入[い]れました。",
+        "romaji": "Michi no gomi o hirotte fukuro ni iremashita.",
+        "meaning": "Saya memungut sampah di jalan lalu memasukkannya ke kantong."
+      }
+    },
+    {
+      "id": "bab-38-v04",
+      "jp": "整理する",
+      "reading": "せいりする",
+      "romaji": "seiri suru",
+      "meaning": "merapikan; mengatur",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "写真[しゃしん]を フォルダごとに 整理[せいり]しています。",
+        "romaji": "Shashin o foruda goto ni seiri shite imasu.",
+        "meaning": "Saya sedang merapikan foto berdasarkan folder."
+      }
+    },
+    {
+      "id": "bab-38-v05",
+      "jp": "連絡する",
+      "reading": "れんらくする",
+      "romaji": "renraku suru",
+      "meaning": "menghubungi",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "部長[ぶちょう]に メールで 連絡[れんらく]するのを 忘[わす]れました。",
+        "romaji": "Buchou ni meeru de renraku suru no o wasuremashita.",
+        "meaning": "Saya lupa menghubungi kepala departemen lewat email."
+      }
+    },
+    {
+      "id": "bab-38-v06",
+      "jp": "参加する",
+      "reading": "さんかする",
+      "romaji": "sanka suru",
+      "meaning": "berpartisipasi; ikut serta",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "来月[らいげつ]の ボランティア活動[かつどう]に 参加[さんか]する 予定[よてい]です。",
+        "romaji": "Raigetsu no borantia katsudou ni sanka suru yotei desu.",
+        "meaning": "Saya berencana ikut serta dalam kegiatan relawan bulan depan."
+      }
+    },
+    {
+      "id": "bab-38-v07",
+      "jp": "準備する",
+      "reading": "じゅんびする",
+      "romaji": "junbi suru",
+      "meaning": "mempersiapkan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "発表[はっぴょう]の 資料[しりょう]を 準備[じゅんび]するのは 時間[じかん]が かかります。",
+        "romaji": "Happyou no shiryou o junbi suru no wa jikan ga kakarimasu.",
+        "meaning": "Mempersiapkan materi presentasi memakan waktu."
+      }
+    },
+    {
+      "id": "bab-38-v08",
+      "jp": "掃除する",
+      "reading": "そうじする",
+      "romaji": "souji suru",
+      "meaning": "membersihkan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "部屋[へや]を 掃除[そうじ]するのは 週末[しゅうまつ]に やります。",
+        "romaji": "Heya o souji suru no wa shuumatsu ni yarimasu.",
+        "meaning": "Membersihkan kamar akan saya lakukan di akhir pekan."
+      }
+    },
+    {
+      "id": "bab-38-v09",
+      "jp": "計算する",
+      "reading": "けいさんする",
+      "romaji": "keisan suru",
+      "meaning": "menghitung",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "姉[あね]は 暗算[あんざん]で 計算[けいさん]するのが とても 速[はや]いです。",
+        "romaji": "Ane wa anzan de keisan suru no ga totemo hayai desu.",
+        "meaning": "Kakak perempuan saya sangat cepat berhitung di luar kepala."
+      }
+    },
+    {
+      "id": "bab-38-v10",
+      "jp": "嘘",
+      "reading": "うそ",
+      "romaji": "uso",
+      "meaning": "bohong; dusta",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "友達[ともだち]に 嘘[うそ]を つくのは よくありません。",
+        "romaji": "Tomodachi ni uso o tsuku no wa yoku arimasen.",
+        "meaning": "Berbohong kepada teman itu tidak baik."
+      }
+    },
+    {
+      "id": "bab-38-v11",
+      "jp": "趣味",
+      "reading": "しゅみ",
+      "romaji": "shumi",
+      "meaning": "hobi",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "私[わたし]の 趣味[しゅみ]は 古[ふる]い 喫茶店[きっさてん]を 探[さが]すことです。",
+        "romaji": "Watashi no shumi wa furui kissaten o sagasu koto desu.",
+        "meaning": "Hobi saya adalah mencari kedai kopi tua."
+      }
+    },
+    {
+      "id": "bab-38-v12",
+      "jp": "予定",
+      "reading": "よてい",
+      "romaji": "yotei",
+      "meaning": "jadwal; rencana",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "金曜日[きんようび]の 予定[よてい]が 変[か]わったのを 知[し]っていますか。",
+        "romaji": "Kinyoubi no yotei ga kawatta no o shitte imasu ka.",
+        "meaning": "Apakah kamu tahu jadwal hari Jumat sudah berubah?"
+      }
+    },
+    {
+      "id": "bab-38-v13",
+      "jp": "気持ち",
+      "reading": "きもち",
+      "romaji": "kimochi",
+      "meaning": "perasaan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "相手[あいて]の 気持[きも]ちを 考[かんが]えて 話[はな]すのが 大事[だいじ]です。",
+        "romaji": "Aite no kimochi o kangaete hanasu no ga daiji desu.",
+        "meaning": "Berbicara sambil memikirkan perasaan lawan bicara itu penting."
+      }
+    },
+    {
+      "id": "bab-38-v14",
+      "jp": "得意",
+      "reading": "とくい",
+      "romaji": "tokui",
+      "meaning": "pandai; unggul dalam",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "料理[りょうり]を 作[つく]るのが 得意[とくい]です。",
+        "romaji": "Ryouri o tsukuru no ga tokui desu.",
+        "meaning": "Saya pandai memasak."
+      }
+    },
+    {
+      "id": "bab-38-v15",
+      "jp": "苦手",
+      "reading": "にがて",
+      "romaji": "nigate",
+      "meaning": "kurang mahir; tidak tahan/tidak suka",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "人[ひと]の 前[まえ]で 話[はな]すのが 苦手[にがて]です。",
+        "romaji": "Hito no mae de hanasu no ga nigate desu.",
+        "meaning": "Saya kurang mahir berbicara di depan banyak orang."
+      }
+    },
+    {
+      "id": "bab-38-v16",
+      "jp": "遅い",
+      "reading": "おそい",
+      "romaji": "osoi",
+      "meaning": "lambat; terlambat",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "彼[かれ]は メールの 返事[へんじ]を 書[か]くのが 少[すこ]し 遅[おそ]いです。",
+        "romaji": "Kare wa meeru no henji o kaku no ga sukoshi osoi desu.",
+        "meaning": "Dia agak lambat membalas email."
+      }
+    },
+    {
+      "id": "bab-38-v17",
+      "jp": "速い",
+      "reading": "はやい",
+      "romaji": "hayai",
+      "meaning": "cepat (kecepatan)",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "キーボードを 打[う]つのが とても 速[はや]いですね。",
+        "romaji": "Kiiboodo o utsu no ga totemo hayai desu ne.",
+        "meaning": "Kamu cepat sekali mengetik di keyboard ya."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-38-g1",
+      "title": "V普通形 のは Adj です (Penilaian terhadap aktivitas)",
+      "formula": "V辞書形 (atau V普通形) + のは + Kata Sifat です",
+      "explanation": "Partikel の mengubah klausa kata kerja menjadi kata benda ('hal melakukan ...'). Dengan menambahkan は setelah の, kita menjadikannya topik kalimat untuk diberi penilaian sifat seperti 難しい, 楽しい, 大変, 面白い, dll.",
+      "nuanceOrTrap": "Saat memodifikasi の dengan kata sifat-na atau kata benda, gunakan な (contoh: 静かなのは いいです, 休みなのは うれしいです). Jangan menulis 静かだのは!",
+      "examples": [
+        {
+          "jp": "外国語[がいこくご]を 毎日[まいにち] 勉強[べんきょう]する{{のは}} 楽[たの]しいです。",
+          "romaji": "Gaikokugo o mainichi benkyou suru no wa tanoshii desu.",
+          "meaning": "Belajar bahasa asing setiap hari itu menyenangkan."
+        },
+        {
+          "jp": "一人[ひとり]で 家具[かぐ]を 運[はこ]ぶ{{のは}} 大変[たいへん]ですね。",
+          "romaji": "Hitori de kagu o hakobu no wa taihen desu ne.",
+          "meaning": "Mengangkut perabot sendirian itu berat ya."
+        }
+      ]
+    },
+    {
+      "id": "bab-38-g2",
+      "title": "V普通形 のが 好き / 上手 / 速い / 遅い です",
+      "formula": "V辞書形 + のが + 好き / 嫌い / 上手 / 下手 / 得意 / 苦手 / 速い / 遅い",
+      "explanation": "Digunakan untuk menyatakan kesukaan, ketidaksukaan, kemahiran, kelemahan, atau kecepatan dalam melakukan suatu tindakan. Karena 好き, 上手, 速い, 遅い mengambil penanda が, kata kerja yang dinominalisasi diikuti のが.",
+      "nuanceOrTrap": "Ingat perbedaan antara 速い (cepat geraknya/kecepatannya) dan 早い (awal waktunya, mis. 起きるのが早い = bangun lebih pagi).",
+      "examples": [
+        {
+          "jp": "私[わたし]は 植物[しょくぶつ]を 育[そだ]てる{{のが}} 好[す]きです。",
+          "romaji": "Watashi wa shokubutsu o sodateru no ga suki desu.",
+          "meaning": "Saya suka merawat tanaman."
+        },
+        {
+          "jp": "ディカさんは 絵[え]を 描[か]く{{のが}} 本当[ほんとう]に 上手[じょうず]です。",
+          "romaji": "Dika-san wa e o kaku no ga hontou ni jouzu desu.",
+          "meaning": "Dika sangat pandai menggambar."
+        },
+        {
+          "jp": "父[ちち]は 書類[しょるい]を 整理[せいり]する{{のが}} とても 速[はや]いです。",
+          "romaji": "Chichi wa shorui o seiri suru no ga totemo hayai desu.",
+          "meaning": "Ayah saya sangat cepat merapikan dokumen."
+        }
+      ]
+    },
+    {
+      "id": "bab-38-g3",
+      "title": "V辞書形 のを 忘れました (Lupa melakukan)",
+      "formula": "V辞書形 + のを 忘れました",
+      "explanation": "Digunakan untuk menyatakan lupa melakukan suatu tindakan yang seharusnya dikerjakan. Partikel を menandai objek dari kata kerja 忘れる.",
+      "nuanceOrTrap": "Gunakan bentuk kamus (辞書形), bukan bentuk lampau た形, ketika artinya 'lupa melakukan (sehingga belum dilakukan)'. Contoh: 鍵をかけるのを 忘れました (lupa mengunci pintu).",
+      "examples": [
+        {
+          "jp": "電気[でんき]を 消[け]す{{のを}} 忘[わす]れて 出[で]かけました。",
+          "romaji": "Denki o kesu no o wasurete dekakemashita.",
+          "meaning": "Saya pergi keluar dalam keadaan lupa mematikan lampu."
+        },
+        {
+          "jp": "先生[せんせい]に 連絡[れんらく]する{{のを}} うっかり 忘[わす]れました。",
+          "romaji": "Sensei ni renraku suru no o ukkari wasuremashita.",
+          "meaning": "Saya tidak sengaja lupa menghubungi guru."
+        }
+      ]
+    },
+    {
+      "id": "bab-38-g4",
+      "title": "V普通形 のは N です / 普通形 のを知っていますか",
+      "formula": "① Klausa普通形 + のは + N です  |  ② Klausa普通形 + のを 知っていますか",
+      "explanation": "Pola ① menegaskan informasi utama (N) di akhir kalimat (sering disebut kalimat belah/fokus, mis. waktu, tempat, atau orang). Pola ② menanyakan atau menyatakan apakah seseorang mengetahui suatu fakta atau kabar tertentu.",
+      "nuanceOrTrap": "Di pola ②, kata benda atau kata sifat-na wajib memakai な sebelum のを (contoh: 駅の 近くが 静かなのを 知っていますか). Jawaban negatif untuk 知っていますか adalah いいえ、知りません.",
+      "examples": [
+        {
+          "jp": "私[わたし]が 生[う]まれた{{のは}} ジャカルタの 郊外[こうがい]{{です}}。",
+          "romaji": "Watashi ga umareta no wa Jakaruta no kougai desu.",
+          "meaning": "Tempat saya dilahirkan adalah pinggiran kota Jakarta."
+        },
+        {
+          "jp": "佐藤[さとう]さんが 来月[らいげつ] 転勤[てんきん]する{{のを 知[し]っていますか}}。",
+          "romaji": "Satou-san ga raigetsu tenkin suru no o shitte imasu ka.",
+          "meaning": "Tahukah kamu bahwa Sato akan pindah tugas bulan depan?"
+        },
+        {
+          "jp": "あしたの 会議[かいぎ]が 午後[ごご]三時[さんじ]から{{なのを知[し]っていますか}}。",
+          "romaji": "Ashita no kaigi ga gogo san-ji kara na no o shitte imasu ka.",
+          "meaning": "Apakah kamu tahu rapat besok dimulai jam 3 sore?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Proyek Foto dan Kabar Teman Kantor",
+    "context": "Rina dan Mika sedang istirahat di kafe dekat kantor sambil membicarakan tugas dokumentasi foto.",
+    "lines": [
+      {
+        "speaker": "Rina",
+        "jp": "みかさん、イベントの 写真[しゃしん]を 全部[ぜんぶ] 整理[せいり]するのは 大変[たいへん]でしたね。",
+        "romaji": "Mika-san, ibento no shashin o zenbu seiri suru no wa taihen deshita ne.",
+        "meaning": "Mika, merapikan semua foto acara tadi berat juga ya."
+      },
+      {
+        "speaker": "Mika",
+        "jp": "いいえ、私[わたし]は 写真[しゃしん]を 編集[へんしゅう]するのが 好[す]きですから、楽[たの]しかったですよ。",
+        "romaji": "Iie, watashi wa shashin o henshuu suru no ga suki desu kara, tanoshikatta desu yo.",
+        "meaning": "Tidak kok, saya suka mengedit foto, jadi menyenangkan."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "みかさんは パソコンを 使[つか]うのが 本当[ほんとう]に 速[はや]いですね。私[わたし]は 細[こま]かい 作業[さぎょう]が 苦手[にがて]なんです。",
+        "romaji": "Mika-san wa pasokon o tsukau no ga hontou ni hayai desu ne. Watashi wa komakai sagyou ga nigate nan desu.",
+        "meaning": "Kamu cepat sekali memakai komputer ya. Saya kurang mahir pekerjaan yang detail."
+      },
+      {
+        "speaker": "Mika",
+        "jp": "でも リナさんは お客[きゃく]さんに 説明[せつめい]するのが 得意[とくい]じゃないですか。あ、そういえば、田中[たなか]さんが 来月[らいげつ] 福岡[ふくおか]へ 行[い]くのを知[し]っていますか。",
+        "romaji": "Demo Rina-san wa okyakusan ni setsumei suru no ga tokui ja nai desu ka. A, sou ieba, Tanaka-san ga raigetsu Fukuoka e iku no o shitte imasu ka.",
+        "meaning": "Tapi kamu kan pandai menjelaskan kepada pelanggan. Oh ya, ngomong-ngomong, tahukah kamu Tanaka bulan depan pindah ke Fukuoka?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "えっ、本当[ほんとう]ですか。知[し]りませんでした！送別会[そうべつかい]の 予定[よてい]が 決[き]まったのは いつですか。",
+        "romaji": "Ee, hontou desu ka. Shirimasen deshita! Soubetsukai no yotei ga kimatta no wa itsu desu ka.",
+        "meaning": "Eh, benarkah? Saya tidak tahu! Kapan jadwal pesta perpisahannya ditentukan?"
+      },
+      {
+        "speaker": "Mika",
+        "jp": "昨日[きのう] 決[き]まりましたよ。あっ、私[わたし]も 課長[かちょう]に 参加[さんか]する メールを 送[おく]るのを 忘[わす]れていました！",
+        "romaji": "Kinou kimarimashita yo. Aa, watashi mo kachou ni sanka suru meeru o okuru no o wasurete imashita!",
+        "meaning": "Kemarin diputuskan. Waduh, saya juga lupa mengirim email ke kepala seksi soal ikut serta!"
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-38-mc1",
+      "question": "Pilih bentuk yang tepat untuk melengkapi: 「朝の 電車は すいている (　　) いいです。」",
+      "options": [
+        "のが",
+        "のを",
+        "のは",
+        "のに"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menjadikan klausa 'kereta pagi lengang' sebagai topik yang dinilai 'baik', gunakan のは."
+    },
+    {
+      "id": "bab-38-mc2",
+      "question": "Bagaimana kalimat yang benar untuk 'Saya lupa membeli susu'?",
+      "options": [
+        "牛乳を 買ったのを 忘れました。",
+        "牛乳を 買うのは 忘れました。",
+        "牛乳を 買うのが 忘れました。",
+        "牛乳を 買うのを 忘れました。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lupa melakukan suatu tindakan selalu memakai V辞書形 + のを 忘れました → 買うのを忘れました."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-38-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「苦手」 dalam bahasa Indonesia?",
+      "promptJp": "苦手[にがて]",
+      "promptRomaji": "nigate",
+      "options": [
+        "Kurang mahir; tidak suka",
+        "Mahir; unggul",
+        "Rajin; tekun",
+        "Berhati-hati"
+      ],
+      "answerIndex": 0,
+      "explanation": "苦手 (にがて) berarti 'kurang mahir / lemah dalam / kurang suka'. Lawan katanya adalah 得意 (とくい)."
+    },
+    {
+      "id": "bab-38-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「運ぶ」?",
+      "options": [
+        "えらぶ",
+        "はこぶ",
+        "ひろう",
+        "おくる"
+      ],
+      "answerIndex": 1,
+      "explanation": "運ぶ dibaca はこぶ (hakobu), yang berarti 'mengangkut / membawa barang'."
+    },
+    {
+      "id": "bab-38-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang tepat: 「彼は 料理を 作る (　　) とても 上手です。」",
+      "promptJp": "彼[かれ]は 料理[りょうり]を 作[つく]る (　　) とても 上手[じょうず]です。",
+      "promptRomaji": "Kare wa ryouri o tsukuru (  ) totemo jouzu desu.",
+      "options": [
+        "のは",
+        "のを",
+        "のが",
+        "のに"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata sifat 上手 (pandai) berpasangan dengan のが untuk aktivitas."
+    },
+    {
+      "id": "bab-38-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang gramatikal untuk menanyakan 'Tahukah kamu besok adalah hari libur?'",
+      "options": [
+        "明日が 休みだのを 知っていますか。",
+        "明日が 休みで 知っていますか。",
+        "明日が 休みのを 知っていますか。",
+        "明日が 休みなのを 知っていますか。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kata benda (休み) wajib dihubungkan dengan な sebelum のを → 休みなのを知っていますか."
+    },
+    {
+      "id": "bab-38-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat penegasan fokus: 「私が 日本へ 来た (　　) 2年前の 春です。」",
+      "promptJp": "私[わたし]が 日本[にほん]へ 来[き]た (　　) 二年前[にねんまえ]の 春[はる]です。",
+      "promptRomaji": "Watashi ga Nihon e kita (  ) ninen-mae no haru desu.",
+      "options": [
+        "のは",
+        "のが",
+        "のを",
+        "ので"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola penegasan waktu/tempat/orang adalah Klausa普通形 + のは + N です."
+    },
+    {
+      "id": "bab-38-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya lupa meminjam kamus dari perpustakaan.",
+      "tokens": [
+        "図書館[としょかん]で",
+        "辞書[じしょ]を",
+        "借[か]りる",
+        "のを",
+        "忘[わす]れました。"
+      ],
+      "answerJp": "図書館[としょかん]で 辞書[じしょ]を 借[か]りる のを 忘[わす]れました。",
+      "answerRomaji": "Toshokan de jisho o kariru no o wasuremashita.",
+      "explanation": "Klausa tindakan (図書館で辞書を借りる) + のを + 忘れました."
+    },
+    {
+      "id": "bab-38-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-38",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya kurang mahir berbicara di depan banyak orang.",
+      "tokens": [
+        "私[わたし]は",
+        "人[ひと]の 前[まえ]で",
+        "話[はな]す",
+        "のが",
+        "苦手[にがて]です。"
+      ],
+      "answerJp": "私[わたし]は 人[ひと]の 前[まえ]で 話[はな]す のが 苦手[にがて]です。",
+      "answerRomaji": "Watashi wa hito no mae de hanasu no ga nigate desu.",
+      "explanation": "Nominalisasi aktivitas dengan のが + 苦手です untuk menyatakan kelemahan."
+    }
+  ]
+}

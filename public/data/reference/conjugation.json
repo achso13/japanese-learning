@@ -1,0 +1,140 @@
+{
+  "verbs": [
+    { "id": "v-01", "dict": "買う", "reading": "かう", "romaji": "kau", "group": 1, "meaning": "membeli", "level": "N5" },
+    { "id": "v-02", "dict": "思う", "reading": "おもう", "romaji": "omou", "group": 1, "meaning": "berpikir / merasa", "level": "N4" },
+    { "id": "v-03", "dict": "待つ", "reading": "まつ", "romaji": "matsu", "group": 1, "meaning": "menunggu", "level": "N5" },
+    { "id": "v-04", "dict": "持つ", "reading": "もつ", "romaji": "motsu", "group": 1, "meaning": "membawa / memegang", "level": "N5" },
+    { "id": "v-05", "dict": "帰る", "reading": "かえる", "romaji": "kaeru", "group": 1, "meaning": "pulang (Gol. 1 pengecualian)", "level": "N5" },
+    { "id": "v-06", "dict": "入る", "reading": "はいる", "romaji": "hairu", "group": 1, "meaning": "masuk (Gol. 1 pengecualian)", "level": "N5" },
+    { "id": "v-07", "dict": "作る", "reading": "つくる", "romaji": "tsukuru", "group": 1, "meaning": "membuat", "level": "N4" },
+    { "id": "v-08", "dict": "ある", "reading": "ある", "romaji": "aru", "group": 1, "meaning": "ada (benda mati; negatif: ない)", "level": "N5" },
+    { "id": "v-09", "dict": "飲む", "reading": "のむ", "romaji": "nomu", "group": 1, "meaning": "minum", "level": "N5" },
+    { "id": "v-10", "dict": "読む", "reading": "よむ", "romaji": "yomu", "group": 1, "meaning": "membaca", "level": "N5" },
+    { "id": "v-11", "dict": "遊ぶ", "reading": "あそぶ", "romaji": "asobu", "group": 1, "meaning": "bermain", "level": "N5" },
+    { "id": "v-12", "dict": "選ぶ", "reading": "えらぶ", "romaji": "erabu", "group": 1, "meaning": "memilih", "level": "N4" },
+    { "id": "v-13", "dict": "死ぬ", "reading": "しぬ", "romaji": "shinu", "group": 1, "meaning": "meninggal", "level": "N5" },
+    { "id": "v-14", "dict": "書く", "reading": "かく", "romaji": "kaku", "group": 1, "meaning": "menulis", "level": "N5" },
+    { "id": "v-15", "dict": "聞く", "reading": "きく", "romaji": "kiku", "group": 1, "meaning": "mendengar / bertanya", "level": "N5" },
+    { "id": "v-16", "dict": "行く", "reading": "いく", "romaji": "iku", "group": 1, "meaning": "pergi (pengecualian: 行って/行った)", "level": "N5" },
+    { "id": "v-17", "dict": "泳ぐ", "reading": "およぐ", "romaji": "oyogu", "group": 1, "meaning": "berenang", "level": "N5" },
+    { "id": "v-18", "dict": "急ぐ", "reading": "いそぐ", "romaji": "isogu", "group": 1, "meaning": "terburu-buru", "level": "N4" },
+    { "id": "v-19", "dict": "話す", "reading": "はなす", "romaji": "hanasu", "group": 1, "meaning": "berbicara", "level": "N5" },
+    { "id": "v-20", "dict": "探す", "reading": "さがす", "romaji": "sagasu", "group": 1, "meaning": "mencari", "level": "N4" },
+    { "id": "v-21", "dict": "食べる", "reading": "たべる", "romaji": "taberu", "group": 2, "meaning": "makan", "level": "N5" },
+    { "id": "v-22", "dict": "見る", "reading": "みる", "romaji": "miru", "group": 2, "meaning": "melihat", "level": "N5" },
+    { "id": "v-23", "dict": "起きる", "reading": "おきる", "romaji": "okiru", "group": 2, "meaning": "bangun tidur", "level": "N5" },
+    { "id": "v-24", "dict": "寝る", "reading": "ねる", "romaji": "neru", "group": 2, "meaning": "tidur", "level": "N5" },
+    { "id": "v-25", "dict": "教える", "reading": "おしえる", "romaji": "oshieru", "group": 2, "meaning": "mengajar / memberitahu", "level": "N5" },
+    { "id": "v-26", "dict": "開ける", "reading": "あける", "romaji": "akeru", "group": 2, "meaning": "membuka", "level": "N5" },
+    { "id": "v-27", "dict": "出る", "reading": "でる", "romaji": "deru", "group": 2, "meaning": "keluar", "level": "N5" },
+    { "id": "v-28", "dict": "借りる", "reading": "かりる", "romaji": "kariru", "group": 2, "meaning": "meminjam", "level": "N5" },
+    { "id": "v-29", "dict": "覚える", "reading": "おぼえる", "romaji": "oboeru", "group": 2, "meaning": "menghafal / mengingat", "level": "N4" },
+    { "id": "v-30", "dict": "調べる", "reading": "しらべる", "romaji": "shiraberu", "group": 2, "meaning": "memeriksa / mencari info", "level": "N4" },
+    { "id": "v-31", "dict": "続ける", "reading": "つづける", "romaji": "tsuzukeru", "group": 2, "meaning": "melanjutkan", "level": "N4" },
+    { "id": "v-32", "dict": "する", "reading": "する", "romaji": "suru", "group": 3, "meaning": "melakukan", "level": "N5" },
+    { "id": "v-33", "dict": "勉強する", "reading": "べんきょうする", "romaji": "benkyou suru", "group": 3, "meaning": "belajar", "level": "N5" },
+    { "id": "v-34", "dict": "電話する", "reading": "でんわする", "romaji": "denwa suru", "group": 3, "meaning": "menelepon", "level": "N5" },
+    { "id": "v-35", "dict": "掃除する", "reading": "そうじする", "romaji": "souji suru", "group": 3, "meaning": "membersihkan", "level": "N4" },
+    { "id": "v-36", "dict": "来る", "reading": "くる", "romaji": "kuru", "group": 3, "meaning": "datang", "level": "N5" }
+  ],
+  "adjectives": [
+    { "id": "a-01", "dict": "いい", "reading": "いい", "romaji": "ii", "type": "i", "meaning": "bagus / baik (pengecualian: よい)", "level": "N5" },
+    { "id": "a-02", "dict": "大きい", "reading": "おおきい", "romaji": "ookii", "type": "i", "meaning": "besar", "level": "N5" },
+    { "id": "a-03", "dict": "小さい", "reading": "ちいさい", "romaji": "chiisai", "type": "i", "meaning": "kecil", "level": "N5" },
+    { "id": "a-04", "dict": "高い", "reading": "たかい", "romaji": "takai", "type": "i", "meaning": "mahal / tinggi", "level": "N5" },
+    { "id": "a-05", "dict": "安い", "reading": "やすい", "romaji": "yasui", "type": "i", "meaning": "murah", "level": "N5" },
+    { "id": "a-06", "dict": "新しい", "reading": "あたらしい", "romaji": "atarashii", "type": "i", "meaning": "baru", "level": "N5" },
+    { "id": "a-07", "dict": "暑い", "reading": "あつい", "romaji": "atsui", "type": "i", "meaning": "panas (cuaca)", "level": "N5" },
+    { "id": "a-08", "dict": "難しい", "reading": "むずかしい", "romaji": "muzukashii", "type": "i", "meaning": "sulit", "level": "N4" },
+    { "id": "a-09", "dict": "楽しい", "reading": "たのしい", "romaji": "tanoshii", "type": "i", "meaning": "menyenangkan", "level": "N4" },
+    { "id": "a-10", "dict": "静か", "reading": "しずか", "romaji": "shizuka", "type": "na", "meaning": "tenang / sepi", "level": "N5" },
+    { "id": "a-11", "dict": "きれい", "reading": "きれい", "romaji": "kirei", "type": "na", "meaning": "bersih / cantik (jebakan kata-na!)", "level": "N5" },
+    { "id": "a-12", "dict": "元気", "reading": "げんき", "romaji": "genki", "type": "na", "meaning": "sehat / bersemangat", "level": "N5" },
+    { "id": "a-13", "dict": "有名", "reading": "ゆうめい", "romaji": "yuumei", "type": "na", "meaning": "terkenal (jebakan kata-na!)", "level": "N5" },
+    { "id": "a-14", "dict": "便利", "reading": "べんり", "romaji": "benri", "type": "na", "meaning": "praktis / nyaman", "level": "N5" },
+    { "id": "a-15", "dict": "大切", "reading": "たいせつ", "romaji": "taisetsu", "type": "na", "meaning": "penting / berharga", "level": "N4" },
+    { "id": "a-16", "dict": "丁寧", "reading": "ていねい", "romaji": "teinei", "type": "na", "meaning": "sopan / teliti", "level": "N4" }
+  ],
+  "rules": [
+    {
+      "id": "masu",
+      "name": "Bentuk Sopan (ます形)",
+      "level": "N5",
+      "summary": "Digunakan dalam percakapan sopan sehari-hari untuk menyatakan kebiasaan atau rencana. Semua kata kerja berakhiran ます dapat diubah ke ません (negatif), ました (lampau), dan ませんでした (lampau negatif).",
+      "pattern": "Gol.1: bunyi -u → -i + ます | Gol.2: buang る + ます | Gol.3: する→します, 来る→きます",
+      "example": "書く → 書きます / 食べる → 食べます / する → します"
+    },
+    {
+      "id": "te",
+      "name": "Bentuk て (て形)",
+      "level": "N5",
+      "summary": "Bentuk sambung serbaguna untuk merangkai tindakan, meminta tolong (〜てください), menyatakan sedang berlangsung (〜ています), izin (〜てもいい), dan larangan (〜てはいけない). Waspadai pengecualian 行く → 行って.",
+      "pattern": "Gol.1: う/つ/る→って, む/ぶ/ぬ→んで, く→いて, ぐ→いで, す→して (行く→行って) | Gol.2: る→て | Gol.3: して, きて",
+      "example": "待つ → 待って / 飲む → 飲んで / 書く → 書いて / 行く → 行って"
+    },
+    {
+      "id": "nai",
+      "name": "Bentuk Negatif Biasa (ない形)",
+      "level": "N5",
+      "summary": "Digunakan pada kalimat santai negatif, larangan sopan (〜ないでください), serta kewajiban (〜なければなりません). Perhatikan bunyi う berubah menjadi わ (bukan あ!), dan ある berubah langsung menjadi ない.",
+      "pattern": "Gol.1: -u → -a + ない (う→わない, ある→ない) | Gol.2: buang る + ない | Gol.3: しない, こない",
+      "example": "買う → 買わない / 飲む → 飲まない / 食べる → 食べない / 来る → こない"
+    },
+    {
+      "id": "ta",
+      "name": "Bentuk Lampau Biasa (た形)",
+      "level": "N5",
+      "summary": "Aturan perubahannya persis sama dengan bentuk て, hanya mengganti て/で menjadi た/だ. Dipakai untuk kalimat lampau santai, pengalaman (〜たことがある), memberi saran (〜ほうがいい), dan daftar tindakan (〜たり〜たり).",
+      "pattern": "Ikuti pola て形, lalu ubah て→た dan で→だ (行く→行った) | Gol.2: る→た | Gol.3: した, きた",
+      "example": "帰る → 帰った / 遊ぶ → 遊んだ / 泳ぐ → 泳いだ / 見る → 見た"
+    },
+    {
+      "id": "dict",
+      "name": "Bentuk Kamus (辞書形)",
+      "level": "N5",
+      "summary": "Bentuk dasar kata kerja yang selalu berakhir pada bunyi -u. Dipakai dalam kamus, kalimat kasual positif sekarang/mendatang, serta pola seperti 〜ことができる (bisa), 〜まえに (sebelum), dan 〜つもり (berniat).",
+      "pattern": "Gol.1: akhiran -u selain -iru/-eru (plus pengecualian 帰る, 入る, dll.) | Gol.2: -iru/-eru | Gol.3: する, 来る",
+      "example": "書きます → 書く / 食べます → 食べる / 勉強します → 勉強する"
+    },
+    {
+      "id": "potential",
+      "name": "Bentuk Potensial (可能形)",
+      "level": "N4",
+      "summary": "Menyatakan kemampuan atau kemungkinan ('bisa / dapat melakukan'). Setelah menjadi bentuk potensial, seluruh kata kerja berubah sifat konjugasinya mengikuti Gol. 2 (Ichidan) dan partikel objek を biasanya berubah menjadi が.",
+      "pattern": "Gol.1: -u → -e + る | Gol.2: buang る + られる | Gol.3: する→できる, 来る→こられる",
+      "example": "話す → 話せる / 食べる → 食べられる / 勉強する → 勉強できる"
+    },
+    {
+      "id": "volitional",
+      "name": "Bentuk Maksud / Ajakan (意向形)",
+      "level": "N4",
+      "summary": "Bentuk santai dari 〜ましょう untuk mengajak ('ayo ...') atau menyatakan niat pribadi jika digabung dengan 〜と思う (berencana untuk ...). Berasal dari perubahan vokal -u menjadi vokal -o diikuti う.",
+      "pattern": "Gol.1: -u → -o + う | Gol.2: buang る + よう | Gol.3: しよう, こよう",
+      "example": "行く → 行こう / 読む → 読もう / 食べる → 食べよう / 来る → こよう"
+    },
+    {
+      "id": "conditional",
+      "name": "Bentuk Syarat ば (ば形)",
+      "level": "N4",
+      "summary": "Menyatakan kondisi hipotetis ('jika / kalau ... maka ...'), sering digunakan dalam nasihat umum atau pola 〜ば〜ほど (semakin ... semakin ...). Untuk kata sifat-い, ganti い menjadi ければ (いい → よければ).",
+      "pattern": "Gol.1: -u → -e + ば | Gol.2: buang る + れば | Gol.3: すれば, くれば | Sifat-い: い→ければ",
+      "example": "買う → 買えば / 食べる → 食べれば / 安い → 安ければ / いい → よければ"
+    },
+    {
+      "id": "passive",
+      "name": "Bentuk Pasif (受身形)",
+      "level": "N4",
+      "summary": "Menyatakan subjek dikenai tindakan ('di- ...' atau merasa terdampak/dirugikan oleh aksi orang lain). Pelaku tindakan ditandai partikel に. Semua kata kerja pasif berkonjugasi seperti Gol. 2.",
+      "pattern": "Gol.1: -u → -a + れる (う→われる) | Gol.2: buang る + られる | Gol.3: される, こられる",
+      "example": "呼ぶ → 呼ばれる / 聞く → 聞かれる / 食べる → 食べられる / する → される"
+    },
+    {
+      "id": "causative",
+      "name": "Bentuk Kausatif (使役形)",
+      "level": "N4",
+      "summary": "Menyatakan 'menyuruh' atau 'membiarkan / mengizinkan' seseorang melakukan sesuatu. Gunakan 〜ていただけますか bersama kausatif (〜させてください) untuk meminta izin dengan sopan.",
+      "pattern": "Gol.1: -u → -a + せる (う→わせる) | Gol.2: buang る + させる | Gol.3: させる, こさせる",
+      "example": "行く → 行かせる / 待つ → 待たせる / 食べる → 食べさせる / 来る → こさせる"
+    }
+  ]
+}

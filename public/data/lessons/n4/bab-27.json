@@ -1,0 +1,523 @@
+{
+  "id": "bab-27",
+  "number": 27,
+  "level": "N4",
+  "title": "Bentuk Potensial",
+  "titleJp": "可能形とできること",
+  "summary": "Menguasai perubahan kata kerja bentuk potensial (bisa melakukan), penggunaan partikel が untuk objek kemampuan, perbedaan 見えます/聞こえます, serta pola しか～ません.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-27-v01",
+      "jp": "飼[か]います",
+      "reading": "かいます",
+      "romaji": "kaimasu",
+      "meaning": "memelihara (hewan)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "このアパートでは猫[ねこ]が飼[か]えます。",
+        "romaji": "Kono apaato de wa neko ga kaemasu.",
+        "meaning": "Di apartemen ini boleh/bisa memelihara kucing."
+      }
+    },
+    {
+      "id": "bab-27-v02",
+      "jp": "建[た]てます",
+      "reading": "たてます",
+      "romaji": "tatemasu",
+      "meaning": "membangun",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "将来[しょうらい]、静[しず]かな町[まち]に家[いえ]を建[た]てたいです。",
+        "romaji": "Shourai, shizuka na machi ni ie o tatetai desu.",
+        "meaning": "Di masa depan saya ingin membangun rumah di kota yang tenang."
+      }
+    },
+    {
+      "id": "bab-27-v03",
+      "jp": "走[はし]ります",
+      "reading": "はしります",
+      "romaji": "hashirimasu",
+      "meaning": "berlari",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "毎朝[まいあさ]、公園[こうえん]の道[みち]を走[はし]ります。",
+        "romaji": "Maiasa, kouen no michi o hashirimasu.",
+        "meaning": "Setiap pagi saya berlari di jalur taman."
+      }
+    },
+    {
+      "id": "bab-27-v04",
+      "jp": "泳[およ]ぎます",
+      "reading": "およぎます",
+      "romaji": "oyogimasu",
+      "meaning": "berenang",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "昔[むかし]は泳[およ]げませんでしたが、今[いま]は泳[およ]げます。",
+        "romaji": "Mukashi wa oyogemasen deshita ga, ima wa oyogemasu.",
+        "meaning": "Dulu saya tidak bisa berenang, tetapi sekarang bisa."
+      }
+    },
+    {
+      "id": "bab-27-v05",
+      "jp": "作[つく]ります",
+      "reading": "つくります",
+      "romaji": "tsukurimasu",
+      "meaning": "membuat",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "カレーやみそ汁[しる]が作[つく]れます。",
+        "romaji": "Karee ya misoshiru ga tsukuremasu.",
+        "meaning": "Saya bisa membuat kari dan sup miso."
+      }
+    },
+    {
+      "id": "bab-27-v06",
+      "jp": "見[み]えます",
+      "reading": "みえます",
+      "romaji": "miemasu",
+      "meaning": "terlihat (secara alami)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "窓[まど]から高[たか]い山[やま]が見[み]えます。",
+        "romaji": "Mado kara takai yama ga miemasu.",
+        "meaning": "Dari jendela terlihat gunung yang tinggi."
+      }
+    },
+    {
+      "id": "bab-27-v07",
+      "jp": "聞[き]こえます",
+      "reading": "きこえます",
+      "romaji": "kikoemasu",
+      "meaning": "terdengar (secara alami)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "外[そと]から鳥[とり]の声[こえ]が聞[き]こえます。",
+        "romaji": "Soto kara tori no koe ga kikoemasu.",
+        "meaning": "Dari luar terdengar suara burung."
+      }
+    },
+    {
+      "id": "bab-27-v08",
+      "jp": "できます",
+      "reading": "できます",
+      "romaji": "dekimasu",
+      "meaning": "bisa / selesai dibuat / berdiri (bangunan)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "駅[えき]の前[まえ]に新[あたら]しい図書館[としょかん]ができました。",
+        "romaji": "Eki no mae ni atarashii toshokan ga dekimashita.",
+        "meaning": "Perpustakaan baru telah berdiri di depan stasiun."
+      }
+    },
+    {
+      "id": "bab-27-v09",
+      "jp": "開[ひら]きます",
+      "reading": "ひらきます",
+      "romaji": "hirakimasu",
+      "meaning": "membuka (kelas/acara/toko)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "友[とも]だちと一緒[いっしょ]に料理教室[りょうりきょうしつ]を開[ひら]きたいです。",
+        "romaji": "Tomodachi to issho ni ryouri kyoushitsu o hirakitai desu.",
+        "meaning": "Saya ingin membuka kelas memasak bersama teman."
+      }
+    },
+    {
+      "id": "bab-27-v10",
+      "jp": "教室[きょうしつ]",
+      "reading": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "meaning": "ruang kelas / kursus",
+      "pos": "kata benda",
+      "example": {
+        "jp": "土曜日[どようび]はピアノの教室[きょうしつ]へ行[い]きます。",
+        "romaji": "Doyoubi wa piano no kyoushitsu e ikimasu.",
+        "meaning": "Setiap Sabtu saya pergi ke kursus piano."
+      }
+    },
+    {
+      "id": "bab-27-v11",
+      "jp": "声[こえ]",
+      "reading": "こえ",
+      "romaji": "koe",
+      "meaning": "suara (orang/hewan)",
+      "pos": "kata benda",
+      "example": {
+        "jp": "遠[とお]いので、先生[せんせい]の声[こえ]が聞[き]こえません。",
+        "romaji": "Tooi node, sensei no koe ga kikoemasen.",
+        "meaning": "Karena jauh, suara guru tidak terdengar."
+      }
+    },
+    {
+      "id": "bab-27-v12",
+      "jp": "波[なみ]",
+      "reading": "なみ",
+      "romaji": "nami",
+      "meaning": "ombak / gelombang",
+      "pos": "kata benda",
+      "example": {
+        "jp": "部屋[へや]から海[うみ]の波[なみ]の音[おと]が聞[き]こえます。",
+        "romaji": "Heya kara umi no nami no oto ga kikoemasu.",
+        "meaning": "Dari kamar terdengar suara ombak laut."
+      }
+    },
+    {
+      "id": "bab-27-v13",
+      "jp": "景色[けしき]",
+      "reading": "けしき",
+      "romaji": "keshiki",
+      "meaning": "pemandangan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "屋上[おくじょう]からきれいな景色[けしき]が見[み]えます。",
+        "romaji": "Okujou kara kirei na keshiki ga miemasu.",
+        "meaning": "Dari atap gedung terlihat pemandangan yang indah."
+      }
+    },
+    {
+      "id": "bab-27-v14",
+      "jp": "鳥[とり]",
+      "reading": "とり",
+      "romaji": "tori",
+      "meaning": "burung",
+      "pos": "kata benda",
+      "example": {
+        "jp": "朝[あさ]早[はや]く、たくさんの鳥[とり]が飛[と]んでいます。",
+        "romaji": "Asa hayaku, takusan no tori ga tonde imasu.",
+        "meaning": "Pagi-pagi sekali, banyak burung sedang terbang."
+      }
+    },
+    {
+      "id": "bab-27-v15",
+      "jp": "将来[しょうらい]",
+      "reading": "しょうらい",
+      "romaji": "shourai",
+      "meaning": "masa depan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "将来[しょうらい]、日本[にほん]で働[はたら]きたいと思[おも]っています。",
+        "romaji": "Shourai, Nihon de hatarakitai to omotte imasu.",
+        "meaning": "Di masa depan saya berencana ingin bekerja di Jepang."
+      }
+    },
+    {
+      "id": "bab-27-v16",
+      "jp": "漢字[かんじ]",
+      "reading": "かんじ",
+      "romaji": "kanji",
+      "meaning": "huruf kanji",
+      "pos": "kata benda",
+      "example": {
+        "jp": "まだ漢字[かんじ]が五十[ごじゅう]しか読[よ]めません。",
+        "romaji": "Mada kanji ga gojuu shika yomemasen.",
+        "meaning": "Saya baru bisa membaca 50 huruf kanji saja."
+      }
+    },
+    {
+      "id": "bab-27-v17",
+      "jp": "楽器[がっき]",
+      "reading": "がっき",
+      "romaji": "gakki",
+      "meaning": "alat musik",
+      "pos": "kata benda",
+      "example": {
+        "jp": "何[なに]か楽器[がっき]が弾[ひ]けますか。",
+        "romaji": "Nanika gakki ga hikemasu ka.",
+        "meaning": "Apakah kamu bisa memainkan alat musik?"
+      }
+    },
+    {
+      "id": "bab-27-v18",
+      "jp": "しか",
+      "reading": "しか",
+      "romaji": "shika",
+      "meaning": "hanya (diikuti bentuk negatif)",
+      "pos": "partikel",
+      "example": {
+        "jp": "時間[じかん]が十分[じゅっぷん]しかありません。",
+        "romaji": "Jikan ga juppun shika arimasen.",
+        "meaning": "Waktunya tinggal 10 menit saja."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-27-g1",
+      "title": "Perubahan Bentuk Potensial (可能形)",
+      "formula": "Gr I: vokal -u → -eru ・ Gr II: -ru → -rareru ・ Gr III: する → できる / 来る → 来られる",
+      "explanation": "Bentuk potensial menyatakan kemampuan (bisa melakukan) atau kemungkinan dalam situasi tertentu. Kata kerja potensial berubah konjugasinya seperti kata kerja Golongan II (bisa diubah menjadi ～ます, ～ません, ～ない, ～て).",
+      "nuanceOrTrap": "Dalam bahasa lisan santai, orang Jepang sering memendekkan ～られる menjadi ～れる (mis. 食べれる, disebut ra-nuki). Namun untuk ujian JLPT dan situasi sopan, selalu gunakan bentuk baku 食べられる dan 見られる.",
+      "examples": [
+        {
+          "jp": "ブディさんは日本語[にほんご]の手紙[てがみ]が{{書[か]けます}}。",
+          "romaji": "Budi-san wa Nihongo no tegami ga kakemasu.",
+          "meaning": "Budi bisa menulis surat dalam bahasa Jepang."
+        },
+        {
+          "jp": "辛[から]い料理[りょうり]も{{食[た]べられますか}}。",
+          "romaji": "Karai ryouri mo taberaremasu ka.",
+          "meaning": "Apakah kamu juga bisa makan masakan pedas?"
+        },
+        {
+          "jp": "土曜日[どようび]なら早[はや]く{{来[こ]られます}}。",
+          "romaji": "Doyoubi nara hayaku koraremasu.",
+          "meaning": "Kalau hari Sabtu, saya bisa datang lebih awal."
+        }
+      ]
+    },
+    {
+      "id": "bab-27-g2",
+      "title": "Partikel が untuk Objek Kemampuan & できます",
+      "formula": "KB + が + KK可能形 / できます",
+      "explanation": "Pada kalimat potensial, objek langsung yang biasanya memakai partikel を berubah menjadi が. Hal yang sama berlaku untuk できます (bisa) serta makna lain できます seperti 'selesai dibuat' atau 'telah dibangun'.",
+      "nuanceOrTrap": "Partikel selain を seperti に, へ, で, と tetap sama dan tidak diubah menjadi が.",
+      "examples": [
+        {
+          "jp": "私[わたし]はギター{{が}}少[すこ]し弾[ひ]けます。",
+          "romaji": "Watashi wa gitaa ga sukoshi hikemasu.",
+          "meaning": "Saya bisa bermain gitar sedikit."
+        },
+        {
+          "jp": "もうすぐ夏祭[なつまつ]りの準備[じゅんび]{{が}}できます。",
+          "romaji": "Mousugu natsumatsuri no junbi ga dekimasu.",
+          "meaning": "Sebentar lagi persiapan festival musim panasnya selesai."
+        }
+      ]
+    },
+    {
+      "id": "bab-27-g3",
+      "title": "見えます・聞こえます vs 見られます・聞けます",
+      "formula": "Objek + が + 見えます / 聞こえます",
+      "explanation": "見えます (terlihat) dan 聞こえます (terdengar) menyatakan persepsi panca indra secara alami tanpa usaha sengaja. Sementara itu, 見られます dan 聞けます menyatakan kesempatan atau fasilitas untuk melihat/mendengar secara sengaja (misalnya menonton film di bioskop).",
+      "nuanceOrTrap": "Jangan memakai 見えます untuk kemampuan menonton di bioskop atau aplikasi; gunakan 見られます (mis. このアプリでアニメが見られます).",
+      "examples": [
+        {
+          "jp": "晴[は]れた日[ひ]は、ここから富士山[ふじさん]が{{見[み]えます}}。",
+          "romaji": "Hareta hi wa, koko kara Fujisan ga miemasu.",
+          "meaning": "Pada hari cerah, Gunung Fuji terlihat dari sini."
+        },
+        {
+          "jp": "この部屋[へや]では、波[なみ]の音[おと]が{{聞[き]こえます}}。",
+          "romaji": "Kono heya de wa, nami no oto ga kikoemasu.",
+          "meaning": "Di kamar ini terdengar suara ombak."
+        },
+        {
+          "jp": "図書館[としょかん]で昔[むかし]の映画[えいが]が{{見[み]られます}}。",
+          "romaji": "Toshokan de mukashi no eiga ga miraremasu.",
+          "meaning": "Di perpustakaan kita bisa menonton film lama."
+        }
+      ]
+    },
+    {
+      "id": "bab-27-g4",
+      "title": "～しか～ません (Hanya — Nuansa Terbatas)",
+      "formula": "KB / Jumlah + しか + bentuk negatif (～ません / ～ない)",
+      "explanation": "Pola しか selalu berpasangan dengan bentuk negatif dan memberi kesan 'cuma segitu / kurang dari yang diharapkan'. Berbeda dengan だけ yang netral (bisa positif maupun negatif).",
+      "nuanceOrTrap": "Partikel を dan が digantikan langsung oleh しか (bukan をしか atau がしか). Untuk partikel lain seperti で atau に, しか diletakkan sesudahnya (mis. 五分でしか / ここにしか).",
+      "examples": [
+        {
+          "jp": "漢字[かんじ]はまだひらがなと少[すこ]し{{しか}}書[か]け{{ません}}。",
+          "romaji": "Kanji wa mada hiragana to sukoshi shika kakemasen.",
+          "meaning": "Saya baru bisa menulis hiragana dan sedikit kanji saja."
+        },
+        {
+          "jp": "財布[さいふ]に五百円[ごひゃくえん]{{しか}}入[はい]ってい{{ません}}。",
+          "romaji": "Saifu ni gohyaku-en shika haitte imasen.",
+          "meaning": "Di dompet cuma ada 500 yen."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Apartemen Baru Dekat Pantai",
+    "context": "Dika menceritakan apartemen barunya kepada Fujita-san, rekan kerjanya di kantor.",
+    "lines": [
+      {
+        "speaker": "ディカ",
+        "jp": "藤田[ふじた]さん、先週[せんしゅう]引[ひ]っ越[こ]した部屋[へや]、とても気[き]に入[い]っているんです。",
+        "romaji": "Fujita-san, senshuu hikkoshita heya, totemo ki ni itte iru n desu.",
+        "meaning": "Pak Fujita, saya sangat suka dengan kamar tempat saya pindah minggu lalu."
+      },
+      {
+        "speaker": "藤田[ふじた]",
+        "jp": "へえ、いいですね。どんなところですか。",
+        "romaji": "Hee, ii desu ne. Donna tokoro desu ka.",
+        "meaning": "Wah, bagus sekali. Seperti apa tempatnya?"
+      },
+      {
+        "speaker": "ディカ",
+        "jp": "海[うみ]の近[ちか]くなので、窓[まど]からきれいな景色[けしき]が見[み]えますし、朝[あさ]は鳥[とり]の声[こえ]も聞[き]こえます。",
+        "romaji": "Umi no chikaku na node, mado kara kirei na keshiki ga miemasu shi, asa wa tori no koe mo kikoemasu.",
+        "meaning": "Karena dekat laut, dari jendela terlihat pemandangan indah, dan paginya suara burung juga terdengar."
+      },
+      {
+        "speaker": "藤田[ふじた]",
+        "jp": "うらやましいですね。ペットも飼[か]えるんですか。",
+        "romaji": "Urayamashii desu ne. Petto mo kaeru n desu ka.",
+        "meaning": "Bikin iri saja. Apakah boleh memelihara hewan peliharaan juga?"
+      },
+      {
+        "speaker": "ディカ",
+        "jp": "ええ、小[ちい]さい犬[いぬ]か猫[ねこ]が飼[か]えます。でも、駅[えき]まで自転車[じてんしゃ]で二十分[にじゅっぷん]かかるんです。",
+        "romaji": "Ee, chiisai inu ka neko ga kaemasu. Demo, eki made jitensha de nijuppun kakaru n desu.",
+        "meaning": "Ya, boleh memelihara anjing kecil atau kucing. Tapi ke stasiun makan waktu 20 menit naik sepeda."
+      },
+      {
+        "speaker": "藤田[ふじた]",
+        "jp": "いい運動[うんどう]になりますよ。それに、一日[いちにち]に一時間[いちじかん]しか走[はし]れないわけじゃないですしね。",
+        "romaji": "Ii undou ni narimasu yo. Sore ni, ichinichi ni ichijikan shika hashirenai wake ja nai desu shi ne.",
+        "meaning": "Jadi olahraga yang bagus kok. Lagipula bukan berarti cuma bisa bersepeda sejam sehari saja, kan."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-27-mc1",
+      "question": "Bentuk potensial (可能形) baku dari kata kerja 覚えます (Golongan II) adalah...",
+      "options": [
+        "覚えれます",
+        "覚わります",
+        "覚えますできます",
+        "覚えられます"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk kata kerja Golongan II, akhiran る diubah menjadi られる (sopan: られます), sehingga 覚えます → 覚えられます."
+    },
+    {
+      "id": "bab-27-mc2",
+      "question": "Pilih kalimat yang benar untuk mengatakan \"Dari balkon terlihat taman\".",
+      "options": [
+        "ベランダから公園が見られます。",
+        "ベランダから公園が見えます。",
+        "ベランダから公園を見えます。",
+        "ベランダで公園を見えます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Persepsi alami memakai 見えます dengan partikel が untuk objek yang terlihat, dan から untuk titik pandang."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-27-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「飼います」?",
+      "promptJp": "実家[じっか]で犬[いぬ]を二匹[にひき]{{飼[か]っています}}。",
+      "promptRomaji": "Jikka de inu o nihiki katte imasu.",
+      "options": [
+        "Membeli",
+        "Menggambar",
+        "Memelihara hewan",
+        "Menangkap"
+      ],
+      "answerIndex": 2,
+      "explanation": "飼う (かう) artinya memelihara hewan peliharaan seperti anjing, kucing, atau ikan."
+    },
+    {
+      "id": "bab-27-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata 「景色」?",
+      "promptJp": "山の上からきれいな景色が見えました。",
+      "promptRomaji": "Yama no ue kara kirei na ____ ga miemashita.",
+      "options": [
+        "けしき",
+        "けいしょく",
+        "かげいろ",
+        "けっしき"
+      ],
+      "answerIndex": 0,
+      "explanation": "景色 dibaca けしき (keshiki) yang artinya pemandangan."
+    },
+    {
+      "id": "bab-27-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "tata-bahasa",
+      "prompt": "Bentuk potensial yang tepat untuk 「急ぎます」 adalah...",
+      "options": [
+        "急ぎられます",
+        "急きます",
+        "急がれます",
+        "急げます"
+      ],
+      "answerIndex": 3,
+      "explanation": "急ぐ (Golongan I, bunyi -gu) diubah vokal u menjadi e lalu + る: 急げる (sopan: 急げます)."
+    },
+    {
+      "id": "bab-27-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「今日は忙しくて、二時間＿＿寝られませんでした。」",
+      "options": [
+        "だけ",
+        "しか",
+        "でも",
+        "まで"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena akhir kalimat berbentuk negatif (寝られませんでした) dan bernuansa 'cuma 2 jam', kata yang paling tepat adalah しか."
+    },
+    {
+      "id": "bab-27-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat dengan partikel yang paling tepat.",
+      "options": [
+        "わたしは日本語の新聞を読めます。",
+        "わたしを日本語の新聞が読めます。",
+        "わたしは日本語の新聞が読めます。",
+        "わたしに日本語の新聞を読めます。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pada kalimat potensial seperti 読めます, objek kemampuan ditandai partikel が."
+    },
+    {
+      "id": "bab-27-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat berikut dengan benar!",
+      "meaningHint": "Dari jendela ini terlihat pohon-pohon taman.",
+      "tokens": [
+        "この窓[まど]から",
+        "公園[こうえん]の",
+        "木[き]が",
+        "見[み]えます。"
+      ],
+      "answerJp": "この窓[まど]から公園[こうえん]の木[き]が見[み]えます。",
+      "answerRomaji": "Kono mado kara kouen no ki ga miemasu.",
+      "explanation": "Titik pandang (この窓から), objek yang terlihat (公園の木が), lalu kata kerja persepsi 見えます."
+    },
+    {
+      "id": "bab-27-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-27",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat tentang kemampuan terbatas dengan pola しか～ません!",
+      "meaningHint": "Saya hanya bisa membuat masakan yang mudah.",
+      "tokens": [
+        "簡単[かんたん]な",
+        "料理[りょうり]",
+        "しか",
+        "作[つく]れません。"
+      ],
+      "answerJp": "簡単[かんたん]な料理[りょうり]しか作[つく]れません。",
+      "answerRomaji": "Kantan na ryouri shika tsukuremasen.",
+      "explanation": "しか menggantikan が/を langsung setelah kata benda dan wajib diikuti bentuk potensial negatif 作れません."
+    }
+  ]
+}

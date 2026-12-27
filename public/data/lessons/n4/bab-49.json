@@ -1,0 +1,531 @@
+{
+  "id": "bab-49",
+  "number": 49,
+  "level": "N4",
+  "title": "Bahasa Hormat (Sonkeigo)",
+  "titleJp": "尊敬語（お〜になります・〜られます・特別尊敬語）",
+  "summary": "Pelajari cara menghormati tindakan atasan, guru, tamu, atau pelanggan dengan pola お〜になります, pasif hormat 〜られます, kata kerja hormat khusus, dan permintaan sopan お〜ください.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-49-v01",
+      "jp": "いらっしゃいます",
+      "reading": "いらっしゃいます",
+      "romaji": "irasshaimasu",
+      "meaning": "ada / pergi / datang (hormat)",
+      "pos": "Kata kerja hormat khusus",
+      "example": {
+        "jp": "部長[ぶちょう]は今[いま]、会議室[かいぎしつ]に{{いらっしゃいます}}。",
+        "romaji": "Buchou wa ima, kaigishitsu ni irasshaimasu.",
+        "meaning": "Pak Kepala Bagian sekarang ada di ruang rapat."
+      }
+    },
+    {
+      "id": "bab-49-v02",
+      "jp": "おっしゃいます",
+      "reading": "おっしゃいます",
+      "romaji": "osshaimasu",
+      "meaning": "berkata, mengatakan (hormat)",
+      "pos": "Kata kerja hormat khusus",
+      "example": {
+        "jp": "先生[せんせい]がそう{{おっしゃいました}}。",
+        "romaji": "Sensei ga sou osshaimashita.",
+        "meaning": "Guru berkata demikian."
+      }
+    },
+    {
+      "id": "bab-49-v03",
+      "jp": "召し上がります",
+      "reading": "めしあがります",
+      "romaji": "meshiagarimasu",
+      "meaning": "makan, minum (hormat)",
+      "pos": "Kata kerja hormat khusus",
+      "example": {
+        "jp": "どうぞお茶[ちゃ]を{{召[め]し上[あ]がって}}ください。",
+        "romaji": "Douzo ocha o meshiagatte kudasai.",
+        "meaning": "Silakan minum tehnya."
+      }
+    },
+    {
+      "id": "bab-49-v04",
+      "jp": "ご覧になります",
+      "reading": "ごらんになります",
+      "romaji": "goran ni narimasu",
+      "meaning": "melihat, membaca (hormat)",
+      "pos": "Kata kerja hormat khusus",
+      "example": {
+        "jp": "こちらの写真[しゃしん]を{{ご覧[らん]になり}}ましたか。",
+        "romaji": "Kochira no shashin o goran ni narimashita ka.",
+        "meaning": "Apakah Anda sudah melihat foto yang ini?"
+      }
+    },
+    {
+      "id": "bab-49-v05",
+      "jp": "ご存じです",
+      "reading": "ごぞんじです",
+      "romaji": "gozonji desu",
+      "meaning": "mengetahui (hormat)",
+      "pos": "Ungkapan hormat khusus",
+      "example": {
+        "jp": "佐藤[さとう]さんのご住所[じゅうしょ]を{{ご存[ぞん]じです}}か。",
+        "romaji": "Satou-san no gojuusho o gozonji desu ka.",
+        "meaning": "Apakah Anda mengetahui alamat Satou-san?"
+      }
+    },
+    {
+      "id": "bab-49-v06",
+      "jp": "なさいます",
+      "reading": "なさいます",
+      "romaji": "nasaimasu",
+      "meaning": "melakukan (hormat)",
+      "pos": "Kata kerja hormat khusus",
+      "example": {
+        "jp": "週末[しゅうまつ]はゴルフを{{なさいます}}か。",
+        "romaji": "Shuumatsu wa gorufu o nasaimasu ka.",
+        "meaning": "Apakah Anda bermain golf di akhir pekan?"
+      }
+    },
+    {
+      "id": "bab-49-v07",
+      "jp": "くださいます",
+      "reading": "くださいます",
+      "romaji": "kudasaimasu",
+      "meaning": "memberi kepada saya/kami (hormat)",
+      "pos": "Kata kerja hormat khusus",
+      "example": {
+        "jp": "社長[しゃちょう]がお土産[みやげ]を{{くださいました}}。",
+        "romaji": "Shachou ga omiyage o kudasaimashita.",
+        "meaning": "Pak Direktur memberikan oleh-oleh kepada saya."
+      }
+    },
+    {
+      "id": "bab-49-v08",
+      "jp": "お休みになります",
+      "reading": "おやすみになります",
+      "romaji": "oyasumi ni narimasu",
+      "meaning": "tidur, beristirahat (hormat)",
+      "pos": "Kata kerja hormat",
+      "example": {
+        "jp": "いつも何時[なんじ]ごろ{{お休[やす]みになります}}か。",
+        "romaji": "Itsumo nanji goro oyasumi ni narimasu ka.",
+        "meaning": "Biasanya sekitar pukul berapa Anda tidur?"
+      }
+    },
+    {
+      "id": "bab-49-v09",
+      "jp": "お掛けになります",
+      "reading": "おかけになります",
+      "romaji": "okake ni narimasu",
+      "meaning": "duduk (hormat)",
+      "pos": "Kata kerja hormat",
+      "example": {
+        "jp": "どうぞいすに{{お掛[か]けください}}。",
+        "romaji": "Douzo isu ni okake kudasai.",
+        "meaning": "Silakan duduk di kursi."
+      }
+    },
+    {
+      "id": "bab-49-v10",
+      "jp": "勤めます",
+      "reading": "つとめます",
+      "romaji": "tsutomemasu",
+      "meaning": "bekerja (di perusahaan/lembaga)",
+      "pos": "Kata kerja (Gol. II)",
+      "example": {
+        "jp": "ご主人[しゅじん]はどちらに{{お勤[つと]め}}ですか。",
+        "romaji": "Goshujin wa dochira ni otsutome desu ka.",
+        "meaning": "Di mana suami Anda bekerja?"
+      }
+    },
+    {
+      "id": "bab-49-v11",
+      "jp": "利用します",
+      "reading": "りようします",
+      "romaji": "riyou shimasu",
+      "meaning": "menggunakan, memanfaatkan",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "当[とう]ホテルを{{ご利用[りよう]}}いただき、ありがとうございます。",
+        "romaji": "Tou hoteru o goriyou itadaki, arigatou gozaimasu.",
+        "meaning": "Terima kasih telah menggunakan hotel kami."
+      }
+    },
+    {
+      "id": "bab-49-v12",
+      "jp": "出かけます",
+      "reading": "でかけます",
+      "romaji": "dekakemasu",
+      "meaning": "pergi keluar",
+      "pos": "Kata kerja (Gol. II)",
+      "example": {
+        "jp": "社長[しゃちょう]はもう{{お出[で]かけになりました}}。",
+        "romaji": "Shachou wa mou odekake ni narimashita.",
+        "meaning": "Pak Direktur sudah pergi keluar."
+      }
+    },
+    {
+      "id": "bab-49-v13",
+      "jp": "部長",
+      "reading": "ぶちょう",
+      "romaji": "buchou",
+      "meaning": "kepala bagian, manajer",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{部長[ぶちょう]}}は明日[あした]出張[しゅっちょう]されます。",
+        "romaji": "Buchou wa ashita shutchou saremasu.",
+        "meaning": "Kepala bagian besok melakukan perjalanan dinas."
+      }
+    },
+    {
+      "id": "bab-49-v14",
+      "jp": "社長",
+      "reading": "しゃちょう",
+      "romaji": "shachou",
+      "meaning": "direktur utama, presiden direktur",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{社長[しゃちょう]}}はもうお帰[かえ]りになりました。",
+        "romaji": "Shachou wa mou okaeri ni narimashita.",
+        "meaning": "Direktur utama sudah pulang."
+      }
+    },
+    {
+      "id": "bab-49-v15",
+      "jp": "お客様",
+      "reading": "おきゃくさま",
+      "romaji": "okyakusama",
+      "meaning": "tamu, pelanggan (hormat)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{お客[きゃく]様[さま]}}がロビーでお待[ま]ちです。",
+        "romaji": "Okyakusama ga robii de omachi desu.",
+        "meaning": "Tamu sedang menunggu di lobi."
+      }
+    },
+    {
+      "id": "bab-49-v16",
+      "jp": "旅館",
+      "reading": "りょかん",
+      "romaji": "ryokan",
+      "meaning": "penginapan tradisional Jepang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "京都[きょうと]では{{旅館[りょかん]}}にお泊[と]まりになりましたか。",
+        "romaji": "Kyouto de wa ryokan ni otomari ni narimashita ka.",
+        "meaning": "Apakah Anda menginap di ryokan selama di Kyoto?"
+      }
+    },
+    {
+      "id": "bab-49-v17",
+      "jp": "会場",
+      "reading": "かいじょう",
+      "romaji": "kaijou",
+      "meaning": "lokasi acara, gedung pertemuan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{会場[かいじょう]}}の場所[ばしょ]はご存[ぞん]じですか。",
+        "romaji": "Kaijou no basho wa gozonji desu ka.",
+        "meaning": "Apakah Anda mengetahui lokasi acaranya?"
+      }
+    },
+    {
+      "id": "bab-49-v18",
+      "jp": "挨拶",
+      "reading": "あいさつ",
+      "romaji": "aisatsu",
+      "meaning": "salam, sambutan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "これから社長[しゃちょう]がご{{挨拶[あいさつ]}}なさいます。",
+        "romaji": "Kore kara shachou ga goaisatsu nasaimasu.",
+        "meaning": "Sebentar lagi Pak Direktur akan menyampaikan sambutan."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-49-g1",
+      "title": "お + V(ます-stem) + になります",
+      "formula": "お + V(ます-stem) + になります ／ ご + N(する-verb) + になります",
+      "explanation": "Bentuk hormat (`尊敬語`) standar untuk menghormati tindakan orang yang kedudukannya lebih tinggi (atasan, guru, tamu). Pola ini meninggikan *subjek yang melakukan tindakan*.",
+      "nuanceOrTrap": "Jangan pernah menggunakan Sonkeigo untuk tindakan diri sendiri atau anggota keluarga/kantor sendiri saat bicara dengan pihak luar! Selain itu, kata kerja ber-stem 1 suku kata (`見ます`, `います`, `寝ます`, `来ます`, `します`) tidak pakai pola ini, melainkan bentuk khusus.",
+      "examples": [
+        {
+          "jp": "部長[ぶちょう]はもう{{お帰[かえ]りになりました}}。",
+          "romaji": "Buchou wa mou okaeri ni narimashita.",
+          "meaning": "Pak Kepala Bagian sudah pulang."
+        },
+        {
+          "jp": "先生[せんせい]がこちらの本[ほん]を{{お書[か]きになりました}}。",
+          "romaji": "Sensei ga kochira no hon o okaki ni narimashita.",
+          "meaning": "Guru telah menulis buku yang ini."
+        },
+        {
+          "jp": "もうチケットを{{お買[か]いになりました}}か。",
+          "romaji": "Mou chiketto o okai ni narimashita ka.",
+          "meaning": "Apakah Anda sudah membeli tiketnya?"
+        }
+      ]
+    },
+    {
+      "id": "bab-49-g2",
+      "title": "Pasif Hormat: V(受身形 / られます)",
+      "formula": "Gol. I: -u→-a+れる ／ Gol. II: -る→-られる ／ Gol. III: される・来られる",
+      "explanation": "Menggunakan bentuk yang persis sama dengan kata kerja pasif (`受身形`) untuk menghormati tindakan orang lain secara lebih ringan dan praktis. Dapat digunakan hampir untuk semua kata kerja.",
+      "nuanceOrTrap": "Tingkat kehormatannya lebih ringan dibanding `お〜になります` dan kata kerja khusus. Karena bentuknya sama dengan kalimat pasif, perhatikan konteks dan partikel subjek (`先生は〜話されました` = hormat, bukan 'dibicarakan'!).",
+      "examples": [
+        {
+          "jp": "社長[しゃちょう]は明日[あした]の会議[かいぎ]に{{出[で]られます}}。",
+          "romaji": "Shachou wa ashita no kaigi ni deraremasu.",
+          "meaning": "Pak Direktur akan menghadiri rapat besok."
+        },
+        {
+          "jp": "先生[せんせい]は何時[なんじ]ごろ学校[がっこう]へ{{来[こ]られます}}か。",
+          "romaji": "Sensei wa nanji goro gakkou e koraremasu ka.",
+          "meaning": "Sekitar pukul berapa guru akan datang ke sekolah?"
+        },
+        {
+          "jp": "森[もり]さんは去年[きょねん]から東京[とうきょう]に{{住[す]まわれています}}。",
+          "romaji": "Mori-san wa kyonen kara Toukyou ni sumawarete imasu.",
+          "meaning": "Mori-san tinggal di Tokyo sejak tahun lalu."
+        }
+      ]
+    },
+    {
+      "id": "bab-49-g3",
+      "title": "Kata Kerja Hormat Khusus (特別尊敬語)",
+      "formula": "行・来・い→いらっしゃいます / 言→おっしゃいます / 食・飲→召し上がります / 見→ご覧になります / 知→ご存じです / す→なさいます / くれ→くださいます",
+      "explanation": "Beberapa kata kerja sehari-hari memiliki padanan hormat khusus yang jauh lebih alami dan sering diujikan di JLPT N4 dibanding pola `お〜になります`.",
+      "nuanceOrTrap": "Wajib diingat: `いらっしゃいます`, `おっしゃいます`, `なさいます`, dan `くださいます` saat diubah ke bentuk-て menjadi **`〜って`** (mis. `おっしゃって`, `なさって`), bukan `〜いて`! Bentuk negatif dari `ご存じです` adalah **`ご存じありません`** (atau `ご存じないです`).",
+      "examples": [
+        {
+          "jp": "明日[あした]、課長[かちょう]は大阪[おおさか]へ{{いらっしゃいます}}。",
+          "romaji": "Ashita, kachou wa Oosaka e irasshaimasu.",
+          "meaning": "Besok Pak Kepala Seksi pergi ke Osaka."
+        },
+        {
+          "jp": "コーヒーと紅茶[こうちゃ]、どちらを{{召[め]し上[あ]がります}}か。",
+          "romaji": "Koohii to koucha, dochira o meshiagarimasu ka.",
+          "meaning": "Kopi atau teh hitam, Anda ingin minum yang mana?"
+        },
+        {
+          "jp": "部長[ぶちょう]はこのニュースをまだ{{ご存[ぞん]じありません}}。",
+          "romaji": "Buchou wa kono nyuusu o mada gozonji arimasen.",
+          "meaning": "Pak Kepala Bagian belum mengetahui berita ini."
+        }
+      ]
+    },
+    {
+      "id": "bab-49-g4",
+      "title": "Permintaan Sopan: お + V(ます-stem) + ください",
+      "formula": "お + V(ます-stem) + ください ／ ご + Kata Benda(漢語) + ください",
+      "explanation": "Bentuk permintaan yang lebih sopan dan halus dari `Vてください`, sering digunakan di toko, hotel, stasiun, atau saat melayani tamu dan atasan.",
+      "nuanceOrTrap": "Gunakan awalan **`お`** untuk kata kerja asli Jepang (`お待ちください`, `お入りください`), dan **`ご`** untuk kata kerja serapan kanji dua huruf (`ご利用ください`, `ご確認ください`).",
+      "examples": [
+        {
+          "jp": "あちらのいすに{{お掛[か]けください}}。",
+          "romaji": "Achira no isu ni okake kudasai.",
+          "meaning": "Silakan duduk di kursi sebelah sana."
+        },
+        {
+          "jp": "番号[ばんごう]を呼[よ]ぶまで、少々[しょうしょう]{{お待[ま]ちください}}。",
+          "romaji": "Bangou o yobu made, shoushou omachi kudasai.",
+          "meaning": "Mohon menunggu sebentar sampai nomor Anda dipanggil."
+        },
+        {
+          "jp": "パスポートを{{ご確認[かくにん]ください}}。",
+          "romaji": "Pasupooto o gokakunin kudasai.",
+          "meaning": "Mohon periksa paspor Anda."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Menyambut Tamu di Kantor",
+    "context": "Resepsionis menyambut tamu penting (Tanaka-sama) yang datang menemui direktur.",
+    "lines": [
+      {
+        "speaker": "Resepsionis",
+        "jp": "ようこそ{{いらっしゃいました}}。どうぞこちらへお入[はい]りください。",
+        "romaji": "Youkoso irasshaimashita. Douzo kochira e ohairi kudasai.",
+        "meaning": "Selamat datang. Silakan masuk ke sebelah sini."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "ありがとうございます。社長[しゃちょう]はいらっしゃいますか。",
+        "romaji": "Arigatou gozaimasu. Shachou wa irasshaimasu ka.",
+        "meaning": "Terima kasih. Apakah Pak Direktur ada di tempat?"
+      },
+      {
+        "speaker": "Resepsionis",
+        "jp": "はい、ただいま別[べつ]のお客様[きゃくさま]とお話[はなし]になっておりますので、少々[しょうしょう]お掛[か]けになって{{お待[ま]ちください}}。",
+        "romaji": "Hai, tadaima betsu no okyakusama to ohanashi ni natte orimasu node, shoushou okake ni natte omachi kudasai.",
+        "meaning": "Ya, saat ini beliau sedang berbicara dengan tamu lain, jadi silakan duduk dan menunggu sebentar."
+      },
+      {
+        "speaker": "Tanaka",
+        "jp": "わかりました。ところで、今日[きょう]の会場[かいじょう]の地図[ちず]をもうご覧[らん]になりましたか。",
+        "romaji": "Wakarimashita. Tokoro de, kyou no kaijou no chizu o mou goran ni narimashita ka.",
+        "meaning": "Baik. Ngomong-ngomong, apakah Anda sudah melihat peta lokasi acara hari ini?"
+      },
+      {
+        "speaker": "Resepsionis",
+        "jp": "はい、社長[しゃちょう]も先[さき]ほどご覧[らん]になって、場所[ばしょ]をご存[ぞん]じだと{{おっしゃいました}}。",
+        "romaji": "Hai, shachou mo sakihodo goran ni natte, basho o gozonji da to osshaimashita.",
+        "meaning": "Ya, Pak Direktur juga tadi sudah melihatnya dan berkata bahwa beliau tahu lokasinya."
+      },
+      {
+        "speaker": "Resepsionis",
+        "jp": "お待[ま]ちの間[あいだ]に、冷[つめ]たいお茶[ちゃ]でもどうぞ{{召[め]し上[あ]がってください}}。",
+        "romaji": "Omachi no aida ni, tsumetai ocha demo douzo meshiagatte kudasai.",
+        "meaning": "Sambil menunggu, silakan minum teh dingin."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-49-mc1",
+      "question": "Bentuk bahasa hormat khusus (尊敬語) dari kata kerja `食べます` dan `見ます` adalah...",
+      "options": [
+        "いただきます・拝見します",
+        "召し上がります・ご覧になります",
+        "おっしゃいます・いらっしゃいます",
+        "なさいます・くださいます"
+      ],
+      "answerIndex": 1,
+      "explanation": "`召し上がります` = makan/minum (hormat), `ご覧になります` = melihat (hormat). Sedangkan `いただきます` dan `拝見します` adalah bentuk merendah (Kenjougo)."
+    },
+    {
+      "id": "bab-49-mc2",
+      "question": "Bagaimana bentuk negatif sopan yang benar dari `ご存じです`?",
+      "options": [
+        "ご存じじゃありません",
+        "ご存じません",
+        "ご存じありません",
+        "ご存じじゃないです"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bentuk negatif baku dari `ご存じです` adalah `ご存じありません` (tidak mengetahui)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-49-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "kosakata",
+      "prompt": "Kata kerja hormat mana yang artinya 'berkata / mengatakan'?",
+      "options": [
+        "いらっしゃいます",
+        "おっしゃいます",
+        "なさいます",
+        "くださいます"
+      ],
+      "answerIndex": 1,
+      "explanation": "`おっしゃいます` adalah bentuk hormat (尊敬語) dari `言います` (berkata)."
+    },
+    {
+      "id": "bab-49-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata kerja hormat berikut?",
+      "promptJp": "どうぞ{{召し上がって}}ください。",
+      "options": [
+        "めしあがって",
+        "しょうあがって",
+        "めしうえって",
+        "みしあがって"
+      ],
+      "answerIndex": 0,
+      "explanation": "`召し上がる` dibaca `めしあがる` (meshiagaru) yang artinya 'makan/minum' dalam bentuk hormat."
+    },
+    {
+      "id": "bab-49-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "tata-bahasa",
+      "prompt": "Ubah `読みました` menjadi pola hormat `お〜になります` untuk menghormati guru.",
+      "promptJp": "先生[せんせい]はこの小説[しょうせつ]を（　　　）。",
+      "options": [
+        "お読みします",
+        "読ませました",
+        "お読みになりました",
+        "お読みください"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menghormati tindakan lampau guru, gunakan `お + Vます-stem + になりました` → `お読みになりました`."
+    },
+    {
+      "id": "bab-49-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang TEPAT untuk digunakan terhadap tamu di perusahaan.",
+      "options": [
+        "部長、私はこちらの写真をご覧になります。",
+        "私は今からお休みになります。",
+        "社長はきのう大阪へまいります。",
+        "お客様、こちらの写真をご覧になりますか。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sonkeigo (`ご覧になります`, `お休みになります`) hanya digunakan untuk orang yang dihormati, tidak boleh untuk diri sendiri."
+    },
+    {
+      "id": "bab-49-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "tata-bahasa",
+      "prompt": "Manakah padanan pasif hormat (`〜られます`) yang benar dari `出ます (menghadiri)`?",
+      "options": [
+        "出させます",
+        "出られます",
+        "お出します",
+        "出られまする"
+      ],
+      "answerIndex": 1,
+      "explanation": "`出ます` adalah Golongan II, sehingga bentuk pasif hormatnya adalah `出られます`."
+    },
+    {
+      "id": "bab-49-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Apakah Anda mengetahui nomor teleponnya?",
+      "tokens": [
+        "あの人[ひと]の",
+        "電話番号[でんわばんごう]を",
+        "ご存[ぞん]じ",
+        "ですか。"
+      ],
+      "answerJp": "あの人[ひと]の電話番号[でんわばんごう]をご存[ぞん]じですか。",
+      "answerRomaji": "Ano hito no denwa bangou o gozonji desu ka.",
+      "explanation": "Sama seperti `知っています`, `ご存じです` memakai partikel `を` untuk hal yang diketahui."
+    },
+    {
+      "id": "bab-49-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-49",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Pak Direktur sudah pulang ke rumah.",
+      "tokens": [
+        "社長[しゃちょう]は",
+        "もう",
+        "お帰[かえ]りに",
+        "なりました。"
+      ],
+      "answerJp": "社長[しゃちょう]はもうお帰[かえ]りになりました。",
+      "answerRomaji": "Shachou wa mou okaeri ni narimashita.",
+      "explanation": "Pola `お + V(ます-stem) + になりました` untuk bentuk lampau hormat."
+    }
+  ]
+}

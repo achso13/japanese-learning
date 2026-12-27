@@ -1,0 +1,534 @@
+{
+  "id": "bab-10",
+  "number": 10,
+  "level": "N5",
+  "title": "Keberadaan & Posisi",
+  "titleJp": "います・あります",
+  "summary": "Belajar membedakan います (makhluk hidup) dan あります (benda mati), kosakata posisi lengkap (上/下/前/後ろ/右/左/中/外/隣/近く/間), serta pola や～など.",
+  "estimatedMinutes": 26,
+  "vocab": [
+    {
+      "id": "bab-10-v01",
+      "jp": "います",
+      "reading": "います",
+      "romaji": "imasu",
+      "meaning": "ada (manusia dan hewan)",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "庭[にわ]に猫[ねこ]がいます。",
+        "romaji": "Niwa ni neko ga imasu.",
+        "meaning": "Di halaman ada kucing."
+      }
+    },
+    {
+      "id": "bab-10-v02",
+      "jp": "あります",
+      "reading": "あります",
+      "romaji": "arimasu",
+      "meaning": "ada (benda mati dan tumbuhan)",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "部屋[へや]に机[つくえ]があります。",
+        "romaji": "Heya ni tsukue ga arimasu.",
+        "meaning": "Di kamar ada meja."
+      }
+    },
+    {
+      "id": "bab-10-v03",
+      "jp": "上",
+      "reading": "うえ",
+      "romaji": "ue",
+      "meaning": "atas",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "机[つくえ]の上[うえ]に本[ほん]があります。",
+        "romaji": "Tsukue no ue ni hon ga arimasu.",
+        "meaning": "Di atas meja ada buku."
+      }
+    },
+    {
+      "id": "bab-10-v04",
+      "jp": "下",
+      "reading": "した",
+      "romaji": "shita",
+      "meaning": "bawah",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "いすの下[した]に鞄[かばん]があります。",
+        "romaji": "Isu no shita ni kaban ga arimasu.",
+        "meaning": "Di bawah kursi ada tas."
+      }
+    },
+    {
+      "id": "bab-10-v05",
+      "jp": "前",
+      "reading": "まえ",
+      "romaji": "mae",
+      "meaning": "depan",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "駅[えき]の前[まえ]にバス停[てい]があります。",
+        "romaji": "Eki no mae ni basutei ga arimasu.",
+        "meaning": "Di depan stasiun ada halte bus."
+      }
+    },
+    {
+      "id": "bab-10-v06",
+      "jp": "後ろ",
+      "reading": "うしろ",
+      "romaji": "ushiro",
+      "meaning": "belakang",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "学校[がっこう]の後[うし]ろに公園[こうえん]があります。",
+        "romaji": "Gakkou no ushiro ni kouen ga arimasu.",
+        "meaning": "Di belakang sekolah ada taman."
+      }
+    },
+    {
+      "id": "bab-10-v07",
+      "jp": "右",
+      "reading": "みぎ",
+      "romaji": "migi",
+      "meaning": "kanan",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "郵便局[ゆうびんきょく]の右[みぎ]に銀行[ぎんこう]があります。",
+        "romaji": "Yuubinkyoku no migi ni ginkou ga arimasu.",
+        "meaning": "Di sebelah kanan kantor pos ada bank."
+      }
+    },
+    {
+      "id": "bab-10-v08",
+      "jp": "左",
+      "reading": "ひだり",
+      "romaji": "hidari",
+      "meaning": "kiri",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "ドアの左[ひだり]にスイッチがあります。",
+        "romaji": "Doa no hidari ni suicchi ga arimasu.",
+        "meaning": "Di sebelah kiri pintu ada sakelar."
+      }
+    },
+    {
+      "id": "bab-10-v09",
+      "jp": "中",
+      "reading": "なか",
+      "romaji": "naka",
+      "meaning": "dalam",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "箱[はこ]の中[なか]に写真[しゃしん]があります。",
+        "romaji": "Hako no naka ni shashin ga arimasu.",
+        "meaning": "Di dalam kotak ada foto."
+      }
+    },
+    {
+      "id": "bab-10-v10",
+      "jp": "外",
+      "reading": "そと",
+      "romaji": "soto",
+      "meaning": "luar",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "外[そと]に犬[いぬ]がいます。",
+        "romaji": "Soto ni inu ga imasu.",
+        "meaning": "Di luar ada anjing."
+      }
+    },
+    {
+      "id": "bab-10-v11",
+      "jp": "隣",
+      "reading": "となり",
+      "romaji": "tonari",
+      "meaning": "sebelah / bersebelahan langsung",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "病院[びょういん]の隣[となり]に薬局[やっきょく]があります。",
+        "romaji": "Byouin no tonari ni yakkyoku ga arimasu.",
+        "meaning": "Di sebelah rumah sakit ada apotek."
+      }
+    },
+    {
+      "id": "bab-10-v12",
+      "jp": "近く",
+      "reading": "ちかく",
+      "romaji": "chikaku",
+      "meaning": "dekat",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "駅[えき]の近[ちか]くにコンビニがあります。",
+        "romaji": "Eki no chikaku ni konbini ga arimasu.",
+        "meaning": "Di dekat stasiun ada minimarket."
+      }
+    },
+    {
+      "id": "bab-10-v13",
+      "jp": "間",
+      "reading": "あいだ",
+      "romaji": "aida",
+      "meaning": "antara / di antara",
+      "pos": "Kata benda posisi",
+      "example": {
+        "jp": "銀行[ぎんこう]と本屋[ほんや]の間[あいだ]にカフェがあります。",
+        "romaji": "Ginkou to hon'ya no aida ni kafe ga arimasu.",
+        "meaning": "Di antara bank dan toko buku ada kafe."
+      }
+    },
+    {
+      "id": "bab-10-v14",
+      "jp": "猫",
+      "reading": "ねこ",
+      "romaji": "neko",
+      "meaning": "kucing",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "いすの上[うえ]に猫[ねこ]がいます。",
+        "romaji": "Isu no ue ni neko ga imasu.",
+        "meaning": "Di atas kursi ada kucing."
+      }
+    },
+    {
+      "id": "bab-10-v15",
+      "jp": "犬",
+      "reading": "いぬ",
+      "romaji": "inu",
+      "meaning": "anjing",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "公園[こうえん]に犬[いぬ]がいます。",
+        "romaji": "Kouen ni inu ga imasu.",
+        "meaning": "Di taman ada anjing."
+      }
+    },
+    {
+      "id": "bab-10-v16",
+      "jp": "机",
+      "reading": "つくえ",
+      "romaji": "tsukue",
+      "meaning": "meja (belajar/kerja)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "机[つくえ]の上[うえ]にパソコンやノートなどがあります。",
+        "romaji": "Tsukue no ue ni pasokon ya nooto nado ga arimasu.",
+        "meaning": "Di atas meja ada laptop, buku catatan, dan lain-lain."
+      }
+    },
+    {
+      "id": "bab-10-v17",
+      "jp": "箱",
+      "reading": "はこ",
+      "romaji": "hako",
+      "meaning": "kotak",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "箱[はこ]の中[なか]に何[なに]がありますか。",
+        "romaji": "Hako no naka ni nani ga arimasu ka.",
+        "meaning": "Ada apa di dalam kotak?"
+      }
+    },
+    {
+      "id": "bab-10-v18",
+      "jp": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "romaji": "reizouko",
+      "meaning": "kulkas / lemari es",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "冷蔵庫[れいぞうこ]の中[なか]に牛乳[ぎゅうにゅう]や卵[たまご]などがあります。",
+        "romaji": "Reizouko no naka ni gyuunyuu ya tamago nado ga arimasu.",
+        "meaning": "Di dalam kulkas ada susu, telur, dan lain-lain."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-10-g1",
+      "title": "Perbedaan います dan あります",
+      "formula": "[Tempat] に [Makhluk Hidup] が います ／ [Tempat] に [Benda/Tumbuhan] が あります",
+      "explanation": "Keduanya berarti 'ada'. Gunakan います untuk manusia dan hewan (makhluk yang bergerak atas kehendak sendiri), sedangkan あります untuk benda mati, bangunan, tempat, dan tumbuhan.",
+      "nuanceOrTrap": "Pohon (木) dan bunga (花) memakai あります, bukan います. Sementara kucing (猫), anjing (犬), dan manusia memakai います.",
+      "examples": [
+        {
+          "jp": "教室[きょうしつ]{{に}}学生[がくせい]{{が}}{{います}}。",
+          "romaji": "Kyoushitsu ni gakusei ga imasu.",
+          "meaning": "Di ruang kelas ada mahasiswa."
+        },
+        {
+          "jp": "部屋[へや]{{に}}テレビ{{が}}{{あります}}。",
+          "romaji": "Heya ni terebi ga arimasu.",
+          "meaning": "Di kamar ada TV."
+        },
+        {
+          "jp": "ロビー{{に}}だれも{{いません}}。",
+          "romaji": "Robii ni dare mo imasen.",
+          "meaning": "Di lobi tidak ada siapa-siapa."
+        }
+      ]
+    },
+    {
+      "id": "bab-10-g2",
+      "title": "Fokus Topik: [Sesuatu] は [Tempat] に います / あります",
+      "formula": "[Orang/Benda] は [Tempat] に います・あります",
+      "explanation": "Saat benda atau orang sudah menjadi topik pembicaraan (misalnya menjawab pertanyaan 'di mana?'), letakkan orang/benda di awal kalimat dengan は, diikuti lokasi dengan に.",
+      "nuanceOrTrap": "Bandingkan: 駅前にコンビニがあります (melaporkan apa yang ada di depan stasiun) vs コンビニは駅前にあります (memberi tahu lokasi minimarket).",
+      "examples": [
+        {
+          "jp": "田中[たなか]さん{{は}}事務所[じむしょ]{{に}}います。",
+          "romaji": "Tanaka-san wa jimusho ni imasu.",
+          "meaning": "Bapak Tanaka ada di kantor."
+        },
+        {
+          "jp": "郵便局[ゆうびんきょく]{{は}}駅[えき]の近[ちか]く{{に}}あります。",
+          "romaji": "Yuubinkyoku wa eki no chikaku ni arimasu.",
+          "meaning": "Kantor pos ada di dekat stasiun."
+        },
+        {
+          "jp": "鍵[かぎ]{{は}}机[つくえ]の上[うえ]{{に}}あります。",
+          "romaji": "Kagi wa tsukue no ue ni arimasu.",
+          "meaning": "Kuncinya ada di atas meja."
+        }
+      ]
+    },
+    {
+      "id": "bab-10-g3",
+      "title": "Kata Posisi (上/下/前/後ろ/右/左/中/外/隣/近く/間)",
+      "formula": "[Acuan] の [Posisi] に ／ [A] と [B] の 間 に",
+      "explanation": "Kata posisi dihubungkan dengan benda acuan menggunakan partikel の (contoh: 机の上 = atas meja). Khusus kata 間 (di antara), gunakan dua acuan yang dihubungkan と.",
+      "nuanceOrTrap": "Bedakan 隣 (tonari = langsung bersebelahan) dan 近く (chikaku = berada di dekat/sekitarnya).",
+      "examples": [
+        {
+          "jp": "いす{{の}}{{下[した]}}に猫[ねこ]がいます。",
+          "romaji": "Isu no shita ni neko ga imasu.",
+          "meaning": "Di bawah kursi ada kucing."
+        },
+        {
+          "jp": "銀行[ぎんこう]{{と}}スーパー{{の}}{{間[あいだ]}}に公園[こうえん]があります。",
+          "romaji": "Ginkou to suupaa no aida ni kouen ga arimasu.",
+          "meaning": "Di antara bank dan supermarket ada taman."
+        },
+        {
+          "jp": "ドア{{の}}{{右[みぎ]}}に傘[かさ]があります。",
+          "romaji": "Doa no migi ni kasa ga arimasu.",
+          "meaning": "Di sebelah kanan pintu ada payung."
+        }
+      ]
+    },
+    {
+      "id": "bab-10-g4",
+      "title": "Menyebutkan Beberapa Contoh: や ～ など",
+      "formula": "KB1 や KB2 （など）",
+      "explanation": "Berbeda dengan と yang menyebutkan daftar secara lengkap ('A dan B'), partikel や menyebutkan sebagian contoh saja ('A, B, dan sebagainya'). Sering dipasangkan dengan など di belakang benda terakhir.",
+      "nuanceOrTrap": "Gunakan や bila masih ada benda lain yang tidak disebutkan satu per satu (contoh: isi tas atau isi kulkas).",
+      "examples": [
+        {
+          "jp": "鞄[かばん]の中[なか]にノート{{や}}辞書[じしょ]{{など}}があります。",
+          "romaji": "Kaban no naka ni nooto ya jisho nado ga arimasu.",
+          "meaning": "Di dalam tas ada buku catatan, kamus, dan lain-lain."
+        },
+        {
+          "jp": "冷蔵庫[れいぞうこ]の中[なか]に果物[くだもの]{{や}}水[みず]{{など}}があります。",
+          "romaji": "Reizouko no naka ni kudamono ya mizu nado ga arimasu.",
+          "meaning": "Di dalam kulkas ada buah-buahan, air, dan lain-lain."
+        },
+        {
+          "jp": "机[つくえ]の上[うえ]に鉛筆[えんぴつ]{{や}}消[け]しゴムがあります。",
+          "romaji": "Tsukue no ue ni enpitsu ya keshigomu ga arimasu.",
+          "meaning": "Di atas meja ada pensil, penghapus, dan lainnya."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Mencari Apotek dan Kafe",
+    "context": "Budi baru pindah ke apartemen baru dan bertanya kepada tetangganya, Yamada, mengenai fasilitas di sekitar stasiun.",
+    "lines": [
+      {
+        "speaker": "Budi",
+        "jp": "山田[やまだ]さん、この近[ちか]くにスーパーはありますか。",
+        "romaji": "Yamada-san, kono chikaku ni suupaa wa arimasu ka.",
+        "meaning": "Bapak Yamada, apakah di dekat sini ada supermarket?"
+      },
+      {
+        "speaker": "Yamada",
+        "jp": "はい、ありますよ。駅[えき]の前[まえ]に大[おお]きいスーパーがあります。",
+        "romaji": "Hai, arimasu yo. Eki no mae ni ookii suupaa ga arimasu.",
+        "meaning": "Ya, ada. Di depan stasiun ada supermarket besar."
+      },
+      {
+        "speaker": "Budi",
+        "jp": "郵便局[ゆうびんきょく]はどこにありますか。",
+        "romaji": "Yuubinkyoku wa doko ni arimasu ka.",
+        "meaning": "Kantor pos ada di mana?"
+      },
+      {
+        "speaker": "Yamada",
+        "jp": "スーパーと銀行[ぎんこう]の間[あいだ]にあります。隣[となり]にカフェもありますよ。",
+        "romaji": "Suupaa to ginkou no aida ni arimasu. Tonari ni kafe mo arimasu yo.",
+        "meaning": "Ada di antara supermarket dan bank. Di sebelahnya juga ada kafe lho."
+      },
+      {
+        "speaker": "Budi",
+        "jp": "便利[べんり]ですね。公園[こうえん]もありますか。",
+        "romaji": "Benri desu ne. Kouen mo arimasu ka.",
+        "meaning": "Praktis sekali ya. Apakah ada taman juga?"
+      },
+      {
+        "speaker": "Yamada",
+        "jp": "はい、郵便局[ゆうびんきょく]の後[うし]ろにあります。犬[いぬ]や猫[ねこ]もよくいますよ。",
+        "romaji": "Hai, yuubinkyoku no ushiro ni arimasu. Inu ya neko mo yoku imasu yo.",
+        "meaning": "Ya, ada di belakang kantor pos. Di sana sering ada anjing, kucing, dan sebagainya juga."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-10-mc1",
+      "question": "Pilih kalimat yang benar untuk 'Di dalam kamar ada kucing':",
+      "options": [
+        "部屋の中に猫があります。",
+        "部屋の中に猫がいます。",
+        "部屋の中を猫がいます。",
+        "部屋の中に猫であります。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kucing (猫) adalah hewan (makhluk hidup), sehingga wajib menggunakan kata kerja います dengan partikel が."
+    },
+    {
+      "id": "bab-10-mc2",
+      "question": "Partikel yang dipakai untuk menyebutkan sebagian contoh barang (mis. 'buku, pulpen, dan lain-lain') adalah:",
+      "options": [
+        "を ～ など",
+        "に ～ など",
+        "や ～ など",
+        "で ～ など"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gunakan や di antara benda contoh dan など di akhir daftar untuk berarti 'dan sebagainya'."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-10-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "kanji",
+      "prompt": "Pilih cara membaca kanji posisi berikut.",
+      "promptJp": "病院[びょういん]の隣にカフェがあります。",
+      "options": [
+        "まえ",
+        "うしろ",
+        "となり",
+        "あいだ"
+      ],
+      "answerIndex": 2,
+      "explanation": "隣 dibaca となり (tonari) yang berarti di sebelah/bersebelahan."
+    },
+    {
+      "id": "bab-10-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "tata-bahasa",
+      "prompt": "Kata kerja manakah yang benar untuk melengkapi: 庭にきれいな花や木が（　）。",
+      "options": [
+        "あります",
+        "います",
+        "いきます",
+        "きます"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tumbuhan seperti bunga (花) dan pohon (木) menggunakan あります, bukan います."
+    },
+    {
+      "id": "bab-10-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 冷蔵庫 (reizouko)?",
+      "options": [
+        "Kotak",
+        "Meja kerja",
+        "Kulkas",
+        "Halte bus"
+      ],
+      "answerIndex": 2,
+      "explanation": "冷蔵庫 (reizouko) berarti kulkas / lemari es."
+    },
+    {
+      "id": "bab-10-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat posisi: 銀行（　）本屋（　）間にコンビニがあります。",
+      "options": [
+        "と / の",
+        "の / と",
+        "や / に",
+        "に / の"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola posisi 'di antara A dan B' selalu ditulis: A と B の 間 に."
+    },
+    {
+      "id": "bab-10-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "kosakata",
+      "prompt": "Apa lawan kata dari 左 (hidari = kiri)?",
+      "options": [
+        "上",
+        "下",
+        "外",
+        "右"
+      ],
+      "answerIndex": 3,
+      "explanation": "右 (migi) berarti kanan, lawan kata dari 左 (kiri)."
+    },
+    {
+      "id": "bab-10-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat posisi yang benar.",
+      "meaningHint": "Di bawah kursi ada kucing.",
+      "tokens": [
+        "いす",
+        "の",
+        "下[した]",
+        "に",
+        "猫[ねこ]が",
+        "います"
+      ],
+      "answerJp": "いすの下[した]に猫[ねこ]がいます。",
+      "answerRomaji": "Isu no shita ni neko ga imasu.",
+      "explanation": "Pola keberadaan: (acuan) の (posisi) に (makhluk hidup) が います."
+    },
+    {
+      "id": "bab-10-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-10",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat daftar contoh.",
+      "meaningHint": "Di dalam kotak ada buku, pensil, dan lain-lain.",
+      "tokens": [
+        "箱[はこ]の中[なか]に",
+        "本[ほん]",
+        "や",
+        "鉛筆[えんぴつ]",
+        "など",
+        "があります"
+      ],
+      "answerJp": "箱[はこ]の中[なか]に本[ほん]や鉛筆[えんぴつ]などがあります。",
+      "answerRomaji": "Hako no naka ni hon ya enpitsu nado ga arimasu.",
+      "explanation": "Hubungkan contoh benda dengan や lalu tutup dengan など sebelum があります."
+    }
+  ]
+}

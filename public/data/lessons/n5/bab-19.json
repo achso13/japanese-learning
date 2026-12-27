@@ -1,0 +1,536 @@
+{
+  "id": "bab-19",
+  "number": 19,
+  "level": "N5",
+  "title": "Bentuk た & Pengalaman",
+  "titleJp": "た形と経験",
+  "summary": "Belajar perubahan bentuk た (た形) yang sejajar dengan bentuk て, mengungkapkan pengalaman masa lalu (～たことがあります), menyebutkan contoh aktivitas (～たり～たりします), serta perubahan kondisi (～くなります / ～になります).",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-19-v01",
+      "jp": "登[のぼ]ります",
+      "reading": "のぼります",
+      "romaji": "noborimasu",
+      "meaning": "mendaki (gunung)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "富士山[ふじさん]に 登[のぼ]った ことが あります。",
+        "romaji": "Fujisan ni nobotta koto ga arimasu.",
+        "meaning": "Saya pernah mendaki Gunung Fuji."
+      }
+    },
+    {
+      "id": "bab-19-v02",
+      "jp": "泊[と]まります",
+      "reading": "とまります",
+      "romaji": "tomarimasu",
+      "meaning": "menginap",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "旅館[りょかん]に 泊[と]まった ことが ありません。",
+        "romaji": "Ryokan ni tomatta koto ga arimasen.",
+        "meaning": "Saya belum pernah menginap di ryokan."
+      }
+    },
+    {
+      "id": "bab-19-v03",
+      "jp": "掃除[そうじ]します",
+      "reading": "そうじします",
+      "romaji": "souji shimasu",
+      "meaning": "membersihkan",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "日曜日[にちようび]は 部屋[へや]を 掃除[そうじ]したり、洗濯[せんたく]したり します。",
+        "romaji": "Nichiyoubi wa heya o souji shitari, sentaku shitari shimasu.",
+        "meaning": "Pada hari Minggu saya antara lain membersihkan kamar dan mencuci baju."
+      }
+    },
+    {
+      "id": "bab-19-v04",
+      "jp": "洗濯[せんたく]します",
+      "reading": "せんたくします",
+      "romaji": "sentaku shimasu",
+      "meaning": "mencuci (pakaian)",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "朝[あさ] 早[はや]く 洗濯[せんたく]しました。",
+        "romaji": "Asa hayaku sentaku shimashita.",
+        "meaning": "Pagi-pagi saya sudah mencuci pakaian."
+      }
+    },
+    {
+      "id": "bab-19-v05",
+      "jp": "練習[れんしゅう]します",
+      "reading": "れんしゅうします",
+      "romaji": "renshuu shimasu",
+      "meaning": "berlatih",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "毎日[まいにち] 漢字[かんじ]を 練習[れんしゅう]したり、本[ほん]を 読[よ]んだり します。",
+        "romaji": "Mainichi kanji o renshuu shitari, hon o yondari shimasu.",
+        "meaning": "Setiap hari saya antara lain berlatih kanji dan membaca buku."
+      }
+    },
+    {
+      "id": "bab-19-v06",
+      "jp": "なります",
+      "reading": "なります",
+      "romaji": "narimasu",
+      "meaning": "menjadi",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "だんだん 暖[あたた]かく なりました。",
+        "romaji": "Dandan atatakaku narimashita.",
+        "meaning": "Lama-kelamaan cuacanya menjadi hangat."
+      }
+    },
+    {
+      "id": "bab-19-v07",
+      "jp": "眠[ねむ]い",
+      "reading": "ねむい",
+      "romaji": "nemui",
+      "meaning": "mengantuk",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "薬[くすり]を 飲[の]んで 眠[ねむ]く なりました。",
+        "romaji": "Kusuri o nonde nemuku narimashita.",
+        "meaning": "Setelah minum obat saya menjadi mengantuk."
+      }
+    },
+    {
+      "id": "bab-19-v08",
+      "jp": "強[つよ]い",
+      "reading": "つよい",
+      "romaji": "tsuyoi",
+      "meaning": "kuat",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "風[かぜ]が 強[つよ]く なりましたね。",
+        "romaji": "Kaze ga tsuyoku narimashita ne.",
+        "meaning": "Anginnya menjadi kuat ya."
+      }
+    },
+    {
+      "id": "bab-19-v09",
+      "jp": "弱[よわ]い",
+      "reading": "よわい",
+      "romaji": "yowai",
+      "meaning": "lemah",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "雨[あめ]が 少[すこ]し 弱[よわ]く なりました。",
+        "romaji": "Ame ga sukoshi yowaku narimashita.",
+        "meaning": "Hujannya sedikit mereda."
+      }
+    },
+    {
+      "id": "bab-19-v10",
+      "jp": "調子[ちょうし]",
+      "reading": "ちょうし",
+      "romaji": "choushi",
+      "meaning": "kondisi (badan / mesin)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "体[からだ]の 調子[ちょうし]が よく なりました。",
+        "romaji": "Karada no choushi ga yoku narimashita.",
+        "meaning": "Kondisi badan saya menjadi lebih baik."
+      }
+    },
+    {
+      "id": "bab-19-v11",
+      "jp": "富士山[ふじさん]",
+      "reading": "ふじさん",
+      "romaji": "Fujisan",
+      "meaning": "Gunung Fuji",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "新幹線[しんかんせん]から 富士山[ふじさん]を 見[み]た ことが あります。",
+        "romaji": "Shinkansen kara Fujisan o mita koto ga arimasu.",
+        "meaning": "Saya pernah melihat Gunung Fuji dari Shinkansen."
+      }
+    },
+    {
+      "id": "bab-19-v12",
+      "jp": "旅館[りょかん]",
+      "reading": "りょかん",
+      "romaji": "ryokan",
+      "meaning": "penginapan tradisional Jepang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "温泉[おんせん]の 旅館[りょかん]に 泊[と]まりたいです。",
+        "romaji": "Onsen no ryokan ni tomaritai desu.",
+        "meaning": "Saya ingin menginap di ryokan pemandian air panas."
+      }
+    },
+    {
+      "id": "bab-19-v13",
+      "jp": "経験[けいけん]",
+      "reading": "けいけん",
+      "romaji": "keiken",
+      "meaning": "pengalaman",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "いい 経験[けいけん]に なりました。",
+        "romaji": "Ii keiken ni narimashita.",
+        "meaning": "Ini menjadi pengalaman yang bagus."
+      }
+    },
+    {
+      "id": "bab-19-v14",
+      "jp": "相撲[すもう]",
+      "reading": "すもう",
+      "romaji": "sumou",
+      "meaning": "sumo (gulat tradisional Jepang)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "相撲[すもう]を 見[み]に 行[い]った ことが ありますか。",
+        "romaji": "Sumou o mi ni itta koto ga arimasu ka.",
+        "meaning": "Apakah kamu pernah pergi menonton sumo?"
+      }
+    },
+    {
+      "id": "bab-19-v15",
+      "jp": "漢字[かんじ]",
+      "reading": "かんじ",
+      "romaji": "kanji",
+      "meaning": "huruf kanji",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "漢字[かんじ]が 少[すこ]し 読[よ]めるように なりました。",
+        "romaji": "Kanji ga sukoshi yomeru you ni narimashita.",
+        "meaning": "Saya mulai sedikit bisa membaca kanji."
+      }
+    },
+    {
+      "id": "bab-19-v16",
+      "jp": "一度[いちど]",
+      "reading": "いちど",
+      "romaji": "ichido",
+      "meaning": "satu kali / sekali",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "北海道[ほっかいどう]へは 一度[いちど]も 行[い]った ことが ありません。",
+        "romaji": "Hokkaidou e wa ichido mo itta koto ga arimasen.",
+        "meaning": "Saya belum pernah sekali pun pergi ke Hokkaido."
+      }
+    },
+    {
+      "id": "bab-19-v17",
+      "jp": "何度[なんど]も",
+      "reading": "なんども",
+      "romaji": "nando mo",
+      "meaning": "berkali-kali",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "その 映画[えいが]は 何度[なんど]も 見[み]た ことが あります。",
+        "romaji": "Sono eiga wa nando mo mita koto ga arimasu.",
+        "meaning": "Film itu sudah pernah saya tonton berkali-kali."
+      }
+    },
+    {
+      "id": "bab-19-v18",
+      "jp": "だんだん",
+      "reading": "だんだん",
+      "romaji": "dandan",
+      "meaning": "berangsur-angsur / lama-kelamaan",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "日本語[にほんご]が だんだん わかるように なりました。",
+        "romaji": "Nihongo ga dandan wakaru you ni narimashita.",
+        "meaning": "Bahasa Jepang lama-kelamaan menjadi semakin mudah dipahami."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-19-g1",
+      "title": "Aturan Perubahan Bentuk た (た形)",
+      "formula": "Sama persis dengan aturan bentuk て: て → た | で → だ",
+      "explanation": "Bila Anda sudah menguasai bentuk て (Bab 14), bentuk た sangat mudah! Cukup ganti bunyi akhiran て menjadi た, dan で menjadi だ di semua golongan kata kerja.",
+      "nuanceOrTrap": "Pengecualian tetap mengikuti bentuk て: 行きます → 行って → 行った (BUKAN 行いた!).",
+      "examples": [
+        {
+          "jp": "登[のぼ]ります → {{登[のぼ]った}}、読[よ]みます → {{読[よ]んだ}}",
+          "romaji": "Noborimasu -> nobotta, yomimasu -> yonda",
+          "meaning": "Mendaki -> nobotta, membaca -> yonda."
+        },
+        {
+          "jp": "書[か]きます → {{書[か]いた}}、泳[およ]ぎます → {{泳[およ]いだ}}",
+          "romaji": "Kakimasu -> kaita, oyogimasu -> oyoida",
+          "meaning": "Menulis -> kaita, berenang -> oyoida."
+        },
+        {
+          "jp": "行[い]きます → {{行[い]った}}、来[き]ます → {{来[き]た}}",
+          "romaji": "Ikimasu -> itta, kimasu -> kita",
+          "meaning": "Pergi -> itta, datang -> kita."
+        }
+      ]
+    },
+    {
+      "id": "bab-19-g2",
+      "title": "Pengalaman Masa Lalu: Vた + ことが あります",
+      "formula": "Kata Kerja (bentuk た) + ことが あります / ありません",
+      "explanation": "Pola ini dipakai untuk menceritakan pengalaman hidup ('pernah ...' / 'belum pernah ...'). Untuk menegaskan 'belum pernah sekali pun', tambahkan 一度も sebelum kata kerja.",
+      "nuanceOrTrap": "Jangan memakai ～たことがあります untuk peristiwa baru saja atau waktu spesifik seperti 'kemarin saya makan ramen'. Itu cukup pakai lampau biasa (昨日ラーメンを食べました).",
+      "examples": [
+        {
+          "jp": "日本[にほん]の 旅館[りょかん]に {{泊[と]まった ことが あります}}。",
+          "romaji": "Nihon no ryokan ni tomatta koto ga arimasu.",
+          "meaning": "Saya pernah menginap di ryokan Jepang."
+        },
+        {
+          "jp": "相撲[すもう]を {{見[み]た ことが ありません}}。",
+          "romaji": "Sumou o mita koto ga arimasen.",
+          "meaning": "Saya belum pernah menonton sumo."
+        },
+        {
+          "jp": "富士山[ふじさん]に {{一度[いちど]も 登[のぼ]った ことが ありません}}。",
+          "romaji": "Fujisan ni ichido mo nobotta koto ga arimasen.",
+          "meaning": "Saya belum pernah sekali pun mendaki Gunung Fuji."
+        }
+      ]
+    },
+    {
+      "id": "bab-19-g3",
+      "title": "Menyebutkan Contoh Aktivitas: V1たり、V2たり します",
+      "formula": "V1 (bentuk た) + り、V2 (bentuk た) + り + します",
+      "explanation": "Gunakan ～たり～たりします untuk memberikan beberapa contoh aktivitas tanpa menyebutkan semuanya ('antara lain melakukan V1, V2, dan sebagainya'). Perubahan waktu (sekarang/lampau) diletakkan pada します di akhir.",
+      "nuanceOrTrap": "Berbeda dengan bentuk て yang menuntut urutan waktu, ～たり～たり bebas urutannya dan memberi kesan masih ada kegiatan lain yang tidak disebut.",
+      "examples": [
+        {
+          "jp": "週末[しゅうまつ]は 掃除[そうじ]{{したり}}、洗濯[せんたく]{{したり}} します。",
+          "romaji": "Shuumatsu wa souji shitari, sentaku shitari shimasu.",
+          "meaning": "Pada akhir pekan saya antara lain bersih-bersih dan mencuci."
+        },
+        {
+          "jp": "昨日[きのう]は 本[ほん]を 読[よ]ん{{だり}}、音楽[おんがく]を 聞[き]い{{たり}} しました。",
+          "romaji": "Kinou wa hon o yondari, ongaku o kiitari shimashita.",
+          "meaning": "Kemarin saya antara lain membaca buku dan mendengarkan musik."
+        },
+        {
+          "jp": "休[やす]みに 写真[しゃしん]を 撮[と]っ{{たり}}、買[か]い物[もの]し{{たり}} しました。",
+          "romaji": "Yasumi ni shashin o tottari, kaimono shitari shimashita.",
+          "meaning": "Saat liburan saya antara lain berfoto dan berbelanja."
+        }
+      ]
+    },
+    {
+      "id": "bab-19-g4",
+      "title": "Perubahan Keadaan: ～くなります / ～になります",
+      "formula": "Adj-い: ～く なります | Adj-な / Kata Benda: ～に なります",
+      "explanation": "Gunakan なります untuk menyatakan suatu perubahan keadaan ('menjadi ...'). Kata sifat -い membuang い dan menambah く; kata sifat -な dan kata benda menambah に.",
+      "nuanceOrTrap": "Kata sifat いい berubah menjadi よくなります (bukan いくなります!). Kata keterangan だんだん (berangsur-angsur) sangat sering dipasangkan dengan pola ini.",
+      "examples": [
+        {
+          "jp": "だんだん {{暑[あつ]く なりました}}。",
+          "romaji": "Dandan atsuku narimashita.",
+          "meaning": "Lama-kelamaan cuacanya menjadi panas."
+        },
+        {
+          "jp": "ここも とても {{きれいに なりました}}ね。",
+          "romaji": "Koko mo totemo kirei ni narimashita ne.",
+          "meaning": "Di sini juga sudah menjadi sangat bersih ya."
+        },
+        {
+          "jp": "弟[おとうと]は 来年[らいねん] {{大学生[だいがくせい]に なります}}。",
+          "romaji": "Otouto wa rainen daigakusei ni narimasu.",
+          "meaning": "Tahun depan adik laki-laki saya menjadi mahasiswa."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Cerita Liburan & Perubahan Musim",
+    "context": "Kenji dan Rina mengobrol di kafe mengenai pengalaman bepergian di Jepang dan kegiatan mereka selama liburan.",
+    "lines": [
+      {
+        "speaker": "ケンジ",
+        "jp": "最近[さいきん] だんだん 暖[あたた]かく なりましたね。",
+        "romaji": "Saikin dandan atatakaku narimashita ne.",
+        "meaning": "Akhir-akhir ini lama-kelamaan menjadi hangat ya."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "そうですね。夏[なつ]に 富士山[ふじさん]に 登[のぼ]った ことが ありますか。",
+        "romaji": "Sou desu ne. Natsu ni Fujisan ni nobotta koto ga arimasu ka.",
+        "meaning": "Betul ya. Apakah kamu pernah mendaki Gunung Fuji saat musim panas?"
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "いいえ、一度[いちど]も 登[のぼ]った ことが ありません。リナさんは？",
+        "romaji": "Iie, ichido mo nobotta koto ga arimasen. Rina-san wa?",
+        "meaning": "Tidak, belum pernah sekali pun mendaki. Kalau Rina?"
+      },
+      {
+        "speaker": "リナ",
+        "jp": "私[わたし]は 一度[いちど] 登[のぼ]りました。とても 疲[つか]れましたが、いい 経験[けいけん]に なりました。",
+        "romaji": "Watashi wa ichido noborimashita. Totemo tsukaremashita ga, ii keiken ni narimashita.",
+        "meaning": "Saya pernah mendaki sekali. Sangat melelahkan, tetapi menjadi pengalaman yang bagus."
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "すごいですね！ 週末[しゅうまつ]は いつも 何[なに]を して いますか。",
+        "romaji": "Sugoi desu ne! Shuumatsu wa itsumo nani o shite imasu ka.",
+        "meaning": "Hebat ya! Akhir pekan biasanya kamu melakukan apa?"
+      },
+      {
+        "speaker": "リナ",
+        "jp": "部屋[へや]を 掃除[そうじ]したり、漢字[かんじ]を 練習[れんしゅう]したり して います。",
+        "romaji": "Heya o souji shitari, kanji o renshuu shitari shite imasu.",
+        "meaning": "Saya antara lain membersihkan kamar dan berlatih kanji."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-19-mc1",
+      "question": "Bentuk た yang tepat dari kata kerja 泊まります (menginap) adalah...",
+      "options": [
+        "泊まりた",
+        "泊まった",
+        "泊まんだ",
+        "泊まいた"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sama seperti bentuk て (泊まって), akhiran り berubah menjadi った pada bentuk た: 泊まった."
+    },
+    {
+      "id": "bab-19-mc2",
+      "question": "Ubah 'kondisi badan menjadi baik' dengan なります secara tepat.",
+      "options": [
+        "体の調子がいいくなります。",
+        "体の調子がよくなります。",
+        "体の調子がいいになります。",
+        "体の調子がよいになります。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata sifat いい adalah pengecualian yang selalu berubah dari bentuk よ-: いい → よくなります."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-19-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan 'saya pernah melihat sumo'.",
+      "promptJp": "相撲[すもう]を （　） ことが あります。",
+      "promptRomaji": "Sumou o ( ) koto ga arimasu.",
+      "options": [
+        "見[み]る",
+        "見[み]て",
+        "見[み]ない",
+        "見[み]た"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pola menyatakan pengalaman selalu menggunakan kata kerja bentuk た sebelum ことがあります: 見たことがあります."
+    },
+    {
+      "id": "bab-19-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "tata-bahasa",
+      "prompt": "Pilih pasangan bentuk perubahan keadaan yang tepat.",
+      "promptJp": "部屋[へや]が 静[しず]か（　） なりました。",
+      "promptRomaji": "Heya ga shizuka ( ) narimashita.",
+      "options": [
+        "に",
+        "く",
+        "で",
+        "て"
+      ],
+      "answerIndex": 0,
+      "explanation": "静か adalah kata sifat -な, sehingga diikuti に sebelum なります: 静かになりました."
+    },
+    {
+      "id": "bab-19-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada pada kalimat berikut?",
+      "promptJp": "温泉[おんせん]の 旅館 に 泊[と]まりたいです。",
+      "promptRomaji": "Onsen no ___ ni tomaritai desu.",
+      "options": [
+        "りょこう",
+        "りょかん",
+        "けいけん",
+        "かんじ"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kanji 旅館 dibaca りょかん dan artinya adalah penginapan tradisional Jepang."
+    },
+    {
+      "id": "bab-19-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "kosakata",
+      "prompt": "Apa arti kata だんだん dalam kalimat だんだん 寒[さむ]く なりました?",
+      "options": [
+        "Sangat cepat",
+        "Berkali-kali",
+        "Berangsur-angsur / lama-kelamaan",
+        "Sekali saja"
+      ],
+      "answerIndex": 2,
+      "explanation": "だんだん menyatakan perubahan bertahap ('berangsur-angsur' atau 'lama-kelamaan')."
+    },
+    {
+      "id": "bab-19-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "kosakata",
+      "prompt": "Pilih kata sifat yang artinya 'mengantuk'.",
+      "options": [
+        "強[つよ]い",
+        "弱[よわ]い",
+        "寒[さむ]い",
+        "眠[ねむ]い"
+      ],
+      "answerIndex": 3,
+      "explanation": "眠い (ねむい) berarti mengantuk. 強い berarti kuat, 弱い berarti lemah, dan 寒い berarti dingin."
+    },
+    {
+      "id": "bab-19-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Saya belum pernah sekali pun mendaki Gunung Fuji.",
+      "tokens": [
+        "富士山[ふじさん]に",
+        "一度[いちど]も",
+        "登[のぼ]った",
+        "ことが",
+        "ありません"
+      ],
+      "answerJp": "富士山[ふじさん]に一度[いちど]も登[のぼ]ったことがありません。",
+      "answerRomaji": "Fujisan ni ichido mo nobotta koto ga arimasen.",
+      "explanation": "Tempat tujuan に + 一度も + Vた + ことがありません untuk menekankan 'belum pernah sekali pun'."
+    },
+    {
+      "id": "bab-19-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-19",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Belakangan ini lama-kelamaan cuacanya menjadi hangat.",
+      "tokens": [
+        "最近[さいきん]",
+        "だんだん",
+        "暖[あたた]かく",
+        "なりました"
+      ],
+      "answerJp": "最近[さいきん]だんだん暖[あたた]かくなりました。",
+      "answerRomaji": "Saikin dandan atatakaku narimashita.",
+      "explanation": "Keterangan waktu (最近) + だんだん + kata sifat -い (暖かい → 暖かく) + なりました."
+    }
+  ]
+}

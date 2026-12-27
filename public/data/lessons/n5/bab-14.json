@@ -1,0 +1,534 @@
+{
+  "id": "bab-14",
+  "number": 14,
+  "level": "N5",
+  "title": "Bentuk て",
+  "titleJp": "て形",
+  "summary": "Memahami aturan perubahan bentuk て (て形) untuk semua golongan kata kerja, menggunakannya untuk permintaan sopan (～てください), aktivitas sedang berlangsung (～ています), serta tawaran bantuan (～ましょうか).",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-14-v01",
+      "jp": "つけます",
+      "reading": "つけます",
+      "romaji": "tsukemasu",
+      "meaning": "menyalakan (listrik/AC/lampu)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "暑[あつ]いですから、エアコンを つけて ください。",
+        "romaji": "Atsui desu kara, eakon o tsukete kudasai.",
+        "meaning": "Karena panas, tolong nyalakan AC."
+      }
+    },
+    {
+      "id": "bab-14-v02",
+      "jp": "消[け]します",
+      "reading": "けします",
+      "romaji": "keshimasu",
+      "meaning": "mematikan / menghapus",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "出[で]かける 前[まえ]に 電気[でんき]を 消[け]してください。",
+        "romaji": "Dekakeru mae ni denki o keshite kudasai.",
+        "meaning": "Tolong matikan lampu sebelum keluar rumah."
+      }
+    },
+    {
+      "id": "bab-14-v03",
+      "jp": "開[あ]けます",
+      "reading": "あけます",
+      "romaji": "akemasu",
+      "meaning": "membuka",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "窓[まど]を 開[あ]けましょうか。",
+        "romaji": "Mado o akemashou ka.",
+        "meaning": "Apakah saya bukakan jendelanya?"
+      }
+    },
+    {
+      "id": "bab-14-v04",
+      "jp": "閉[し]めます",
+      "reading": "しめます",
+      "romaji": "shimemasu",
+      "meaning": "menutup",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "ドアを 閉[し]めて ください。",
+        "romaji": "Doa o shimete kudasai.",
+        "meaning": "Tolong tutup pintunya."
+      }
+    },
+    {
+      "id": "bab-14-v05",
+      "jp": "急[いそ]ぎます",
+      "reading": "いそぎます",
+      "romaji": "isogimasu",
+      "meaning": "bergegas / terburu-buru",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "時間[じかん]が ありませんから、急[いそ]いで ください。",
+        "romaji": "Jikan ga arimasen kara, isoide kudasai.",
+        "meaning": "Karena tidak ada waktu, tolong bergegas."
+      }
+    },
+    {
+      "id": "bab-14-v06",
+      "jp": "待[ま]ちます",
+      "reading": "まちます",
+      "romaji": "machimasu",
+      "meaning": "menunggu",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "すみません、少々[しょうしょう] 待[ま]って ください。",
+        "romaji": "Sumimasen, shoushou matte kudasai.",
+        "meaning": "Maaf, tolong tunggu sebentar."
+      }
+    },
+    {
+      "id": "bab-14-v07",
+      "jp": "持[も]ちます",
+      "reading": "もちます",
+      "romaji": "mochimasu",
+      "meaning": "membawa / memegang",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "かばんを 持[も]ちましょうか。",
+        "romaji": "Kaban o mochimashou ka.",
+        "meaning": "Biar saya bawakan tasnya?"
+      }
+    },
+    {
+      "id": "bab-14-v08",
+      "jp": "取[と]ります",
+      "reading": "とります",
+      "romaji": "torimasu",
+      "meaning": "mengambil / mengoper",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "そこの 塩[しお]を 取[と]って ください。",
+        "romaji": "Soko no shio o totte kudasai.",
+        "meaning": "Tolong ambilkan garam di sebelah sana."
+      }
+    },
+    {
+      "id": "bab-14-v09",
+      "jp": "手伝[てつだ]います",
+      "reading": "てつだいます",
+      "romaji": "tetsudaimasu",
+      "meaning": "membantu",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "引[ひ]っ越[こ]しを 手伝[てつだ]いましょうか。",
+        "romaji": "Hikkoshi o tetsudaimashou ka.",
+        "meaning": "Mau saya bantu pindahan?"
+      }
+    },
+    {
+      "id": "bab-14-v10",
+      "jp": "呼[よ]びます",
+      "reading": "よびます",
+      "romaji": "yobimasu",
+      "meaning": "memanggil",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "タクシーを 呼[よ]びましょうか。",
+        "romaji": "Takushii o yobimashou ka.",
+        "meaning": "Mau saya panggilkan taksi?"
+      }
+    },
+    {
+      "id": "bab-14-v11",
+      "jp": "話[はな]します",
+      "reading": "はなします",
+      "romaji": "hanashimasu",
+      "meaning": "berbicara",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "もう少[すこ]し ゆっくり 話[はな]して ください。",
+        "romaji": "Mou sukoshi yukkuri hanashite kudasai.",
+        "meaning": "Tolong bicara sedikit lebih pelan."
+      }
+    },
+    {
+      "id": "bab-14-v12",
+      "jp": "使[つか]います",
+      "reading": "つかいます",
+      "romaji": "tsukaimasu",
+      "meaning": "menggunakan / memakai",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "今[いま] パソコンを 使[つか]って います。",
+        "romaji": "Ima pasokon o tsukatte imasu.",
+        "meaning": "Sekarang saya sedang memakai komputer."
+      }
+    },
+    {
+      "id": "bab-14-v13",
+      "jp": "止[と]めます",
+      "reading": "とめます",
+      "romaji": "tomemasu",
+      "meaning": "menghentikan / memarkir",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "駅[えき]の 前[まえ]で 車[くるま]を 止[と]めて ください。",
+        "romaji": "Eki no mae de kuruma o tomete kudasai.",
+        "meaning": "Tolong hentikan mobil di depan stasiun."
+      }
+    },
+    {
+      "id": "bab-14-v14",
+      "jp": "見[み]せます",
+      "reading": "みせます",
+      "romaji": "misemasu",
+      "meaning": "memperlihatkan",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "パスポートを 見[み]せて ください。",
+        "romaji": "Pasupooto o misete kudasai.",
+        "meaning": "Tolong perlihatkan paspor Anda."
+      }
+    },
+    {
+      "id": "bab-14-v15",
+      "jp": "教[おし]えます",
+      "reading": "おしえます",
+      "romaji": "oshiemasu",
+      "meaning": "mengajarkan / memberi tahu",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "駅[えき]への 道[みち]を 教[おし]えて ください。",
+        "romaji": "Eki e no michi o oshiete kudasai.",
+        "meaning": "Tolong beri tahu saya jalan ke stasiun."
+      }
+    },
+    {
+      "id": "bab-14-v16",
+      "jp": "降[ふ]ります",
+      "reading": "ふります",
+      "romaji": "furimasu",
+      "meaning": "turun (hujan / salju)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "外[そと]は 雨[あめ]が 降[ふ]って います。",
+        "romaji": "Soto wa ame ga futte imasu.",
+        "meaning": "Di luar sedang turun hujan."
+      }
+    },
+    {
+      "id": "bab-14-v17",
+      "jp": "エアコン",
+      "reading": "えあこん",
+      "romaji": "eakon",
+      "meaning": "pendingin ruangan (AC)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "エアコンを 消[け]しても いいですか。",
+        "romaji": "Eakon o keshite mo ii desu ka.",
+        "meaning": "Bolehkah saya matikan AC-nya?"
+      }
+    },
+    {
+      "id": "bab-14-v18",
+      "jp": "地図[ちず]",
+      "reading": "ちず",
+      "romaji": "chizu",
+      "meaning": "peta",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "地図[ちず]を 見[み]ながら 歩[ある]いて います。",
+        "romaji": "Chizu o minagara aruite imasu.",
+        "meaning": "Saya sedang berjalan sambil melihat peta."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-14-g1",
+      "title": "Aturan Perubahan Bentuk て (て形)",
+      "formula": "Gol.1: い・ち・り→って / み・び・に→んで / き→いて / ぎ→いで / し→して | Gol.2: ～ます→～て | Gol.3: します→して / 来ます→来て",
+      "explanation": "Bentuk て adalah fondasi banyak pola kalimat N5 dan N4. Pada Golongan 1, lihat bunyi tepat sebelum ます: (1) い・ち・り berubah menjadi って; (2) み・び・に berubah menjadi んで; (3) き menjadi いて dan ぎ menjadi いで; (4) し menjadi して. Golongan 2 cukup buang ます dan tambah て. Golongan 3 tidak beraturan: します → して, 来ます → 来て (きて).",
+      "nuanceOrTrap": "Pengecualian paling penting di Golongan 1: 行きます (pergi) berubah menjadi 行って (いって), BUKAN 行いて!",
+      "examples": [
+        {
+          "jp": "書[か]きます → {{書[か]いて}}、急[いそ]ぎます → {{急[いそ]いで}}",
+          "romaji": "Kakimasu -> kaite, isogimasu -> isoide",
+          "meaning": "Menulis -> kaite, bergegas -> isoide."
+        },
+        {
+          "jp": "待[ま]ちます → {{待[ま]って}}、呼[よ]びます → {{呼[よ]んで}}",
+          "romaji": "Machimasu -> matte, yobimasu -> yonde",
+          "meaning": "Menunggu -> matte, memanggil -> yonde."
+        },
+        {
+          "jp": "行[い]きます → {{行[い]って}} （例外[れいがい]）",
+          "romaji": "Ikimasu -> itte (reigai)",
+          "meaning": "Pergi -> itte (pengecualian wajib dihafal)."
+        }
+      ]
+    },
+    {
+      "id": "bab-14-g2",
+      "title": "Permintaan Sopan: Vて + ください",
+      "formula": "Kata Kerja (bentuk て) + ください",
+      "explanation": "Gunakan ～てください untuk meminta atau menginstruksikan seseorang melakukan sesuatu dengan sopan ('Tolong ...').",
+      "nuanceOrTrap": "Meski sopan untuk situasi sehari-hari, hindari menyuruh atasan secara langsung dengan ～てください jika bukan penawaran layanan; lebih halus menambahkan いただけますか di tingkat lanjutan.",
+      "examples": [
+        {
+          "jp": "ここに 名前[なまえ]を {{書[か]いて ください}}。",
+          "romaji": "Koko ni namae o kaite kudasai.",
+          "meaning": "Tolong tulis nama Anda di sini."
+        },
+        {
+          "jp": "もう 一度[いちど] {{教[おし]えて ください}}。",
+          "romaji": "Mou ichido oshiete kudasai.",
+          "meaning": "Tolong beri tahu sekali lagi."
+        },
+        {
+          "jp": "重[おも]いですから、気[き]を {{つけて ください}}。",
+          "romaji": "Omoi desu kara, ki o tsukete kudasai.",
+          "meaning": "Karena berat, tolong berhati-hati."
+        }
+      ]
+    },
+    {
+      "id": "bab-14-g3",
+      "title": "Aksi Sedang Berlangsung: Vて + います",
+      "formula": "Kata Kerja (bentuk て) + います",
+      "explanation": "Gabungan bentuk て dan います menyatakan kegiatan yang sedang terjadi saat dibicarakan ('sedang ...'). Bentuk lampaunya ～ていました ('sedang ... waktu itu').",
+      "nuanceOrTrap": "Jangan memakai pola ini dengan kata kerja sesaat seperti 行きます atau 来ます untuk arti 'sedang berjalan pergi'; dengan kata kerja gerak, bentuk ています menyatakan kondisi yang sudah tiba.",
+      "examples": [
+        {
+          "jp": "ブディさんは 今[いま] 電話[でんわ]を {{かけて います}}。",
+          "romaji": "Budi-san wa ima denwa o kakete imasu.",
+          "meaning": "Budi sekarang sedang menelepon."
+        },
+        {
+          "jp": "外[そと]で 雪[ゆき]が {{降[ふ]って います}}。",
+          "romaji": "Soto de yuki ga futte imasu.",
+          "meaning": "Di luar sedang turun salju."
+        },
+        {
+          "jp": "学生[がくせい]は 教室[きょうしつ]で 漢字[かんじ]を {{練習[れんしゅう]して います}}。",
+          "romaji": "Gakusei wa kyoushitsu de kanji o renshuu shite imasu.",
+          "meaning": "Para siswa sedang berlatih kanji di kelas."
+        }
+      ]
+    },
+    {
+      "id": "bab-14-g4",
+      "title": "Menawarkan Bantuan: V(ます-stem) + ましょうか",
+      "formula": "Kata Kerja (hapus ます) + ましょうか",
+      "explanation": "Pola ini dipakai saat Anda ingin menawarkan bantuan kepada lawan bicara ('Biar saya bantu ...?' / 'Mau saya ...kan?').",
+      "nuanceOrTrap": "Bedakan dengan ～ましょう (ajakan 'ayo kita ...'). Untuk menerima tawaran, jawab: はい、お願いします. Untuk menolak halus: いいえ、大丈夫です (atau 結構です).",
+      "examples": [
+        {
+          "jp": "地図[ちず]を {{貸[か]しましょうか}}。",
+          "romaji": "Chizu o kashimashou ka.",
+          "meaning": "Mau saya pinjamkan peta?"
+        },
+        {
+          "jp": "駅[えき]まで 荷物[にもつ]を {{持[も]ちましょうか}}。",
+          "romaji": "Eki made nimotsu o mochimashou ka.",
+          "meaning": "Mau saya bawakan barangnya sampai stasiun?"
+        },
+        {
+          "jp": "寒[さむ]いですね。窓[まど]を {{閉[し]めましょうか}}。",
+          "romaji": "Samui desu ne. Mado o shimemashou ka.",
+          "meaning": "Dingin ya. Mau saya tutupkan jendelanya?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Persiapan Ruang Rapat",
+    "context": "Di kantor sebelum rapat dimulai, Budi membantu Pak Takahashi menyiapkan ruangan yang panas dan berisik dari luar.",
+    "lines": [
+      {
+        "speaker": "高橋[たかはし]",
+        "jp": "ブディさん、今[いま] 何[なに]を して いますか。",
+        "romaji": "Budi-san, ima nani o shite imasu ka.",
+        "meaning": "Budi, sekarang sedang melakukan apa?"
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "会議[かいぎ]の 資料[しりょう]を 準備[じゅんび]して います。エアコンを つけましょうか。",
+        "romaji": "Kaigi no shiryou o junbi shite imasu. Eakon o tsukemashou ka.",
+        "meaning": "Saya sedang menyiapkan materi rapat. Mau saya nyalakan AC-nya?"
+      },
+      {
+        "speaker": "高橋[たかはし]",
+        "jp": "はい、お願[ねが]いします。あと、窓[まど]も 閉[し]めて ください。",
+        "romaji": "Hai, onegai shimasu. Ato, mado mo shimete kudasai.",
+        "meaning": "Ya, tolong ya. Selain itu, tolong tutup juga jendelanya."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "わかりました。外[そと]は 雨[あめ]が 降[ふ]って いますね。",
+        "romaji": "Wakarimashita. Soto wa ame ga futte imasu ne.",
+        "meaning": "Baik. Di luar sedang turun hujan ya."
+      },
+      {
+        "speaker": "高橋[たかはし]",
+        "jp": "ええ。佐藤[さとう]さんを 少[すこ]し 待[ま]って ください。タクシーを 呼[よ]びましょうか。",
+        "romaji": "Ee. Satou-san o sukoshi matte kudasai. Takushii o yobimashou ka.",
+        "meaning": "Ya. Tolong tunggu Bu Sato sebentar. Apa kita panggilkan taksi ya?"
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "今[いま] 電話[でんわ]して 聞[き]いて みます。",
+        "romaji": "Ima denwa shite kiite mimasu.",
+        "meaning": "Saya coba telepon sekarang untuk menanyakannya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-14-mc1",
+      "question": "Manakah perubahan bentuk て yang BENAR untuk kata kerja 行きます?",
+      "options": [
+        "行いて",
+        "行んで",
+        "行って",
+        "行して"
+      ],
+      "answerIndex": 2,
+      "explanation": "行きます merupakan pengecualian Golongan 1 sehingga bentuk て-nya adalah 行って (いって), bukan 行いて."
+    },
+    {
+      "id": "bab-14-mc2",
+      "question": "Jika teman Anda sedang membawa kotak berat, ungkapan tawaran bantuan yang tepat adalah...",
+      "options": [
+        "持ちてください。",
+        "持ちましょうか。",
+        "持っています。",
+        "持ちませんか。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk menawarkan bantuan secara sopan, gunakan V(ます-stem) + ましょうか: 持ちましょうか."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-14-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk て yang benar dari kata kerja 急[いそ]ぎます.",
+      "options": [
+        "急[いそ]いて",
+        "急[いそ]いで",
+        "急[いそ]って",
+        "急[いそ]んで"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bunyi ぎ sebelum ます berubah menjadi いで: 急ぎます → 急いで."
+    },
+    {
+      "id": "bab-14-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "kosakata",
+      "prompt": "Pilih kata kerja yang artinya 'memperlihatkan'.",
+      "options": [
+        "教[おし]えます",
+        "取[と]ります",
+        "見[み]せます",
+        "消[け]します"
+      ],
+      "answerIndex": 2,
+      "explanation": "見せます (みせます) berarti memperlihatkan. 教えます berarti mengajarkan/memberi tahu, 取ります berarti mengambil, dan 消します berarti mematikan/menghapus."
+    },
+    {
+      "id": "bab-14-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada pada kalimat berikut?",
+      "promptJp": "地図 を 見[み]ながら 行[い]きます。",
+      "promptRomaji": "___ o minagara ikimasu.",
+      "options": [
+        "じず",
+        "しず",
+        "ちじょ",
+        "ちず"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kanji 地図 dibaca ちず dan artinya adalah 'peta'."
+    },
+    {
+      "id": "bab-14-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat untuk menyatakan 'sekarang sedang turun hujan'.",
+      "promptJp": "今[いま] 雨[あめ]が （　）。",
+      "promptRomaji": "Ima ame ga ( ).",
+      "options": [
+        "降[ふ]って います",
+        "降[ふ]りました",
+        "降[ふ]ります",
+        "降[ふ]りましょうか"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aktivitas atau fenomena yang sedang berlangsung dinyatakan dengan bentuk て + います: 降っています."
+    },
+    {
+      "id": "bab-14-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "tata-bahasa",
+      "prompt": "Bentuk て yang tepat untuk 話[はな]します adalah...",
+      "options": [
+        "話[はな]って",
+        "話[はな]して",
+        "話[はな]んで",
+        "話[はな]いて"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bunyi し sebelum ます berubah menjadi して: 話します → 話して."
+    },
+    {
+      "id": "bab-14-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Tolong bicara sedikit lebih pelan.",
+      "tokens": [
+        "もう少[すこ]し",
+        "ゆっくり",
+        "話[はな]して",
+        "ください"
+      ],
+      "answerJp": "もう少[すこ]しゆっくり話[はな]してください。",
+      "answerRomaji": "Mou sukoshi yukkuri hanashite kudasai.",
+      "explanation": "Letakkan keterangan cara (もう少し ゆっくり) sebelum Vて + ください (話してください)."
+    },
+    {
+      "id": "bab-14-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-14",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Di kamar, kakak sedang membaca buku.",
+      "tokens": [
+        "部屋[へや]で",
+        "兄[あに]は",
+        "本[ほん]を",
+        "読[よ]んで",
+        "います"
+      ],
+      "answerJp": "部屋[へや]で兄[あに]は本[ほん]を読[よ]んでいます。",
+      "answerRomaji": "Heya de ani wa hon o yonde imasu.",
+      "explanation": "Lokasi aksi ditandai で, subjek は, objek を, dan kata kerja bentuk ています di akhir kalimat."
+    }
+  ]
+}

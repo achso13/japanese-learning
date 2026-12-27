@@ -1,0 +1,512 @@
+{
+  "id": "bab-43",
+  "number": 43,
+  "level": "N4",
+  "title": "Tampaknya 「そうです」 & 「てきます」",
+  "titleJp": "様態「そうです」と「てきます」",
+  "summary": "Mempelajari bentuk dugaan berdasarkan pengamatan langsung (そうです) pada kata kerja (hampir terjadi) dan kata sifat (terlihat/kelihatannya), pengubah そうな/そうに, serta Vてきます untuk pergi melakukan sesuatu lalu kembali.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-43-v01",
+      "jp": "落ちる",
+      "reading": "おちる",
+      "romaji": "ochiru",
+      "meaning": "jatuh",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "ボタンが 取[と]れて 落[お]ちそうです。",
+        "romaji": "Botan ga torete ochisou desu.",
+        "meaning": "Kancingnya lepas dan sepertinya hampir jatuh."
+      }
+    },
+    {
+      "id": "bab-43-v02",
+      "jp": "折れる",
+      "reading": "おれる",
+      "romaji": "oreru",
+      "meaning": "patah (intransitif)",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "強[つよ]い 風[かぜ]で 木[き]の 枝[えだ]が 折[お]れそうです。",
+        "romaji": "Tsuyoi kaze de ki no eda ga oresou desu.",
+        "meaning": "Ranting pohon itu tampaknya hampir patah karena angin kencang."
+      }
+    },
+    {
+      "id": "bab-43-v03",
+      "jp": "切れる",
+      "reading": "きれる",
+      "romaji": "kireru",
+      "meaning": "putus; habis (baterai/masa berlaku)",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "スマホの 電池[でんち]が もうすぐ 切[き]れそうです。",
+        "romaji": "Sumaho no denchi ga mousugu kiresou desu.",
+        "meaning": "Baterai ponsel sepertinya sebentar lagi habis."
+      }
+    },
+    {
+      "id": "bab-43-v04",
+      "jp": "なくなる",
+      "reading": "なくなる",
+      "romaji": "nakunaru",
+      "meaning": "hilang; habis",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "冷蔵庫[れいぞうこ]の 牛乳[ぎゅうにゅう]が なくなりそうです。",
+        "romaji": "Reizouko no gyuunyuu ga nakunarisou desu.",
+        "meaning": "Susu di kulkas sepertinya hampir habis."
+      }
+    },
+    {
+      "id": "bab-43-v05",
+      "jp": "増える",
+      "reading": "ふえる",
+      "romaji": "fueru",
+      "meaning": "bertambah (jumlah)",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "観光客[かんこうきゃく]が これからも 増[ふ]えそうです。",
+        "romaji": "Kankoukyaku ga kore kara mo fuesou desu.",
+        "meaning": "Jumlah wisatawan tampaknya akan terus bertambah."
+      }
+    },
+    {
+      "id": "bab-43-v06",
+      "jp": "減る",
+      "reading": "へる",
+      "romaji": "heru",
+      "meaning": "berkurang",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "雨[あめ]が 降[ふ]ったので、公園[こうえん]の 人[ひと]が 減[へ]りそうです。",
+        "romaji": "Ame ga futta node, kouen no hito ga herisou desu.",
+        "meaning": "Karena turun hujan, orang di taman sepertinya akan berkurang."
+      }
+    },
+    {
+      "id": "bab-43-v07",
+      "jp": "鳴る",
+      "reading": "なる",
+      "romaji": "naru",
+      "meaning": "berbunyi (alarm/telepon/bel)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "もう少[すこ]しで 目覚[めざ]ましが 鳴[な]りそうです。",
+        "romaji": "Mou sukoshi de mezamashi ga narisou desu.",
+        "meaning": "Sebentar lagi alarm tampaknya akan berbunyi."
+      }
+    },
+    {
+      "id": "bab-43-v08",
+      "jp": "集める",
+      "reading": "あつめる",
+      "romaji": "atsumeru",
+      "meaning": "mengumpulkan",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "みんなから 意見[いけん]を 集[あつ]めて 来[き]ます。",
+        "romaji": "Minna kara iken o atsumete kimasu.",
+        "meaning": "Saya akan pergi mengumpulkan pendapat dari semua orang lalu kembali."
+      }
+    },
+    {
+      "id": "bab-43-v09",
+      "jp": "曇る",
+      "reading": "くもる",
+      "romaji": "kumoru",
+      "meaning": "menjadi mendung; berawan",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "空[そら]が 暗[くら]く 曇[くも]って、今[いま]にも 雨[あめ]が 降[ふ]りそうです。",
+        "romaji": "Sora ga kuraku kumotte, ima ni mo ame ga furisou desu.",
+        "meaning": "Langit mendung gelap dan hujan sepertinya akan turun kapan saja."
+      }
+    },
+    {
+      "id": "bab-43-v10",
+      "jp": "ボタン",
+      "reading": "ぼたん",
+      "romaji": "botan",
+      "meaning": "kancing; tombol",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "シャツの ボタンが 取[と]れそうですよ。",
+        "romaji": "Shatsu no botan ga toresou desu yo.",
+        "meaning": "Kancing kemeja Anda sepertinya hampir lepas lho."
+      }
+    },
+    {
+      "id": "bab-43-v11",
+      "jp": "電池",
+      "reading": "でんち",
+      "romaji": "denchi",
+      "meaning": "baterai",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "コンビニで 電池[でんち]を 買[か]って 来[き]ます。",
+        "romaji": "Konbini de denchi o katte kimasu.",
+        "meaning": "Saya pergi membeli baterai di minimarket sebentar ya."
+      }
+    },
+    {
+      "id": "bab-43-v12",
+      "jp": "枝",
+      "reading": "えだ",
+      "romaji": "eda",
+      "meaning": "ranting; dahan pohon",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "道[みち]の 上[うえ]に 細[ほそ]い 枝[えだ]が 落[お]ちていました。",
+        "romaji": "Michi no ue ni hosoi eda ga ochite imashita.",
+        "meaning": "Ada ranting tipis jatuh di atas jalan."
+      }
+    },
+    {
+      "id": "bab-43-v13",
+      "jp": "紐",
+      "reading": "ひも",
+      "romaji": "himo",
+      "meaning": "tali (sepatu/bungkusan)",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "靴[くつ]の 紐[ひも]が ほどけそうです。",
+        "romaji": "Kutsu no himo ga hodokesou desu.",
+        "meaning": "Tali sepatu sepertinya hampir terlepas."
+      }
+    },
+    {
+      "id": "bab-43-v14",
+      "jp": "雲",
+      "reading": "くも",
+      "romaji": "kumo",
+      "meaning": "awan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "黒[くろ]い 雲[くも]が 多[おお]いですね。",
+        "romaji": "Kuroi kumo ga ooi desu ne.",
+        "meaning": "Awan hitamnya banyak sekali ya."
+      }
+    },
+    {
+      "id": "bab-43-v15",
+      "jp": "変",
+      "reading": "へん",
+      "romaji": "hen",
+      "meaning": "aneh; janggal",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "この 機械[きかい]、変[へん]な 音[おと]が します。",
+        "romaji": "Kono kikai, hen na oto ga shimasu.",
+        "meaning": "Mesin ini mengeluarkan suara yang aneh."
+      }
+    },
+    {
+      "id": "bab-43-v16",
+      "jp": "優しい",
+      "reading": "やさしい",
+      "romaji": "yasashii",
+      "meaning": "ramah; baik hati; lembut",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "あの 先生[せんせい]は 優[やさ]しそうな 顔[かお]を しています。",
+        "romaji": "Ano sensei wa yasashisou na kao o shite imasu.",
+        "meaning": "Guru itu memiliki wajah yang terlihat ramah."
+      }
+    },
+    {
+      "id": "bab-43-v17",
+      "jp": "今にも",
+      "reading": "いまにも",
+      "romaji": "ima ni mo",
+      "meaning": "sebentar lagi; kapan saja (hampir terjadi)",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "赤[あか]ちゃんは 今[いま]にも 泣[な]きそうです。",
+        "romaji": "Akachan wa ima ni mo nakisou desu.",
+        "meaning": "Bayinya tampaknya sebentar lagi akan menangis."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-43-g1",
+      "title": "Vます-stem そうです (Tampaknya hampir terjadi)",
+      "formula": "Vます-stem (tanpa ます) + そうです",
+      "explanation": "Digunakan untuk memprediksi sesuatu yang tampaknya akan segera terjadi berdasarkan pengamatan mata saat ini (contoh: mendung tebal → hujan hampir turun). Sangat sering dipasangkan dengan 今にも atau もうすぐ.",
+      "nuanceOrTrap": "Berbeda dengan そうです kabar/katanya (yang memakai 普通形). Di sini selalu gunakan bentuk stem (buang ます): 降ります → 降りそうです.",
+      "examples": [
+        {
+          "jp": "今[いま]にも 強[つよ]い 雨[あめ]が 降[ふ]り{{そうです}}。",
+          "romaji": "Ima ni mo tsuyoi ame ga furisou desu.",
+          "meaning": "Hujan deras sepertinya akan turun sebentar lagi."
+        },
+        {
+          "jp": "荷物[にもつ]が 重[おも]くて、袋[ふくろ]が 破[やぶ]れ{{そうです}}。",
+          "romaji": "Nimotsu ga omokute, fukuro ga yaburesou desu.",
+          "meaning": "Karena bawaannya berat, kantongnya tampaknya hampir robek."
+        },
+        {
+          "jp": "ガソリンが もうすぐ なくなり{{そうです}}。",
+          "romaji": "Gasorin ga mousugu nakunarisou desu.",
+          "meaning": "Bensinnya sepertinya sebentar lagi habis."
+        }
+      ]
+    },
+    {
+      "id": "bab-43-g2",
+      "title": "いAdj-stem / なAdj-stem そうです (Kelihatannya bersifat...)",
+      "formula": "いAdj (buang い) + そうです | なAdj (tanpa な) + そうです | Pengecualian: いい → よさそうです, ない → なさそうです",
+      "explanation": "Menyatakan kesan atau dugaan sifat seseorang/benda hanya dari penampilan luarnya sebelum mencoba langsung.",
+      "nuanceOrTrap": "Hati-hati pengecualian wajib JLPT N4! いい menjadi よさそうです (BUKAN いそうです), dan ない menjadi なさそうです (BUKAN なそうです). Jangan pakai そうです ini untuk warna/kondisi yang sudah pasti jelas terlihat seperti 'merah' atau 'kecil' jika fakta langsung.",
+      "examples": [
+        {
+          "jp": "この ラーメンは とても おいし{{そうです}}ね。",
+          "romaji": "Kono raamen wa totemo oishisou desu ne.",
+          "meaning": "Ramen ini kelihatannya sangat lezat ya."
+        },
+        {
+          "jp": "その 新[あたら]しい ホテルは 景色[けしき]が よさ{{そうです}}。",
+          "romaji": "Sono atarashii hoteru wa keshiki ga yosasou desu.",
+          "meaning": "Hotel baru itu pemandangannya kelihatannya bagus."
+        },
+        {
+          "jp": "今日[きょう]の テストは あまり 難[むずか]しく なさ{{そうです}}。",
+          "romaji": "Kyou no tesuto wa amari muzukashiku nasasou desu.",
+          "meaning": "Ujian hari ini tampaknya tidak terlalu sulit."
+        }
+      ]
+    },
+    {
+      "id": "bab-43-g3",
+      "title": "～そうな N / ～そうに V",
+      "formula": "～そうな + Kata Benda  |  ～そうに + Kata Kerja",
+      "explanation": "Karena ～そう berkelakuan seperti kata sifat-na, gunakan な saat memodifikasi kata benda (contoh: おいしそうな パン) dan gunakan に saat menerangkan cara suatu tindakan dilakukan (contoh: うれしそうに 笑う).",
+      "nuanceOrTrap": "Bandingkan: 降りそうな 空 (langit yang sepertinya akan hujan) vs 優しそうに 話す (berbicara dengan tampak ramah).",
+      "examples": [
+        {
+          "jp": "あそこに 丈夫[じょうぶ]{{そうな}} かばんが 売[う]っていますよ。",
+          "romaji": "Asoko ni joubusou na kaban ga utte imasu yo.",
+          "meaning": "Di sana dijual tas yang kelihatannya awet lho."
+        },
+        {
+          "jp": "子[こ]どもたちは 楽[たの]し{{そうに}} 公園[こうえん]で 遊[あそ]んでいます。",
+          "romaji": "Kodomotachi wa tanoshisou ni kouen de asonde imasu.",
+          "meaning": "Anak-anak bermain di taman dengan tampak gembira."
+        }
+      ]
+    },
+    {
+      "id": "bab-43-g4",
+      "title": "Vて 来[き]ます (Pergi melakukan lalu kembali)",
+      "formula": "Tempat へ + N を + Vて + 来[き]ます",
+      "explanation": "Digunakan ketika pembicara izin pergi sebentar dari tempat sekarang untuk melakukan suatu keperluan lalu kembali lagi ke titik semula. Sangat sering dipakai dalam percakapan sehari-hari.",
+      "nuanceOrTrap": "Biasanya disertai ちょっと ('sebentar'). Contoh: ちょっと トイレへ 行って 来ます (saya ke toilet sebentar ya). Jika tidak kembali lagi, cukup gunakan 行きます.",
+      "examples": [
+        {
+          "jp": "ちょっと コンビニで 傘[かさ]を 買[か]っ{{て 来[き]ます}}。",
+          "romaji": "Chotto konbini de kasa o katte kimasu.",
+          "meaning": "Saya pergi membeli payung di minimarket sebentar ya."
+        },
+        {
+          "jp": "図書館[としょかん]へ 本[ほん]を 返[かえ]し{{て 来[き]ます}}。",
+          "romaji": "Toshokan e hon o kaeshite kimasu.",
+          "meaning": "Saya mau mengembalikan buku ke perpustakaan dulu lalu kembali."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Langit Mendung Sebelum Pulang",
+    "context": "Farhan dan Watanabe hendak keluar makan siang dari kantor, namun langit tiba-tiba gelap.",
+    "lines": [
+      {
+        "speaker": "Watanabe",
+        "jp": "ファルハンさん、窓[まど]の 外[そと]を 見[み]てください。黒[くろ]い 雲[くも]が 多[おお]くて、今[いま]にも 雨[あめ]が 降[ふ]りそうですね。",
+        "romaji": "Faruhan-san, mado no soto o mite kudasai. Kuroi kumo ga ookute, ima ni mo ame ga furisou desu ne.",
+        "meaning": "Farhan, lihat ke luar jendela. Awan hitamnya banyak, hujan sepertinya akan turun sebentar lagi ya."
+      },
+      {
+        "speaker": "Farhan",
+        "jp": "本当[ほんとう]ですね。風[かぜ]も 強[つよ]くなってきて、向[む]こうの 木[き]の 枝[えだ]が 折[お]れそうです。",
+        "romaji": "Hontou desu ne. Kaze mo tsuyoku natte kite, mukou no ki no eda ga oresou desu.",
+        "meaning": "Benar sekali. Anginnya juga makin kencang, ranting pohon di seberang tampaknya hampir patah."
+      },
+      {
+        "speaker": "Watanabe",
+        "jp": "私[わたし]、今日[きょう] 傘[かさ]を 持[も]ってこなかったんです。傘[かさ]なしで 外[そと]に 出[で]るのは よくなさそうですね。",
+        "romaji": "Watashi, kyou kasa o motte konakatta n desu. Kasa nashi de soto ni deru no wa yokunasasou desu ne.",
+        "meaning": "Hari ini saya tidak membawa payung. Sepertinya tidak bagus kalau keluar tanpa payung."
+      },
+      {
+        "speaker": "Farhan",
+        "jp": "それなら、私[わたし]が ちょっと 下[した]の コンビニで 傘[かさ]を 買[か]って 来[き]ます。ついでに 乾電池[かんでんち]も 買[か]ってきます。",
+        "romaji": "Sorenara, watashi ga chotto shita no konbini de kasa o katte kimasu. Tsuide ni kandenchi mo katte kimasu.",
+        "meaning": "Kalau begitu, saya turun sebentar membeli payung di minimarket. Sekalian saya beli baterai juga."
+      },
+      {
+        "speaker": "Watanabe",
+        "jp": "すみません、助[たす]かります！あ、スマホの 電池[でんち]も 切[き]れそうだから、私[わたし]の モバイルバッテリー 持[も]って行ってください。",
+        "romaji": "Sumimasen, tasukarimasu! A, sumaho no denchi mo kiresou dakara, watashi no mobairu batterii motte itte kudasai.",
+        "meaning": "Maaf, sangat terbantu! Oh ya, baterai ponsel Anda juga hampir habis kan, bawa saja powerbank saya."
+      },
+      {
+        "speaker": "Farhan",
+        "jp": "ありがとうございます。すぐ 戻[もど]ります。おいしそうな お弁当[べんとう]も あったら 見[み]てきますね。",
+        "romaji": "Arigatou gozaimasu. Sugu modorimasu. Oishisou na obentou mo attara mite kimasu ne.",
+        "meaning": "Terima kasih. Saya segera kembali. Kalau ada bento yang kelihatan enak juga saya lihatkan sekalian ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-43-mc1",
+      "question": "Manakah bentuk そうです (kelihatannya) yang benar untuk kata sifat 「いい」?",
+      "options": [
+        "いそうです",
+        "よさそうです",
+        "いいそうです",
+        "よそうです"
+      ],
+      "answerIndex": 1,
+      "explanation": "いい merupakan pengecualian khusus: bentuk tampilannya adalah よさそうです (bukan いそうです)."
+    },
+    {
+      "id": "bab-43-mc2",
+      "question": "Apa makna dari kalimat 「ちょっと トイレへ 行って 来ます」?",
+      "options": [
+        "Saya akan pergi ke toilet dan tidak kembali.",
+        "Saya baru saja kembali dari toilet kemarin.",
+        "Saya pergi ke toilet sebentar lalu kembali.",
+        "Saya tidak jadi pergi ke toilet."
+      ],
+      "answerIndex": 2,
+      "explanation": "Pola Vて来ます menyatakan pergi melakukan sesuatu sebentar lalu kembali ke tempat semula."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-43-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「曇る」?",
+      "options": [
+        "ふえる",
+        "おれる",
+        "あつめる",
+        "くもる"
+      ],
+      "answerIndex": 3,
+      "explanation": "曇る dibaca くもる (kumoru), artinya 'menjadi mendung'."
+    },
+    {
+      "id": "bab-43-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "kosakata",
+      "prompt": "Kata benda mana yang berarti 'ranting pohon'?",
+      "options": [
+        "枝",
+        "雲",
+        "紐",
+        "電池"
+      ],
+      "answerIndex": 0,
+      "explanation": "枝 (えだ) berarti 'ranting / dahan'. 紐 = tali, 雲 = awan, 電池 = baterai."
+    },
+    {
+      "id": "bab-43-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「かばんの 中に ノートが (　　) です。」",
+      "promptJp": "かばんの 中[なか]に ノートが (　　) です。",
+      "promptRomaji": "Kaban no naka ni nooto ga (  ) desu.",
+      "options": [
+        "なそう",
+        "なさそう",
+        "ないそう",
+        "なかったそう"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata sifat/negatif ない menjadi なさそうです ketika menyatakan 'tampaknya tidak ada'."
+    },
+    {
+      "id": "bab-43-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk modifikasi yang benar: 「かれは いつも (　　) 歌を 歌います。」",
+      "promptJp": "かれは いつも (　　) 歌[うた]を 歌[うた]います。",
+      "promptRomaji": "Kare wa itsumo (  ) uta o utaimasu.",
+      "options": [
+        "楽しそうな",
+        "楽しいそうな",
+        "楽しそうに",
+        "楽しそうの"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menerangkan cara melakukan kata kerja (歌います), gunakan ～そうに → 楽しそうに."
+    },
+    {
+      "id": "bab-43-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "tata-bahasa",
+      "prompt": "Kalimat mana yang menyatakan 'Ranting pohon tampaknya hampir patah'?",
+      "options": [
+        "木の 枝が 折るそうです。",
+        "木の 枝が 折って来ます。",
+        "木の 枝が 折れたそうです。",
+        "木の 枝が 折れそうです。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Prediksi sesaat lagi memakai Vます-stem + そうです: 折れます → 折れそうです."
+    },
+    {
+      "id": "bab-43-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya pergi membeli kopi di minimarket sebentar lalu kembali.",
+      "tokens": [
+        "ちょっと",
+        "コンビニで",
+        "コーヒーを",
+        "買[か]って",
+        "来[き]ます。"
+      ],
+      "answerJp": "ちょっと コンビニで コーヒーを 買[か]って 来[き]ます。",
+      "answerRomaji": "Chotto konbini de koohii o katte kimasu.",
+      "explanation": "Pola Vて来ます: ちょっと + tempat で + objek を + 買って来ます."
+    },
+    {
+      "id": "bab-43-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-43",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Di sana ada apel yang kelihatannya sangat lezat.",
+      "tokens": [
+        "あそこに",
+        "とても",
+        "おいしそうな",
+        "りんごが",
+        "あります。"
+      ],
+      "answerJp": "あそこに とても おいしそうな りんごが あります。",
+      "answerRomaji": "Asoko ni totemo oishisou na ringo ga arimasu.",
+      "explanation": "Modifikasi kata benda dengan ～そうな: おいしそうな りんご."
+    }
+  ]
+}

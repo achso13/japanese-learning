@@ -1,0 +1,518 @@
+{
+  "id": "bab-06",
+  "number": 6,
+  "level": "N5",
+  "title": "Makanan & Aktivitas Objek",
+  "titleJp": "食べます・飲みます",
+  "summary": "Belajar menyebut aktivitas sehari-hari dengan objek (を), lokasi kegiatan (で), cara mengajak teman (Vませんか / Vましょう), dan perbedaan なに vs なん.",
+  "estimatedMinutes": 24,
+  "vocab": [
+    {
+      "id": "bab-06-v01",
+      "jp": "食べます",
+      "reading": "たべます",
+      "romaji": "tabemasu",
+      "meaning": "makan",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "朝[あさ]ごはんを食[た]べます。",
+        "romaji": "Asagohan o tabemasu.",
+        "meaning": "Saya makan sarapan pagi."
+      }
+    },
+    {
+      "id": "bab-06-v02",
+      "jp": "飲みます",
+      "reading": "のみます",
+      "romaji": "nomimasu",
+      "meaning": "minum",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "朝[あさ]コーヒーを飲[の]みます。",
+        "romaji": "Asa koohii o nomimasu.",
+        "meaning": "Pagi hari saya minum kopi."
+      }
+    },
+    {
+      "id": "bab-06-v03",
+      "jp": "見ます",
+      "reading": "みます",
+      "romaji": "mimasu",
+      "meaning": "melihat / menonton",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "夜[よる]テレビを見[み]ます。",
+        "romaji": "Yoru terebi o mimasu.",
+        "meaning": "Malam hari saya menonton TV."
+      }
+    },
+    {
+      "id": "bab-06-v04",
+      "jp": "聞きます",
+      "reading": "ききます",
+      "romaji": "kikimasu",
+      "meaning": "mendengarkan / bertanya",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "部屋[へや]で音楽[おんがく]を聞[き]きます。",
+        "romaji": "Heya de ongaku o kikimasu.",
+        "meaning": "Saya mendengarkan musik di kamar."
+      }
+    },
+    {
+      "id": "bab-06-v05",
+      "jp": "読みます",
+      "reading": "よみます",
+      "romaji": "yomimasu",
+      "meaning": "membaca",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "図書館[としょかん]で本[ほん]を読[よ]みます。",
+        "romaji": "Toshokan de hon o yomimasu.",
+        "meaning": "Saya membaca buku di perpustakaan."
+      }
+    },
+    {
+      "id": "bab-06-v06",
+      "jp": "書きます",
+      "reading": "かきます",
+      "romaji": "kakimasu",
+      "meaning": "menulis / menggambar",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "ノートにメモを書[か]きます。",
+        "romaji": "Nooto ni memo o kakimasu.",
+        "meaning": "Saya menulis catatan di buku catatan."
+      }
+    },
+    {
+      "id": "bab-06-v07",
+      "jp": "買います",
+      "reading": "かいます",
+      "romaji": "kaimasu",
+      "meaning": "membeli",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "駅[えき]のコンビニでパンを買[か]いました。",
+        "romaji": "Eki no konbini de pan o kaimashita.",
+        "meaning": "Saya membeli roti di minimarket stasiun."
+      }
+    },
+    {
+      "id": "bab-06-v08",
+      "jp": "撮ります",
+      "reading": "とります",
+      "romaji": "torimasu",
+      "meaning": "mengambil (foto)",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "公園[こうえん]で写真[しゃしん]を撮[と]りました。",
+        "romaji": "Kouen de shashin o torimashita.",
+        "meaning": "Saya memotret foto di taman."
+      }
+    },
+    {
+      "id": "bab-06-v09",
+      "jp": "ご飯",
+      "reading": "ごはん",
+      "romaji": "gohan",
+      "meaning": "nasi / makanan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昼[ひる]ご飯[はん]を一緒[いっしょ]に食[た]べませんか。",
+        "romaji": "Hirugohan o issho ni tabemasen ka.",
+        "meaning": "Maukah makan siang bersama?"
+      }
+    },
+    {
+      "id": "bab-06-v10",
+      "jp": "パン",
+      "reading": "ぱん",
+      "romaji": "pan",
+      "meaning": "roti",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "朝[あさ]パンと卵[たまご]を食[た]べます。",
+        "romaji": "Asa pan to tamago o tabemasu.",
+        "meaning": "Pagi hari saya makan roti dan telur."
+      }
+    },
+    {
+      "id": "bab-06-v11",
+      "jp": "水",
+      "reading": "みず",
+      "romaji": "mizu",
+      "meaning": "air",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "冷[つめ]たい水[みず]を飲[の]みます。",
+        "romaji": "Tsumetai mizu o nomimasu.",
+        "meaning": "Saya minum air dingin."
+      }
+    },
+    {
+      "id": "bab-06-v12",
+      "jp": "お茶",
+      "reading": "おちゃ",
+      "romaji": "ocha",
+      "meaning": "teh (hijau Jepang)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "午後[ごご]お茶[ちゃ]を飲[の]みました。",
+        "romaji": "Gogo ocha o nomimashita.",
+        "meaning": "Sore tadi saya minum teh."
+      }
+    },
+    {
+      "id": "bab-06-v13",
+      "jp": "果物",
+      "reading": "くだもの",
+      "romaji": "kudamono",
+      "meaning": "buah-buahan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "スーパーで果物[くだもの]を買[か]います。",
+        "romaji": "Suupaa de kudamono o kaimasu.",
+        "meaning": "Saya membeli buah-buahan di supermarket."
+      }
+    },
+    {
+      "id": "bab-06-v14",
+      "jp": "映画",
+      "reading": "えいが",
+      "romaji": "eiga",
+      "meaning": "film",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "日曜日[にちようび]に映画[えいが]を見[み]ませんか。",
+        "romaji": "Nichiyoubi ni eiga o mimasen ka.",
+        "meaning": "Maukah menonton film hari Minggu?"
+      }
+    },
+    {
+      "id": "bab-06-v15",
+      "jp": "音楽",
+      "reading": "おんがく",
+      "romaji": "ongaku",
+      "meaning": "musik",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "電車[でんしゃ]で音楽[おんがく]を聞[き]きます。",
+        "romaji": "Densha de ongaku o kikimasu.",
+        "meaning": "Saya mendengarkan musik di kereta."
+      }
+    },
+    {
+      "id": "bab-06-v16",
+      "jp": "一緒に",
+      "reading": "いっしょに",
+      "romaji": "issho ni",
+      "meaning": "bersama-sama",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "一緒[いっしょ]にコーヒーを飲[の]みましょう。",
+        "romaji": "Issho ni koohii o nomimashou.",
+        "meaning": "Ayo minum kopi bersama-sama."
+      }
+    },
+    {
+      "id": "bab-06-v17",
+      "jp": "何",
+      "reading": "なに",
+      "romaji": "nani",
+      "meaning": "apa",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "今晩[こんばん]何[なに]を食[た]べますか。",
+        "romaji": "Konban nani o tabemasu ka.",
+        "meaning": "Malam ini makan apa?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-06-g1",
+      "title": "Partikel を untuk Objek Langsung",
+      "formula": "[Objek] を Vます (transitif)",
+      "explanation": "Partikel を (selalu dibaca 'o') menandai objek yang dikenai langsung oleh kata kerja transitif seperti 食べます (makan), 飲みます (minum), 見ます (melihat), 買います (membeli), dan 読みます (membaca).",
+      "nuanceOrTrap": "Saat menyangkal total ('tidak makan apa-apa'), ganti を menjadi も setelah なに: 何も食べません (nani mo tabemasen).",
+      "examples": [
+        {
+          "jp": "毎朝[まいあさ]パン{{を}}食[た]べます。",
+          "romaji": "Maiasa pan o tabemasu.",
+          "meaning": "Setiap pagi saya makan roti."
+        },
+        {
+          "jp": "カフェでアイスティー{{を}}飲[の]みました。",
+          "romaji": "Kafe de aisu tii o nomimashita.",
+          "meaning": "Saya minum es teh di kafe."
+        },
+        {
+          "jp": "今日[きょう]は何[なに]{{も}}買[か]いませんでした。",
+          "romaji": "Kyou wa nani mo kaimasen deshita.",
+          "meaning": "Hari ini saya tidak membeli apa-apa."
+        }
+      ]
+    },
+    {
+      "id": "bab-06-g2",
+      "title": "Partikel で untuk Tempat Aktivitas",
+      "formula": "[Tempat] で [Objek] を Vます",
+      "explanation": "Berbeda dari へ/に yang menunjukkan arah atau tujuan perpindahan, partikel で menunjukkan tempat terjadinya suatu tindakan atau aktivitas (seperti makan, belajar, berbelanja, atau memotret).",
+      "nuanceOrTrap": "Ingat perbedaannya: 図書館に行きます (pergi ke perpustakaan) vs 図書館で本を読みます (membaca buku di perpustakaan).",
+      "examples": [
+        {
+          "jp": "食堂[しょくどう]{{で}}昼[ひる]ご飯[はん]を食[た]べます。",
+          "romaji": "Shokudou de hirugohan o tabemasu.",
+          "meaning": "Saya makan siang di kantin."
+        },
+        {
+          "jp": "公園[こうえん]{{で}}友達[ともだち]の車[くるま]の写真[しゃしん]を撮[と]りました。",
+          "romaji": "Kouen de tomodachi no kuruma no shashin o torimashita.",
+          "meaning": "Saya memotret foto mobil teman di taman."
+        },
+        {
+          "jp": "デパート{{で}}果物[くだもの]を買[か]います。",
+          "romaji": "Depaato de kudamono o kaimasu.",
+          "meaning": "Saya membeli buah di toserba."
+        }
+      ]
+    },
+    {
+      "id": "bab-06-g3",
+      "title": "Ajakan Sopan: Vませんか dan Vましょう",
+      "formula": "一緒に Vませんか (mau kah...?) ／ ええ、Vましょう (ayo...)",
+      "explanation": "Bentuk negatif tanya Vませんか dipakai untuk mengajak seseorang secara halus sambil memberi ruang baginya untuk menolak. Untuk mengiyakan ajakan atau mengusulkan tindakan bersama secara langsung, gunakan Vましょう.",
+      "nuanceOrTrap": "Saat menolak ajakan dengan sopan, hindari jawaban keras いいえ. Orang Jepang biasa berkata すみません、ちょっと… lalu memberi alasan singkat.",
+      "examples": [
+        {
+          "jp": "一緒[いっしょ]に映画[えいが]を見[み]{{ませんか}}。",
+          "romaji": "Issho ni eiga o mimasen ka.",
+          "meaning": "Maukah menonton film bersama?"
+        },
+        {
+          "jp": "ええ、見[み]{{ましょう}}。",
+          "romaji": "Ee, mimashou.",
+          "meaning": "Ya, ayo kita tonton."
+        },
+        {
+          "jp": "少[すこ]し休[やす]み{{ましょう}}。",
+          "romaji": "Sukoshi yasumimashou.",
+          "meaning": "Ayo kita beristirahat sebentar."
+        }
+      ]
+    },
+    {
+      "id": "bab-06-g4",
+      "title": "Perbedaan Bacaan なに dan なん",
+      "formula": "何[なに]を・何も ／ 何[なん]ですか・何の・何時",
+      "explanation": "Kanji 何 punya dua bacaan: なに dipakai saat berdiri sendiri atau sebelum partikel を, が, も, で (alat); sedangkan なん dipakai sebelum です, partikel の, serta bunyi konsonan t/d/n dan satuan hitung seperti 時 (ji) atau 階 (gai).",
+      "nuanceOrTrap": "Perhatikan selalu bunyi di belakang 何: 何を (nani o), tetapi 何の本 (nan no hon), 何時 (nan-ji), dan 何ですか (nan desu ka).",
+      "examples": [
+        {
+          "jp": "朝[あさ]{{何[なに]}}を食[た]べますか。",
+          "romaji": "Asa nani o tabemasu ka.",
+          "meaning": "Pagi hari Anda makan apa?"
+        },
+        {
+          "jp": "それは{{何[なん]}}の雑誌[ざっし]ですか。",
+          "romaji": "Sore wa nan no zasshi desu ka.",
+          "meaning": "Itu majalah tentang apa?"
+        },
+        {
+          "jp": "週末[しゅうまつ]は{{何[なに]も}}しませんでした。",
+          "romaji": "Shuumatsu wa nani mo shimasen deshita.",
+          "meaning": "Akhir pekan lalu saya tidak melakukan apa-apa."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Mengajak Makan Siang",
+    "context": "Saat jam istirahat, Rina mengajak Sato makan siang di restoran dekat kantor.",
+    "lines": [
+      {
+        "speaker": "Rina",
+        "jp": "佐藤[さとう]さん、一緒[いっしょ]に昼[ひる]ご飯[はん]を食[た]べませんか。",
+        "romaji": "Satou-san, issho ni hirugohan o tabemasen ka.",
+        "meaning": "Bapak Sato, maukah makan siang bersama?"
+      },
+      {
+        "speaker": "Sato",
+        "jp": "ええ、食[た]べましょう。どこで食[た]べますか。",
+        "romaji": "Ee, tabemashou. Doko de tabemasu ka.",
+        "meaning": "Ya, ayo makan. Kita makan di mana?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "駅[えき]の前[まえ]の食堂[しょくどう]はどうですか。",
+        "romaji": "Eki no mae no shokudou wa dou desu ka.",
+        "meaning": "Bagaimana dengan rumah makan di depan stasiun?"
+      },
+      {
+        "speaker": "Sato",
+        "jp": "いいですね。リナさんは何[なに]を食[た]べますか。",
+        "romaji": "Ii desu ne. Rina-san wa nani o tabemasu ka.",
+        "meaning": "Ide bagus ya. Rina mau makan apa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "私[わたし]はラーメンと冷[つめ]たいお茶[ちゃ]にします。",
+        "romaji": "Watashi wa raamen to tsumetai ocha ni shimasu.",
+        "meaning": "Saya pesan ramen dan teh dingin."
+      },
+      {
+        "speaker": "Sato",
+        "jp": "じゃ、私[わたし]もそれを食[た]べます。行[い]きましょう。",
+        "romaji": "Ja, watashi mo sore o tabemasu. Ikimashou.",
+        "meaning": "Kalau begitu, saya juga makan itu. Ayo berangkat."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-06-mc1",
+      "question": "Partikel yang benar untuk 'Saya membaca koran di rumah' adalah:",
+      "options": [
+        "家に新聞を読みます。",
+        "家で新聞を読みます。",
+        "家へ新聞を読みます。",
+        "家を新聞で読みます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Partikel で menandai tempat terjadinya aktivitas membaca, dan を menandai objek (新聞)."
+    },
+    {
+      "id": "bab-06-mc2",
+      "question": "Bagaimana cara membaca 何 pada frasa 何の本ですか (buku tentang apa)?",
+      "options": [
+        "なに",
+        "なん",
+        "なぬ",
+        "いつ"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sebelum partikel の, kanji 何 dibaca なん (nan no hon desu ka)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-06-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 撮ります (torimasu)?",
+      "options": [
+        "Membeli",
+        "Menulis",
+        "Mengambil (foto)",
+        "Mendengarkan"
+      ],
+      "answerIndex": 2,
+      "explanation": "写真を撮ります berarti mengambil foto / memotret."
+    },
+    {
+      "id": "bab-06-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada di kalimat berikut?",
+      "promptJp": "図書館[としょかん]で本を読みます。",
+      "options": [
+        "かきます",
+        "よみます",
+        "のみます",
+        "ききます"
+      ],
+      "answerIndex": 1,
+      "explanation": "読みます dibaca よみます (yomimasu) yang berarti membaca."
+    },
+    {
+      "id": "bab-06-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi ajakan sopan: 一緒にコーヒーを（　）。",
+      "options": [
+        "飲みませんか",
+        "飲みました",
+        "飲みません",
+        "飲まです"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bentuk negatif tanya Vませんか dipakai untuk mengajak lawan bicara dengan sopan."
+    },
+    {
+      "id": "bab-06-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang berarti 'Saya tidak makan apa-apa kemarin'.",
+      "options": [
+        "昨日何を食べませんでした。",
+        "昨日何も食べませんでした。",
+        "昨日なんの食べませんでした。",
+        "昨日何も食べます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pola 何も + kata kerja negatif lampau menyatakan 'tidak melakukan apa-apa'."
+    },
+    {
+      "id": "bab-06-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "kosakata",
+      "prompt": "Kata 果物 berarti:",
+      "options": [
+        "Makanan",
+        "Minuman",
+        "Musik",
+        "Buah-buahan"
+      ],
+      "answerIndex": 3,
+      "explanation": "果物 (kudamono) berarti buah-buahan."
+    },
+    {
+      "id": "bab-06-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang benar.",
+      "meaningHint": "Saya membeli roti di supermarket.",
+      "tokens": [
+        "スーパー",
+        "で",
+        "パン",
+        "を",
+        "買[か]います"
+      ],
+      "answerJp": "スーパーでパンを買[か]います。",
+      "answerRomaji": "Suupaa de pan o kaimasu.",
+      "explanation": "Urutan standar kalimat transitif: (tempat) で (objek) を Vます."
+    },
+    {
+      "id": "bab-06-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-06",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat ajakan.",
+      "meaningHint": "Maukah menonton film bersama?",
+      "tokens": [
+        "一緒[いっしょ]に",
+        "映画[えいが]",
+        "を",
+        "見[み]ませんか"
+      ],
+      "answerJp": "一緒[いっしょ]に映画[えいが]を見[み]ませんか。",
+      "answerRomaji": "Issho ni eiga o mimasen ka.",
+      "explanation": "Awali ajakan dengan 一緒に lalu objek + を + Vませんか."
+    }
+  ]
+}

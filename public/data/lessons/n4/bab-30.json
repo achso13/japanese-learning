@@ -1,0 +1,515 @@
+{
+  "id": "bab-30",
+  "number": 30,
+  "level": "N4",
+  "title": "Persiapan & Kondisi Sengaja",
+  "titleJp": "～てあります・～ておきます・まだ",
+  "summary": "Mempelajari pola kata kerja transitif + ～てあります untuk kondisi yang sengaja disiapkan, ～ておきます untuk persiapan atau membiarkan kondisi, serta penggunaan まだ.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-30-v01",
+      "jp": "貼[は]ります",
+      "reading": "はります",
+      "romaji": "harimasu",
+      "meaning": "menempelkan",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "壁[かべ]にイベントのポスターが貼[は]ってあります。",
+        "romaji": "Kabe ni ibento no posutaa ga hatte arimasu.",
+        "meaning": "Di dinding sudah tertempel poster acara."
+      }
+    },
+    {
+      "id": "bab-30-v02",
+      "jp": "掛[か]けます",
+      "reading": "かけます",
+      "romaji": "kakemasu",
+      "meaning": "menggantungkan / mengunci",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "ホワイトボードの横[よこ]に時計[とけい]が掛[か]けてあります。",
+        "romaji": "Howaitoboodo no yoko ni tokei ga kakete arimasu.",
+        "meaning": "Di samping papan tulis tergantung jam."
+      }
+    },
+    {
+      "id": "bab-30-v03",
+      "jp": "飾[かざ]ります",
+      "reading": "かざります",
+      "romaji": "kazarimasu",
+      "meaning": "menghias / memajang",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "受付[うけつけ]に季節[きせつ]の花[はな]が飾[かざ]ってあります。",
+        "romaji": "Uketsuke ni kisetsu no hana ga kazatte arimasu.",
+        "meaning": "Di meja resepsionis dipajang bunga musiman."
+      }
+    },
+    {
+      "id": "bab-30-v04",
+      "jp": "並[なら]べます",
+      "reading": "ならべます",
+      "romaji": "narabemasu",
+      "meaning": "menata / menjajarkan",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "テーブルの上[うえ]に資料[しりょう]が並[なら]べてあります。",
+        "romaji": "Teeburu no ue ni shiryou ga narabete arimasu.",
+        "meaning": "Di atas meja sudah ditata materi rapat."
+      }
+    },
+    {
+      "id": "bab-30-v05",
+      "jp": "植[う]えます",
+      "reading": "うえます",
+      "romaji": "uemasu",
+      "meaning": "menanam",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "庭[にわ]の隅[すみ]に植木[うえき]が植[う]えてあります。",
+        "romaji": "Niwa no sumi ni ueki ga uete arimasu.",
+        "meaning": "Di sudut halaman sudah ditanam tanaman hias."
+      }
+    },
+    {
+      "id": "bab-30-v06",
+      "jp": "戻[もど]します",
+      "reading": "もどします",
+      "romaji": "modoshimasu",
+      "meaning": "mengembalikan (ke tempat semula)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "使[つか]ったあと、道具[どうぐ]を元[もと]の所[ところ]に戻[もど]しておきます。",
+        "romaji": "Tsukatta ato, dougu o moto no tokoro ni modoshite okimasu.",
+        "meaning": "Setelah dipakai, alatnya saya kembalikan ke tempat semula."
+      }
+    },
+    {
+      "id": "bab-30-v07",
+      "jp": "片[かた]づけます",
+      "reading": "かたづけます",
+      "romaji": "katazukemasu",
+      "meaning": "merapikan / membereskan",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "客[きゃく]が来[く]る前[まえ]に部屋[へや]を片[かた]づけておきました。",
+        "romaji": "Kyaku ga kuru mae ni heya o katazukete okimashita.",
+        "meaning": "Sebelum tamu datang, saya sudah merapikan kamar."
+      }
+    },
+    {
+      "id": "bab-30-v08",
+      "jp": "予約[よやく]します",
+      "reading": "よやくします",
+      "romaji": "yoyaku shimasu",
+      "meaning": "memesan / melakukan reservasi",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "来週[らいしゅう]のホテルをもう予約[よやく]してあります。",
+        "romaji": "Raishuu no hoteru o mou yoyaku shite arimasu.",
+        "meaning": "Hotel minggu depan sudah saya pesan."
+      }
+    },
+    {
+      "id": "bab-30-v09",
+      "jp": "準備[じゅんび]します",
+      "reading": "じゅんびします",
+      "romaji": "junbi shimasu",
+      "meaning": "mempersiapkan",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "発表[はっぴょう]のスライドを準備[じゅんび]しておきました。",
+        "romaji": "Happyou no suraido o junbi shite okimashita.",
+        "meaning": "Saya sudah menyiapkan slide presentasinya terlebih dahulu."
+      }
+    },
+    {
+      "id": "bab-30-v10",
+      "jp": "予定[よてい]",
+      "reading": "よてい",
+      "romaji": "yotei",
+      "meaning": "jadwal / rencana",
+      "pos": "kata benda",
+      "example": {
+        "jp": "カレンダーに今週[こんしゅう]の予定[よてい]が書[か]いてあります。",
+        "romaji": "Karendaa ni konshuu no yotei ga kaite arimasu.",
+        "meaning": "Di kalender sudah tertulis jadwal minggu ini."
+      }
+    },
+    {
+      "id": "bab-30-v11",
+      "jp": "案内書[あんないしょ]",
+      "reading": "あんないしょ",
+      "romaji": "annaisho",
+      "meaning": "buku panduan / brosur informasi",
+      "pos": "kata benda",
+      "example": {
+        "jp": "棚[たな]に旅行[りょこう]の案内書[あんないしょ]が置[お]いてあります。",
+        "romaji": "Tana ni ryokou no annaisho ga oite arimasu.",
+        "meaning": "Di rak sudah diletakkan buku panduan wisata."
+      }
+    },
+    {
+      "id": "bab-30-v12",
+      "jp": "カレンダー",
+      "reading": "カレンダー",
+      "romaji": "karendaa",
+      "meaning": "kalender",
+      "pos": "kata benda",
+      "example": {
+        "jp": "来月[らいげつ]のカレンダーを壁[かべ]に掛[か]けておきました。",
+        "romaji": "Raigetsu no karendaa o kabe ni kakete okimashita.",
+        "meaning": "Saya sudah menggantungkan kalender bulan depan di dinding."
+      }
+    },
+    {
+      "id": "bab-30-v13",
+      "jp": "ポスター",
+      "reading": "ポスター",
+      "romaji": "posutaa",
+      "meaning": "poster",
+      "pos": "kata benda",
+      "example": {
+        "jp": "入口[いりぐち]に新[あたら]しいポスターを貼[は]っておきます。",
+        "romaji": "Iriguchi ni atarashii posutaa o hatte okimasu.",
+        "meaning": "Saya akan menempelkan poster baru di pintu masuk sebagai persiapan."
+      }
+    },
+    {
+      "id": "bab-30-v14",
+      "jp": "植木[うえき]",
+      "reading": "うえき",
+      "romaji": "ueki",
+      "meaning": "tanaman hias / pohon taman",
+      "pos": "kata benda",
+      "example": {
+        "jp": "毎日[まいにち]植木[うえき]に水[みず]をやっています。",
+        "romaji": "Mainichi ueki ni mizu o yatte imasu.",
+        "meaning": "Setiap hari saya menyiram tanaman hias."
+      }
+    },
+    {
+      "id": "bab-30-v15",
+      "jp": "会議室[かいぎしつ]",
+      "reading": "かいぎしつ",
+      "romaji": "kaigishitsu",
+      "meaning": "ruang rapat",
+      "pos": "kata benda",
+      "example": {
+        "jp": "会議室[かいぎしつ]のいすはもう並[なら]べてあります。",
+        "romaji": "Kaigishitsu no isu wa mou narabete arimasu.",
+        "meaning": "Kursi di ruang rapat sudah ditata."
+      }
+    },
+    {
+      "id": "bab-30-v16",
+      "jp": "隅[すみ]",
+      "reading": "すみ",
+      "romaji": "sumi",
+      "meaning": "sudut / pojok",
+      "pos": "kata benda",
+      "example": {
+        "jp": "箱[はこ]を部屋[へや]の隅[すみ]に置[お]いておきます。",
+        "romaji": "Hako o heya no sumi ni oite okimasu.",
+        "meaning": "Kotaknya saya taruh di sudut kamar."
+      }
+    },
+    {
+      "id": "bab-30-v17",
+      "jp": "元[もと]の所[ところ]",
+      "reading": "もとのところ",
+      "romaji": "moto no tokoro",
+      "meaning": "tempat semula",
+      "pos": "frasa",
+      "example": {
+        "jp": "本[ほん]は元[もと]の所[ところ]に戻[もど]してください。",
+        "romaji": "Hon wa moto no tokoro ni modoshite kudasai.",
+        "meaning": "Tolong kembalikan buku ke tempat semula."
+      }
+    },
+    {
+      "id": "bab-30-v18",
+      "jp": "まだ",
+      "reading": "まだ",
+      "romaji": "mada",
+      "meaning": "masih (positif) / belum (negatif)",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "発表[はっぴょう]の練習[れんしゅう]はまだ終[お]わっていません。",
+        "romaji": "Happyou no renshuu wa mada owatte imasen.",
+        "meaning": "Latihan presentasinya belum selesai."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-30-g1",
+      "title": "他動詞 + てあります (Kondisi yang Sengaja Disiapkan)",
+      "formula": "KB + が + 他動詞 (kata kerja transitif) bentuk て + あります",
+      "explanation": "Menyatakan keadaan saat ini yang merupakan hasil tindakan sengaja seseorang demi tujuan tertentu (seperti persiapan atau informasi). Misalnya tulisan di papan tulis atau kursi yang sudah ditata.",
+      "nuanceOrTrap": "Beda dengan Bab 29 (自動詞 + ています): 窓が開いています hanya melaporkan fakta terbuka, sedangkan 窓が開けてあります menyiratkan 'sengaja dibuka oleh seseorang (mis. untuk sirkulasi udara)'.",
+      "examples": [
+        {
+          "jp": "メモ帳[ちょう]に電話番号[でんわばんごう]が{{書[か]いてあります}}。",
+          "romaji": "Memochou ni denwabangou ga kaite arimasu.",
+          "meaning": "Di buku catatan sudah tertulis nomor telepon."
+        },
+        {
+          "jp": "テーブルにお皿[さら]とコップが{{並[なら]べてあります}}。",
+          "romaji": "Teeburu ni osara to koppu ga narabete arimasu.",
+          "meaning": "Di meja sudah ditata piring dan gelas."
+        }
+      ]
+    },
+    {
+      "id": "bab-30-g2",
+      "title": "Vておきます (Melakukan Persiapan Sebelumnya)",
+      "formula": "KB + を + KK bentuk て + おきます",
+      "explanation": "Digunakan untuk menyatakan tindakan yang dilakukan terlebih dahulu sebagai persiapan menghadapi kegiatan berikutnya. Dalam percakapan kasual sering disingkat menjadi ～とく (mis. 買っておく → 買っとく).",
+      "nuanceOrTrap": "Perhatikan partikelnya: ～てあります memakai が (fokus pada hasil yang terlihat), sedangkan ～ておきます memakai を (fokus pada aksi persiapan yang dilakukan pelaku).",
+      "examples": [
+        {
+          "jp": "旅行[りょこう]の前[まえ]に、切符[きっぷ]を{{買[か]っておきます}}。",
+          "romaji": "Ryokou no mae ni, kippu o katte okimasu.",
+          "meaning": "Sebelum perjalanan, saya membeli tiketnya terlebih dahulu."
+        },
+        {
+          "jp": "昨日[きのう]のうちに資料[しりょう]をコピー{{しておきました}}。",
+          "romaji": "Kinou no uchi ni shiryou o kopii shite okimashita.",
+          "meaning": "Kemarin saya sudah memfotokopi materinya sebagai persiapan."
+        }
+      ]
+    },
+    {
+      "id": "bab-30-g3",
+      "title": "Vておきます (Membiarkan Suatu Kondisi)",
+      "formula": "そのままにしておきます ・ 開けておきます ・ 置いておきます",
+      "explanation": "Selain persiapan, ～ておきます juga dipakai untuk membiarkan suatu keadaan tetap seperti itu sementara waktu, karena sebentar lagi akan dipakai atau tidak perlu diubah.",
+      "nuanceOrTrap": "Sering muncul dalam percakapan kantor atau rumah saat merapikan barang: そのままにしておいてください (tolong biarkan begitu saja).",
+      "examples": [
+        {
+          "jp": "まだ使[つか]いますから、いすはこのままに{{しておいてください}}。",
+          "romaji": "Mada tsukaimasu kara, isu wa kono mama ni shite oite kudasai.",
+          "meaning": "Karena masih akan dipakai, tolong biarkan kursinya begini saja."
+        },
+        {
+          "jp": "暑[あつ]いですから、窓[まど]を開[あ]けて{{おきましょう}}。",
+          "romaji": "Atsui desu kara, mado o akete okimashou.",
+          "meaning": "Karena panas, mari biarkan jendelanya terbuka."
+        }
+      ]
+    },
+    {
+      "id": "bab-30-g4",
+      "title": "まだ (+ Positif 'Masih' & + Negatif 'Belum')",
+      "formula": "まだ + kalimat positif (masih) ・ まだ + ～ていません (belum)",
+      "explanation": "Kata keterangan まだ berubah artinya mengikuti bentuk predikat. Bersama kalimat positif berarti 'masih', dan bersama bentuk negatif ～ていません berarti 'belum' (dan saat menjawab singkat bisa memakai まだです).",
+      "nuanceOrTrap": "Jangan menjawab pertanyaan 「もう終わりましたか」 dengan いいえ、終わりませんでした! Gunakan いいえ、まだです atau いいえ、まだ終わっていません.",
+      "examples": [
+        {
+          "jp": "外[そと]は{{まだ}}雨[あめ]が降[ふ]っています。",
+          "romaji": "Soto wa mada ame ga futte imasu.",
+          "meaning": "Di luar masih turun hujan."
+        },
+        {
+          "jp": "会議[かいぎ]の資料[しりょう]は{{まだ}}届[とど]いて{{いません}}。",
+          "romaji": "Kaigi no shiryou wa mada todoite imasen.",
+          "meaning": "Materi rapatnya belum tiba."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Persiapan Rapat Pelanggan",
+    "context": "Fajar dan Hasegawa-san memeriksa ruang rapat satu jam sebelum tamu perusahaan datang.",
+    "lines": [
+      {
+        "speaker": "長谷川[はせがわ]",
+        "jp": "ファジャルさん、会議室[かいぎしつ]の準備[じゅんび]はもう進[すす]んでいますか。",
+        "romaji": "Fajaru-san, kaigishitsu no junbi wa mou susunde imasu ka.",
+        "meaning": "Fajar, apakah persiapan ruang rapatnya sudah berjalan?"
+      },
+      {
+        "speaker": "ファジャル",
+        "jp": "はい、いすは並[なら]べてありますし、テーブルに案内書[あんないしょ]も置[お]いてあります。",
+        "romaji": "Hai, isu wa narabete arimasu shi, teeburu ni annaisho mo oite arimasu.",
+        "meaning": "Ya, kursi sudah ditata dan buku panduan juga sudah diletakkan di meja."
+      },
+      {
+        "speaker": "長谷川[はせがわ]",
+        "jp": "助[たす]かります。飲[の]み物[もの]はどうしましょうか。",
+        "romaji": "Tasukarimasu. Nomimono wa dou shimashou ka.",
+        "meaning": "Sangat membantu. Bagaimana dengan minumannya?"
+      },
+      {
+        "speaker": "ファジャル",
+        "jp": "冷[つめ]たいお茶[ちゃ]を冷蔵庫[れいぞうこ]で冷[ひ]やしておきました。客[きゃく]が来[き]る前[まえ]に出[だ]しますね。",
+        "romaji": "Tsumetai ocha o reizouko de hiyashite okimashita. Kyaku ga kuru mae ni dashimasu ne.",
+        "meaning": "Saya sudah mendinginkan teh di kulkas. Akan saya keluarkan sebelum tamu tiba."
+      },
+      {
+        "speaker": "長谷川[はせがわ]",
+        "jp": "エアコンはもうつけてありますか。",
+        "romaji": "Eakon wa mou tsukete arimasu ka.",
+        "meaning": "Apakah AC-nya sudah dinyalakan?"
+      },
+      {
+        "speaker": "ファジャル",
+        "jp": "あっ、まだです。すぐつけておきます。あ、このプロジェクターはこのままにしておいていいですか。",
+        "romaji": "A', mada desu. Sugu tsukete okimasu. A, kono purojekutaa wa kono mama ni shite oite ii desu ka.",
+        "meaning": "Oh, belum. Segera saya nyalakan. Oiya, proyektor ini boleh dibiarkan begini saja?"
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-30-mc1",
+      "question": "Kalimat mana yang menunjukkan tulisan jadwal sengaja dibuat seseorang di papan?",
+      "options": [
+        "ボードに予定を書いています。",
+        "ボードに予定を書きます。",
+        "ボードで予定が書かれています。",
+        "ボードに予定が書いてあります。"
+      ],
+      "answerIndex": 3,
+      "explanation": "他動詞 (書いて) + あります dengan partikel が menyatakan keadaan yang sengaja disiapkan."
+    },
+    {
+      "id": "bab-30-mc2",
+      "question": "Jawaban paling tepat untuk 「もうホテルを予約しましたか。」 jika belum memesan adalah...",
+      "options": [
+        "いいえ、まだ予約していません。",
+        "いいえ、予約しませんでした。",
+        "いいえ、もう予約していません。",
+        "いいえ、まだ予約します。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Menjawab 'belum' untuk pertanyaan もう～ましたか memakai まだ + bentuk negatif ～ていません."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-30-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「片づけます」?",
+      "promptJp": "帰[かえ]る前[まえ]に机[つくえ]の上[うえ]を{{片[かた]づけて}}おきます。",
+      "promptRomaji": "Kaeru mae ni tsukue no ue o katazukete okimasu.",
+      "options": [
+        "Mengembalikan",
+        "Merapikan / membereskan",
+        "Memajang",
+        "Mencatat"
+      ],
+      "answerIndex": 1,
+      "explanation": "片づけます (かたづけます) artinya merapikan atau membereskan barang."
+    },
+    {
+      "id": "bab-30-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「予定」?",
+      "promptJp": "カレンダーに今週の予定が書いてあります。",
+      "promptRomaji": "Karendaa ni konshuu no ____ ga kaite arimasu.",
+      "options": [
+        "よじょう",
+        "よってい",
+        "よやく",
+        "よてい"
+      ],
+      "answerIndex": 3,
+      "explanation": "予定 dibaca よてい (yotei) yang artinya rencana atau jadwal."
+    },
+    {
+      "id": "bab-30-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「お客さんが来る前に、果物を買って＿＿。」",
+      "options": [
+        "おきます",
+        "あります",
+        "みます",
+        "しまいます"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tindakan membeli buah sebagai persiapan sebelum tamu datang memakai Vて + おきます."
+    },
+    {
+      "id": "bab-30-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat dengan partikel yang benar untuk pola ～てあります.",
+      "options": [
+        "壁にポスターを貼ってあります。",
+        "壁でポスターが貼ってあります。",
+        "壁にポスターが貼ってあります。",
+        "壁はポスターに貼ってあります。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pada pola 他動詞 + てあります, objek hasil persiapan ditandai partikel が (ポスターが貼ってあります)."
+    },
+    {
+      "id": "bab-30-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "tata-bahasa",
+      "prompt": "Apa maksud ucapan 「はさみはそのままにしておいてください」?",
+      "options": [
+        "Tolong kembalikan guntingnya ke laci.",
+        "Tolong cuci guntingnya sekarang.",
+        "Tolong beli gunting yang baru.",
+        "Tolong biarkan guntingnya seperti itu saja."
+      ],
+      "answerIndex": 3,
+      "explanation": "そのままにしておいてください artinya tolong biarkan kondisinya tetap seperti itu (tidak perlu dibereskan dulu)."
+    },
+    {
+      "id": "bab-30-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat tentang kondisi sengaja disiapkan!",
+      "meaningHint": "Di meja resepsionis sudah dipajang bunga.",
+      "tokens": [
+        "受付[うけつけ]に",
+        "きれいな",
+        "花[はな]が",
+        "飾[かざ]って",
+        "あります。"
+      ],
+      "answerJp": "受付[うけつけ]にきれいな花[はな]が飾[かざ]ってあります。",
+      "answerRomaji": "Uketsuke ni kirei na hana ga kazatte arimasu.",
+      "explanation": "Lokasi (受付に), objek dengan が (きれいな花が), diikuti kata kerja transitif て + あります (飾ってあります)."
+    },
+    {
+      "id": "bab-30-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-30",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat persiapan sebelum rapat!",
+      "meaningHint": "Saya akan membaca materinya terlebih dahulu sebelum rapat.",
+      "tokens": [
+        "会議[かいぎ]の",
+        "前[まえ]に",
+        "資料[しりょう]を",
+        "読[よ]んで",
+        "おきます。"
+      ],
+      "answerJp": "会議[かいぎ]の前[まえ]に資料[しりょう]を読[よ]んでおきます。",
+      "answerRomaji": "Kaigi no mae ni shiryou o yonde okimasu.",
+      "explanation": "Waktu persiapan (会議の前に), objek (資料を), lalu 読んでおきます."
+    }
+  ]
+}

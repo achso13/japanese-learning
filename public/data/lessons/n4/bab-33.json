@@ -1,0 +1,518 @@
+{
+  "id": "bab-33",
+  "number": 33,
+  "level": "N4",
+  "title": "Perintah, Larangan & Kutipan",
+  "titleJp": "命令形・禁止形と引用",
+  "summary": "Memahami bentuk perintah (命令形) dan larangan (禁止形 な), membaca rambu dengan ～と書いてあります, menjelaskan makna dengan ～という意味です, serta menyampaikan ucapan dengan ～と言っていました.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-33-v01",
+      "jp": "逃[に]げます",
+      "reading": "にげます",
+      "romaji": "nigemasu",
+      "meaning": "melarikan diri",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "火事[かじ]のときはすぐ外[そと]へ逃[に]げろ！",
+        "romaji": "Kaji no toki wa sugu soto e nigero!",
+        "meaning": "Saat kebakaran, segera lari keluar!"
+      }
+    },
+    {
+      "id": "bab-33-v02",
+      "jp": "騒[さわ]ぎます",
+      "reading": "さわぎます",
+      "romaji": "sawagimasu",
+      "meaning": "membuat keributan / berisik",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "病院[びょういん]の中[なか]で騒[さわ]ぐな。",
+        "romaji": "Byouin no naka de sawagu na.",
+        "meaning": "Jangan membuat keributan di dalam rumah sakit."
+      }
+    },
+    {
+      "id": "bab-33-v03",
+      "jp": "諦[あきら]めます",
+      "reading": "あきらめます",
+      "romaji": "akiramemasu",
+      "meaning": "menyerah",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "まだ時間[じかん]があるから、諦[あきら]めるな！",
+        "romaji": "Mada jikan ga aru kara, akirameru na!",
+        "meaning": "Masih ada waktu, jangan menyerah!"
+      }
+    },
+    {
+      "id": "bab-33-v04",
+      "jp": "投[な]げます",
+      "reading": "なげます",
+      "romaji": "nagemasu",
+      "meaning": "melempar",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "試合[しあい]で監督[かんとく]が「もっと強[つよ]く投[な]げろ」と叫[さけ]びました。",
+        "romaji": "Shiai de kantoku ga 'motto tsuyoku nagero' to sakebimashita.",
+        "meaning": "Saat pertandingan, pelatih berteriak 'lempar lebih kuat lagi!'."
+      }
+    },
+    {
+      "id": "bab-33-v05",
+      "jp": "守[まも]ります",
+      "reading": "まもります",
+      "romaji": "mamorimasu",
+      "meaning": "mematuhi / menjaga",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "交通[こうつう]の規則[きそく]をきちんと守[まも]ってください。",
+        "romaji": "Koutsuu no kisoku o kichinto mamotte kudasai.",
+        "meaning": "Tolong patuhi peraturan lalu lintas dengan baik."
+      }
+    },
+    {
+      "id": "bab-33-v06",
+      "jp": "伝[つた]えます",
+      "reading": "つたえます",
+      "romaji": "tsutaemasu",
+      "meaning": "menyampaikan (pesan)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "森[もり]さんに明日[あした]の会議[かいぎ]の時間[じかん]を伝[つた]えてください。",
+        "romaji": "Mori-san ni ashita no kaigi no jikan o tsutaete kudasai.",
+        "meaning": "Tolong sampaikan waktu rapat besok kepada Pak Mori."
+      }
+    },
+    {
+      "id": "bab-33-v07",
+      "jp": "気[き]をつけます",
+      "reading": "きをつけます",
+      "romaji": "ki o tsukemasu",
+      "meaning": "berhati-hati",
+      "pos": "ekspresi / kata kerja",
+      "example": {
+        "jp": "足元[あしもと]に気[き]をつけて歩[ある]いてください。",
+        "romaji": "Ashimoto ni ki o tsukete aruite kudasai.",
+        "meaning": "Tolong berjalan sambil berhati-hati melihat langkah kaki."
+      }
+    },
+    {
+      "id": "bab-33-v08",
+      "jp": "駐車[ちゅうしゃ]",
+      "reading": "ちゅうしゃ",
+      "romaji": "chuusha",
+      "meaning": "parkir (mobil)",
+      "pos": "kata benda",
+      "example": {
+        "jp": "ここに車[くるま]を駐車[ちゅうしゃ]しないでください。",
+        "romaji": "Koko ni kuruma o chuusha shinaide kudasai.",
+        "meaning": "Tolong jangan memarkir mobil di sini."
+      }
+    },
+    {
+      "id": "bab-33-v09",
+      "jp": "禁止[きんし]",
+      "reading": "きんし",
+      "romaji": "kinshi",
+      "meaning": "larangan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "「写真禁止[しゃしんきんし]」と壁[かべ]に書[か]いてあります。",
+        "romaji": "'Shashin kinshi' to kabe ni kaite arimasu.",
+        "meaning": "Di dinding tertulis 'Dilarang memotret'."
+      }
+    },
+    {
+      "id": "bab-33-v10",
+      "jp": "立[た]ち入[い]り禁止[きんし]",
+      "reading": "たちいりきんし",
+      "romaji": "tachiiri kinshi",
+      "meaning": "dilarang masuk",
+      "pos": "frasa / tanda",
+      "example": {
+        "jp": "「立[た]ち入[い]り禁止[きんし]」は入[はい]ってはいけないという意味[いみ]です。",
+        "romaji": "'Tachiiri kinshi' wa haitte wa ikenai to iu imi desu.",
+        "meaning": "'Tachiiri kinshi' artinya tidak boleh masuk."
+      }
+    },
+    {
+      "id": "bab-33-v11",
+      "jp": "非常口[ひじょうぐち]",
+      "reading": "ひじょうぐち",
+      "romaji": "hijouguchi",
+      "meaning": "pintu darurat",
+      "pos": "kata benda",
+      "example": {
+        "jp": "ホテルに着[つ]いたら、非常口[ひじょうぐち]の場所[ばしょ]を確認[かくにん]します。",
+        "romaji": "Hoteru ni tsuitara, hijouguchi no basho o kakunin shimasu.",
+        "meaning": "Begitu tiba di hotel, saya mengecek lokasi pintu darurat."
+      }
+    },
+    {
+      "id": "bab-33-v12",
+      "jp": "規則[きそく]",
+      "reading": "きそく",
+      "romaji": "kisoku",
+      "meaning": "peraturan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "寮[りょう]の規則[きそく]は玄関[げんかん]に貼[は]ってあります。",
+        "romaji": "Ryou no kisoku wa genkan ni hatte arimasu.",
+        "meaning": "Peraturan asrama ditempel di pintu masuk."
+      }
+    },
+    {
+      "id": "bab-33-v13",
+      "jp": "意味[いみ]",
+      "reading": "いみ",
+      "romaji": "imi",
+      "meaning": "arti / makna",
+      "pos": "kata benda",
+      "example": {
+        "jp": "このマークはどんな意味[いみ]ですか。",
+        "romaji": "Kono maaku wa donna imi desu ka.",
+        "meaning": "Apa arti tanda ini?"
+      }
+    },
+    {
+      "id": "bab-33-v14",
+      "jp": "マーク",
+      "reading": "マーク",
+      "romaji": "maaku",
+      "meaning": "tanda / simbol",
+      "pos": "kata benda",
+      "example": {
+        "jp": "緑[みどり]のマークは非常口[ひじょうぐち]のマークです。",
+        "romaji": "Midori no maaku wa hijouguchi no maaku desu.",
+        "meaning": "Simbol hijau itu adalah tanda pintu darurat."
+      }
+    },
+    {
+      "id": "bab-33-v15",
+      "jp": "地震[じしん]",
+      "reading": "じしん",
+      "romaji": "jishin",
+      "meaning": "gempa bumi",
+      "pos": "kata benda",
+      "example": {
+        "jp": "地震[じしん]のときはエレベーターを使[つか]うなと教[おそ]わりました。",
+        "romaji": "Jishin no toki wa erebeetaa o tsukau na to osowarimashita.",
+        "meaning": "Saya diajari bahwa saat gempa jangan menggunakan lift."
+      }
+    },
+    {
+      "id": "bab-33-v16",
+      "jp": "警官[けいかん]",
+      "reading": "けいかん",
+      "romaji": "keikan",
+      "meaning": "polisi",
+      "pos": "kata benda",
+      "example": {
+        "jp": "警官[けいかん]が「ここで止[と]まれ」と言[い]っています。",
+        "romaji": "Keikan ga 'koko de tomare' to itte imasu.",
+        "meaning": "Polisi sedang berkata 'berhenti di sini'."
+      }
+    },
+    {
+      "id": "bab-33-v17",
+      "jp": "ボール",
+      "reading": "ボール",
+      "romaji": "booru",
+      "meaning": "bola",
+      "pos": "kata benda",
+      "example": {
+        "jp": "公園[こうえん]でボールを使[つか]うなと注意[ちゅうい]されました。",
+        "romaji": "Kouen de booru o tsukau na to chuui saremashita.",
+        "meaning": "Saya ditegur agar tidak memakai bola di taman."
+      }
+    },
+    {
+      "id": "bab-33-v18",
+      "jp": "丁寧[ていねい]な",
+      "reading": "ていねいな",
+      "romaji": "teinei na",
+      "meaning": "sopan / teliti",
+      "pos": "kata sifat-na",
+      "example": {
+        "jp": "お客様[きゃくさま]には丁寧[ていねい]な言葉[ことば]を使[つか]いましょう。",
+        "romaji": "Okyakusama ni wa teinei na kotoba o tsukaimashou.",
+        "meaning": "Mari gunakan bahasa yang sopan kepada pelanggan."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-33-g1",
+      "title": "命令形 (Perintah) & 禁止形 な (Larangan)",
+      "formula": "命令形: Gr I -u→-e / Gr II -ru→-ro / する→しろ / 来る→来い ・ 禁止形: V辞書形 + な",
+      "explanation": "Digunakan dalam kondisi darurat, rambu lalu lintas, sorakan olahraga, atau kutipan perintah tegas. Bentuk perintah sangat kuat dan kasar jika diucapkan sembarangan dalam percakapan biasa.",
+      "nuanceOrTrap": "Jangan memakai 命令形 atau 禁止形 な kepada teman sopan maupun atasan! Dalam kehidupan sehari-hari, kita lebih sering menjumpainya pada rambu (止まれ = berhenti!) atau ketika mengutip ucapan orang lain dengan と.",
+      "examples": [
+        {
+          "jp": "そこに「{{止[と]まれ}}」という標識[ひょうしき]があります。",
+          "romaji": "Soko ni 'tomare' to iu hyoushiki ga arimasu.",
+          "meaning": "Di sana ada rambu bertuliskan 'Berhenti!'."
+        },
+        {
+          "jp": "危[あぶ]ない！この線[せん]から前[まえ]に{{入[はい]るな}}！",
+          "romaji": "Abunai! Kono sen kara mae ni hairu na!",
+          "meaning": "Bahaya! Jangan masuk melewati garis ini!"
+        },
+        {
+          "jp": "試合[しあい]でみんなが「{{走[はし]れ}}！{{頑張[がんば]れ}}！」と応援[おうえん]しました。",
+          "romaji": "Shiai de minna ga 'hashire! ganbare!' to ouen shimashita.",
+          "meaning": "Saat pertandingan semua orang bersorak 'Lari! Semangat!'."
+        }
+      ]
+    },
+    {
+      "id": "bab-33-g2",
+      "title": "～と書いてあります (Tertulis Bahwa...)",
+      "formula": "「Kalimat / Kata」 + と書いてあります",
+      "explanation": "Digunakan untuk melaporkan isi tulisan yang tertera di papan pengumuman, rambu jalan, formulir, label kemasan, atau layar.",
+      "nuanceOrTrap": "Partikel yang dipakai sebelum 書いてあります adalah と (kutipan), bukan を.",
+      "examples": [
+        {
+          "jp": "ドアに「{{準備中[じゅんびちゅう]}}」{{と書[か]いてあります}}。",
+          "romaji": "Doa ni 'junbichuu' to kaite arimasu.",
+          "meaning": "Di pintu tertulis 'Sedang persiapan / Belum buka'."
+        },
+        {
+          "jp": "この箱[はこ]に「{{壊[こわ]れやすい}}」{{と書[か]いてあります}}。",
+          "romaji": "Kono hako ni 'kowareyasui' to kaite arimasu.",
+          "meaning": "Di kotak ini tertulis 'Mudah pecah'."
+        }
+      ]
+    },
+    {
+      "id": "bab-33-g3",
+      "title": "～という意味です (Artinya Adalah...)",
+      "formula": "普通形 (KS-na / KB tanpa だ) + という意味です",
+      "explanation": "Digunakan untuk menjelaskan definisi atau arti dari suatu kata, istilah kanji, rambu, atau simbol.",
+      "nuanceOrTrap": "Untuk menanyakan arti suatu tanda atau kata dalam bahasa Jepang, gunakan 「～はどういう意味ですか」.",
+      "examples": [
+        {
+          "jp": "「駐車禁止[ちゅうしゃきんし]」はここに車[くるま]を{{止[と]めてはいけないという意味[いみ]です}}。",
+          "romaji": "'Chuusha kinshi' wa koko ni kuruma o tomete wa ikenai to iu imi desu.",
+          "meaning": "'Chuusha kinshi' artinya tidak boleh memarkir mobil di sini."
+        },
+        {
+          "jp": "このマークは「{{押[お]すな}}」{{という意味[いみ]です}}。",
+          "romaji": "Kono maaku wa 'osu na' to iu imi desu.",
+          "meaning": "Tanda ini artinya 'Jangan ditekan'."
+        }
+      ]
+    },
+    {
+      "id": "bab-33-g4",
+      "title": "～と言っていました (Menyampaikan Ucapan)",
+      "formula": "Orang + は + 普通形 / 「Kutipan」 + と言っていました",
+      "explanation": "Dipakai untuk menyampaikan kembali apa yang pernah diucapkan orang lain kepada lawan bicara. Saat mengutip secara tidak langsung, gunakan bentuk biasa (普通形) sebelum と.",
+      "nuanceOrTrap": "Bentuk と言っていました (bukan と言いました) terdengar lebih natural saat menyampaikan pesan atau berita dari orang lain yang isinya masih berlaku sekarang.",
+      "examples": [
+        {
+          "jp": "西村[にしむら]さんは明日[あした]の会議[かいぎ]に{{遅[おく]れると言[い]っていました}}。",
+          "romaji": "Nishimura-san wa ashita no kaigi ni okureru to itte imashita.",
+          "meaning": "Bu Nishimura bilang beliau akan terlambat pada rapat besok."
+        },
+        {
+          "jp": "店長[てんちょう]は今日[きょう]は{{休[やす]みだと言[い]っていました}}。",
+          "romaji": "Tenchou wa kyou wa yasumi da to itte imashita.",
+          "meaning": "Manajer toko bilang hari ini libur."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Membaca Rambu di Area Konstruksi",
+    "context": "Ayu dan Takeda-san sedang berjalan menuju stasiun melewati area perbaikan jalan.",
+    "lines": [
+      {
+        "speaker": "アユ",
+        "jp": "武田[たけだ]さん、あの赤[あか]い看板[かんばん]に「立[た]ち入[い]り禁止[きんし]」と書[か]いてありますね。",
+        "romaji": "Takeda-san, ano akai kanban ni 'tachiiri kinshi' to kaite arimasu ne.",
+        "meaning": "Pak Takeda, di papan merah itu tertulis 'tachiiri kinshi' ya."
+      },
+      {
+        "speaker": "武田[たけだ]",
+        "jp": "ええ、ここからは危[あぶ]ないから「入[はい]るな」という意味[いみ]ですよ。",
+        "romaji": "Ee, koko kara wa abunai kara 'hairu na' to iu imi desu yo.",
+        "meaning": "Ya, artinya 'jangan masuk' karena mulai dari sini berbahaya."
+      },
+      {
+        "speaker": "アユ",
+        "jp": "なるほど。下[した]にも「足元注意[あしもとちゅうい]」と書[か]いてありますね。",
+        "romaji": "Naruhodo. Shita ni mo 'ashimoto chuui' to kaite arimasu ne.",
+        "meaning": "Begitu ya. Di bawah juga tertulis 'ashimoto chuui'."
+      },
+      {
+        "speaker": "武田[たけだ]",
+        "jp": "それは足元[あしもと]に気[き]をつけろ、という意味[いみ]です。右[みぎ]の道[みち]を歩[ある]きましょう。",
+        "romaji": "Sore wa ashimoto ni ki o tsukero, to iu imi desu. Migi no michi o arukimashou.",
+        "meaning": "Itu artinya berhati-hatilah dengan langkah kakimu. Mari jalan lewat jalur kanan."
+      },
+      {
+        "speaker": "アユ",
+        "jp": "あっ、そうだ。田中[たなか]さんじゃなくて井上[いのうえ]さんが、会議[かいぎ]が三十分[さんじゅっぷん]遅[おく]れると言[い]っていました。",
+        "romaji": "A', sou da. Tanaka-san ja nakute Inoue-san ga, kaigi ga sanjuppun okureru to itte imashita.",
+        "meaning": "Oh iya. Bukan Pak Tanaka, melainkan Bu Inoue yang tadi bilang rapatnya mundur 30 menit."
+      },
+      {
+        "speaker": "武田[たけだ]",
+        "jp": "伝[つた]えてくれてありがとう。それなら急[いそ]がなくて大丈夫[だいじょうぶ]ですね。",
+        "romaji": "Tsutaete kurete arigatou. Sore nara isoganakute daijoubu desu ne.",
+        "meaning": "Terima kasih sudah menyampaikan. Kalau begitu tidak perlu terburu-buru ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-33-mc1",
+      "question": "Bentuk larangan (禁止形) dari 「触ります」 (menyentuh) adalah...",
+      "options": [
+        "触れ！",
+        "触るな！",
+        "触らない！",
+        "触りな！"
+      ],
+      "answerIndex": 1,
+      "explanation": "禁止形 selalu dibentuk dari KK bentuk kamus (触る) + な → 触るな！"
+    },
+    {
+      "id": "bab-33-mc2",
+      "question": "Pilih cara paling tepat untuk menanyakan arti sebuah rambu dalam bahasa Jepang.",
+      "options": [
+        "このマークを伝えろ。",
+        "このマークはなんと言っていましたか。",
+        "このマークと書いてありますか。",
+        "このマークはどういう意味ですか。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk menanyakan arti istilah atau rambu, gunakan 「～はどういう意味ですか」."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-33-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「諦めます」?",
+      "promptJp": "難[むずか]しくても、すぐに{{諦[あきら]めないで}}ください。",
+      "promptRomaji": "Muzukashikute mo, sugu ni akiramenaide kudasai.",
+      "options": [
+        "Melarikan diri",
+        "Mengeluh",
+        "Beristirahat",
+        "Menyerah"
+      ],
+      "answerIndex": 3,
+      "explanation": "諦めます (あきらめます) artinya menyerah."
+    },
+    {
+      "id": "bab-33-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「非常口」?",
+      "promptJp": "あそこに緑の非常口があります。",
+      "promptRomaji": "Asoko ni midori no ____ ga arimasu.",
+      "options": [
+        "ひじょうこう",
+        "ひじょうぐち",
+        "びじょうぐち",
+        "ふじょうぐち"
+      ],
+      "answerIndex": 1,
+      "explanation": "非常口 dibaca ひじょうぐち (hijouguchi) yang artinya pintu darurat."
+    },
+    {
+      "id": "bab-33-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "tata-bahasa",
+      "prompt": "Bentuk perintah (命令形) dari kata kerja 「来ます」 (datang) adalah...",
+      "options": [
+        "来い (koi)",
+        "来ろ (kiro)",
+        "来れ (kure)",
+        "来るな (kuru na)"
+      ],
+      "answerIndex": 0,
+      "explanation": "来る adalah kata kerja Golongan III (tidak beraturan) yang bentuk 命令形-nya adalah 来い (こい / koi)."
+    },
+    {
+      "id": "bab-33-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「壁に『写真撮影禁止』＿＿書いてあります。」",
+      "options": [
+        "を",
+        "に",
+        "と",
+        "が"
+      ],
+      "answerIndex": 2,
+      "explanation": "Isi tulisan yang dikutip sebelum 書いてあります selalu ditandai dengan partikel と."
+    },
+    {
+      "id": "bab-33-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat tidak langsung yang tepat untuk menyampaikan bahwa 'Budi bilang dia sibuk hari ini'.",
+      "options": [
+        "ブディさんは今日は忙しいという意味です。",
+        "ブディさんは今日は忙しいと言っていました。",
+        "ブディさんは今日は忙しいと書いてあります。",
+        "ブディさんは今日は忙しいと言わろ。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Menyampaikan ucapan orang lain memakai 普通形 + と言っていました."
+    },
+    {
+      "id": "bab-33-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat penjelasan makna rambu berikut!",
+      "meaningHint": "Tanda ini artinya 'dilarang masuk'.",
+      "tokens": [
+        "このマークは",
+        "「入[はい]るな」",
+        "という",
+        "意味[いみ]です。"
+      ],
+      "answerJp": "このマークは「入[はい]るな」という意味[いみ]です。",
+      "answerRomaji": "Kono maaku wa 'hairu na' to iu imi desu.",
+      "explanation": "Topik (このマークは) diikuti kutipan makna + という意味です."
+    },
+    {
+      "id": "bab-33-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-33",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat kutipan tidak langsung berikut!",
+      "meaningHint": "Bu Sato bilang besok beliau tidak bisa datang.",
+      "tokens": [
+        "佐藤[さとう]さんは",
+        "明日[あした]",
+        "来[こ]られないと",
+        "言[い]っていました。"
+      ],
+      "answerJp": "佐藤[さとう]さんは明日[あした]来[こ]られないと言[い]っていました。",
+      "answerRomaji": "Satou-san wa ashita korarenai to itte imashita.",
+      "explanation": "Subjek (佐藤さんは), keterangan waktu + bentuk biasa negatif potensial (明日来られないと), lalu 言っていました."
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "id": "bab-16",
+  "number": 16,
+  "level": "N5",
+  "title": "Menyambung Kalimat",
+  "titleJp": "文の接続",
+  "summary": "Belajar merangkai beberapa aktivitas berurutan dengan bentuk て dan てから, menyambung kata sifat (くて / で), mendeskripsikan ciri bagian dengan N1はN2がAdj, serta menanyakan cara dengan どうやって.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-16-v01",
+      "jp": "乗[の]ります",
+      "reading": "のります",
+      "romaji": "norimasu",
+      "meaning": "naik (kendaraan)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "朝[あさ] 駅[えき]で 地下鉄[ちかてつ]に 乗[の]ります。",
+        "romaji": "Asa eki de chikatetsu ni norimasu.",
+        "meaning": "Pagi hari saya naik kereta bawah tanah di stasiun."
+      }
+    },
+    {
+      "id": "bab-16-v02",
+      "jp": "降[お]ります",
+      "reading": "おります",
+      "romaji": "orimasu",
+      "meaning": "turun (kendaraan)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "次[つぎ]の 駅[えき]で 電車[でんしゃ]を 降[お]ります。",
+        "romaji": "Tsugi no eki de densha o orimasu.",
+        "meaning": "Saya turun dari kereta di stasiun berikutnya."
+      }
+    },
+    {
+      "id": "bab-16-v03",
+      "jp": "乗[の]り換[か]えます",
+      "reading": "のりかえます",
+      "romaji": "norikaemasu",
+      "meaning": "ganti / transfer (kendaraan)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "新宿[しんじゅく]で バスに 乗[の]り換[か]えて ください。",
+        "romaji": "Shinjuku de basu ni norikaete kudasai.",
+        "meaning": "Tolong ganti ke bus di Shinjuku."
+      }
+    },
+    {
+      "id": "bab-16-v04",
+      "jp": "浴[あ]びます",
+      "reading": "あびます",
+      "romaji": "abimasu",
+      "meaning": "mandi (shower)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "夜[よる] シャワーを 浴[あ]びてから 寝[ね]ます。",
+        "romaji": "Yoru shawaa o abite kara nemasu.",
+        "meaning": "Malam hari setelah mandi shower saya tidur."
+      }
+    },
+    {
+      "id": "bab-16-v05",
+      "jp": "入[い]れます",
+      "reading": "いれます",
+      "romaji": "iremasu",
+      "meaning": "memasukkan",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "ここに お金[かね]を 入[い]れて ください。",
+        "romaji": "Koko ni okane o irete kudasai.",
+        "meaning": "Tolong masukkan uang ke sini."
+      }
+    },
+    {
+      "id": "bab-16-v06",
+      "jp": "出[だ]します",
+      "reading": "だします",
+      "romaji": "dashimasu",
+      "meaning": "mengeluarkan / menarik / mengirim",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "銀行[ぎんこう]で お金[かね]を 出[だ]してから 買[か]い物[もの]します。",
+        "romaji": "Ginkou de okane o dashite kara kaimono shimasu.",
+        "meaning": "Setelah menarik uang di bank, saya berbelanja."
+      }
+    },
+    {
+      "id": "bab-16-v07",
+      "jp": "押[お]します",
+      "reading": "おします",
+      "romaji": "oshimasu",
+      "meaning": "menekan (tombol)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "青[あお]い ボタンを 押[お]すと 切符[きっぷ]が 出[で]ます。",
+        "romaji": "Aoi botan o osu to kippu ga demasu.",
+        "meaning": "Kalau menekan tombol biru, tiketnya keluar."
+      }
+    },
+    {
+      "id": "bab-16-v08",
+      "jp": "若[わか]い",
+      "reading": "わかい",
+      "romaji": "wakai",
+      "meaning": "muda",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "あの 先生[せんせい]は 若[わか]くて 元気[げんき]です。",
+        "romaji": "Ano sensei wa wakakute genki desu.",
+        "meaning": "Guru itu muda dan bersemangat."
+      }
+    },
+    {
+      "id": "bab-16-v09",
+      "jp": "長[なが]い",
+      "reading": "ながい",
+      "romaji": "nagai",
+      "meaning": "panjang",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "リナさんは 髪[かみ]が 長[なが]いです。",
+        "romaji": "Rina-san wa kami ga nagai desu.",
+        "meaning": "Rina berambut panjang."
+      }
+    },
+    {
+      "id": "bab-16-v10",
+      "jp": "短[みじか]い",
+      "reading": "みじかい",
+      "romaji": "mijikai",
+      "meaning": "pendek",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "この ズボンは 少[すこ]し 短[みじか]いです。",
+        "romaji": "Kono zubon wa sukoshi mijikai desu.",
+        "meaning": "Celana ini agak pendek."
+      }
+    },
+    {
+      "id": "bab-16-v11",
+      "jp": "明[あか]るい",
+      "reading": "あかるい",
+      "romaji": "akarui",
+      "meaning": "terang / ceria",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "この 教室[きょうしつ]は 広[ひろ]くて 明[あか]るいです。",
+        "romaji": "Kono kyoushitsu wa hirokute akarui desu.",
+        "meaning": "Ruang kelas ini luas dan terang."
+      }
+    },
+    {
+      "id": "bab-16-v12",
+      "jp": "暗[くら]い",
+      "reading": "くらい",
+      "romaji": "kurai",
+      "meaning": "gelap",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "夜[よる]の 道[みち]は 暗[くら]くて 危[あぶ]ないです。",
+        "romaji": "Yoru no michi wa kurakute abunai desu.",
+        "meaning": "Jalan di malam hari gelap dan berbahaya."
+      }
+    },
+    {
+      "id": "bab-16-v13",
+      "jp": "背[せ]",
+      "reading": "せ",
+      "romaji": "se",
+      "meaning": "tinggi badan / punggung",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "弟[おとうと]は 背[せ]が 高[たか]いです。",
+        "romaji": "Otouto wa se ga takai desu.",
+        "meaning": "Adik laki-laki saya badannya tinggi."
+      }
+    },
+    {
+      "id": "bab-16-v14",
+      "jp": "髪[かみ]",
+      "reading": "かみ",
+      "romaji": "kami",
+      "meaning": "rambut",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あの 女[おんな]の 人[ひと]は 髪[かみ]が 黒[くろ]いです。",
+        "romaji": "Ano onna no hito wa kami ga kuroi desu.",
+        "meaning": "Wanita itu berambut hitam."
+      }
+    },
+    {
+      "id": "bab-16-v15",
+      "jp": "頭[あたま]",
+      "reading": "あたま",
+      "romaji": "atama",
+      "meaning": "kepala",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "佐藤[さとう]さんは 頭[あたま]が いいです。",
+        "romaji": "Satou-san wa atama ga ii desu.",
+        "meaning": "Sato orangnya pintar."
+      }
+    },
+    {
+      "id": "bab-16-v16",
+      "jp": "地下鉄[ちかてつ]",
+      "reading": "ちかてつ",
+      "romaji": "chikatetsu",
+      "meaning": "kereta bawah tanah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "地下鉄[ちかてつ]は 速[はや]くて 便利[べんり]です。",
+        "romaji": "Chikatetsu wa hayakute benri desu.",
+        "meaning": "Kereta bawah tanah cepat dan praktis."
+      }
+    },
+    {
+      "id": "bab-16-v17",
+      "jp": "空港[くうこう]",
+      "reading": "くうこう",
+      "romaji": "kuukou",
+      "meaning": "bandara",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "空港[くうこう]まで どうやって 行[い]きますか。",
+        "romaji": "Kuukou made douyatte ikimasu ka.",
+        "meaning": "Bagaimana cara pergi ke bandara?"
+      }
+    },
+    {
+      "id": "bab-16-v18",
+      "jp": "どうやって",
+      "reading": "どうやって",
+      "romaji": "douyatte",
+      "meaning": "dengan cara bagaimana",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "この 機械[きかい]は どうやって 使[つか]いますか。",
+        "romaji": "Kono kikai wa douyatte tsukaimasu ka.",
+        "meaning": "Bagaimana cara menggunakan mesin ini?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-16-g1",
+      "title": "Urutan Kegiatan: V1て、V2て、V3",
+      "formula": "Kata Kerja 1 (て)、Kata Kerja 2 (て)、Kata Kerja 3",
+      "explanation": "Untuk merangkai dua atau lebih tindakan sesuai urutan waktu, ubah kata kerja sebelumnya ke bentuk て. Waktu kalimat (sekarang/lampau/keinginan) ditentukan sepenuhnya oleh kata kerja paling akhir.",
+      "nuanceOrTrap": "Jangan menaruh bentuk lampau ～ました di tengah rantai. Misalnya 'Kemarin bangun lalu makan' adalah 昨日起きて、朝ごはんを食べました (bukan 起きましたて).",
+      "examples": [
+        {
+          "jp": "朝[あさ] ジョギング{{して}}、シャワーを {{浴[あ]びて}}、会社[かいしゃ]へ 行[い]きます。",
+          "romaji": "Asa jogingu shite, shawaa o abite, kaisha e ikimasu.",
+          "meaning": "Pagi hari saya joging, mandi shower, lalu pergi ke kantor."
+        },
+        {
+          "jp": "昨日[きのう] 本屋[ほんや]へ {{行[い]って}}、辞書[じしょ]を 買[か]いました。",
+          "romaji": "Kinou honya e itte, jisho o kaimashita.",
+          "meaning": "Kemarin saya pergi ke toko buku, lalu membeli kamus."
+        },
+        {
+          "jp": "駅[えき]で 地下鉄[ちかてつ]を {{降[お]りて}}、バスに 乗[の]ります。",
+          "romaji": "Eki de chikatetsu o orite, basu ni norimasu.",
+          "meaning": "Saya turun dari kereta bawah tanah di stasiun, lalu naik bus."
+        }
+      ]
+    },
+    {
+      "id": "bab-16-g2",
+      "title": "Setelah Selesai: V1てから、V2",
+      "formula": "Kata Kerja 1 (て) + から、Kata Kerja 2",
+      "explanation": "Pola ～てから menegaskan bahwa tindakan kedua baru dilakukan setelah tindakan pertama benar-benar selesai ('setelah selesai V1, lalu V2').",
+      "nuanceOrTrap": "Dalam satu kalimat biasanya hanya dipakai satu ～てから. Jika ada tiga kegiatan berurutan, cukup sambung dengan て biasa lalu gunakan てから sekali di bagian yang ingin ditekankan.",
+      "examples": [
+        {
+          "jp": "手[て]を {{洗[あら]ってから}}、晩[ばん]ごはんを 食[た]べます。",
+          "romaji": "Te o aratte kara, bangohan o tabemasu.",
+          "meaning": "Setelah mencuci tangan, saya makan malam."
+        },
+        {
+          "jp": "宿題[しゅくだい]を {{終[お]わってから}}、ゲームを しました。",
+          "romaji": "Shukudai o owatte kara, geemu o shimashita.",
+          "meaning": "Setelah menyelesaikan PR, saya bermain gim."
+        },
+        {
+          "jp": "お金[かね]を {{入[い]れてから}}、ボタンを 押[お]して ください。",
+          "romaji": "Okane o irete kara, botan o oshite kudasai.",
+          "meaning": "Setelah memasukkan uang, tolong tekan tombolnya."
+        }
+      ]
+    },
+    {
+      "id": "bab-16-g3",
+      "title": "Menyambung Kata Sifat & Kata Benda: くて・で",
+      "formula": "Adj-い: ～くて | Adj-な / Kata Benda: ～で",
+      "explanation": "Untuk menyebutkan dua ciri atau lebih dalam satu kalimat, ganti akhiran い pada kata sifat -い menjadi くて (pengecualian: いい → よくて). Untuk kata sifat -な dan kata benda, tambahkan で.",
+      "nuanceOrTrap": "Gunakan くて/で untuk sifat yang searah (sama-sama positif atau sama-sama negatif). Bila sifatnya berlawanan (contoh: mahal tapi enak), gunakan が (高いですが、おいしいです).",
+      "examples": [
+        {
+          "jp": "この 部屋[へや]は {{広[ひろ]くて}} 明[あか]るいです。",
+          "romaji": "Kono heya wa hirokute akarui desu.",
+          "meaning": "Kamar ini luas dan terang."
+        },
+        {
+          "jp": "あそこの 店[みせ]は {{安[やす]くて}} 料理[りょうり]が おいしいです。",
+          "romaji": "Asoko no mise wa yasukute ryouri ga oishii desu.",
+          "meaning": "Toko di sana murah dan makanannya enak."
+        },
+        {
+          "jp": "高橋[たかはし]さんは {{親切[しんせつ]で}} 頭[あたま]が いいです。",
+          "romaji": "Takahashi-san wa shinsetsu de atama ga ii desu.",
+          "meaning": "Pak Takahashi ramah dan pintar."
+        }
+      ]
+    },
+    {
+      "id": "bab-16-g4",
+      "title": "Atribut Bagian (N1は N2が Adj) & Cara Melakukan (どうやって)",
+      "formula": "N1 は N2 が [Adj] です | どうやって + Vか",
+      "explanation": "Pola N1は N2が Adj mendeskripsikan ciri bagian khusus (N2) milik topik utama (N1), seperti tubuh, pemandangan, atau fasilitas kota. Sementara itu, kata tanya どうやって digunakan untuk menanyakan langkah atau rute melakukan sesuatu ('bagaimana caranya ...?').",
+      "nuanceOrTrap": "Perhatikan perbedaan partikel: 地下鉄に乗ります (naik -> に), tetapi 地下鉄を降ります (turun -> を)!",
+      "examples": [
+        {
+          "jp": "バリは 海[うみ]{{が}} きれいで、人[ひと]も 親切[しんせつ]です。",
+          "romaji": "Bari wa umi ga kirei de, hito mo shinsetsu desu.",
+          "meaning": "Bali lautnya indah dan orang-orangnya juga ramah."
+        },
+        {
+          "jp": "妹[いもうと]は 髪[かみ]{{が}} 短[みじか]くて かわいいです。",
+          "romaji": "Imouto wa kami ga mijikakute kawaii desu.",
+          "meaning": "Adik perempuan saya berambut pendek dan imut."
+        },
+        {
+          "jp": "空港[くうこう]まで {{どうやって}} 行[い]きますか。",
+          "romaji": "Kuukou made douyatte ikimasu ka.",
+          "meaning": "Bagaimana cara pergi ke bandara?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Menanyakan Rute ke Bandara",
+    "context": "Budi baru pertama kali ke stasiun besar dan bertanya kepada temannya Mori tentang cara mencapai bandara.",
+    "lines": [
+      {
+        "speaker": "ブディ",
+        "jp": "森[もり]さん、ここから 空港[くうこう]まで どうやって 行[い]きますか。",
+        "romaji": "Mori-san, koko kara kuukou made douyatte ikimasu ka.",
+        "meaning": "Mori, bagaimana cara pergi dari sini ke bandara?"
+      },
+      {
+        "speaker": "森[もり]",
+        "jp": "まず 地下鉄[ちかてつ]に 乗[の]って、東京駅[とうきょうえき]で 降[お]ります。",
+        "romaji": "Mazu chikatetsu ni notte, Toukyou-eki de orimasu.",
+        "meaning": "Pertama naik kereta bawah tanah, lalu turun di Stasiun Tokyo."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "それから どうしますか。",
+        "romaji": "Sore kara dou shimasu ka.",
+        "meaning": "Setelah itu bagaimana?"
+      },
+      {
+        "speaker": "森[もり]",
+        "jp": "東京駅[とうきょうえき]で バスに 乗[の]り換[か]えて ください。バスは 安[やす]くて 楽[らく]ですよ。",
+        "romaji": "Toukyou-eki de basu ni norikaete kudasai. Basu wa yasukute raku desu yo.",
+        "meaning": "Tolong ganti ke bus di Stasiun Tokyo. Bus murah dan nyaman lho."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "切符[きっぷ]は 券売機[けんばいき]で 買[か]いますか。",
+        "romaji": "Kippu wa kenbaiki de kaimasu ka.",
+        "meaning": "Apakah tiketnya beli di mesin tiket?"
+      },
+      {
+        "speaker": "森[もり]",
+        "jp": "ええ、お金[かね]を 入[い]れてから 空港[くうこう]の ボタンを 押[お]して ください。",
+        "romaji": "Ee, okane o irete kara kuukou no botan o oshite kudasai.",
+        "meaning": "Ya, setelah memasukkan uang, tolong tekan tombol bandara."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-16-mc1",
+      "question": "Bentuk sambung yang tepat untuk 'luas dan terang' (広い + 明るい) adalah...",
+      "options": [
+        "広いで明るいです",
+        "広くで明るいです",
+        "広くて明るいです",
+        "広いから明るいです"
+      ],
+      "answerIndex": 2,
+      "explanation": "広い adalah kata sifat -い. Untuk menyambungkannya dengan kata sifat lain, ganti い menjadi くて: 広くて明るいです."
+    },
+    {
+      "id": "bab-16-mc2",
+      "question": "Pilih pasangan partikel yang benar untuk kalimat 'naik kereta lalu turun di stasiun berikutnya'.",
+      "options": [
+        "電車を乗って、次の駅で降ります。",
+        "電車に乗って、次の駅で降ります。",
+        "電車に乗って、次の駅に降ります。",
+        "電車で乗って、次の駅を降ります。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata kerja 乗ります memakai に (電車に乗ります), dan lokasi tempat turun memakai で (次の駅で降ります)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-16-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk sambung kata sifat yang benar untuk melengkapi kalimat berikut.",
+      "promptJp": "この アパートは （　） 便利[べんり]です。",
+      "promptRomaji": "Kono apaato wa ( ) benri desu.",
+      "options": [
+        "静[しず]かくて",
+        "静[しず]かで",
+        "静[しず]かて",
+        "静[しず]かに"
+      ],
+      "answerIndex": 1,
+      "explanation": "静か adalah kata sifat -な, sehingga bentuk sambungnya menggunakan で: 静かで."
+    },
+    {
+      "id": "bab-16-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat untuk menyatakan 'setelah selesai makan siang, minum kopi'.",
+      "promptJp": "昼[ひる]ごはんを （　）、コーヒーを 飲[の]みます。",
+      "promptRomaji": "Hirugohan o ( ), koohii o nomimasu.",
+      "options": [
+        "食[た]べるから",
+        "食[た]べましたから",
+        "食[た]べてから",
+        "食[た]べながら"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pola 'setelah selesai V1, lalu V2' menggunakan V1 bentuk て + から: 食べてから."
+    },
+    {
+      "id": "bab-16-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada pada kalimat berikut?",
+      "promptJp": "地下鉄 は 速[はや]くて 便利[べんり]です。",
+      "promptRomaji": "___ wa hayakute benri desu.",
+      "options": [
+        "くうこう",
+        "じかてつ",
+        "しんかんせん",
+        "ちかてつ"
+      ],
+      "answerIndex": 3,
+      "explanation": "地下鉄 dibaca ちかてつ dan artinya adalah 'kereta bawah tanah'."
+    },
+    {
+      "id": "bab-16-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "kosakata",
+      "prompt": "Apa arti kata kerja 乗[の]り換[か]えます?",
+      "options": [
+        "Ganti / transfer kendaraan",
+        "Mandi shower",
+        "Berhenti sebentar",
+        "Menekan tombol"
+      ],
+      "answerIndex": 0,
+      "explanation": "乗り換えます berarti berpindah atau ganti moda kendaraan (misalnya dari kereta ke bus)."
+    },
+    {
+      "id": "bab-16-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "kosakata",
+      "prompt": "Kata tanya mana yang tepat untuk menanyakan cara mengoperasikan mesin?",
+      "promptJp": "この カメラは （　） 使[つか]いますか。",
+      "promptRomaji": "Kono kamera wa ( ) tsukaimasu ka.",
+      "options": [
+        "どちら",
+        "どうやって",
+        "どのくらい",
+        "どうして"
+      ],
+      "answerIndex": 1,
+      "explanation": "どうやって digunakan untuk menanyakan cara atau langkah melakukan sesuatu."
+    },
+    {
+      "id": "bab-16-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Setelah mencuci tangan, saya makan malam.",
+      "tokens": [
+        "手[て]を",
+        "洗[あら]ってから",
+        "晩[ばん]ごはんを",
+        "食[た]べます"
+      ],
+      "answerJp": "手[て]を洗[あら]ってから晩[ばん]ごはんを食[た]べます。",
+      "answerRomaji": "Te o aratte kara bangohan o tabemasu.",
+      "explanation": "Aksi pertama memakai てから (洗ってから), diikuti aksi kedua (晩ごはんを食べます)."
+    },
+    {
+      "id": "bab-16-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-16",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Sinta berambut panjang dan ramah.",
+      "tokens": [
+        "シンタさんは",
+        "髪[かみ]が",
+        "長[なが]くて",
+        "親切[しんせつ]です"
+      ],
+      "answerJp": "シンタさんは髪[かみ]が長[なが]くて親切[しんせつ]です。",
+      "answerRomaji": "Shinta-san wa kami ga nagakute shinsetsu desu.",
+      "explanation": "Pola atribut: topik は + bagian が + Adj-い(くて) + kata sifat kedua (親切です)."
+    }
+  ]
+}

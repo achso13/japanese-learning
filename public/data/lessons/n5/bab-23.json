@@ -1,0 +1,525 @@
+{
+  "id": "bab-23",
+  "number": 23,
+  "level": "N5",
+  "title": "Waktu & Syarat Alami",
+  "titleJp": "時[とき]・自然条件[しぜんじょうけん]",
+  "summary": "Memahami perbedaan とき dengan bentuk kamus vs bentuk た serta kata sifat/kata benda, dan mempelajari pola V辞書形/ない形 + と untuk menyatakan hasil alami, pengoperasian mesin, serta petunjuk jalan.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-23-v01",
+      "jp": "聞[き]きます",
+      "reading": "ききます",
+      "romaji": "kikimasu",
+      "meaning": "bertanya (kepada guru/orang)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "道[みち]が分[わ]からないとき、駅員[えきいん]に{{聞[き]きます}}。",
+        "romaji": "Michi ga wakaranai toki, ekiin ni kikimasu.",
+        "meaning": "Saat tidak tahu jalan, saya bertanya kepada petugas stasiun."
+      }
+    },
+    {
+      "id": "bab-23-v02",
+      "jp": "回[まわ]します",
+      "reading": "まわします",
+      "romaji": "mawashimasu",
+      "meaning": "memutar",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "ここを右[みぎ]へ{{回[まわ]すと}}、音[おと]が大[おお]きくなります。",
+        "romaji": "Koko o migi e mawasu to, oto ga ookiku narimasu.",
+        "meaning": "Kalau memutar bagian ini ke kanan, suaranya menjadi besar."
+      }
+    },
+    {
+      "id": "bab-23-v03",
+      "jp": "引[ひ]きます",
+      "reading": "ひきます",
+      "romaji": "hikimasu",
+      "meaning": "menarik (tuas, pintu)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "このドアを{{引[ひ]く}}と、開[あ]きますよ。",
+        "romaji": "Kono doa o hiku to, akimasu yo.",
+        "meaning": "Kalau menarik pintu ini, pintunya terbuka lho."
+      }
+    },
+    {
+      "id": "bab-23-v04",
+      "jp": "変[か]えます",
+      "reading": "かえます",
+      "romaji": "kaemasu",
+      "meaning": "mengubah, mengganti",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "サイズを{{変[か]えたい}}とき、店員[てんいん]さんに言[い]ってください。",
+        "romaji": "Saizu o kaetai toki, ten'in-san ni itte kudasai.",
+        "meaning": "Saat ingin menukar ukuran, silakan beri tahu staf toko."
+      }
+    },
+    {
+      "id": "bab-23-v05",
+      "jp": "さわります",
+      "reading": "さわります",
+      "romaji": "sawarimasu",
+      "meaning": "menyentuh (partikel に)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "熱[あつ]いので、このなべに{{さわらないで}}ください。",
+        "romaji": "Atsui node, kono nabe ni sawaranaide kudasai.",
+        "meaning": "Karena panas, jangan menyentuh panci ini."
+      }
+    },
+    {
+      "id": "bab-23-v06",
+      "jp": "出[で]ます",
+      "reading": "でます",
+      "romaji": "demasu",
+      "meaning": "keluar (uang kembalian, air, tiket)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "ボタンを押[お]すと、切符[きっぷ]が{{出[で]ます}}。",
+        "romaji": "Botan o osu to, kippu ga demasu.",
+        "meaning": "Kalau menekan tombol, tiket akan keluar."
+      }
+    },
+    {
+      "id": "bab-23-v07",
+      "jp": "歩[ある]きます",
+      "reading": "あるきます",
+      "romaji": "arukimasu",
+      "meaning": "berjalan kaki",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "駅[えき]から家[いえ]まで十分[じゅっぷん]{{歩[ある]きます}}。",
+        "romaji": "Eki kara ie made juppun arukimasu.",
+        "meaning": "Dari stasiun ke rumah berjalan kaki selama 10 menit."
+      }
+    },
+    {
+      "id": "bab-23-v08",
+      "jp": "渡[わた]ります",
+      "reading": "わたります",
+      "romaji": "watarimasu",
+      "meaning": "menyeberangi (jembatan/jalan)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "あの橋[はし]を{{渡[わた]る}}と、右[みぎ]に公園[こうえん]があります。",
+        "romaji": "Ano hashi o wataru to, migi ni kouen ga arimasu.",
+        "meaning": "Kalau menyeberangi jembatan itu, di kanan ada taman."
+      }
+    },
+    {
+      "id": "bab-23-v09",
+      "jp": "曲[ま]がります",
+      "reading": "まがります",
+      "romaji": "magarimasu",
+      "meaning": "belok",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "二[ふた]つ目[め]の角[かど]を左[ひだり]へ{{曲[ま]がって}}ください。",
+        "romaji": "Futatsume no kado o hidari e magatte kudasai.",
+        "meaning": "Silakan belok kiri di tikungan kedua."
+      }
+    },
+    {
+      "id": "bab-23-v10",
+      "jp": "さびしい",
+      "reading": "さびしい",
+      "romaji": "sabishii",
+      "meaning": "sepi, merasa kesepian",
+      "pos": "Kata sifat-い",
+      "example": {
+        "jp": "{{さびしい}}とき、家族[かぞく]に電話[でんわ]します。",
+        "romaji": "Sabishii toki, kazoku ni denwa shimasu.",
+        "meaning": "Ketika merasa kesepian, saya menelepon keluarga."
+      }
+    },
+    {
+      "id": "bab-23-v11",
+      "jp": "お湯[ゆ]",
+      "reading": "おゆ",
+      "romaji": "oyu",
+      "meaning": "air panas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "赤[あか]いレバーを引[ひ]くと、{{お湯[ゆ]}}が出[で]ます。",
+        "romaji": "Akai rebaa o hiku to, oyu ga demasu.",
+        "meaning": "Kalau menarik tuas merah, air panas akan keluar."
+      }
+    },
+    {
+      "id": "bab-23-v12",
+      "jp": "音[おと]",
+      "reading": "おと",
+      "romaji": "oto",
+      "meaning": "suara, bunyi (benda/mesin)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "部屋[へや]から変[へん]な{{音[おと]}}が聞[き]こえます。",
+        "romaji": "Heya kara hen na oto ga kikoemasu.",
+        "meaning": "Terdengar suara aneh dari kamar."
+      }
+    },
+    {
+      "id": "bab-23-v13",
+      "jp": "サイズ",
+      "reading": "サイズ",
+      "romaji": "saizu",
+      "meaning": "ukuran",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "このシャツ、もう少し大[おお]きい{{サイズ}}はありますか。",
+        "romaji": "Kono shatsu, mou sukoshi ookii saizu wa arimasu ka.",
+        "meaning": "Apakah ada ukuran yang sedikit lebih besar untuk kemeja ini?"
+      }
+    },
+    {
+      "id": "bab-23-v14",
+      "jp": "故障[こしょう]",
+      "reading": "こしょう",
+      "romaji": "koshou",
+      "meaning": "kerusakan, gangguan (mesin)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "コピー機[き]が{{故障[こしょう]}}のとき、管理人[かんりにん]を呼[よ]びます。",
+        "romaji": "Kopiiki ga koshou no toki, kanrinin o yobimasu.",
+        "meaning": "Saat mesin fotokopi rusak, kami memanggil pengurus gedung."
+      }
+    },
+    {
+      "id": "bab-23-v15",
+      "jp": "道[みち]",
+      "reading": "みち",
+      "romaji": "michi",
+      "meaning": "jalan, rute",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この{{道[みち]}}をまっすぐ行[い]くと、郵便局[ゆうびんきょく]があります。",
+        "romaji": "Kono michi o massugu iku to, yuubinkyoku ga arimasu.",
+        "meaning": "Kalau jalan lurus mengikuti jalan ini, ada kantor pos."
+      }
+    },
+    {
+      "id": "bab-23-v16",
+      "jp": "交差点[こうさてん]",
+      "reading": "こうさてん",
+      "romaji": "kousaten",
+      "meaning": "persimpangan jalan, perempatan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あの{{交差点[こうさてん]}}を右[みぎ]に曲[ま]がります。",
+        "romaji": "Ano kousaten o migi ni magarimasu.",
+        "meaning": "Belok kanan di perempatan itu."
+      }
+    },
+    {
+      "id": "bab-23-v17",
+      "jp": "信号[しんごう]",
+      "reading": "しんごう",
+      "romaji": "shingou",
+      "meaning": "lampu lalu lintas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{信号[しんごう]}}を左[ひだり]へ曲[ま]がると、銀行[ぎんこう]が見[み]えます。",
+        "romaji": "Shingou o hidari e magaru to, ginkou ga miemasu.",
+        "meaning": "Kalau belok kiri di lampu lalu lintas, bank akan terlihat."
+      }
+    },
+    {
+      "id": "bab-23-v18",
+      "jp": "角[かど]",
+      "reading": "かど",
+      "romaji": "kado",
+      "meaning": "sudut, tikungan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "コンビニの{{角[かど]}}を右[みぎ]に曲[ま]がってください。",
+        "romaji": "Konbini no kado o migi ni magatte kudasai.",
+        "meaning": "Silakan belok kanan di sudut minimarket."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-23-g1",
+      "title": "V辞書形 / Vた形 + とき (Waktu Sebelum vs Sesudah)",
+      "formula": "[V辞書形] + とき (sebelum/saat akan)  |  [Vた形] + とき (setelah/sesudah)",
+      "explanation": "Pemilihan bentuk kamus atau bentuk た sebelum とき menentukan urutan kejadian, bukan semata-mata masa kini atau masa lalu. Gunakan bentuk kamus jika aksi pertama BELUM selesai (akan dilakukan), dan bentuk た jika aksi pertama SUDAH selesai dilakukan ketika aksi kedua terjadi.",
+      "nuanceOrTrap": "Bandingkan: 日本へ行くとき、かばんを買いました (saya membeli tas saat masih di negara asal sebelum berangkat) vs 日本へ行ったとき、かばんを買いました (saya membeli tas setelah sampai di Jepang).",
+      "examples": [
+        {
+          "jp": "国[くに]へ{{帰[かえ]るとき}}、お土産[みやげ]を買[か]います。",
+          "romaji": "Kuni e kaeru toki, omiyage o kaimasu.",
+          "meaning": "Saat akan pulang ke negara asal (sebelum pulang), saya membeli oleh-oleh."
+        },
+        {
+          "jp": "国[くに]へ{{帰[かえ]ったとき}}、この写真[しゃしん]を家族[かぞく]に見[み]せます。",
+          "romaji": "Kuni e kaetta toki, kono shashin o kazoku ni misemasu.",
+          "meaning": "Setelah sampai pulang di negara asal, saya akan memperlihatkan foto ini kepada keluarga."
+        },
+        {
+          "jp": "夜[よる]{{寝[ね]るとき}}、「おやすみなさい」と言[い]います。",
+          "romaji": "Yoru neru toki, \"oyasuminasai\" to iimasu.",
+          "meaning": "Malam hari sebelum tidur, kita mengucapkan \"oyasuminasai\"."
+        }
+      ]
+    },
+    {
+      "id": "bab-23-g2",
+      "title": "い-Adj / な-Adj / N + とき (Keadaan & Usia)",
+      "formula": "[い-Adj] + とき  |  [な-Adj + な] + とき  |  [N + の] + とき",
+      "explanation": "Kata sifat dan kata benda juga dapat disambungkan ke とき untuk menyatakan kondisi atau masa tertentu ('ketika sibuk', 'ketika senggang', 'ketika masih anak-anak'). Jika berbicara tentang masa lalu, penanda lampau biasanya cukup diletakkan di akhir kalimat utama.",
+      "nuanceOrTrap": "Jangan lupa menyisipkan な setelah kata sifat-な (ひまなとき) dan の setelah kata benda (こどものとき, 雨のとき).",
+      "examples": [
+        {
+          "jp": "{{ひまなとき}}、よく公園[こうえん]を歩[ある]きます。",
+          "romaji": "Hima na toki, yoku kouen o arukimasu.",
+          "meaning": "Ketika senggang, saya sering berjalan kaki di taman."
+        },
+        {
+          "jp": "{{子[こ]どものとき}}、毎日[まいにち]川[かわ]で泳[およ]ぎました。",
+          "romaji": "Kodomo no toki, mainichi kawa de oyogimashita.",
+          "meaning": "Ketika masih kecil, saya berenang di sungai setiap hari."
+        }
+      ]
+    },
+    {
+      "id": "bab-23-g3",
+      "title": "V辞書形 / Vない形 + と、〜 (Hasil Alami & Mesin)",
+      "formula": "[V辞書形 / Vない形] + と、[Hasil Otomatis/Alami]",
+      "explanation": "Partikel と menghubungkan syarat dengan akibat yang pasti terjadi secara alami, otomatis, atau berulang (seperti hukum alam, kebiasaan, dan cara kerja mesin). Pola ini bermakna 'kalau/setiap kali ~, maka pasti terjadi ~'.",
+      "nuanceOrTrap": "JEBAKAN PENTING: Kalimat setelah と TIDAK BOLEH berupa keinginan (たい), perintah (ください), ajakan (ましょう), atau permohonan izin (てもいいですか)! Untuk kalimat perintah/ajakan gunakan たら (Bab 25).",
+      "examples": [
+        {
+          "jp": "このボタンを押[お]す{{と}}、お釣[つ]りが出[で]ます。",
+          "romaji": "Kono botan o osu to, otsuri ga demasu.",
+          "meaning": "Kalau menekan tombol ini, uang kembaliannya keluar."
+        },
+        {
+          "jp": "眼鏡[めがね]をかけない{{と}}、黒板[こくばん]の字[じ]が見[み]えません。",
+          "romaji": "Megane o kakenai to, kokuban no ji ga miemasen.",
+          "meaning": "Kalau tidak memakai kacamata, huruf di papan tulis tidak terlihat."
+        }
+      ]
+    },
+    {
+      "id": "bab-23-g4",
+      "title": "Memberi Petunjuk Jalan dengan ～と",
+      "formula": "[道[みち]をまっすぐ行[い]く / 角[かど]を曲[ま]がる / 橋[はし]を渡[わた]る] + と、[Tempat]があります",
+      "explanation": "Pola と sangat sering digunakan saat menunjukkan arah jalan. Karena keberadaan suatu bangunan adalah fakta tetap apabila kita mengikuti rute tersebut, bagian belakangnya diisi dengan ～があります atau ～が見えます.",
+      "nuanceOrTrap": "Partikel untuk 'melewati/menyeberangi/belok di' menggunakan を: 道をまっすぐ行く, 交差点を右へ曲がる, 橋を渡る.",
+      "examples": [
+        {
+          "jp": "あの交差点[こうさてん]を右[みぎ]へ曲[ま]がる{{と}}、左[ひだり]に図書館[としょかん]があります。",
+          "romaji": "Ano kousaten o migi e magaru to, hidari ni toshokan ga arimasu.",
+          "meaning": "Kalau belok kanan di perempatan itu, di sebelah kiri ada perpustakaan."
+        },
+        {
+          "jp": "信号[しんごう]を渡[わた]る{{と}}、すぐ駅[えき]が見[み]えます。",
+          "romaji": "Shingou o wataru to, sugu eki ga miemasu.",
+          "meaning": "Kalau menyeberang di lampu lalu lintas, stasiun akan langsung terlihat."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Menanyakan Jalan & Mesin Tiket",
+    "context": "Rani tersesat dekat stasiun dan bertanya arah menuju perpustakaan kota serta cara memakai mesin loker koin.",
+    "lines": [
+      {
+        "speaker": "ラニ",
+        "jp": "すみません。図書館[としょかん]へ行[い]きたいんですが、どう行[い]ったらいいですか。",
+        "romaji": "Sumimasen. Toshokan e ikitai n desu ga, dou ittara ii desu ka.",
+        "meaning": "Permisi. Saya mau pergi ke perpustakaan, bagaimana cara perginya ya?"
+      },
+      {
+        "speaker": "駅員[えきいん]",
+        "jp": "この道[みち]をまっすぐ歩[ある]いて、交差点[こうさてん]を左[ひだり]へ曲[ま]がると、右[みぎ]にありますよ。",
+        "romaji": "Kono michi o massugu aruite, kousaten o hidari e magaru to, migi ni arimasu yo.",
+        "meaning": "Kalau berjalan lurus di jalan ini lalu belok kiri di perempatan, tempatnya ada di kanan lho."
+      },
+      {
+        "speaker": "ラニ",
+        "jp": "信号[しんごう]を渡[わた]りますか。",
+        "romaji": "Shingou o watarimasu ka.",
+        "meaning": "Apakah saya menyeberangi lampu lalu lintas?"
+      },
+      {
+        "speaker": "駅員[えきいん]",
+        "jp": "ええ、渡[わた]ったとき、すぐ角[かど]に白[しろ]いビルが見[み]えます。そこが図書館[としょかん]です。",
+        "romaji": "Ee, watatta toki, sugu kado ni shiroi biru ga miemasu. Soko ga toshokan desu.",
+        "meaning": "Ya, setelah menyeberang, langsung terlihat gedung putih di sudut. Itu perpustakaannya."
+      },
+      {
+        "speaker": "ラニ",
+        "jp": "ありがとうございます！それから、この切符[きっぷ]の機械[きかい]は故障[こしょう]ですか。",
+        "romaji": "Arigatou gozaimasu! Sorekara, kono kippu no kikai wa koshou desu ka.",
+        "meaning": "Terima kasih! Lalu, apakah mesin tiket ini sedang rusak?"
+      },
+      {
+        "speaker": "駅員[えきいん]",
+        "jp": "いいえ、まずお金[かね]を入[い]れて、この緑[みどり]のボタンを押[お]すと、切符[きっぷ]とお釣[つ]りが出[で]ますよ。",
+        "romaji": "Iie, mazu okane o irete, kono midori no botan o osu to, kippu to otsuri ga demasu yo.",
+        "meaning": "Tidak, masukkan uang dulu, lalu kalau menekan tombol hijau ini, tiket dan kembaliannya akan keluar."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-23-mc1",
+      "question": "Arti kalimat 「日本へ行ったとき、このカメラを買いました。」 adalah…",
+      "options": [
+        "Saya membeli kamera ini sebelum berangkat ke Jepang.",
+        "Saya membeli kamera ini setelah sampai di Jepang.",
+        "Setiap pergi ke Jepang, saya selalu membeli kamera.",
+        "Saya tidak jadi membeli kamera di Jepang."
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena memakai bentuk た (行ったとき), artinya aksi pergi sudah selesai (setelah sampai di Jepang), lalu kamera dibeli di sana."
+    },
+    {
+      "id": "bab-23-mc2",
+      "question": "Manakah kalimat yang SALAH secara tata bahasa?",
+      "options": [
+        "ここを押すと、ドアが開きます。",
+        "春になると、花が咲きます。",
+        "時間があると、映画を見たいです。",
+        "電車が遅れると、会議に間に合いません。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pola と tidak boleh diikuti ekspresi keinginan pribadi seperti ～たいです. Seharusnya memakai たら (時間があったら、映画を見たいです)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-23-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan 'waktu masih anak-anak'.",
+      "promptJp": "子[こ]ども（　）とき、よくこの公園[こうえん]で遊[あそ]びました。",
+      "promptRomaji": "Kodomo (  ) toki, yoku kono kouen de asobimashita.",
+      "options": [
+        "な",
+        "の",
+        "だ",
+        "に"
+      ],
+      "answerIndex": 1,
+      "explanation": "子ども adalah kata benda, sehingga disambungkan ke とき menggunakan partikel の."
+    },
+    {
+      "id": "bab-23-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat dengan urutan waktu yang tepat untuk 'Saya meminjam buku sebelum pergi ke rumah teman'.",
+      "promptJp": "友達[ともだち]の家[いえ]へ（　）とき、ケーキを買[か]っていきます。",
+      "promptRomaji": "Tomodachi no ie e (  ) toki, keeki o katte ikimasu.",
+      "options": [
+        "行[い]く",
+        "行[い]った",
+        "行[い]きます",
+        "行[い]って"
+      ],
+      "answerIndex": 0,
+      "explanation": "Karena membeli kue dilakukan sebelum sampai di rumah teman (saat hendak pergi), gunakan bentuk kamus 行く."
+    },
+    {
+      "id": "bab-23-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "kosakata",
+      "prompt": "Pilih kata kerja yang tepat untuk 'memutar tombol'.",
+      "promptJp": "このつまみを右[みぎ]へ（　）と、お湯[ゆ]が出[で]ます。",
+      "promptRomaji": "Kono tsumami o migi e (  ) to, oyu ga demasu.",
+      "options": [
+        "引[ひ]く",
+        "渡[わた]る",
+        "回[まわ]す",
+        "歩[ある]く"
+      ],
+      "answerIndex": 2,
+      "explanation": "回します (mawashimasu) berarti 'memutar', bentuk kamusnya adalah 回す."
+    },
+    {
+      "id": "bab-23-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji dalam tanda 「」?",
+      "promptJp": "あの「交差点」を右[みぎ]へ曲[ま]がってください。",
+      "promptRomaji": "Ano (___) o migi e magatte kudasai.",
+      "options": [
+        "しんごう",
+        "こうさてん",
+        "たいしかん",
+        "じゅうしょ"
+      ],
+      "answerIndex": 1,
+      "explanation": "交差点 dibaca こうさてん (kousaten) yang berarti 'perempatan/persimpangan jalan'."
+    },
+    {
+      "id": "bab-23-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang benar untuk kalimat petunjuk arah berikut.",
+      "promptJp": "橋[はし]（　）渡[わた]ると、左[ひだり]に郵便局[ゆうびんきょく]があります。",
+      "promptRomaji": "Hashi (  ) wataru to, hidari ni yuubinkyoku ga arimasu.",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "が"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata kerja pergerakan melintasi seperti 渡ります, 歩きます, dan 曲がります menggunakan partikel を."
+    },
+    {
+      "id": "bab-23-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat syarat alami yang tepat.",
+      "meaningHint": "Kalau menekan tombol ini, uang kembalian keluar.",
+      "tokens": [
+        "このボタンを",
+        "押[お]すと、",
+        "お釣[つ]りが",
+        "出[で]ます。"
+      ],
+      "answerJp": "このボタンを押[お]すとお釣[つ]りが出[で]ます。",
+      "answerRomaji": "Kono botan o osu to otsuri ga demasu.",
+      "explanation": "Pola と: [Aksi bentuk kamus このボタンを押すと] + [Hasil otomatis お釣りが出ます]."
+    },
+    {
+      "id": "bab-23-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-23",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Saat tidak mengerti artinya, saya bertanya kepada guru.",
+      "tokens": [
+        "意味[いみ]が",
+        "分[わ]からない",
+        "とき、",
+        "先生[せんせい]に",
+        "聞[き]きます。"
+      ],
+      "answerJp": "意味[いみ]が分[わ]からないとき、先生[せんせい]に聞[き]きます。",
+      "answerRomaji": "Imi ga wakaranai toki, sensei ni kikimasu.",
+      "explanation": "Bentuk ない (分からない) diikuti とき membentuk arti 'ketika tidak mengerti', lalu diikuti 先生に聞きます."
+    }
+  ]
+}

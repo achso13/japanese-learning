@@ -1,0 +1,1134 @@
+{
+  "level": "N5",
+  "title": "Bank Soal JLPT N5",
+  "description": "Kumpulan 60 soal latihan orisinal setara JLPT N5 mencakup Kosakata (10), Kanji (10), Tata Bahasa (15 pilihan ganda + 5 susun kalimat), dan Pemahaman Bacaan / Dokkai (20 soal dari 5 wacana pendek).",
+  "passingScorePercent": 60,
+  "recommendedMinutes": 25,
+  "questions": [
+    {
+      "id": "lvl-n5-q01",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata kerja yang paling tepat untuk melengkapi kalimat berikut.",
+      "promptJp": "毎日[まいにち]　あさ　七時[しちじ]に　（　）。",
+      "promptRomaji": "Mainichi asa shichiji ni (  ).",
+      "options": [
+        "おきます",
+        "かります",
+        "あらいます",
+        "わすれます"
+      ],
+      "answerIndex": 0,
+      "explanation": "おきます (okimasu) berarti 'bangun tidur', paling sesuai dengan keterangan waktu pagi pukul 7."
+    },
+    {
+      "id": "lvl-n5-q02",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「図書館[としょかん]」 dalam kalimat berikut?",
+      "promptJp": "週末[しゅうまつ]は　図書館[としょかん]で　日本語[にほんご]を　勉強[べんきょう]します。",
+      "promptRomaji": "Shuumatsu wa toshokan de nihongo o benkyou shimasu.",
+      "options": [
+        "kantor pos",
+        "bioskop",
+        "perpustakaan",
+        "rumah sakit"
+      ],
+      "answerIndex": 2,
+      "explanation": "図書館 (toshokan) berarti 'perpustakaan'."
+    },
+    {
+      "id": "lvl-n5-q03",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata sifat yang merupakan lawan kata dari 「高[たか]い (mahal)」.",
+      "promptJp": "この　りんごは　とても　（　）です。",
+      "promptRomaji": "Kono ringo wa totemo (  ) desu.",
+      "options": [
+        "ふるい",
+        "やすい",
+        "さむい",
+        "おもい"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lawan kata dari 高い (mahal) adalah 安い / やすい (murah). ふるい=lama, さむい=dingin, おもい=berat."
+    },
+    {
+      "id": "lvl-n5-q04",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata benda yang tepat untuk 'membeli perangko di kantor pos'.",
+      "promptJp": "郵便局[ゆうびんきょく]で　（　）を　五枚[ごまい]　買[か]いました。",
+      "promptRomaji": "Yuubinkyoku de (  ) o gomai kaimashita.",
+      "options": [
+        "きっぷ",
+        "きって",
+        "ざっし",
+        "さいふ"
+      ],
+      "answerIndex": 1,
+      "explanation": "きって (kitte) berarti 'perangko' dan dihitung dengan 枚 (まい). きっぷ artinya tiket."
+    },
+    {
+      "id": "lvl-n5-q05",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata bantu bilangan yang tepat untuk menghitung 3 buah buku.",
+      "promptJp": "昨日[きのう]　本屋[ほんや]で　本[ほん]を　（　）買[か]いました。",
+      "promptRomaji": "Kinou hon'ya de hon o (  ) kaimashita.",
+      "options": [
+        "三本[さんぼん]",
+        "三枚[さんまい]",
+        "三冊[さんさつ]",
+        "三台[さんだい]"
+      ],
+      "answerIndex": 2,
+      "explanation": "Buku dan majalah dihitung dengan 冊 (さつ), sehingga 3 buku dibaca 三冊 (さんさつ)."
+    },
+    {
+      "id": "lvl-n5-q06",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata yang paling tepat untuk melengkapi kalimat memakai pakaian berikut.",
+      "promptJp": "外[そと]は　風[かぜ]が　強[つよ]いので、帽子[ぼうし]を　（　）います。",
+      "promptRomaji": "Soto wa kaze ga tsuyoi node, boushi o (  ) imasu.",
+      "options": [
+        "きて",
+        "はいて",
+        "かけて",
+        "かぶって"
+      ],
+      "answerIndex": 3,
+      "explanation": "Topi (帽子) dipakai di kepala, sehingga menggunakan kata kerja かぶります → かぶっています."
+    },
+    {
+      "id": "lvl-n5-q07",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Apa arti ungkapan 「おととい」?",
+      "promptJp": "おととい　京都[きょうと]から　帰[かえ]りました。",
+      "promptRomaji": "Ototoi Kyouto kara kaerimashita.",
+      "options": [
+        "kemarin lusa (dua hari yang lalu)",
+        "lusa (dua hari lagi)",
+        "minggu lalu",
+        "tadi pagi"
+      ],
+      "answerIndex": 0,
+      "explanation": "おととい berarti 'kemarin lusa'. Lusa adalah あさって."
+    },
+    {
+      "id": "lvl-n5-q08",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata kerja yang tepat untuk melengkapi kalimat tentang naik kereta.",
+      "promptJp": "新宿駅[しんじゅくえき]で　電車[でんしゃ]を　（　）。",
+      "promptRomaji": "Shinjuku-eki de densha o (  ).",
+      "options": [
+        "のります",
+        "おります",
+        "はいります",
+        "あけます"
+      ],
+      "answerIndex": 1,
+      "explanation": "Perhatikan partikelnya: を! 電車をおります berarti 'turun dari kereta', sedangkan naik kereta menggunakan に (電車にのります)."
+    },
+    {
+      "id": "lvl-n5-q09",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Pilih kata keterangan yang tepat untuk melengkapi kalimat tentang rasa/kondisi berikut.",
+      "promptJp": "テストは　（　）難[むずか]しくありませんでした。",
+      "promptRomaji": "Tesuto wa (  ) muzukashiku arimasen deshita.",
+      "options": [
+        "とても",
+        "たぶん",
+        "あまり",
+        "きっと"
+      ],
+      "answerIndex": 2,
+      "explanation": "あまり selalu dipasangkan dengan bentuk negatif untuk menyatakan 'tidak terlalu ~' (tidak terlalu sulit)."
+    },
+    {
+      "id": "lvl-n5-q10",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「交差点[こうさてん]」?",
+      "promptJp": "あそこの　交差点[こうさてん]を　右[みぎ]へ　曲[ま]がってください。",
+      "promptRomaji": "Asoko no kousaten o migi e magatte kudasai.",
+      "options": [
+        "stasiun kereta",
+        "halte bus",
+        "jembatan penyeberangan",
+        "perempatan / persimpangan jalan"
+      ],
+      "answerIndex": 3,
+      "explanation": "交差点 (kousaten) berarti 'perempatan / persimpangan jalan'."
+    },
+    {
+      "id": "lvl-n5-q11",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "毎日[まいにち]　「新聞」を　読[よ]みます。",
+      "promptRomaji": "Mainichi (___) o yomimasu.",
+      "options": [
+        "しんぶん",
+        "しんぷん",
+        "せんぶん",
+        "じんぶん"
+      ],
+      "answerIndex": 0,
+      "explanation": "新聞 dibaca しんぶん (shinbun) yang berarti 'koran'."
+    },
+    {
+      "id": "lvl-n5-q12",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "テーブルの　上[うえ]に　「水」が　あります。",
+      "promptRomaji": "Teeburu no ue ni (___) ga arimasu.",
+      "options": [
+        "ひ",
+        "き",
+        "みず",
+        "つち"
+      ],
+      "answerIndex": 2,
+      "explanation": "水 (air) dibaca みず (mizu). ひ=api, き=pohon, つち=tanah."
+    },
+    {
+      "id": "lvl-n5-q13",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "「来週」の　月曜日[げつようび]に　会議[かいぎ]が　あります。",
+      "promptRomaji": "(___) no getsuyoubi ni kaigi ga arimasu.",
+      "options": [
+        "こんしゅう",
+        "らいしゅう",
+        "せんしゅう",
+        "まいしゅう"
+      ],
+      "answerIndex": 1,
+      "explanation": "来週 dibaca らいしゅう (raishuu) yang berarti 'minggu depan'."
+    },
+    {
+      "id": "lvl-n5-q14",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "あの　「電車」は　東京[とうきょう]へ　行[い]きます。",
+      "promptRomaji": "Ano (___) wa Toukyou e ikimasu.",
+      "options": [
+        "でんわ",
+        "でんき",
+        "じてんしゃ",
+        "でんしゃ"
+      ],
+      "answerIndex": 3,
+      "explanation": "電車 dibaca でんしゃ (densha) yang berarti 'kereta listrik'."
+    },
+    {
+      "id": "lvl-n5-q15",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca harga dalam tanda 「」?",
+      "promptJp": "この　かばんは　「三千円」です。",
+      "promptRomaji": "Kono kaban wa (___) desu.",
+      "options": [
+        "さんぜんえん",
+        "さんせんえん",
+        "さんひゃくえん",
+        "さんまんえん"
+      ],
+      "answerIndex": 0,
+      "explanation": "三千 mengalami peluluhan bunyi menjadi さんぜん, sehingga 三千円 dibaca さんぜんえん (3.000 yen)."
+    },
+    {
+      "id": "lvl-n5-q16",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "「右手」に　ペンを　持[も]っています。",
+      "promptRomaji": "(___) ni pen o motte imasu.",
+      "options": [
+        "ひだりて",
+        "みぎて",
+        "おおて",
+        "うわて"
+      ],
+      "answerIndex": 1,
+      "explanation": "右 = みぎ (kanan), 手 = て (tangan), jadi 右手 dibaca みぎて (tangan kanan)."
+    },
+    {
+      "id": "lvl-n5-q17",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Pilih penulisan kanji yang benar untuk kata 「がくせい (mahasiswa/pelajar)」.",
+      "promptJp": "わたしは　にほんごの　「がくせい」です。",
+      "promptRomaji": "Watashi wa nihongo no (___) desu.",
+      "options": [
+        "先生",
+        "学校",
+        "学生",
+        "会社"
+      ],
+      "answerIndex": 2,
+      "explanation": "学生 dibaca がくせい (pelajar/mahasiswa). 先生=guru, 学校=sekolah, 会社=perusahaan."
+    },
+    {
+      "id": "lvl-n5-q18",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Pilih penulisan kanji yang benar untuk kata 「たべもの (makanan)」.",
+      "promptJp": "日本[にほん]の　「たべもの」は　おいしいです。",
+      "promptRomaji": "Nihon no (___) wa oishii desu.",
+      "options": [
+        "飲み物",
+        "買い物",
+        "食べ物",
+        "見物"
+      ],
+      "answerIndex": 2,
+      "explanation": "食べ物 (たべもの) artinya 'makanan'. 飲み物=minuman, 買い物=belanja."
+    },
+    {
+      "id": "lvl-n5-q19",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Pilih penulisan kanji yang benar untuk kata 「やすい (murah)」.",
+      "promptJp": "あそこの　みせは　くつが　「やすい」です。",
+      "promptRomaji": "Asoko no mise wa kutsu ga (___) desu.",
+      "options": [
+        "高い",
+        "安い",
+        "白い",
+        "長い"
+      ],
+      "answerIndex": 1,
+      "explanation": "安い dibaca やすい (murah). 高い=mahal/tinggi, 白い=putih, 長い=panjang."
+    },
+    {
+      "id": "lvl-n5-q20",
+      "type": "mcq",
+      "level": "N5",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "「今年」の　夏[なつ]に　沖縄[おきなわ]へ　行[い]きたいです。",
+      "promptRomaji": "(___) no natsu ni Okinawa e ikitai desu.",
+      "options": [
+        "きょねん",
+        "らいねん",
+        "まいとし",
+        "ことし"
+      ],
+      "answerIndex": 3,
+      "explanation": "今年 dibaca ことし (kotoshi) yang berarti 'tahun ini'. きょねん=tahun lalu, らいねん=tahun depan."
+    },
+    {
+      "id": "lvl-n5-q21",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang tepat untuk menyatakan tempat berlangsungnya aksi.",
+      "promptJp": "日曜日[にちようび]　デパート（　）　くつを　買[か]いました。",
+      "promptRomaji": "Nichiyoubi depaato (  ) kutsu o kaimashita.",
+      "options": [
+        "に",
+        "で",
+        "へ",
+        "を"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk menunjukkan lokasi terjadinya suatu kegiatan (membeli sepatu di mal), gunakan partikel で."
+    },
+    {
+      "id": "lvl-n5-q22",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang tepat untuk menyatakan alat/sarana.",
+      "promptJp": "日本語[にほんご]（　）　手紙[てがみ]を　書[か]きました。",
+      "promptRomaji": "Nihongo (  ) tegami o kakimashita.",
+      "options": [
+        "で",
+        "に",
+        "と",
+        "から"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bahasa yang dipakai sebagai alat menulis atau berbicara ditandai partikel で (日本語で)."
+    },
+    {
+      "id": "lvl-n5-q23",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang tepat untuk kalimat perbandingan berikut.",
+      "promptJp": "車[くるま]は　自転車[じてんしゃ]（　）　速[はや]いです。",
+      "promptRomaji": "Kuruma wa jitensha (  ) hayai desu.",
+      "options": [
+        "ほど",
+        "より",
+        "いちばん",
+        "まで"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pola perbandingan 'A lebih (kata sifat) daripada B' adalah A は B より [Kata Sifat] です."
+    },
+    {
+      "id": "lvl-n5-q24",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk kata sifat-い lampau negatif yang tepat.",
+      "promptJp": "昨日[きのう]は　あまり　（　）。",
+      "promptRomaji": "Kinou wa amari (  ).",
+      "options": [
+        "暑[あつ]くないでした",
+        "暑[あつ]くありませんでした",
+        "暑[あつ]いじゃありません",
+        "暑[あつ]かったです"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bentuk lampau negatif kata sifat-い 暑い adalah 暑くなかったです atau 暑くありませんでした."
+    },
+    {
+      "id": "lvl-n5-q25",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan larangan.",
+      "promptJp": "ここに　写真[しゃしん]を　（　）。",
+      "promptRomaji": "Koko ni shashin o (  ).",
+      "options": [
+        "撮[と]ってもいいです",
+        "撮[と]ってください",
+        "撮[と]ってはいけません",
+        "撮[と]りたいです"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vてはいけません menyatakan larangan ('tidak boleh mengambil foto di sini')."
+    },
+    {
+      "id": "lvl-n5-q26",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih ungkapan keharusan yang paling tepat.",
+      "promptJp": "あした　テストが　ありますから、今夜[こんや]　勉強[べんきょう]（　）。",
+      "promptRomaji": "Ashita tesuto ga arimasu kara, kon'ya benkyou (  ).",
+      "options": [
+        "しなくてもいいです",
+        "しないでください",
+        "しなければなりません",
+        "したことがあります"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena besok ada ujian, malam ini 'harus belajar' → 勉強しなければなりません."
+    },
+    {
+      "id": "lvl-n5-q27",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk kata kerja yang benar untuk menyatakan kemampuan (bisa).",
+      "promptJp": "私[わたし]は　日本料理[にほんりょうり]を　（　）ことが　できます。",
+      "promptRomaji": "Watashi wa Nihon-ryouri o (  ) koto ga dekimasu.",
+      "options": [
+        "作[つく]って",
+        "作[つく]った",
+        "作[つく]る",
+        "作[つく]ります"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sebelum ことができます, kata kerja wajib berbentuk kamus (辞書形) yaitu 作る."
+    },
+    {
+      "id": "lvl-n5-q28",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk kata kerja yang benar untuk menyatakan pengalaman.",
+      "promptJp": "富士山[ふじさん]に　（　）ことが　ありますか。",
+      "promptRomaji": "Fujisan ni (  ) koto ga arimasu ka.",
+      "options": [
+        "登[のぼ]る",
+        "登[のぼ]った",
+        "登[のぼ]って",
+        "登[のぼ]らない"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pola pengalaman 'pernah ~' adalah Vたことがあります, jadi gunakan 登った."
+    },
+    {
+      "id": "lvl-n5-q29",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang tepat untuk memberi saran dengan 「ほうがいい」.",
+      "promptJp": "熱[ねつ]が　ありますね。今日[きょう]は　早[はや]く　寝[ね]た（　）いいですよ。",
+      "promptRomaji": "Netsu ga arimasu ne. Kyou wa hayaku neta (  ) ii desu yo.",
+      "options": [
+        "ことが",
+        "ほうが",
+        "ものが",
+        "ときが"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pola saran 'sebaiknya ~' adalah Vたほうがいいです."
+    },
+    {
+      "id": "lvl-n5-q30",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih sambungan yang benar untuk menyatakan pendapat pribadi.",
+      "promptJp": "この　町[まち]の　冬[ふゆ]は　とても　静[しず]か（　）思[おも]います。",
+      "promptRomaji": "Kono machi no fuyu wa totemo shizuka (  ) omoimasu.",
+      "options": [
+        "だと",
+        "なと",
+        "ですと",
+        "にと"
+      ],
+      "answerIndex": 0,
+      "explanation": "静か adalah kata sifat-な. Sebelum と思います pada kalimat positif kini wajib menggunakan だ → 静かだと思います."
+    },
+    {
+      "id": "lvl-n5-q31",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan konfirmasi 'Besok libur, kan?'.",
+      "promptJp": "あしたは　休[やす]み（　）？",
+      "promptRomaji": "Ashita wa yasumi (  )?",
+      "options": [
+        "だでしょう",
+        "でしょう",
+        "なでしょう",
+        "とでしょう"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sebelum でしょう？, kata benda langsung disambung tanpa だ maupun な."
+    },
+    {
+      "id": "lvl-n5-q32",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel subjek di dalam anak kalimat penjelas kata benda.",
+      "promptJp": "昨日[きのう]　兄[あに]（　）買[か]った　カメラは　とても　軽[かる]いです。",
+      "promptRomaji": "Kinou ani (  ) katta kamera wa totemo karui desu.",
+      "options": [
+        "は",
+        "を",
+        "に",
+        "が"
+      ],
+      "answerIndex": 3,
+      "explanation": "Di dalam anak kalimat modifikasi kata benda (兄が買ったカメラ), subjek wajib memakai が, bukan は."
+    },
+    {
+      "id": "lvl-n5-q33",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan hasil alami pengoperasian mesin.",
+      "promptJp": "この　スイッチを　押[お]す（　）、電気[でんき]が　消[き]えます。",
+      "promptRomaji": "Kono suicchi o osu (  ), denki ga kiemasu.",
+      "options": [
+        "と",
+        "から",
+        "ても",
+        "でも"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola V辞書形 + と dipakai untuk hasil otomatis/alami (kalau menekan sakelar ini, lampu mati)."
+    },
+    {
+      "id": "lvl-n5-q34",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih ungkapan bantuan yang tepat berdasarkan subjek 「友達が」.",
+      "promptJp": "雨[あめ]でしたから、友達[ともだち]が　駅[えき]まで　送[おく]って（　）。",
+      "promptRomaji": "Ame deshita kara, tomodachi ga eki made okutte (  ).",
+      "options": [
+        "あげました",
+        "もらいました",
+        "くれました",
+        "みました"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena pemberi bantuan (友達) menjadi subjek bertanda が, gunakan ～てくれました."
+    },
+    {
+      "id": "lvl-n5-q35",
+      "type": "mcq",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Pilih pasangan yang tepat untuk 「いくら」 dalam kalimat konsesif.",
+      "promptJp": "いくら　（　）、毎日[まいにち]　散歩[さんぽ]します。",
+      "promptRomaji": "Ikura (  ), mainichi sanpo shimasu.",
+      "options": [
+        "寒[さむ]かったら",
+        "寒[さむ]くても",
+        "寒[さむ]いでも",
+        "寒[さむ]いと"
+      ],
+      "answerIndex": 1,
+      "explanation": "いくら berpasangan dengan ～ても. Kata sifat-い 寒い berubah menjadi 寒くても."
+    },
+    {
+      "id": "lvl-n5-q36",
+      "type": "order",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Saya pergi ke sekolah naik sepeda setiap hari.",
+      "tokens": [
+        "私[わたし]は",
+        "毎日[まいにち]",
+        "自転車[じてんしゃ]で",
+        "学校[がっこう]へ",
+        "行[い]きます。"
+      ],
+      "answerJp": "私[わたし]は毎日[まいにち]自転車[じてんしゃ]で学校[がっこう]へ行[い]きます。",
+      "answerRomaji": "Watashi wa mainichi jitensha de gakkou e ikimasu.",
+      "explanation": "Urutan standar: Topik (私は) + Waktu (毎日) + Alat (自転車で) + Tujuan (学校へ) + Kata kerja (行きます)."
+    },
+    {
+      "id": "lvl-n5-q37",
+      "type": "order",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat yang sopan untuk meminta izin.",
+      "meaningHint": "Bolehkah saya membuka jendela?",
+      "tokens": [
+        "すみません、",
+        "窓[まど]を",
+        "開[あ]けて",
+        "も",
+        "いいですか。"
+      ],
+      "answerJp": "すみません、窓[まど]を開[あ]けてもいいですか。",
+      "answerRomaji": "Sumimasen, mado o akete mo ii desu ka.",
+      "explanation": "Pola izin: Vて + もいいですか ('bolehkah melakukan ~?')."
+    },
+    {
+      "id": "lvl-n5-q38",
+      "type": "order",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang tepat.",
+      "meaningHint": "Kue yang saya makan di kafe itu sangat enak.",
+      "tokens": [
+        "あのカフェで",
+        "食[た]べた",
+        "ケーキは",
+        "とても",
+        "おいしかったです。"
+      ],
+      "answerJp": "あのカフェで食[た]べたケーキはとてもおいしかったです。",
+      "answerRomaji": "Ano kafe de tabeta keeki wa totemo oishikatta desu.",
+      "explanation": "Anak kalimat あのカフェで食べた langsung menerangkan ケーキ, lalu diikuti topik は dan predikat lampau."
+    },
+    {
+      "id": "lvl-n5-q39",
+      "type": "order",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Saya dibantu ibu membuat bekal.",
+      "tokens": [
+        "私[わたし]は",
+        "母[はは]に",
+        "お弁当[べんとう]を",
+        "作[つく]って",
+        "もらいました。"
+      ],
+      "answerJp": "私[わたし]は母[はは]にお弁当[べんとう]を作[つく]ってもらいました。",
+      "answerRomaji": "Watashi wa haha ni obentou o tsukutte moraimashita.",
+      "explanation": "Pada Vてもらいます, penerima (私) memakai は dan pemberi bantuan (母) memakai に."
+    },
+    {
+      "id": "lvl-n5-q40",
+      "type": "order",
+      "level": "N5",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat pengandaian yang benar.",
+      "meaningHint": "Kalau sudah sampai di rumah, tolong menelepon.",
+      "tokens": [
+        "家[いえ]に",
+        "着[つ]いたら、",
+        "電話[でんわ]を",
+        "して",
+        "ください。"
+      ],
+      "answerJp": "家[いえ]に着[つ]いたら、電話[でんわ]をしてください。",
+      "answerRomaji": "Ie ni tsuitara, denwa o shite kudasai.",
+      "explanation": "Bentuk たら (着いたら) dapat langsung diikuti permintaan sopan (てください)."
+    },
+    {
+      "id": "lvl-n5-q41",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-1",
+        "title": "Pesan dari Kenji tentang Akhir Pekan",
+        "jp": "ディナさん、こんにちは。ケンジです。\n今度[こんど]の土曜日[どようび]、新宿[しんじゅく]で一緒[いっしょ]に昼[ひる]ごはんを食[た]べませんか。\n駅[えき]の西口[にしぐち]に十一時[じゅういちじ]半[はん]に会[あ]いましょう。\n駅前[えきまえ]においしいラーメン屋[や]がありますから、そこで食[た]べたいと思[おも]います。\nそのあと、近[ちか]くの美術館[びじゅつかん]へ行[い]きましょう。今[いま]、写真[しゃしん]の展覧会[てんらんかい]をやっています。\nもし雨[あめ]が降[ふ]ったら、デパートでゆっくりお茶[ちゃ]を飲[の]みましょう。",
+        "romaji": "Dina-san, konnichiwa. Kenji desu.\nKondo no doyoubi, Shinjuku de issho ni hirugohan o tabemasen ka.\nEki no nishiguchi ni juuichiji-han ni aimashou.\nEkimae ni oishii raamen'ya ga arimasu kara, soko de tabetai to omoimasu.\nSono ato, chikaku no bijutsukan e ikimashou. Ima, shashin no tenrankai o yatte imasu.\nMoshi ame ga futtara, depaato de yukkuri ocha o nomimashou.",
+        "translation": "Halo Dina-san. Ini Kenji.\nHari Sabtu nanti, maukah makan siang bersama di Shinjuku?\nMari kita bertemu di pintu barat stasiun pukul 11.30.\nKarena di depan stasiun ada kedai ramen yang enak, saya ingin makan di sana.\nSetelah itu, ayo pergi ke museum seni di dekat situ. Sekarang sedang ada pameran foto.\nSeandainya hujan turun, mari kita minum teh santai di mal."
+      },
+      "prompt": "Kapan dan di mana Kenji mengajak Dina bertemu?",
+      "options": [
+        "Hari Minggu pukul 11.00 di pintu timur stasiun",
+        "Hari Sabtu pukul 11.30 di pintu barat stasiun",
+        "Hari Sabtu pukul 12.30 di dalam kedai ramen",
+        "Hari Jumat pukul 11.30 di depan mal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Di teks tertulis 「今度の土曜日…駅の西口に十一時半に会いましょう」 (Sabtu nanti, pukul 11.30 di pintu barat stasiun)."
+    },
+    {
+      "id": "lvl-n5-q42",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-1",
+        "title": "Pesan dari Kenji tentang Akhir Pekan",
+        "jp": "ディナさん、こんにちは。ケンジです。\n今度[こんど]の土曜日[どようび]、新宿[しんじゅく]で一緒[いっしょ]に昼[ひる]ごはんを食[た]べませんか。\n駅[えき]の西口[にしぐち]に十一時[じゅういちじ]半[はん]に会[あ]いましょう。\n駅前[えきまえ]においしいラーメン屋[や]がありますから、そこで食[た]べたいと思[おも]います。\nそのあと、近[ちか]くの美術館[びじゅつかん]へ行[い]きましょう。今[いま]、写真[しゃしん]の展覧会[てんらんかい]をやっています。\nもし雨[あめ]が降[ふ]ったら、デパートでゆっくりお茶[ちゃ]を飲[の]みましょう。",
+        "romaji": "Dina-san, konnichiwa. Kenji desu.\nKondo no doyoubi, Shinjuku de issho ni hirugohan o tabemasen ka.\nEki no nishiguchi ni juuichiji-han ni aimashou.\nEkimae ni oishii raamen'ya ga arimasu kara, soko de tabetai to omoimasu.\nSono ato, chikaku no bijutsukan e ikimashou. Ima, shashin no tenrankai o yatte imasu.\nMoshi ame ga futtara, depaato de yukkuri ocha o nomimashou.",
+        "translation": "Halo Dina-san. Ini Kenji.\nHari Sabtu nanti, maukah makan siang bersama di Shinjuku?\nMari kita bertemu di pintu barat stasiun pukul 11.30.\nKarena di depan stasiun ada kedai ramen yang enak, saya ingin makan di sana.\nSetelah itu, ayo pergi ke museum seni di dekat situ. Sekarang sedang ada pameran foto.\nSeandainya hujan turun, mari kita minum teh santai di mal."
+      },
+      "prompt": "Apa yang ingin Kenji makan di depan stasiun?",
+      "options": [
+        "Sushi",
+        "Kari",
+        "Ramen",
+        "Roti"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalimat keempat menyatakan 「駅前においしいラーメン屋がありますから、そこで食べたいと思います」."
+    },
+    {
+      "id": "lvl-n5-q43",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-1",
+        "title": "Pesan dari Kenji tentang Akhir Pekan",
+        "jp": "ディナさん、こんにちは。ケンジです。\n今度[こんど]の土曜日[どようび]、新宿[しんじゅく]で一緒[いっしょ]に昼[ひる]ごはんを食[た]べませんか。\n駅[えき]の西口[にしぐち]に十一時[じゅういちじ]半[はん]に会[あ]いましょう。\n駅前[えきまえ]においしいラーメン屋[や]がありますから、そこで食[た]べたいと思[おも]います。\nそのあと、近[ちか]くの美術館[びじゅつかん]へ行[い]きましょう。今[いま]、写真[しゃしん]の展覧会[てんらんかい]をやっています。\nもし雨[あめ]が降[ふ]ったら、デパートでゆっくりお茶[ちゃ]を飲[の]みましょう。",
+        "romaji": "Dina-san, konnichiwa. Kenji desu.\nKondo no doyoubi, Shinjuku de issho ni hirugohan o tabemasen ka.\nEki no nishiguchi ni juuichiji-han ni aimashou.\nEkimae ni oishii raamen'ya ga arimasu kara, soko de tabetai to omoimasu.\nSono ato, chikaku no bijutsukan e ikimashou. Ima, shashin no tenrankai o yatte imasu.\nMoshi ame ga futtara, depaato de yukkuri ocha o nomimashou.",
+        "translation": "Halo Dina-san. Ini Kenji.\nHari Sabtu nanti, maukah makan siang bersama di Shinjuku?\nMari kita bertemu di pintu barat stasiun pukul 11.30.\nKarena di depan stasiun ada kedai ramen yang enak, saya ingin makan di sana.\nSetelah itu, ayo pergi ke museum seni di dekat situ. Sekarang sedang ada pameran foto.\nSeandainya hujan turun, mari kita minum teh santai di mal."
+      },
+      "prompt": "Acara apa yang sedang berlangsung di museum seni?",
+      "options": [
+        "Konser musik klasik",
+        "Pameran foto",
+        "Pertandingan olahraga",
+        "Kelas memasak"
+      ],
+      "answerIndex": 1,
+      "explanation": "Di teks tertulis 「今、写真の展覧会をやっています」 (sekarang sedang mengadakan pameran foto)."
+    },
+    {
+      "id": "lvl-n5-q44",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-1",
+        "title": "Pesan dari Kenji tentang Akhir Pekan",
+        "jp": "ディナさん、こんにちは。ケンジです。\n今度[こんど]の土曜日[どようび]、新宿[しんじゅく]で一緒[いっしょ]に昼[ひる]ごはんを食[た]べませんか。\n駅[えき]の西口[にしぐち]に十一時[じゅういちじ]半[はん]に会[あ]いましょう。\n駅前[えきまえ]においしいラーメン屋[や]がありますから、そこで食[た]べたいと思[おも]います。\nそのあと、近[ちか]くの美術館[びじゅつかん]へ行[い]きましょう。今[いま]、写真[しゃしん]の展覧会[てんらんかい]をやっています。\nもし雨[あめ]が降[ふ]ったら、デパートでゆっくりお茶[ちゃ]を飲[の]みましょう。",
+        "romaji": "Dina-san, konnichiwa. Kenji desu.\nKondo no doyoubi, Shinjuku de issho ni hirugohan o tabemasen ka.\nEki no nishiguchi ni juuichiji-han ni aimashou.\nEkimae ni oishii raamen'ya ga arimasu kara, soko de tabetai to omoimasu.\nSono ato, chikaku no bijutsukan e ikimashou. Ima, shashin no tenrankai o yatte imasu.\nMoshi ame ga futtara, depaato de yukkuri ocha o nomimashou.",
+        "translation": "Halo Dina-san. Ini Kenji.\nHari Sabtu nanti, maukah makan siang bersama di Shinjuku?\nMari kita bertemu di pintu barat stasiun pukul 11.30.\nKarena di depan stasiun ada kedai ramen yang enak, saya ingin makan di sana.\nSetelah itu, ayo pergi ke museum seni di dekat situ. Sekarang sedang ada pameran foto.\nSeandainya hujan turun, mari kita minum teh santai di mal."
+      },
+      "prompt": "Apa yang akan mereka lakukan seandainya hujan turun?",
+      "options": [
+        "Pulang langsung ke rumah masing-masing",
+        "Menonton film di bioskop",
+        "Minum teh dengan santai di mal (department store)",
+        "Berbelanja payung di stasiun"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalimat terakhir menyebutkan 「もし雨が降ったら、デパートでゆっくりお茶を飲みましょう」."
+    },
+    {
+      "id": "lvl-n5-q45",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-2",
+        "title": "Pengumuman Perpustakaan Kota",
+        "jp": "さくら図書館[としょかん]の　お知[し]らせ\n火曜日[かようび]から　日曜日[にちようび]まで、午前[ごぜん]九時[くじ]から　午後[ごご]七時[しちじ]まで　開[あ]いています。月曜日[げつようび]は　休[やす]みです。\n本[ほん]は　一人[ひとり]　五冊[ごさつ]まで、二週間[にしゅうかん]　借[か]りることが　できます。\n図書館[としょかん]の　中[なか]では　電話[でんわ]を　かけてはいけません。飲[の]み物[もの]は　一階[いっかい]の　カフェだけで　飲[の]んでください。\n今月[こんげつ]の　二十五日[にじゅうごにち]に　折[お]り紙[がみ]の　教室[きょうしつ]が　あります。だれでも　無料[むりょう]で　参加[さんか]できます。",
+        "romaji": "Sakura Toshokan no oshirase\nKayoubi kara nichiyoubi made, gozen kuji kara gogo shichiji made aite imasu. Getsuyoubi wa yasumi desu.\nHon wa hitori gosatsu made, nishuukan kariru koto ga dekimasu.\nToshokan no naka de wa denwa o kakete wa ikemasen. Nomimono wa ikkai no kafe dake de nonde kudasai.\nKongetsu no nijuugonichi ni origami no kyoushitsu ga arimasu. Daredemo muryou de sanka dekimasu.",
+        "translation": "Pengumuman Perpustakaan Sakura\nBuka dari hari Selasa sampai Minggu, mulai pukul 09.00 pagi hingga 19.00 malam. Hari Senin libur.\nSetiap orang dapat meminjam maksimal 5 buku selama 2 minggu.\nDi dalam perpustakaan dilarang menelepon. Harap hanya minum minuman di kafe lantai satu.\nPada tanggal 25 bulan ini akan ada kelas origami. Siapa pun dapat ikut secara gratis."
+      },
+      "prompt": "Hari apa Perpustakaan Sakura tutup?",
+      "options": [
+        "Hari Senin",
+        "Hari Selasa",
+        "Hari Sabtu",
+        "Hari Minggu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Di teks tertulis 「月曜日は休みです」 (hari Senin tutup/libur)."
+    },
+    {
+      "id": "lvl-n5-q46",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-2",
+        "title": "Pengumuman Perpustakaan Kota",
+        "jp": "さくら図書館[としょかん]の　お知[し]らせ\n火曜日[かようび]から　日曜日[にちようび]まで、午前[ごぜん]九時[くじ]から　午後[ごご]七時[しちじ]まで　開[あ]いています。月曜日[げつようび]は　休[やす]みです。\n本[ほん]は　一人[ひとり]　五冊[ごさつ]まで、二週間[にしゅうかん]　借[か]りることが　できます。\n図書館[としょかん]の　中[なか]では　電話[でんわ]を　かけてはいけません。飲[の]み物[もの]は　一階[いっかい]の　カフェだけで　飲[の]んでください。\n今月[こんげつ]の　二十五日[にじゅうごにち]に　折[お]り紙[がみ]の　教室[きょうしつ]が　あります。だれでも　無料[むりょう]で　参加[さんか]できます。",
+        "romaji": "Sakura Toshokan no oshirase\nKayoubi kara nichiyoubi made, gozen kuji kara gogo shichiji made aite imasu. Getsuyoubi wa yasumi desu.\nHon wa hitori gosatsu made, nishuukan kariru koto ga dekimasu.\nToshokan no naka de wa denwa o kakete wa ikemasen. Nomimono wa ikkai no kafe dake de nonde kudasai.\nKongetsu no nijuugonichi ni origami no kyoushitsu ga arimasu. Daredemo muryou de sanka dekimasu.",
+        "translation": "Pengumuman Perpustakaan Sakura\nBuka dari hari Selasa sampai Minggu, mulai pukul 09.00 pagi hingga 19.00 malam. Hari Senin libur.\nSetiap orang dapat meminjam maksimal 5 buku selama 2 minggu.\nDi dalam perpustakaan dilarang menelepon. Harap hanya minum minuman di kafe lantai satu.\nPada tanggal 25 bulan ini akan ada kelas origami. Siapa pun dapat ikut secara gratis."
+      },
+      "prompt": "Berapa buku yang boleh dipinjam oleh satu orang dan untuk berapa lama?",
+      "options": [
+        "2 buku selama 5 minggu",
+        "5 buku selama 1 minggu",
+        "5 buku selama 2 minggu",
+        "10 buku selama 2 minggu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Di teks tertulis 「本は一人五冊まで、二週間借りることができます」 (maksimal 5 buku selama 2 minggu)."
+    },
+    {
+      "id": "lvl-n5-q47",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-2",
+        "title": "Pengumuman Perpustakaan Kota",
+        "jp": "さくら図書館[としょかん]の　お知[し]らせ\n火曜日[かようび]から　日曜日[にちようび]まで、午前[ごぜん]九時[くじ]から　午後[ごご]七時[しちじ]まで　開[あ]いています。月曜日[げつようび]は　休[やす]みです。\n本[ほん]は　一人[ひとり]　五冊[ごさつ]まで、二週間[にしゅうかん]　借[か]りることが　できます。\n図書館[としょかん]の　中[なか]では　電話[でんわ]を　かけてはいけません。飲[の]み物[もの]は　一階[いっかい]の　カフェだけで　飲[の]んでください。\n今月[こんげつ]の　二十五日[にじゅうごにち]に　折[お]り紙[がみ]の　教室[きょうしつ]が　あります。だれでも　無料[むりょう]で　参加[さんか]できます。",
+        "romaji": "Sakura Toshokan no oshirase\nKayoubi kara nichiyoubi made, gozen kuji kara gogo shichiji made aite imasu. Getsuyoubi wa yasumi desu.\nHon wa hitori gosatsu made, nishuukan kariru koto ga dekimasu.\nToshokan no naka de wa denwa o kakete wa ikemasen. Nomimono wa ikkai no kafe dake de nonde kudasai.\nKongetsu no nijuugonichi ni origami no kyoushitsu ga arimasu. Daredemo muryou de sanka dekimasu.",
+        "translation": "Pengumuman Perpustakaan Sakura\nBuka dari hari Selasa sampai Minggu, mulai pukul 09.00 pagi hingga 19.00 malam. Hari Senin libur.\nSetiap orang dapat meminjam maksimal 5 buku selama 2 minggu.\nDi dalam perpustakaan dilarang menelepon. Harap hanya minum minuman di kafe lantai satu.\nPada tanggal 25 bulan ini akan ada kelas origami. Siapa pun dapat ikut secara gratis."
+      },
+      "prompt": "Pernyataan manakah yang benar tentang aturan di perpustakaan?",
+      "options": [
+        "Boleh menelepon di lantai dua",
+        "Boleh minum minuman di mana saja",
+        "Tidak boleh menelepon, dan minum hanya boleh di kafe lantai 1",
+        "Tidak boleh meminjam buku pada hari Minggu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sesuai kalimat 「図書館の中では電話をかけてはいけません。飲み物は一階のカフェだけで飲んでください」."
+    },
+    {
+      "id": "lvl-n5-q48",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-2",
+        "title": "Pengumuman Perpustakaan Kota",
+        "jp": "さくら図書館[としょかん]の　お知[し]らせ\n火曜日[かようび]から　日曜日[にちようび]まで、午前[ごぜん]九時[くじ]から　午後[ごご]七時[しちじ]まで　開[あ]いています。月曜日[げつようび]は　休[やす]みです。\n本[ほん]は　一人[ひとり]　五冊[ごさつ]まで、二週間[にしゅうかん]　借[か]りることが　できます。\n図書館[としょかん]の　中[なか]では　電話[でんわ]を　かけてはいけません。飲[の]み物[もの]は　一階[いっかい]の　カフェだけで　飲[の]んでください。\n今月[こんげつ]の　二十五日[にじゅうごにち]に　折[お]り紙[がみ]の　教室[きょうしつ]が　あります。だれでも　無料[むりょう]で　参加[さんか]できます。",
+        "romaji": "Sakura Toshokan no oshirase\nKayoubi kara nichiyoubi made, gozen kuji kara gogo shichiji made aite imasu. Getsuyoubi wa yasumi desu.\nHon wa hitori gosatsu made, nishuukan kariru koto ga dekimasu.\nToshokan no naka de wa denwa o kakete wa ikemasen. Nomimono wa ikkai no kafe dake de nonde kudasai.\nKongetsu no nijuugonichi ni origami no kyoushitsu ga arimasu. Daredemo muryou de sanka dekimasu.",
+        "translation": "Pengumuman Perpustakaan Sakura\nBuka dari hari Selasa sampai Minggu, mulai pukul 09.00 pagi hingga 19.00 malam. Hari Senin libur.\nSetiap orang dapat meminjam maksimal 5 buku selama 2 minggu.\nDi dalam perpustakaan dilarang menelepon. Harap hanya minum minuman di kafe lantai satu.\nPada tanggal 25 bulan ini akan ada kelas origami. Siapa pun dapat ikut secara gratis."
+      },
+      "prompt": "Berapa biaya mengikuti kelas origami tanggal 25?",
+      "options": [
+        "100 yen",
+        "500 yen",
+        "Hanya untuk pelajar",
+        "Gratis untuk siapa saja"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kalimat terakhir menyatakan 「だれでも無料で参加できます」 (siapa saja dapat berpartisipasi secara gratis)."
+    },
+    {
+      "id": "lvl-n5-q49",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-3",
+        "title": "Rutinitas Pagi Budi",
+        "jp": "わたしは　毎朝[まいあさ]　六時[ろくじ]半[はん]に　起[お]きます。朝[あさ]ごはんは　いつも　パンと　コーヒーです。\n七時[しちじ]半[はん]に　うちを　出[で]て、駅[えき]まで　自転車[じてんしゃ]で　十分[じゅっぷん]　かかります。\n駅[えき]から　会社[かいしゃ]まで　電車[でんしゃ]で　三十分[さんじゅっぷん]です。電車[でんしゃ]の　中[なか]で　いつも　日本語[にほんご]の　単語[たんご]を　おぼえます。\n今日[きょう]は　雨[あめ]が　降[ふ]っていましたから、駅[えき]まで　バスで　行[い]きました。少[すこ]し　道[みち]が　込[こ]んでいましたが、仕事[しごと]に　間[ま]に合[あ]いました。",
+        "romaji": "Watashi wa maiasa rokuji-han ni okimasu. Asagohan wa itsumo pan to koohii desu.\nShichiji-han ni uchi o dete, eki made jitensha de juppun kakarimasu.\nEki kara kaisha made densha de sanjuppun desu. Densha no naka de itsumo nihongo no tango o oboemasu.\nKyou wa ame ga futte imashita kara, eki made basu de ikimashita. Sukoshi michi ga konde imashita ga, shigoto ni maniaimashita.",
+        "translation": "Saya bangun setiap pagi pukul 06.30. Sarapan saya selalu roti dan kopi.\nPukul 07.30 saya keluar rumah, lalu naik sepeda ke stasiun selama 10 menit.\nDari stasiun ke kantor naik kereta selama 30 menit. Di dalam kereta saya selalu menghafal kosakata bahasa Jepang.\nHari ini sedang turun hujan, jadi saya pergi ke stasiun naik bus. Jalanan agak macet, tetapi saya berhasil tiba tepat waktu untuk bekerja."
+      },
+      "prompt": "Pukul berapa Budi biasanya keluar rumah pada pagi hari?",
+      "options": [
+        "06.30",
+        "07.00",
+        "07.30",
+        "08.00"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tertulis 「七時半にうちを出て…」 (keluar rumah pukul 07.30)."
+    },
+    {
+      "id": "lvl-n5-q50",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-3",
+        "title": "Rutinitas Pagi Budi",
+        "jp": "わたしは　毎朝[まいあさ]　六時[ろくじ]半[はん]に　起[お]きます。朝[あさ]ごはんは　いつも　パンと　コーヒーです。\n七時[しちじ]半[はん]に　うちを　出[で]て、駅[えき]まで　自転車[じてんしゃ]で　十分[じゅっぷん]　かかります。\n駅[えき]から　会社[かいしゃ]まで　電車[でんしゃ]で　三十分[さんじゅっぷん]です。電車[でんしゃ]の　中[なか]で　いつも　日本語[にほんご]の　単語[たんご]を　おぼえます。\n今日[きょう]は　雨[あめ]が　降[ふ]っていましたから、駅[えき]まで　バスで　行[い]きました。少[すこ]し　道[みち]が　込[こ]んでいましたが、仕事[しごと]に　間[ま]に合[あ]いました。",
+        "romaji": "Watashi wa maiasa rokuji-han ni okimasu. Asagohan wa itsumo pan to koohii desu.\nShichiji-han ni uchi o dete, eki made jitensha de juppun kakarimasu.\nEki kara kaisha made densha de sanjuppun desu. Densha no naka de itsumo nihongo no tango o oboemasu.\nKyou wa ame ga futte imashita kara, eki made basu de ikimashita. Sukoshi michi ga konde imashita ga, shigoto ni maniaimashita.",
+        "translation": "Saya bangun setiap pagi pukul 06.30. Sarapan saya selalu roti dan kopi.\nPukul 07.30 saya keluar rumah, lalu naik sepeda ke stasiun selama 10 menit.\nDari stasiun ke kantor naik kereta selama 30 menit. Di dalam kereta saya selalu menghafal kosakata bahasa Jepang.\nHari ini sedang turun hujan, jadi saya pergi ke stasiun naik bus. Jalanan agak macet, tetapi saya berhasil tiba tepat waktu untuk bekerja."
+      },
+      "prompt": "Apa yang selalu dilakukan Budi di dalam kereta?",
+      "options": [
+        "Tidur",
+        "Membaca koran",
+        "Menghafal kosakata bahasa Jepang",
+        "Makan roti dan minum kopi"
+      ],
+      "answerIndex": 2,
+      "explanation": "Di teks tertulis 「電車の中でいつも日本語の単語をおぼえます」."
+    },
+    {
+      "id": "lvl-n5-q51",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-3",
+        "title": "Rutinitas Pagi Budi",
+        "jp": "わたしは　毎朝[まいあさ]　六時[ろくじ]半[はん]に　起[お]きます。朝[あさ]ごはんは　いつも　パンと　コーヒーです。\n七時[しちじ]半[はん]に　うちを　出[で]て、駅[えき]まで　自転車[じてんしゃ]で　十分[じゅっぷん]　かかります。\n駅[えき]から　会社[かいしゃ]まで　電車[でんしゃ]で　三十分[さんじゅっぷん]です。電車[でんしゃ]の　中[なか]で　いつも　日本語[にほんご]の　単語[たんご]を　おぼえます。\n今日[きょう]は　雨[あめ]が　降[ふ]っていましたから、駅[えき]まで　バスで　行[い]きました。少[すこ]し　道[みち]が　込[こ]んでいましたが、仕事[しごと]に　間[ま]に合[あ]いました。",
+        "romaji": "Watashi wa maiasa rokuji-han ni okimasu. Asagohan wa itsumo pan to koohii desu.\nShichiji-han ni uchi o dete, eki made jitensha de juppun kakarimasu.\nEki kara kaisha made densha de sanjuppun desu. Densha no naka de itsumo nihongo no tango o oboemasu.\nKyou wa ame ga futte imashita kara, eki made basu de ikimashita. Sukoshi michi ga konde imashita ga, shigoto ni maniaimashita.",
+        "translation": "Saya bangun setiap pagi pukul 06.30. Sarapan saya selalu roti dan kopi.\nPukul 07.30 saya keluar rumah, lalu naik sepeda ke stasiun selama 10 menit.\nDari stasiun ke kantor naik kereta selama 30 menit. Di dalam kereta saya selalu menghafal kosakata bahasa Jepang.\nHari ini sedang turun hujan, jadi saya pergi ke stasiun naik bus. Jalanan agak macet, tetapi saya berhasil tiba tepat waktu untuk bekerja."
+      },
+      "prompt": "Mengapa hari ini Budi pergi ke stasiun naik bus?",
+      "options": [
+        "Karena sepedanya rusak",
+        "Karena bangun kesiangan",
+        "Karena sedang turun hujan",
+        "Karena jaraknya jauh"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalimat keempat berbunyi 「今日は雨が降っていましたから、駅までバスで行きました」."
+    },
+    {
+      "id": "lvl-n5-q52",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-3",
+        "title": "Rutinitas Pagi Budi",
+        "jp": "わたしは　毎朝[まいあさ]　六時[ろくじ]半[はん]に　起[お]きます。朝[あさ]ごはんは　いつも　パンと　コーヒーです。\n七時[しちじ]半[はん]に　うちを　出[で]て、駅[えき]まで　自転車[じてんしゃ]で　十分[じゅっぷん]　かかります。\n駅[えき]から　会社[かいしゃ]まで　電車[でんしゃ]で　三十分[さんじゅっぷん]です。電車[でんしゃ]の　中[なか]で　いつも　日本語[にほんご]の　単語[たんご]を　おぼえます。\n今日[きょう]は　雨[あめ]が　降[ふ]っていましたから、駅[えき]まで　バスで　行[い]きました。少[すこ]し　道[みち]が　込[こ]んでいましたが、仕事[しごと]に　間[ま]に合[あ]いました。",
+        "romaji": "Watashi wa maiasa rokuji-han ni okimasu. Asagohan wa itsumo pan to koohii desu.\nShichiji-han ni uchi o dete, eki made jitensha de juppun kakarimasu.\nEki kara kaisha made densha de sanjuppun desu. Densha no naka de itsumo nihongo no tango o oboemasu.\nKyou wa ame ga futte imashita kara, eki made basu de ikimashita. Sukoshi michi ga konde imashita ga, shigoto ni maniaimashita.",
+        "translation": "Saya bangun setiap pagi pukul 06.30. Sarapan saya selalu roti dan kopi.\nPukul 07.30 saya keluar rumah, lalu naik sepeda ke stasiun selama 10 menit.\nDari stasiun ke kantor naik kereta selama 30 menit. Di dalam kereta saya selalu menghafal kosakata bahasa Jepang.\nHari ini sedang turun hujan, jadi saya pergi ke stasiun naik bus. Jalanan agak macet, tetapi saya berhasil tiba tepat waktu untuk bekerja."
+      },
+      "prompt": "Apakah Budi terlambat tiba di kantor hari ini?",
+      "options": [
+        "Tidak, dia tiba tepat waktu",
+        "Ya, terlambat 10 menit",
+        "Ya, terlambat 30 menit",
+        "Dia tidak jadi berangkat kerja"
+      ],
+      "answerIndex": 0,
+      "explanation": "Di akhir tertulis 「少し道が込んでいましたが、仕事に間に合いました」 (berhasil tiba tepat waktu untuk bekerja)."
+    },
+    {
+      "id": "lvl-n5-q53",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-4",
+        "title": "Wisata Akhir Pekan ke Kyoto",
+        "jp": "先週[せんしゅう]の　土曜日[どようび]と　日曜日[にちようび]に、家族[かぞく]と　京都[きょうと]へ　旅行[りょこう]しました。\n東京[とうきょう]から　新幹線[しんかんせん]で　二時間[にじかん]ぐらい　かかりました。\n一日目[いちにちめ]は　金閣寺[きんかくじ]へ　行[い]きました。天気[てんき]は　良[よ]かったですが、風[かぜ]が　寒[さむ]かったので、コートを　着[き]て　歩[ある]きました。\n二日目[ふつかめ]は　着物[きもの]を　着[き]て　写真[しゃしん]を　たくさん　撮[と]りました。帰[かえ]る　とき、お土産[みやげ]に　抹茶[まっちゃ]の　お菓子[かし]と　新[あたら]しい　帽子[ぼうし]を　買[か]いました。",
+        "romaji": "Senshuu no doyoubi to nichiyoubi ni, kazoku to Kyouto e ryokou shimashita.\nToukyou kara shinkansen de nijikan gurai kakarimashita.\nIchinichime wa Kinkakuji e ikimashita. Tenki wa yokatta desu ga, kaze ga samukatta node, kooto o kite arukimashita.\nFutsukame wa kimono o kite shashin o takusan torimashita. Kaeru toki, omiyage ni maccha no okashi to atarashii boushi o kaimashita.",
+        "translation": "Pada hari Sabtu dan Minggu minggu lalu, saya berwisata ke Kyoto bersama keluarga.\nDari Tokyo naik Shinkansen memakan waktu sekitar dua jam.\nHari pertama kami pergi ke Kuil Kinkakuji. Cuacanya bagus, tetapi anginnya dingin, jadi saya berjalan sambil memakai mantel.\nHari kedua saya memakai kimono dan mengambil banyak foto. Saat akan pulang, saya membeli kue matcha sebagai oleh-oleh dan sebuah topi baru."
+      },
+      "prompt": "Dengan siapa dan naik apa penulis pergi ke Kyoto?",
+      "options": [
+        "Sendirian naik bus malam",
+        "Dengan keluarga naik Shinkansen",
+        "Dengan teman naik pesawat",
+        "Dengan rekan kerja naik mobil"
+      ],
+      "answerIndex": 1,
+      "explanation": "Di teks tertulis 「家族と京都へ旅行しました。東京から新幹線で…」."
+    },
+    {
+      "id": "lvl-n5-q54",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-4",
+        "title": "Wisata Akhir Pekan ke Kyoto",
+        "jp": "先週[せんしゅう]の　土曜日[どようび]と　日曜日[にちようび]に、家族[かぞく]と　京都[きょうと]へ　旅行[りょこう]しました。\n東京[とうきょう]から　新幹線[しんかんせん]で　二時間[にじかん]ぐらい　かかりました。\n一日目[いちにちめ]は　金閣寺[きんかくじ]へ　行[い]きました。天気[てんき]は　良[よ]かったですが、風[かぜ]が　寒[さむ]かったので、コートを　着[き]て　歩[ある]きました。\n二日目[ふつかめ]は　着物[きもの]を　着[き]て　写真[しゃしん]を　たくさん　撮[と]りました。帰[かえ]る　とき、お土産[みやげ]に　抹茶[まっちゃ]の　お菓子[かし]と　新[あたら]しい　帽子[ぼうし]を　買[か]いました。",
+        "romaji": "Senshuu no doyoubi to nichiyoubi ni, kazoku to Kyouto e ryokou shimashita.\nToukyou kara shinkansen de nijikan gurai kakarimashita.\nIchinichime wa Kinkakuji e ikimashita. Tenki wa yokatta desu ga, kaze ga samukatta node, kooto o kite arukimashita.\nFutsukame wa kimono o kite shashin o takusan torimashita. Kaeru toki, omiyage ni maccha no okashi to atarashii boushi o kaimashita.",
+        "translation": "Pada hari Sabtu dan Minggu minggu lalu, saya berwisata ke Kyoto bersama keluarga.\nDari Tokyo naik Shinkansen memakan waktu sekitar dua jam.\nHari pertama kami pergi ke Kuil Kinkakuji. Cuacanya bagus, tetapi anginnya dingin, jadi saya berjalan sambil memakai mantel.\nHari kedua saya memakai kimono dan mengambil banyak foto. Saat akan pulang, saya membeli kue matcha sebagai oleh-oleh dan sebuah topi baru."
+      },
+      "prompt": "Mengapa penulis memakai mantel pada hari pertama?",
+      "options": [
+        "Karena hujan deras",
+        "Karena anginnya dingin",
+        "Karena ingin terlihat rapi",
+        "Karena mantelnya baru dibeli"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tertulis 「風が寒かったので、コートを着て歩きました」 (karena anginnya dingin, berjalan memakai mantel)."
+    },
+    {
+      "id": "lvl-n5-q55",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-4",
+        "title": "Wisata Akhir Pekan ke Kyoto",
+        "jp": "先週[せんしゅう]の　土曜日[どようび]と　日曜日[にちようび]に、家族[かぞく]と　京都[きょうと]へ　旅行[りょこう]しました。\n東京[とうきょう]から　新幹線[しんかんせん]で　二時間[にじかん]ぐらい　かかりました。\n一日目[いちにちめ]は　金閣寺[きんかくじ]へ　行[い]きました。天気[てんき]は　良[よ]かったですが、風[かぜ]が　寒[さむ]かったので、コートを　着[き]て　歩[ある]きました。\n二日目[ふつかめ]は　着物[きもの]を　着[き]て　写真[しゃしん]を　たくさん　撮[と]りました。帰[かえ]る　とき、お土産[みやげ]に　抹茶[まっちゃ]の　お菓子[かし]と　新[あたら]しい　帽子[ぼうし]を　買[か]いました。",
+        "romaji": "Senshuu no doyoubi to nichiyoubi ni, kazoku to Kyouto e ryokou shimashita.\nToukyou kara shinkansen de nijikan gurai kakarimashita.\nIchinichime wa Kinkakuji e ikimashita. Tenki wa yokatta desu ga, kaze ga samukatta node, kooto o kite arukimashita.\nFutsukame wa kimono o kite shashin o takusan torimashita. Kaeru toki, omiyage ni maccha no okashi to atarashii boushi o kaimashita.",
+        "translation": "Pada hari Sabtu dan Minggu minggu lalu, saya berwisata ke Kyoto bersama keluarga.\nDari Tokyo naik Shinkansen memakan waktu sekitar dua jam.\nHari pertama kami pergi ke Kuil Kinkakuji. Cuacanya bagus, tetapi anginnya dingin, jadi saya berjalan sambil memakai mantel.\nHari kedua saya memakai kimono dan mengambil banyak foto. Saat akan pulang, saya membeli kue matcha sebagai oleh-oleh dan sebuah topi baru."
+      },
+      "prompt": "Apa yang dilakukan penulis pada hari kedua?",
+      "options": [
+        "Pergi ke Kuil Kinkakuji",
+        "Naik Shinkansen selama dua jam",
+        "Memakai kimono dan berfoto banyak",
+        "Berenang di laut"
+      ],
+      "answerIndex": 2,
+      "explanation": "Di teks tertulis 「二日目は着物を着て写真をたくさん撮りました」."
+    },
+    {
+      "id": "lvl-n5-q56",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-4",
+        "title": "Wisata Akhir Pekan ke Kyoto",
+        "jp": "先週[せんしゅう]の　土曜日[どようび]と　日曜日[にちようび]に、家族[かぞく]と　京都[きょうと]へ　旅行[りょこう]しました。\n東京[とうきょう]から　新幹線[しんかんせん]で　二時間[にじかん]ぐらい　かかりました。\n一日目[いちにちめ]は　金閣寺[きんかくじ]へ　行[い]きました。天気[てんき]は　良[よ]かったですが、風[かぜ]が　寒[さむ]かったので、コートを　着[き]て　歩[ある]きました。\n二日目[ふつかめ]は　着物[きもの]を　着[き]て　写真[しゃしん]を　たくさん　撮[と]りました。帰[かえ]る　とき、お土産[みやげ]に　抹茶[まっちゃ]の　お菓子[かし]と　新[あたら]しい　帽子[ぼうし]を　買[か]いました。",
+        "romaji": "Senshuu no doyoubi to nichiyoubi ni, kazoku to Kyouto e ryokou shimashita.\nToukyou kara shinkansen de nijikan gurai kakarimashita.\nIchinichime wa Kinkakuji e ikimashita. Tenki wa yokatta desu ga, kaze ga samukatta node, kooto o kite arukimashita.\nFutsukame wa kimono o kite shashin o takusan torimashita. Kaeru toki, omiyage ni maccha no okashi to atarashii boushi o kaimashita.",
+        "translation": "Pada hari Sabtu dan Minggu minggu lalu, saya berwisata ke Kyoto bersama keluarga.\nDari Tokyo naik Shinkansen memakan waktu sekitar dua jam.\nHari pertama kami pergi ke Kuil Kinkakuji. Cuacanya bagus, tetapi anginnya dingin, jadi saya berjalan sambil memakai mantel.\nHari kedua saya memakai kimono dan mengambil banyak foto. Saat akan pulang, saya membeli kue matcha sebagai oleh-oleh dan sebuah topi baru."
+      },
+      "prompt": "Kapan penulis membeli kue matcha dan topi baru?",
+      "options": [
+        "Sebelum berangkat dari Tokyo",
+        "Setelah tiba di rumah",
+        "Saat akan pulang dari Kyoto",
+        "Pada malam hari pertama di hotel"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena memakai bentuk kamus 「帰るとき」, maknanya adalah 'saat hendak pulang (sebelum kembali ke Tokyo)'."
+    },
+    {
+      "id": "lvl-n5-q57",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-5",
+        "title": "Surat Terima Kasih Setelah Pindahan",
+        "jp": "佐藤[さとう]さんへ\n先週[せんしゅう]は　引[ひ]っ越[こ]しを　手伝[てつだ]ってくださって、本当[ほんとう]に　ありがとうございました。\n佐藤[さとう]さんが　車[くるま]で　重[おも]い　箱[はこ]を　運[はこ]んでくれたので、とても　助[たす]かりました。\n新[あたら]しい　アパートは　少[すこ]し　狭[せま]いですが、駅[えき]に　近[ちか]くて　家賃[やちん]も　安[やす]いと思[おも]います。\n明日[あした]は　母[はは]に　カーテンを　買[か]ってもらう　予定[よてい]です。\n部屋[へや]が　きれいになったら、ぜひ　遊[あそ]びに　来[き]てください。いくら　忙[いそが]しくても、佐藤[さとう]さんの　ために　おいしい　カレーを　作[つく]ります。\nラニ",
+        "romaji": "Satou-san e\nSenshuu wa hikkoshi o tetsudatte kudasatte, hontou ni arigatou gozaimashita.\nSatou-san ga kuruma de omoi hako o hakonde kureta node, totemo tasukarimashita.\nAtarashii apaato wa sukoshi semai desu ga, eki ni chikakute yachin mo yasui to omoimasu.\nAshita wa haha ni kaaten o katte morau yotei desu.\nHeya ga kirei ni nattara, zehi asobi ni kite kudasai. Ikura isogashikute mo, Satou-san no tame ni oishii karee o tsukurimasu.\nRani",
+        "translation": "Kepada Sato-san,\nTerima kasih banyak telah membantu pindahan saya minggu lalu.\nSaya sangat terbantu karena Sato-san sudah membawakan kotak-kotak berat dengan mobil.\nApartemen barunya agak sempit, tetapi saya rasa dekat dengan stasiun dan biaya sewanya juga murah.\nBesok rencananya saya akan dibelikan gorden oleh ibu.\nKalau kamarnya sudah rapi nanti, silakan sekali datang bermain ya. Seberapa pun sibuknya saya, saya akan membuatkan kari enak untuk Sato-san.\nRani"
+      },
+      "prompt": "Bantuan apa yang diberikan Sato-san kepada Rani minggu lalu?",
+      "options": [
+        "Membelikan gorden baru",
+        "Mengangkut kotak berat dengan mobil",
+        "Membuatkan kari enak",
+        "Mencarikan apartemen dekat stasiun"
+      ],
+      "answerIndex": 1,
+      "explanation": "Di teks tertulis 「佐藤さんが車で重い箱を運んでくれたので、とても助かりました」."
+    },
+    {
+      "id": "lvl-n5-q58",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-5",
+        "title": "Surat Terima Kasih Setelah Pindahan",
+        "jp": "佐藤[さとう]さんへ\n先週[せんしゅう]は　引[ひ]っ越[こ]しを　手伝[てつだ]ってくださって、本当[ほんとう]に　ありがとうございました。\n佐藤[さとう]さんが　車[くるま]で　重[おも]い　箱[はこ]を　運[はこ]んでくれたので、とても　助[たす]かりました。\n新[あたら]しい　アパートは　少[すこ]し　狭[せま]いですが、駅[えき]に　近[ちか]くて　家賃[やちん]も　安[やす]いと思[おも]います。\n明日[あした]は　母[はは]に　カーテンを　買[か]ってもらう　予定[よてい]です。\n部屋[へや]が　きれいになったら、ぜひ　遊[あそ]びに　来[き]てください。いくら　忙[いそが]しくても、佐藤[さとう]さんの　ために　おいしい　カレーを　作[つく]ります。\nラニ",
+        "romaji": "Satou-san e\nSenshuu wa hikkoshi o tetsudatte kudasatte, hontou ni arigatou gozaimashita.\nSatou-san ga kuruma de omoi hako o hakonde kureta node, totemo tasukarimashita.\nAtarashii apaato wa sukoshi semai desu ga, eki ni chikakute yachin mo yasui to omoimasu.\nAshita wa haha ni kaaten o katte morau yotei desu.\nHeya ga kirei ni nattara, zehi asobi ni kite kudasai. Ikura isogashikute mo, Satou-san no tame ni oishii karee o tsukurimasu.\nRani",
+        "translation": "Kepada Sato-san,\nTerima kasih banyak telah membantu pindahan saya minggu lalu.\nSaya sangat terbantu karena Sato-san sudah membawakan kotak-kotak berat dengan mobil.\nApartemen barunya agak sempit, tetapi saya rasa dekat dengan stasiun dan biaya sewanya juga murah.\nBesok rencananya saya akan dibelikan gorden oleh ibu.\nKalau kamarnya sudah rapi nanti, silakan sekali datang bermain ya. Seberapa pun sibuknya saya, saya akan membuatkan kari enak untuk Sato-san.\nRani"
+      },
+      "prompt": "Bagaimana pendapat Rani tentang apartemen barunya?",
+      "options": [
+        "Luas tetapi mahal dan jauh dari stasiun",
+        "Agak sempit, tetapi dekat stasiun dan sewanya murah",
+        "Sangat luas dan gratis",
+        "Sudah sangat rapi dan penuh perabot"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tertulis 「新しいアパートは少し狭いですが、駅に近くて家賃も安いと思います」."
+    },
+    {
+      "id": "lvl-n5-q59",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-5",
+        "title": "Surat Terima Kasih Setelah Pindahan",
+        "jp": "佐藤[さとう]さんへ\n先週[せんしゅう]は　引[ひ]っ越[こ]しを　手伝[てつだ]ってくださって、本当[ほんとう]に　ありがとうございました。\n佐藤[さとう]さんが　車[くるま]で　重[おも]い　箱[はこ]を　運[はこ]んでくれたので、とても　助[たす]かりました。\n新[あたら]しい　アパートは　少[すこ]し　狭[せま]いですが、駅[えき]に　近[ちか]くて　家賃[やちん]も　安[やす]いと思[おも]います。\n明日[あした]は　母[はは]に　カーテンを　買[か]ってもらう　予定[よてい]です。\n部屋[へや]が　きれいになったら、ぜひ　遊[あそ]びに　来[き]てください。いくら　忙[いそが]しくても、佐藤[さとう]さんの　ために　おいしい　カレーを　作[つく]ります。\nラニ",
+        "romaji": "Satou-san e\nSenshuu wa hikkoshi o tetsudatte kudasatte, hontou ni arigatou gozaimashita.\nSatou-san ga kuruma de omoi hako o hakonde kureta node, totemo tasukarimashita.\nAtarashii apaato wa sukoshi semai desu ga, eki ni chikakute yachin mo yasui to omoimasu.\nAshita wa haha ni kaaten o katte morau yotei desu.\nHeya ga kirei ni nattara, zehi asobi ni kite kudasai. Ikura isogashikute mo, Satou-san no tame ni oishii karee o tsukurimasu.\nRani",
+        "translation": "Kepada Sato-san,\nTerima kasih banyak telah membantu pindahan saya minggu lalu.\nSaya sangat terbantu karena Sato-san sudah membawakan kotak-kotak berat dengan mobil.\nApartemen barunya agak sempit, tetapi saya rasa dekat dengan stasiun dan biaya sewanya juga murah.\nBesok rencananya saya akan dibelikan gorden oleh ibu.\nKalau kamarnya sudah rapi nanti, silakan sekali datang bermain ya. Seberapa pun sibuknya saya, saya akan membuatkan kari enak untuk Sato-san.\nRani"
+      },
+      "prompt": "Siapa yang akan membelikan gorden untuk Rani besok?",
+      "options": [
+        "Sato-san",
+        "Ibu Rani",
+        "Kakak Rani",
+        "Rani sendiri"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tertulis 「明日は母にカーテンを買ってもらう予定です」 (besok dijadwalkan dibelikan gorden oleh ibu)."
+    },
+    {
+      "id": "lvl-n5-q60",
+      "type": "mcq",
+      "level": "N5",
+      "category": "bacaan",
+      "passage": {
+        "id": "n5-dokkai-5",
+        "title": "Surat Terima Kasih Setelah Pindahan",
+        "jp": "佐藤[さとう]さんへ\n先週[せんしゅう]は　引[ひ]っ越[こ]しを　手伝[てつだ]ってくださって、本当[ほんとう]に　ありがとうございました。\n佐藤[さとう]さんが　車[くるま]で　重[おも]い　箱[はこ]を　運[はこ]んでくれたので、とても　助[たす]かりました。\n新[あたら]しい　アパートは　少[すこ]し　狭[せま]いですが、駅[えき]に　近[ちか]くて　家賃[やちん]も　安[やす]いと思[おも]います。\n明日[あした]は　母[はは]に　カーテンを　買[か]ってもらう　予定[よてい]です。\n部屋[へや]が　きれいになったら、ぜひ　遊[あそ]びに　来[き]てください。いくら　忙[いそが]しくても、佐藤[さとう]さんの　ために　おいしい　カレーを　作[つく]ります。\nラニ",
+        "romaji": "Satou-san e\nSenshuu wa hikkoshi o tetsudatte kudasatte, hontou ni arigatou gozaimashita.\nSatou-san ga kuruma de omoi hako o hakonde kureta node, totemo tasukarimashita.\nAtarashii apaato wa sukoshi semai desu ga, eki ni chikakute yachin mo yasui to omoimasu.\nAshita wa haha ni kaaten o katte morau yotei desu.\nHeya ga kirei ni nattara, zehi asobi ni kite kudasai. Ikura isogashikute mo, Satou-san no tame ni oishii karee o tsukurimasu.\nRani",
+        "translation": "Kepada Sato-san,\nTerima kasih banyak telah membantu pindahan saya minggu lalu.\nSaya sangat terbantu karena Sato-san sudah membawakan kotak-kotak berat dengan mobil.\nApartemen barunya agak sempit, tetapi saya rasa dekat dengan stasiun dan biaya sewanya juga murah.\nBesok rencananya saya akan dibelikan gorden oleh ibu.\nKalau kamarnya sudah rapi nanti, silakan sekali datang bermain ya. Seberapa pun sibuknya saya, saya akan membuatkan kari enak untuk Sato-san.\nRani"
+      },
+      "prompt": "Apa yang dijanjikan Rani jika Sato-san datang berkunjung?",
+      "options": [
+        "Mengantar Sato-san ke stasiun",
+        "Membelikan tiket kereta",
+        "Membuatkan kari enak meskipun sibuk",
+        "Meminjamkan apartemennya"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalimat terakhir menyatakan 「いくら忙しくても、佐藤さんのためにおいしいカレーを作ります」."
+    }
+  ]
+}

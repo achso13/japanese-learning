@@ -1,0 +1,518 @@
+{
+  "id": "bab-26",
+  "number": 26,
+  "level": "N4",
+  "title": "Alasan & Penjelasan Sopan",
+  "titleJp": "理由と丁寧な説明",
+  "summary": "Belajar menjelaskan alasan atau situasi dengan sopan memakai ～んです, menanyakan latar belakang dengan ～んですか, meminta bantuan dengan halus, serta meminta saran.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-26-v01",
+      "jp": "診[み]ます",
+      "reading": "みます",
+      "romaji": "mimasu",
+      "meaning": "memeriksa (oleh dokter)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "明日[あした]、先生[せんせい]に診[み]てもらうんです。",
+        "romaji": "Ashita, sensei ni mite morau n desu.",
+        "meaning": "Besok saya akan diperiksa oleh dokter."
+      }
+    },
+    {
+      "id": "bab-26-v02",
+      "jp": "探[さが]します",
+      "reading": "さがします",
+      "romaji": "sagashimasu",
+      "meaning": "mencari",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "駅[えき]の近[ちか]くで部屋[へや]を探[さが]しているんです。",
+        "romaji": "Eki no chikaku de heya o sagashite iru n desu.",
+        "meaning": "Saya sedang mencari kamar di dekat stasiun."
+      }
+    },
+    {
+      "id": "bab-26-v03",
+      "jp": "遅[おく]れます",
+      "reading": "おくれます",
+      "romaji": "okuremasu",
+      "meaning": "terlambat",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "電車[でんしゃ]が遅[おく]れたので、少[すこ]し待[ま]ってください。",
+        "romaji": "Densha ga okureta node, sukoshi matte kudasai.",
+        "meaning": "Karena keretanya terlambat, tolong tunggu sebentar."
+      }
+    },
+    {
+      "id": "bab-26-v04",
+      "jp": "連絡[れんらく]します",
+      "reading": "れんらくします",
+      "romaji": "renraku shimasu",
+      "meaning": "menghubungi",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "着[つ]いたら、すぐ連絡[れんらく]してください。",
+        "romaji": "Tsuitara, sugu renraku shite kudasai.",
+        "meaning": "Kalau sudah sampai, tolong segera hubungi saya."
+      }
+    },
+    {
+      "id": "bab-26-v05",
+      "jp": "申[もう]し込[こ]みます",
+      "reading": "もうしこみます",
+      "romaji": "moushikomimasu",
+      "meaning": "mendaftar / mengajukan",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "料理[りょうり]のクラスに申[もう]し込[こ]みたいんです。",
+        "romaji": "Ryouri no kurasu ni moushikomitai n desu.",
+        "meaning": "Saya ingin mendaftar ke kelas memasak."
+      }
+    },
+    {
+      "id": "bab-26-v06",
+      "jp": "調[しら]べます",
+      "reading": "しらべます",
+      "romaji": "shirabemasu",
+      "meaning": "mencari tahu / memeriksa",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "バスの時間[じかん]を調[しら]べてもらえませんか。",
+        "romaji": "Basu no jikan o shirabete moraemasen ka.",
+        "meaning": "Bisakah tolong carikan jadwal bus?"
+      }
+    },
+    {
+      "id": "bab-26-v07",
+      "jp": "気分[きぶん]",
+      "reading": "きぶん",
+      "romaji": "kibun",
+      "meaning": "perasaan (fisik/suasana hati)",
+      "pos": "kata benda",
+      "example": {
+        "jp": "朝[あさ]から気分[きぶん]が悪[わる]いんです。",
+        "romaji": "Asa kara kibun ga warui n desu.",
+        "meaning": "Sejak pagi saya merasa tidak enak badan."
+      }
+    },
+    {
+      "id": "bab-26-v08",
+      "jp": "体調[たいちょう]",
+      "reading": "たいちょう",
+      "romaji": "taichou",
+      "meaning": "kondisi tubuh",
+      "pos": "kata benda",
+      "example": {
+        "jp": "体調[たいちょう]がよくないので、早[はや]く帰[かえ]ります。",
+        "romaji": "Taichou ga yokunai node, hayaku kaerimasu.",
+        "meaning": "Karena kondisi tubuh kurang baik, saya pulang lebih awal."
+      }
+    },
+    {
+      "id": "bab-26-v09",
+      "jp": "具合[ぐあい]",
+      "reading": "ぐあい",
+      "romaji": "guai",
+      "meaning": "keadaan / kondisi (badan atau mesin)",
+      "pos": "kata benda",
+      "example": {
+        "jp": "パソコンの具合[ぐあい]が変[へん]なんです。",
+        "romaji": "Pasokon no guai ga hen nan desu.",
+        "meaning": "Kondisi laptop saya sedang aneh."
+      }
+    },
+    {
+      "id": "bab-26-v10",
+      "jp": "運動会[うんどうかい]",
+      "reading": "うんどうかい",
+      "romaji": "undoukai",
+      "meaning": "festival / lomba olahraga",
+      "pos": "kata benda",
+      "example": {
+        "jp": "来週[らいしゅう]、町[まち]の運動会[うんどうかい]があるんです。",
+        "romaji": "Raishuu, machi no undoukai ga aru n desu.",
+        "meaning": "Minggu depan ada festival olahraga lingkungan."
+      }
+    },
+    {
+      "id": "bab-26-v11",
+      "jp": "場所[ばしょ]",
+      "reading": "ばしょ",
+      "romaji": "basho",
+      "meaning": "tempat / lokasi",
+      "pos": "kata benda",
+      "example": {
+        "jp": "会議[かいぎ]の場所[ばしょ]を教[おし]えていただけませんか。",
+        "romaji": "Kaigi no basho o oshiete itadakemasen ka.",
+        "meaning": "Boleh tolong beri tahu lokasi rapatnya?"
+      }
+    },
+    {
+      "id": "bab-26-v12",
+      "jp": "ゴミ",
+      "reading": "ゴミ",
+      "romaji": "gomi",
+      "meaning": "sampah",
+      "pos": "kata benda",
+      "example": {
+        "jp": "ゴミはどこに出[だ]したらいいですか。",
+        "romaji": "Gomi wa doko ni dashitara ii desu ka.",
+        "meaning": "Sampahnya sebaiknya dibuang di mana?"
+      }
+    },
+    {
+      "id": "bab-26-v13",
+      "jp": "燃[も]えるゴミ",
+      "reading": "もえるゴミ",
+      "romaji": "moeru gomi",
+      "meaning": "sampah mudah terbakar",
+      "pos": "kata benda",
+      "example": {
+        "jp": "燃[も]えるゴミは火曜日[かようび]と金曜日[きんようび]です。",
+        "romaji": "Moeru gomi wa kayoubi to kinyoubi desu.",
+        "meaning": "Sampah mudah terbakar jadwalnya hari Selasa dan Jumat."
+      }
+    },
+    {
+      "id": "bab-26-v14",
+      "jp": "置[お]き場[ば]",
+      "reading": "おきば",
+      "romaji": "okiba",
+      "meaning": "tempat meletakkan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "自転車[じてんしゃ]の置[お]き場[ば]は建物[たてもの]の裏[うら]です。",
+        "romaji": "Jitensha no okiba wa tatemono no ura desu.",
+        "meaning": "Tempat parkir sepeda ada di belakang gedung."
+      }
+    },
+    {
+      "id": "bab-26-v15",
+      "jp": "横[よこ]",
+      "reading": "よこ",
+      "romaji": "yoko",
+      "meaning": "samping",
+      "pos": "kata benda",
+      "example": {
+        "jp": "入口[いりぐち]の横[よこ]にポスターがあります。",
+        "romaji": "Iriguchi no yoko ni posutaa ga arimasu.",
+        "meaning": "Di samping pintu masuk ada poster."
+      }
+    },
+    {
+      "id": "bab-26-v16",
+      "jp": "瓶[びん]",
+      "reading": "びん",
+      "romaji": "bin",
+      "meaning": "botol kaca",
+      "pos": "kata benda",
+      "example": {
+        "jp": "瓶[びん]と缶[かん]は分[わ]けて捨[す]ててください。",
+        "romaji": "Bin to kan wa wakete sutete kudasai.",
+        "meaning": "Tolong pisahkan botol kaca dan kaleng saat membuangnya."
+      }
+    },
+    {
+      "id": "bab-26-v17",
+      "jp": "缶[かん]",
+      "reading": "かん",
+      "romaji": "kan",
+      "meaning": "kaleng",
+      "pos": "kata benda",
+      "example": {
+        "jp": "空[あ]いた缶[かん]は水[みず]で洗[あら]うんです。",
+        "romaji": "Aita kan wa mizu de arau n desu.",
+        "meaning": "Kaleng kosongnya perlu dibilas dengan air."
+      }
+    },
+    {
+      "id": "bab-26-v18",
+      "jp": "直接[ちょくせつ]",
+      "reading": "ちょくせつ",
+      "romaji": "chokusetsu",
+      "meaning": "secara langsung",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "担当[たんとう]の人[ひと]に直接[ちょくせつ]聞[き]いたほうがいいですよ。",
+        "romaji": "Tantou no hito ni chokusetsu kiita hou ga ii desu yo.",
+        "meaning": "Sebaiknya langsung bertanya ke petugas penanggung jawabnya."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-26-g1",
+      "title": "普通形 + んです (Memberi Penjelasan & Alasan)",
+      "formula": "KK / KS-i (普通形) + んです ・ KS-na / KB (bentuk biasa, だ → な) + んです",
+      "explanation": "Digunakan untuk memberikan alasan, latar belakang, atau penekanan lembut atas suatu fakta yang tidak langsung terlihat oleh lawan bicara. Dalam percakapan sopan dipakai ～んです, sedangkan bentuk tulisan formal adalah ～のです.",
+      "nuanceOrTrap": "Hati-hati! Untuk kata sifat-na dan kata benda bentuk non-lampau positif, gunakan なんです (bukan だんです). Contoh: 雨なんです (soalnya hujan), bukan 雨だんです.",
+      "examples": [
+        {
+          "jp": "すみません、今日[きょう]はちょっと体調[たいちょう]が{{悪[わる]いんです}}。",
+          "romaji": "Sumimasen, kyou wa chotto taichou ga warui n desu.",
+          "meaning": "Maaf, hari ini kondisi tubuh saya agak kurang enak."
+        },
+        {
+          "jp": "今週末[こんしゅうまつ]は京都[きょうと]へ出張[しゅっちょう]{{なんです}}。",
+          "romaji": "Konshuumatsu wa Kyouto e shucchou nan desu.",
+          "meaning": "Akhir pekan ini saya ada perjalanan dinas ke Kyoto (itulah sebabnya)."
+        },
+        {
+          "jp": "朝[あさ]バスが{{来[こ]なかったんです}}。",
+          "romaji": "Asa basu ga konakatta n desu.",
+          "meaning": "Soalnya pagi tadi busnya tidak datang."
+        }
+      ]
+    },
+    {
+      "id": "bab-26-g2",
+      "title": "～んですか (Menanyakan Alasan atau Situasi)",
+      "formula": "普通形 (KS-na / KB → な) + んですか",
+      "explanation": "Dipakai ketika pembicara melihat atau mendengar sesuatu yang menarik perhatian, lalu ingin mengonfirmasi fakta atau menanyakan alasannya secara ramah. Sering diawali kata tanya seperti どうしたんですか (ada apa?) atau どうして～んですか (kenapa?).",
+      "nuanceOrTrap": "Jangan dipakai untuk pertanyaan fakta netral seperti menanyakan nama tanpa konteks, karena ～んですか membawa nuansa rasa ingin tahu terhadap situasi yang sedang diamati.",
+      "examples": [
+        {
+          "jp": "りなさん、すごく急[いそ]いでいますね。どうした{{んですか}}。",
+          "romaji": "Rina-san, sugoku isoide imasu ne. Doushita n desu ka.",
+          "meaning": "Rina, kamu kelihatan terburu-buru sekali. Ada apa?"
+        },
+        {
+          "jp": "その辞書[じしょ]、日本語[にほんご]の勉強[べんきょう]で{{使[つか]うんですか}}。",
+          "romaji": "Sono jisho, Nihongo no benkyou de tsukau n desu ka.",
+          "meaning": "Kamus itu akan kamu pakai untuk belajar bahasa Jepang ya?"
+        }
+      ]
+    },
+    {
+      "id": "bab-26-g3",
+      "title": "Vていただけませんか (Permintaan Sangat Sopan)",
+      "formula": "KK bentuk て + いただけませんか",
+      "explanation": "Pola permintaan yang lebih sopan daripada ～てください maupun ～てもらえませんか. Sangat cocok dipakai saat meminta tolong kepada atasan, guru, petugas, tetangga baru, atau orang yang tidak akrab.",
+      "nuanceOrTrap": "Tambahkan kalimat alasan dengan ～んですが di depannya agar permintaan terdengar jauh lebih alami dan tidak mendadak.",
+      "examples": [
+        {
+          "jp": "申[もう]し込[こ]みの書[か]き方[かた]がわからないんですが、{{教[おし]えていただけませんか}}。",
+          "romaji": "Moushikomi no kakikata ga wakaranai n desu ga, oshiete itadakemasen ka.",
+          "meaning": "Saya kurang paham cara mengisi formulir pendaftaran, boleh tolong ajarkan?"
+        },
+        {
+          "jp": "すみません、もう少[すこ]しゆっくり{{話[はな]していただけませんか}}。",
+          "romaji": "Sumimasen, mou sukoshi yukkuri hanashite itadakemasen ka.",
+          "meaning": "Maaf, bisakah Anda berbicara sedikit lebih pelan?"
+        }
+      ]
+    },
+    {
+      "id": "bab-26-g4",
+      "title": "～たらいいですか (Meminta Saran)",
+      "formula": "Kata tanya + KK bentuk た / ない + らいいですか",
+      "explanation": "Digunakan untuk meminta saran atau petunjuk tentang langkah terbaik yang harus dilakukan. Sangat sering digabung dengan kata tanya seperti どこで (di mana), いつ (kapan), 何を (apa), atau どう (bagaimana).",
+      "nuanceOrTrap": "Bagian sebelum ら selalu memakai bentuk lampau biasa (た) atau negatif lampau biasa (なかった), bukan bentuk kamus atau ます.",
+      "examples": [
+        {
+          "jp": "缶[かん]と瓶[びん]はどこに{{出[だ]したらいいですか}}。",
+          "romaji": "Kan to bin wa doko ni dashitara ii desu ka.",
+          "meaning": "Kaleng dan botol kaca sebaiknya saya taruh/buang di mana?"
+        },
+        {
+          "jp": "申込書[もうしこみしょ]はいつまでに{{出[だ]したらいいですか}}。",
+          "romaji": "Moushikomisho wa itsu made ni dashitara ii desu ka.",
+          "meaning": "Formulir pendaftarannya paling lambat sebaiknya diserahkan kapan?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Aturan Sampah di Asrama Baru",
+    "context": "Rina baru pindah ke asrama di Osaka dan bertanya kepada Aoki-san, pengelola asrama, tentang jadwal sampah dan lomba olahraga lingkungan.",
+    "lines": [
+      {
+        "speaker": "リナ",
+        "jp": "青木[あおき]さん、すみません。今[いま]よろしいでしょうか。ちょっと聞[き]きたいことがあるんです。",
+        "romaji": "Aoki-san, sumimasen. Ima yoroshii deshou ka. Chotto kikitai koto ga aru n desu.",
+        "meaning": "Pak Aoki, permisi. Apakah sekarang tidak mengganggu? Ada hal yang ingin saya tanyakan."
+      },
+      {
+        "speaker": "青木[あおき]",
+        "jp": "ええ、どうぞ。どうしたんですか。",
+        "romaji": "Ee, douzo. Doushita n desu ka.",
+        "meaning": "Ya, silakan. Ada apa?"
+      },
+      {
+        "speaker": "リナ",
+        "jp": "燃[も]えるゴミと瓶[びん]・缶[かん]は、どこに出[だ]したらいいですか。",
+        "romaji": "Moeru gomi to bin-kan wa, doko ni dashitara ii desu ka.",
+        "meaning": "Sampah mudah terbakar serta botol dan kaleng sebaiknya diletakkan di mana?"
+      },
+      {
+        "speaker": "青木[あおき]",
+        "jp": "玄関[げんかん]の横[よこ]に置[お]き場[ば]があるんですよ。燃[も]えるゴミは火曜日[かようび]で、缶[かん]は水曜日[すいようび]です。",
+        "romaji": "Genkan no yoko ni okiba ga aru n desu yo. Moeru gomi wa kayoubi de, kan wa suiyoubi desu.",
+        "meaning": "Di samping pintu masuk ada tempat sampah, lho. Sampah mudah terbakar hari Selasa, sedangkan kaleng hari Rabu."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "わかりました。それから、来月[らいげつ]の運動会[うんどうかい]に申[もう]し込[こ]みたいんですが、手続[てつづ]きを教[おし]えていただけませんか。",
+        "romaji": "Wakarimashita. Sorekara, raigetsu no undoukai ni moushikomitai n desu ga, tetsuzuki o oshiete itadakemasen ka.",
+        "meaning": "Baik, saya mengerti. Lalu, saya ingin mendaftar lomba olahraga bulan depan, boleh tolong ajarkan prosedurnya?"
+      },
+      {
+        "speaker": "青木[あおき]",
+        "jp": "うれしいですね。後[あと]で案内[あんない]の紙[かみ]をお渡[わた]ししますね。",
+        "romaji": "Ureshii desu ne. Ato de annai no kami o owatashi shimasu ne.",
+        "meaning": "Senang mendengarnya. Nanti saya berikan lembar informasinya, ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-26-mc1",
+      "question": "Kalimat mana yang benar untuk mengatakan \"Soalnya hari ini hari libur\" dengan pola ～んです?",
+      "options": [
+        "今日は休みだんです。",
+        "今日は休みのんです。",
+        "今日は休みなんです。",
+        "今日は休みであるんです。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk kata benda (休み) bentuk non-lampau positif, だ berubah menjadi な sebelum んです, sehingga menjadi 休みなんです."
+    },
+    {
+      "id": "bab-26-mc2",
+      "question": "Lengkapi pertanyaan meminta saran berikut: 「地下鉄の乗り方がわかりません。＿＿いいですか。」",
+      "options": [
+        "だれに聞いたら",
+        "だれに聞くと",
+        "だれに聞きます",
+        "だれに聞いて"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola meminta saran adalah kata tanya + KK bentuk た + らいいですか. Bentuk た dari 聞きます adalah 聞いた, sehingga menjadi 聞いたらいいですか."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-26-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「申し込む」?",
+      "promptJp": "来週[らいしゅう]のイベントに{{申[もう]し込[こ]みました}}。",
+      "promptRomaji": "Raishuu no ibento ni moushikomimashita.",
+      "options": [
+        "Membatalkan",
+        "Mendaftar / mengajukan",
+        "Menunggu di antrean",
+        "Mengembalikan barang"
+      ],
+      "answerIndex": 1,
+      "explanation": "申し込む (もうしこむ) berarti mendaftar atau mengajukan diri, misalnya untuk kelas, kursus, atau acara."
+    },
+    {
+      "id": "bab-26-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「直接」?",
+      "promptJp": "先生に直接聞きました。",
+      "promptRomaji": "Sensei ni ____ kikimashita.",
+      "options": [
+        "しょくせつ",
+        "じきせつ",
+        "ちょくせ",
+        "ちょくせつ"
+      ],
+      "answerIndex": 3,
+      "explanation": "直接 dibaca ちょくせつ (chokusetsu) yang artinya secara langsung."
+    },
+    {
+      "id": "bab-26-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menjawab: 「どうして早く帰るんですか。」",
+      "options": [
+        "ちょっと頭が痛いんです。",
+        "ちょっと頭が痛いだんです。",
+        "ちょっと頭が痛いのんです。",
+        "ちょっと頭が痛いでしたんです。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata sifat-i (痛い) langsung diikuti んです menjadi 痛いんです."
+    },
+    {
+      "id": "bab-26-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "tata-bahasa",
+      "prompt": "Anda ingin meminta bantuan petugas dengan sangat sopan untuk memeriksa jadwal bus. Kalimat mana yang paling tepat?",
+      "options": [
+        "バスの時間を調べてください。",
+        "バスの時間を調べるんです。",
+        "バスの時間を調べていただけませんか。",
+        "バスの時間を調べたらいいですか。"
+      ],
+      "answerIndex": 2,
+      "explanation": "～ていただけませんか adalah bentuk permintaan yang sangat sopan untuk meminta bantuan kepada petugas atau orang yang belum akrab."
+    },
+    {
+      "id": "bab-26-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk meminta saran tentang apa yang harus dibawa saat piknik.",
+      "options": [
+        "何を持ってくるいいですか。",
+        "何を持ってきたらいいですか。",
+        "何を持っていたらいいですか。",
+        "何を持ってきていいですか。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Membawa barang ke tempat tujuan adalah 持ってくる, bentuk た-nya adalah 持ってきた. Jadi pola sarannya 持ってきたらいいですか."
+    },
+    {
+      "id": "bab-26-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat berikut menjadi permintaan bantuan yang sopan!",
+      "meaningHint": "Boleh tolong ajarkan tempat membuang sampah?",
+      "tokens": [
+        "ゴミの",
+        "置[お]き場[ば]を",
+        "教[おし]えて",
+        "いただけませんか。"
+      ],
+      "answerJp": "ゴミの置[お]き場[ば]を教[おし]えていただけませんか。",
+      "answerRomaji": "Gomi no okiba o oshiete itadakemasen ka.",
+      "explanation": "Objek (ゴミの置き場を) diikuti kata kerja bentuk て (教えて) lalu pola permintaan sopan いただけませんか."
+    },
+    {
+      "id": "bab-26-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-26",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat berikut menjadi pertanyaan meminta saran!",
+      "meaningHint": "Formulir ini sebaiknya saya serahkan kepada siapa?",
+      "tokens": [
+        "この紙[かみ]は",
+        "だれに",
+        "出[だ]したら",
+        "いいですか。"
+      ],
+      "answerJp": "この紙[かみ]はだれに出[だ]したらいいですか。",
+      "answerRomaji": "Kono kami wa dare ni dashitara ii desu ka.",
+      "explanation": "Topik (この紙は), kata tanya penerima (だれに), lalu KK bentuk た + らいいですか (出したらいいですか)."
+    }
+  ]
+}

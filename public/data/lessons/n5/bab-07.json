@@ -1,0 +1,518 @@
+{
+  "id": "bab-07",
+  "number": 7,
+  "level": "N5",
+  "title": "Memberi, Menerima & Alat",
+  "titleJp": "あげます・もらいます",
+  "summary": "Belajar menyebutkan alat atau bahasa dengan で, aktivitas memberi dan menerima (あげます/もらいます), serta pola もう～ました dan まだです.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-07-v01",
+      "jp": "あげます",
+      "reading": "あげます",
+      "romaji": "agemasu",
+      "meaning": "memberikan",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "友達[ともだち]に花[はな]をあげました。",
+        "romaji": "Tomodachi ni hana o agemashita.",
+        "meaning": "Saya memberikan bunga kepada teman."
+      }
+    },
+    {
+      "id": "bab-07-v02",
+      "jp": "もらいます",
+      "reading": "もらいます",
+      "romaji": "moraimasu",
+      "meaning": "menerima",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "先生[せんせい]に辞書[じしょ]をもらいました。",
+        "romaji": "Sensei ni jisho o moraimashita.",
+        "meaning": "Saya menerima kamus dari guru."
+      }
+    },
+    {
+      "id": "bab-07-v03",
+      "jp": "貸します",
+      "reading": "かします",
+      "romaji": "kashimasu",
+      "meaning": "meminjamkan",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "アンディさんにペンを貸[か]しました。",
+        "romaji": "Andi-san ni pen o kashimashita.",
+        "meaning": "Saya meminjamkan pulpen kepada Andi."
+      }
+    },
+    {
+      "id": "bab-07-v04",
+      "jp": "借ります",
+      "reading": "かります",
+      "romaji": "karimasu",
+      "meaning": "meminjam",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "図書館[としょかん]から本[ほん]を借[か]りました。",
+        "romaji": "Toshokan kara hon o karimashita.",
+        "meaning": "Saya meminjam buku dari perpustakaan."
+      }
+    },
+    {
+      "id": "bab-07-v05",
+      "jp": "教えます",
+      "reading": "おしえます",
+      "romaji": "oshiemasu",
+      "meaning": "mengajar / memberi tahu",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "デウィさんに漢字[かんじ]を教[おし]えます。",
+        "romaji": "Dewi-san ni kanji o oshiemasu.",
+        "meaning": "Saya mengajari Dewi huruf kanji."
+      }
+    },
+    {
+      "id": "bab-07-v06",
+      "jp": "習います",
+      "reading": "ならいます",
+      "romaji": "naraimasu",
+      "meaning": "belajar (dari seseorang)",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "山本[やまもと]先生[せんせい]に日本語[にほんご]を習[なら]います。",
+        "romaji": "Yamamoto-sensei ni nihongo o naraimasu.",
+        "meaning": "Saya belajar bahasa Jepang dari Guru Yamamoto."
+      }
+    },
+    {
+      "id": "bab-07-v07",
+      "jp": "切ります",
+      "reading": "きります",
+      "romaji": "kirimasu",
+      "meaning": "memotong",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "はさみで紙[かみ]を切[き]ります。",
+        "romaji": "Hasami de kami o kirimasu.",
+        "meaning": "Saya memotong kertas dengan gunting."
+      }
+    },
+    {
+      "id": "bab-07-v08",
+      "jp": "送ります",
+      "reading": "おくります",
+      "romaji": "okurimasu",
+      "meaning": "mengirim",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "メールでレポートを送[おく]りました。",
+        "romaji": "Meeru de repooto o okurimashita.",
+        "meaning": "Saya mengirim laporan melalui email."
+      }
+    },
+    {
+      "id": "bab-07-v09",
+      "jp": "箸",
+      "reading": "はし",
+      "romaji": "hashi",
+      "meaning": "sumpit",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "箸[はし]でご飯[はん]を食[た]べます。",
+        "romaji": "Hashi de gohan o tabemasu.",
+        "meaning": "Saya makan nasi dengan sumpit."
+      }
+    },
+    {
+      "id": "bab-07-v10",
+      "jp": "はさみ",
+      "reading": "はさみ",
+      "romaji": "hasami",
+      "meaning": "gunting",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "はさみを貸[か]してください。",
+        "romaji": "Hasami o kashite kudasai.",
+        "meaning": "Tolong pinjamkan gunting."
+      }
+    },
+    {
+      "id": "bab-07-v11",
+      "jp": "紙",
+      "reading": "かみ",
+      "romaji": "kami",
+      "meaning": "kertas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この紙[かみ]に名前[なまえ]を書[か]きます。",
+        "romaji": "Kono kami ni namae o kakimasu.",
+        "meaning": "Saya menulis nama di kertas ini."
+      }
+    },
+    {
+      "id": "bab-07-v12",
+      "jp": "花",
+      "reading": "はな",
+      "romaji": "hana",
+      "meaning": "bunga",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "母[はは]に花[はな]をあげます。",
+        "romaji": "Haha ni hana o agemasu.",
+        "meaning": "Saya memberi ibu bunga."
+      }
+    },
+    {
+      "id": "bab-07-v13",
+      "jp": "お土産",
+      "reading": "おみやげ",
+      "romaji": "omiyage",
+      "meaning": "oleh-oleh",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "バリのお土産[みやげ]をもらいました。",
+        "romaji": "Bari no omiyage o moraimashita.",
+        "meaning": "Saya menerima oleh-oleh dari Bali."
+      }
+    },
+    {
+      "id": "bab-07-v14",
+      "jp": "メール",
+      "reading": "めーる",
+      "romaji": "meeru",
+      "meaning": "surel / email",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "もうメールを送[おく]りましたか。",
+        "romaji": "Mou meeru o okurimashita ka.",
+        "meaning": "Apakah sudah mengirim email?"
+      }
+    },
+    {
+      "id": "bab-07-v15",
+      "jp": "プレゼント",
+      "reading": "ぷれぜんと",
+      "romaji": "purezento",
+      "meaning": "hadiah / kado",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "誕生日[たんじょうび]のプレゼントをもらいました。",
+        "romaji": "Tanjoubi no purezento o moraimashita.",
+        "meaning": "Saya mendapat hadiah ulang tahun."
+      }
+    },
+    {
+      "id": "bab-07-v16",
+      "jp": "もう",
+      "reading": "もう",
+      "romaji": "mou",
+      "meaning": "sudah",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "もう宿題[しゅくだい]をしました。",
+        "romaji": "Mou shukudai o shimashita.",
+        "meaning": "Saya sudah mengerjakan PR."
+      }
+    },
+    {
+      "id": "bab-07-v17",
+      "jp": "まだ",
+      "reading": "まだ",
+      "romaji": "mada",
+      "meaning": "belum",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "いいえ、まだです。",
+        "romaji": "Iie, mada desu.",
+        "meaning": "Tidak, belum."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-07-g1",
+      "title": "Partikel で untuk Alat, Cara, dan Bahasa",
+      "formula": "[Alat / Bahasa] で Vます",
+      "explanation": "Selain untuk sarana transportasi dan tempat aktivitas, partikel で dipakai untuk menunjukkan alat (sumpit, gunting, pulpen) maupun bahasa yang digunakan dalam melakukan sesuatu (contoh: menulis email dalam bahasa Jepang).",
+      "nuanceOrTrap": "Saat menanyakan terjemahan kata dalam suatu bahasa, pakai pola: (kata) は日本語で何ですか (apa bahasa Jepangnya?).",
+      "examples": [
+        {
+          "jp": "箸[はし]{{で}}ラーメンを食[た]べます。",
+          "romaji": "Hashi de raamen o tabemasu.",
+          "meaning": "Saya makan ramen menggunakan sumpit."
+        },
+        {
+          "jp": "日本語[にほんご]{{で}}レポートを書[か]きました。",
+          "romaji": "Nihongo de repooto o kakimashita.",
+          "meaning": "Saya menulis laporan dalam bahasa Jepang."
+        },
+        {
+          "jp": "「Terima kasih」は日本語[にほんご]{{で}}何[なん]ですか。",
+          "romaji": "'Terima kasih' wa nihongo de nan desu ka.",
+          "meaning": "Apa bahasa Jepangnya 'Terima kasih'?"
+        }
+      ]
+    },
+    {
+      "id": "bab-07-g2",
+      "title": "Memberi kepada Orang Lain: あげます",
+      "formula": "[Pemberi] は [Penerima] に [Benda] を あげます",
+      "explanation": "あげます digunakan ketika saya memberi kepada orang lain, atau seseorang memberi kepada orang lain. Partikel に menandai pihak penerima.",
+      "nuanceOrTrap": "Jangan memakai あげます bila penerimanya adalah 'saya' (salah: 友達は私に本をあげました). Gunakan くれます (dipelajari di bab lanjutan) atau ubah sudut pandang ke もらいます.",
+      "examples": [
+        {
+          "jp": "私[わたし]は妹[いもうと]{{に}}プレゼントを{{あげました}}。",
+          "romaji": "Watashi wa imouto ni purezento o agemashita.",
+          "meaning": "Saya memberikan hadiah kepada adik perempuan."
+        },
+        {
+          "jp": "ブディさんはリナさん{{に}}お土産[みやげ]を{{あげます}}。",
+          "romaji": "Budi-san wa Rina-san ni omiyage o agemasu.",
+          "meaning": "Budi memberikan oleh-oleh kepada Rina."
+        },
+        {
+          "jp": "先生[せんせい]{{に}}花[はな]を{{あげました}}。",
+          "romaji": "Sensei ni hana o agemashita.",
+          "meaning": "Saya memberikan bunga kepada guru."
+        }
+      ]
+    },
+    {
+      "id": "bab-07-g3",
+      "title": "Menerima dari Orang Lain: もらいます",
+      "formula": "[Penerima] は [Pemberi] に／から [Benda] を もらいます",
+      "explanation": "もらいます dipakai saat subjek menerima sesuatu dari pihak lain. Pemberi ditandai partikel に atau から. Bila pemberinya adalah organisasi atau lembaga (seperti perusahaan/sekolah), wajib gunakan から.",
+      "nuanceOrTrap": "Pola に/から juga berlaku untuk pasangan kata kerja lain seperti 借ります (meminjam) dan 習います (belajar dari guru).",
+      "examples": [
+        {
+          "jp": "私[わたし]はサリさん{{に}}チョコレートを{{もらいました}}。",
+          "romaji": "Watashi wa Sari-san ni chokoreeto o moraimashita.",
+          "meaning": "Saya menerima cokelat dari Sari."
+        },
+        {
+          "jp": "会社[かいしゃ]{{から}}手帳[てちょう]を{{もらいました}}。",
+          "romaji": "Kaisha kara techou o moraimashita.",
+          "meaning": "Saya menerima buku agenda dari perusahaan."
+        },
+        {
+          "jp": "田中[たなか]さん{{に}}漢字[かんじ]を習[なら]いました。",
+          "romaji": "Tanaka-san ni kanji o naraimashita.",
+          "meaning": "Saya belajar kanji dari Bapak Tanaka."
+        }
+      ]
+    },
+    {
+      "id": "bab-07-g4",
+      "title": "Menyatakan Sudah & Belum: もう Vました / まだです",
+      "formula": "もう Vましたか ／ はい、もう Vました ／ いいえ、まだです",
+      "explanation": "Tambahkan もう di depan Vました untuk menyatakan 'sudah'. Jika ditanya apakah suatu tindakan sudah dilakukan dan jawabannya belum, gunakan いいえ、まだです.",
+      "nuanceOrTrap": "Jangan menjawab 'いいえ、Vませんでした' saat maksud Anda 'belum selesai sampai sekarang'. Vませんでした berarti tindakan tidak terjadi di masa lalu dan tidak lagi relevan; untuk 'belum', selalu gunakan まだです.",
+      "examples": [
+        {
+          "jp": "{{もう}}昼[ひる]ご飯[はん]を食[た]べ{{ましたか}}。",
+          "romaji": "Mou hirugohan o tabemashita ka.",
+          "meaning": "Apakah sudah makan siang?"
+        },
+        {
+          "jp": "はい、{{もう}}食[た]べ{{ました}}。",
+          "romaji": "Hai, mou tabemashita.",
+          "meaning": "Ya, sudah makan."
+        },
+        {
+          "jp": "いいえ、{{まだです}}。これから食[た]べます。",
+          "romaji": "Iie, mada desu. Korekara tabemasu.",
+          "meaning": "Tidak, belum. Sebentar lagi mau makan."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Oleh-Oleh dari Bandung",
+    "context": "Dewi baru pulang liburan dari Indonesia dan membawa oleh-oleh untuk rekan kerjanya, Suzuki.",
+    "lines": [
+      {
+        "speaker": "Dewi",
+        "jp": "鈴木[すずき]さん、これ、バンドンのお土産[みやげ]です。どうぞ。",
+        "romaji": "Suzuki-san, kore, Bandon no omiyage desu. Douzo.",
+        "meaning": "Suzuki, ini oleh-oleh dari Bandung. Silakan."
+      },
+      {
+        "speaker": "Suzuki",
+        "jp": "わあ、ありがとうございます。これは何[なん]ですか。",
+        "romaji": "Waa, arigatou gozaimasu. Kore wa nan desu ka.",
+        "meaning": "Wah, terima kasih banyak. Ini apa?"
+      },
+      {
+        "speaker": "Dewi",
+        "jp": "インドネシアのコーヒーです。紙[かみ]の袋[ふくろ]に入[はい]っています。",
+        "romaji": "Indoneshia no koohii desu. Kami no fukuro ni haitte imasu.",
+        "meaning": "Kopi Indonesia. Ada di dalam kantong kertas."
+      },
+      {
+        "speaker": "Suzuki",
+        "jp": "素敵[すてき]ですね。もうレポートは送[おく]りましたか。",
+        "romaji": "Suteki desu ne. Mou repooto wa okurimashita ka.",
+        "meaning": "Bagus sekali ya. Apakah laporannya sudah dikirim?"
+      },
+      {
+        "speaker": "Dewi",
+        "jp": "いいえ、まだです。今日[きょう]メールで送[おく]ります。",
+        "romaji": "Iie, mada desu. Kyou meeru de okurimasu.",
+        "meaning": "Belum. Hari ini saya kirim lewat email."
+      },
+      {
+        "speaker": "Suzuki",
+        "jp": "わかりました。わからない漢字[かんじ]があったら、教[おし]えますよ。",
+        "romaji": "Wakarimashita. Wakaranai kanji ga attara, oshiemasu yo.",
+        "meaning": "Baiklah. Kalau ada kanji yang belum jelas, saya bantu jelaskan ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-07-mc1",
+      "question": "Jika Anda ditanya 'もう宿題をしましたか。' dan Anda belum mengerjakannya, jawaban yang paling tepat adalah:",
+      "options": [
+        "いいえ、しませんでした。",
+        "いいえ、まだです。",
+        "いいえ、もうしました。",
+        "はい、まだです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk menjawab 'belum' atas pertanyaan もう～ましたか, gunakan いいえ、まだです."
+    },
+    {
+      "id": "bab-07-mc2",
+      "question": "Partikel yang wajib dipakai jika pemberi barang adalah sebuah lembaga (mis. 銀行 = bank) adalah:",
+      "options": [
+        "を",
+        "へ",
+        "から",
+        "で"
+      ],
+      "answerIndex": 2,
+      "explanation": "Jika pemberi adalah organisasi atau instansi (bukan individu), gunakan から."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-07-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 貸します (kashimasu)?",
+      "options": [
+        "Meminjam",
+        "Meminjamkan",
+        "Menerima",
+        "Memotong"
+      ],
+      "answerIndex": 1,
+      "explanation": "貸します (kashimasu) berarti meminjamkan; lawannya adalah 借ります (meminjam)."
+    },
+    {
+      "id": "bab-07-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada di kalimat berikut?",
+      "promptJp": "友達[ともだち]にメールを送ります。",
+      "options": [
+        "きります",
+        "ならいます",
+        "おくります",
+        "かします"
+      ],
+      "answerIndex": 2,
+      "explanation": "送ります dibaca おくります (okurimasu) yang berarti mengirim."
+    },
+    {
+      "id": "bab-07-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 箸（　）ご飯を食べます。",
+      "options": [
+        "で",
+        "を",
+        "に",
+        "と"
+      ],
+      "answerIndex": 0,
+      "explanation": "Partikel で menunjukkan alat yang dipakai untuk melakukan aktivitas."
+    },
+    {
+      "id": "bab-07-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya menerima buku dari Ibu Takahashi'.",
+      "options": [
+        "私は高橋さんに本をあげました。",
+        "私は高橋さんを本にもらいました。",
+        "私は高橋さんへ本をもらいました。",
+        "私は高橋さんに本をもらいました。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gunakan (pemberi) に／から (benda) を もらいます."
+    },
+    {
+      "id": "bab-07-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "kosakata",
+      "prompt": "Apa arti kata お土産?",
+      "options": [
+        "Oleh-oleh",
+        "Gunting",
+        "Kertas",
+        "Sumpit"
+      ],
+      "answerIndex": 0,
+      "explanation": "お土産 (omiyage) berarti oleh-oleh."
+    },
+    {
+      "id": "bab-07-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang benar.",
+      "meaningHint": "Saya memotong kertas dengan gunting.",
+      "tokens": [
+        "はさみ",
+        "で",
+        "紙[かみ]",
+        "を",
+        "切[き]ります"
+      ],
+      "answerJp": "はさみで紙[かみ]を切[き]ります。",
+      "answerRomaji": "Hasami de kami o kirimasu.",
+      "explanation": "Pola kalimat: (alat) で (objek) を Vます."
+    },
+    {
+      "id": "bab-07-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-07",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang benar.",
+      "meaningHint": "Saya sudah mengirim email.",
+      "tokens": [
+        "もう",
+        "メール",
+        "を",
+        "送[おく]りました"
+      ],
+      "answerJp": "もうメールを送[おく]りました。",
+      "answerRomaji": "Mou meeru o okurimashita.",
+      "explanation": "Letakkan もう di depan aktivitas lampau (～ました) untuk menyatakan 'sudah'."
+    }
+  ]
+}

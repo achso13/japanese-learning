@@ -1,0 +1,532 @@
+{
+  "id": "bab-48",
+  "number": 48,
+  "level": "N4",
+  "title": "Kalimat Kausatif",
+  "titleJp": "使役形・〜させていただけませんか",
+  "summary": "Pelajari perubahan kata kerja bentuk kausatif (Golongan I, II, III), perbedaan partikel を vs に saat menyuruh atau mengizinkan seseorang, serta permohonan izin yang sangat sopan.",
+  "estimatedMinutes": 28,
+  "vocab": [
+    {
+      "id": "bab-48-v01",
+      "jp": "下ろします",
+      "reading": "おろします",
+      "romaji": "oroshimasu",
+      "meaning": "menurunkan (barang, penumpang)",
+      "pos": "Kata kerja (Gol. I)",
+      "example": {
+        "jp": "駅[えき]の前[まえ]で{{下[お]ろして}}いただけませんか。",
+        "romaji": "Eki no mae de oroshite itadakemasen ka.",
+        "meaning": "Bisakah saya diturunkan di depan stasiun?"
+      }
+    },
+    {
+      "id": "bab-48-v02",
+      "jp": "届けます",
+      "reading": "とどけます",
+      "romaji": "todokemasu",
+      "meaning": "mengantarkan, menyampaikan",
+      "pos": "Kata kerja (Gol. II)",
+      "example": {
+        "jp": "部長[ぶちょう]は私[わたし]に資料[しりょう]を{{届[とど]けさせました}}。",
+        "romaji": "Buchou wa watashi ni shiryou o todokesasemashita.",
+        "meaning": "Kepala bagian menyuruh saya mengantarkan dokumen."
+      }
+    },
+    {
+      "id": "bab-48-v03",
+      "jp": "世話をします",
+      "reading": "せわをします",
+      "romaji": "sewa o shimasu",
+      "meaning": "merawat, mengurus",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "母[はは]は妹[いもうと]に犬[いぬ]の{{世話[せわ]をさせています}}。",
+        "romaji": "Haha wa imouto ni inu no sewa o sasete imasu.",
+        "meaning": "Ibu menyuruh adik perempuan saya merawat anjing."
+      }
+    },
+    {
+      "id": "bab-48-v04",
+      "jp": "嫌がります",
+      "reading": "いやがります",
+      "romaji": "iyagarimasu",
+      "meaning": "merasa keberatan, tidak mau",
+      "pos": "Kata kerja (Gol. I)",
+      "example": {
+        "jp": "子[こ]どもは{{嫌[いや]がって}}います。",
+        "romaji": "Kodomo wa iyagatte imasu.",
+        "meaning": "Anak-anak terlihat tidak mau / keberatan."
+      }
+    },
+    {
+      "id": "bab-48-v05",
+      "jp": "塾",
+      "reading": "じゅく",
+      "romaji": "juku",
+      "meaning": "tempat les, bimbingan belajar",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "親[おや]は私[わたし]を{{塾[じゅく]}}へ行[い]かせました。",
+        "romaji": "Oya wa watashi o juku e ikasemashita.",
+        "meaning": "Orang tua menyuruh saya pergi ke tempat les."
+      }
+    },
+    {
+      "id": "bab-48-v06",
+      "jp": "生徒",
+      "reading": "せいと",
+      "romaji": "seito",
+      "meaning": "murid, siswa",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "先生[せんせい]は{{生徒[せいと]}}に日記[にっき]を書[か]かせました。",
+        "romaji": "Sensei wa seito ni nikki o kakasemashita.",
+        "meaning": "Guru menyuruh para murid menulis buku harian."
+      }
+    },
+    {
+      "id": "bab-48-v07",
+      "jp": "親",
+      "reading": "おや",
+      "romaji": "oya",
+      "meaning": "orang tua",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{親[おや]}}は子[こ]どもに好[す]きなスポーツをさせました。",
+        "romaji": "Oya wa kodomo ni suki na supootsu o sasemashita.",
+        "meaning": "Orang tua membiarkan anaknya melakukan olahraga kesukaannya."
+      }
+    },
+    {
+      "id": "bab-48-v08",
+      "jp": "自由",
+      "reading": "じゆう",
+      "romaji": "jiyuu",
+      "meaning": "bebas, kebebasan",
+      "pos": "Kata sifat-な / Kata benda",
+      "example": {
+        "jp": "先生[せんせい]は学生[がくせい]に{{自由[じゆう]}}に発表[はっぴょう]させました。",
+        "romaji": "Sensei wa gakusei ni jiyuu ni happyou sasemashita.",
+        "meaning": "Guru membiarkan mahasiswa melakukan presentasi secara bebas."
+      }
+    },
+    {
+      "id": "bab-48-v09",
+      "jp": "録音",
+      "reading": "ろくおん",
+      "romaji": "rokuon",
+      "meaning": "rekaman suara",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この会話[かいわ]を{{録音[ろくおん]}}させていただけませんか。",
+        "romaji": "Kono kaiwa o rokuon sasete itadakemasen ka.",
+        "meaning": "Bolehkah saya merekam percakapan ini?"
+      }
+    },
+    {
+      "id": "bab-48-v10",
+      "jp": "予定",
+      "reading": "よてい",
+      "romaji": "yotei",
+      "meaning": "jadwal, rencana",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "明日[あした]は大事[だいじ]な{{予定[よてい]}}があります。",
+        "romaji": "Ashita wa daiji na yotei ga arimasu.",
+        "meaning": "Besok ada jadwal yang penting."
+      }
+    },
+    {
+      "id": "bab-48-v11",
+      "jp": "早退",
+      "reading": "そうたい",
+      "romaji": "soutai",
+      "meaning": "pulang lebih awal (sekolah/kantor)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "頭[あたま]が痛[いた]いので、{{早退[そうたい]}}させていただけませんか。",
+        "romaji": "Atama ga itai node, soutai sasete itadakemasen ka.",
+        "meaning": "Karena kepala saya sakit, bolehkah saya pulang lebih awal?"
+      }
+    },
+    {
+      "id": "bab-48-v12",
+      "jp": "出張",
+      "reading": "しゅっちょう",
+      "romaji": "shutchou",
+      "meaning": "perjalanan dinas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "課長[かちょう]は私[わたし]を大阪[おおさか]へ{{出張[しゅっちょう]}}させました。",
+        "romaji": "Kachou wa watashi o Oosaka e shutchou sasemashita.",
+        "meaning": "Kepala seksi menugaskan saya perjalanan dinas ke Osaka."
+      }
+    },
+    {
+      "id": "bab-48-v13",
+      "jp": "厳しい",
+      "reading": "きびしい",
+      "romaji": "kibishii",
+      "meaning": "tegas, ketat, disiplin",
+      "pos": "Kata sifat-い",
+      "example": {
+        "jp": "あそこの部長[ぶちょう]は時間[じかん]に{{厳[きび]しい}}です。",
+        "romaji": "Asoko no buchou wa jikan ni kibishii desu.",
+        "meaning": "Kepala bagian di sana tegas soal waktu."
+      }
+    },
+    {
+      "id": "bab-48-v14",
+      "jp": "大変",
+      "reading": "たいへん",
+      "romaji": "taihen",
+      "meaning": "berat, sulit, melelahkan",
+      "pos": "Kata sifat-な",
+      "example": {
+        "jp": "子[こ]どもを育[そだ]てるのは{{大変[たいへん]}}ですね。",
+        "romaji": "Kodomo o sodateru no wa taihen desu ne.",
+        "meaning": "Membesarkan anak itu berat ya."
+      }
+    },
+    {
+      "id": "bab-48-v15",
+      "jp": "楽しい",
+      "reading": "たのしい",
+      "romaji": "tanoshii",
+      "meaning": "menyenangkan",
+      "pos": "Kata sifat-い",
+      "example": {
+        "jp": "みんなで料理[りょうり]を作[つく]って{{楽[たの]しい}}です。",
+        "romaji": "Minna de ryouri o tsukutte tanoshii desu.",
+        "meaning": "Memasak bersama-sama itu menyenangkan."
+      }
+    },
+    {
+      "id": "bab-48-v16",
+      "jp": "忙しい",
+      "reading": "いそがしい",
+      "romaji": "isogashii",
+      "meaning": "sibuk",
+      "pos": "Kata sifat-い",
+      "example": {
+        "jp": "{{忙[いそが]しい}}ところ、すみません。",
+        "romaji": "Isogashii tokoro, sumimasen.",
+        "meaning": "Maaf mengganggu di tengah kesibukan Anda."
+      }
+    },
+    {
+      "id": "bab-48-v17",
+      "jp": "長い間",
+      "reading": "ながいあいだ",
+      "romaji": "nagai aida",
+      "meaning": "dalam waktu yang lama",
+      "pos": "Frasa",
+      "example": {
+        "jp": "{{長[なが]い間[あいだ]}}お待[ま]たせして、すみませんでした。",
+        "romaji": "Nagai aida omatase shite, sumimasen deshita.",
+        "meaning": "Maaf sudah membuat Anda menunggu lama."
+      }
+    },
+    {
+      "id": "bab-48-v18",
+      "jp": "遠慮なく",
+      "reading": "えんりょなく",
+      "romaji": "enryo naku",
+      "meaning": "tanpa sungkan",
+      "pos": "Keterangan",
+      "example": {
+        "jp": "質問[しつもん]があれば、{{遠慮[えんりょ]なく}}言[い]ってください。",
+        "romaji": "Shitsumon ga areba, enryo naku itte kudasai.",
+        "meaning": "Kalau ada pertanyaan, silakan sampaikan tanpa sungkan."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-48-g1",
+      "title": "Perubahan Kata Kerja Kausatif (使役形)",
+      "formula": "Gol. I: bunyi -u → -a + せる ／ Gol. II: -る → -させる ／ Gol. III: する→させる, 来る→来させる (こさせる)",
+      "explanation": "Bentuk kausatif (`使役形`) menyatakan 'menyuruh' atau 'membiarkan/mengizinkan' seseorang melakukan sesuatu. Setelah diubah, semua kata kerja kausatif berubah seperti kata kerja Golongan II (`〜させます`, `〜させて`, `〜させた`, `〜させない`).",
+      "nuanceOrTrap": "Perhatikan dua jebakan klasik! Pertama, kata kerja Gol. I berakhiran `う` berubah menjadi `わ`, bukan `あ` (`買う` → `買わせる`). Kedua, `来る` berubah menjadi `来させる` yang dibaca **`こさせる`** (bukan `きさせる`).",
+      "examples": [
+        {
+          "jp": "先生[せんせい]は学生[がくせい]に漢字[かんじ]を{{書[か]かせます}}。",
+          "romaji": "Sensei wa gakusei ni kanji o kakasemasu.",
+          "meaning": "Guru menyuruh mahasiswa menulis kanji."
+        },
+        {
+          "jp": "母[はは]は子[こ]どもに野菜[やさい]を{{食[た]べさせました}}。",
+          "romaji": "Haha wa kodomo ni yasai o tabesasemashita.",
+          "meaning": "Ibu menyuruh anaknya makan sayuran."
+        },
+        {
+          "jp": "社長[しゃちょう]は田中[たなか]さんを早[はや]く{{来[こ]させました}}。",
+          "romaji": "Shachou wa Tanaka-san o hayaku kosasemashita.",
+          "meaning": "Direktur menyuruh Tanaka-san datang lebih awal."
+        }
+      ]
+    },
+    {
+      "id": "bab-48-g2",
+      "title": "Partikel を vs に pada Kalimat Kausatif",
+      "formula": "Intransitif: [Orang] を Vさせる ／ Transitif: [Orang] に [Objek] を Vさせる",
+      "explanation": "Saat kata kerja dasarnya **intransitif** (tidak memiliki objek `を`, seperti `行く`, `待つ`, `笑う`), pelaku yang disuruh ditandai dengan **`を`**. Saat kata kerja dasarnya **transitif** (sudah punya objek `を`, seperti `読む`, `作る`, `飲む`), pelaku ditandai dengan **`に`**.",
+      "nuanceOrTrap": "Aturan praktis JLPT: dalam satu klausa Jepang tidak boleh ada dua partikel `を` berturut-turut! Jadi bila sudah ada `本を`, `料理を`, atau `仕事を`, orang yang disuruh wajib menggunakan **`に`**.",
+      "examples": [
+        {
+          "jp": "部長[ぶちょう]は私[わたし]{{を}}大阪[おおさか]へ{{出張[しゅっちょう]させました}}。",
+          "romaji": "Buchou wa watashi o Oosaka e shutchou sasemashita.",
+          "meaning": "Kepala bagian menugaskan saya perjalanan dinas ke Osaka."
+        },
+        {
+          "jp": "母[はは]は妹[いもうと]{{に}}部屋[へや]を{{掃除[そうじ]させました}}。",
+          "romaji": "Haha wa imouto ni heya o souji sasemashita.",
+          "meaning": "Ibu menyuruh adik perempuan membersihkan kamar."
+        },
+        {
+          "jp": "長[なが]い間[あいだ]{{お待[ま]たせして}}、すみませんでした。",
+          "romaji": "Nagai aida omatase shite, sumimasen deshita.",
+          "meaning": "Maaf sudah membuat Anda menunggu lama."
+        }
+      ]
+    },
+    {
+      "id": "bab-48-g3",
+      "title": "Dua Nuansa: Menyuruh (強制) vs Mengizinkan (許可)",
+      "formula": "A は B を/に Vさせる (tergantung konteks & keinginan B)",
+      "explanation": "Kalimat kausatif memiliki dua makna utama: **menyuruh/memaksa** (ketika B mungkin tidak ingin melakukannya) dan **mengizinkan/membiarkan** (ketika B memang ingin melakukannya, sering dipasangkan dengan `〜てくれる`).",
+      "nuanceOrTrap": "Pada kalimat intransitif yang bermakna **mengizinkan/membiarkan**, kadang partikel `に` juga digunakan (mis. `子どもに自由に遊ばせる`). Perhatikan konteks apakah B ingin melakukannya atau disuruh melakukannya.",
+      "examples": [
+        {
+          "jp": "父[ちち]は私[わたし]に好[す]きな大学[だいがく]へ{{行[い]かせてくれました}}。",
+          "romaji": "Chichi wa watashi ni suki na daigaku e ikasete kuremashita.",
+          "meaning": "Ayah mengizinkan saya masuk ke universitas yang saya sukai."
+        },
+        {
+          "jp": "兄[あに]はいつも私[わたし]に重[おも]い荷物[にもつ]を{{持[も]たせます}}。",
+          "romaji": "Ani wa itsumo watashi ni omoi nimotsu o motasemasu.",
+          "meaning": "Kakak laki-laki saya selalu menyuruh saya membawa barang berat."
+        },
+        {
+          "jp": "忙[いそが]しかったので、今日[きょう]は子[こ]どもを{{早[はや]く寝[ね]させました}}。",
+          "romaji": "Isogashikatta node, kyou wa kodomo o hayaku nesasemashita.",
+          "meaning": "Karena sibuk, hari ini saya menyuruh anak tidur lebih cepat."
+        }
+      ]
+    },
+    {
+      "id": "bab-48-g4",
+      "title": "V(使役-て) + いただけませんか (Izin Sangat Sopan)",
+      "formula": "Vさせて + いただけませんか",
+      "explanation": "Digunakan untuk meminta izin melakukan suatu tindakan dengan sangat sopan kepada atasan, guru, atau orang yang dihormati. Secara harfiah berarti 'maukah Anda membiarkan/mengizinkan saya melakukan ...?'.",
+      "nuanceOrTrap": "Jangan tertukar dengan `Vていただけませんか`! `コピーしていただけませんか` = meminta *lawan bicara* yang memfotokopi. Sedangkan `コピーさせていただけませんか` = *pembicara sendiri* yang memfotokopi dan meminta izin.",
+      "examples": [
+        {
+          "jp": "気分[きぶん]が悪[わる]いので、早退[そうたい]{{させていただけませんか}}。",
+          "romaji": "Kibun ga warui node, soutai sasete itadakemasen ka.",
+          "meaning": "Karena merasa tidak enak badan, bolehkah saya pulang lebih awal?"
+        },
+        {
+          "jp": "勉強[べんきょう]のために、この授業[じゅぎょう]を{{録音[ろくおん]させていただけませんか}}。",
+          "romaji": "Benkyou no tame ni, kono jugyou o rokuon sasete itadakemasen ka.",
+          "meaning": "Untuk keperluan belajar, bolehkah saya merekam kelas ini?"
+        },
+        {
+          "jp": "少[すこ]し考[かんが]えたいので、明日[あした]まで{{待[ま]たせていただけませんか}}。",
+          "romaji": "Sukoshi kangaetai node, ashita made matasete itadakemasen ka.",
+          "meaning": "Karena saya ingin berpikir sebentar, bolehkah Anda membiarkan saya menjawab besok?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Meminta Izin Pulang Lebih Awal",
+    "context": "Arif meminta izin kepada manajernya (Satou-buchou) untuk pulang lebih awal karena ada urusan mendadak.",
+    "lines": [
+      {
+        "speaker": "Arif",
+        "jp": "部長[ぶちょう]、お忙[いそが]しいところすみません。少[すこ]しよろしいでしょうか。",
+        "romaji": "Buchou, oisogashii tokoro sumimasen. Sukoshi yoroshii deshou ka.",
+        "meaning": "Pak Kepala Bagian, maaf mengganggu di tengah kesibukan. Bolehkah saya berbicara sebentar?"
+      },
+      {
+        "speaker": "Satou",
+        "jp": "はい、何[なん]ですか。遠慮[えんりょ]なく言[い]ってください。",
+        "romaji": "Hai, nan desu ka. Enryo naku itte kudasai.",
+        "meaning": "Ya, ada apa? Silakan sampaikan tanpa sungkan."
+      },
+      {
+        "speaker": "Arif",
+        "jp": "実[じつ]は今日[きょう]、母[はは]を病院[びょういん]へ連[つ]れて行[い]かなければならないんです。午後[ごご]３時[さんじ]に{{早退[そうたい]させていただけませんか}}。",
+        "romaji": "Jitsu wa kyou, haha o byouin e tsurete ikanakereba naranai n desu. Gogo sanji ni soutai sasete itadakemasen ka.",
+        "meaning": "Sebenarnya hari ini saya harus mengantar ibu ke rumah sakit. Bolehkah saya pulang lebih awal pukul 3 sore?"
+      },
+      {
+        "speaker": "Satou",
+        "jp": "わかりました。お母[かあ]さんのお世話[せわ]が大変[たいへん]ですね。今日[きょう]の資料[しりょう]はだれに届[とど]けさせましょうか。",
+        "romaji": "Wakarimashita. Okaasan no osewa ga taihen desu ne. Kyou no shiryou wa dare ni todokesasemashou ka.",
+        "meaning": "Baik, saya mengerti. Pasti berat mengurus ibu Anda ya. Dokumen hari ini sebaiknya saya suruh siapa yang mengantarkan?"
+      },
+      {
+        "speaker": "Arif",
+        "jp": "あ、それなら今[いま]まとめ終[お]わりましたので、山本[やまもと]さんに確認[かくにん]させてから出発[しゅっぱつ]します。",
+        "romaji": "A, sore nara ima matomeowarimashita node, Yamamoto-san ni kakunin sasete kara shuppatsu shimasu.",
+        "meaning": "Oh, kalau begitu sekarang sudah selesai saya rangkum, jadi akan saya minta Yamamoto-san memeriksa dulu sebelum saya berangkat."
+      },
+      {
+        "speaker": "Satou",
+        "jp": "ありがとう。じゃあ、どうぞ気[き]をつけて帰[かえ]ってください。",
+        "romaji": "Arigatou. Jaa, douzo ki o tsukete kaette kudasai.",
+        "meaning": "Terima kasih. Kalau begitu, silakan pulang dengan hati-hati."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-48-mc1",
+      "question": "Apa bentuk kausatif (使役形) yang benar dari kata kerja `買う (かう)` dan `来る (くる)`?",
+      "options": [
+        "買あせる・来させる (きさせる)",
+        "買わせる・来させる (こさせる)",
+        "買わせる・来らせる (こらせる)",
+        "買させる・来させる (こさせる)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Golongan I berakhiran `う` berubah menjadi `わ + せる` (`買わせる`). Kata kerja Golongan III `来る` berubah menjadi `来させる` yang dibaca `こさせる`."
+    },
+    {
+      "id": "bab-48-mc2",
+      "question": "Partikel yang tepat untuk melengkapi: `先生は生徒（　）作文を書かせました。` adalah...",
+      "options": [
+        "を",
+        "に",
+        "で",
+        "へ"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena kata kerja `書く` bersifat transitif dan sudah ada objek `作文を`, orang yang disuruh (`生徒`) ditandai dengan partikel `に`."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-48-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "kosakata",
+      "prompt": "Apa arti kata `早退 (そうたい)`?",
+      "options": [
+        "Datang terlambat",
+        "Pulang lebih awal",
+        "Lembur sampai malam",
+        "Berlibur panjang"
+      ],
+      "answerIndex": 1,
+      "explanation": "`早退 (そうたい)` berarti pulang lebih awal dari jam sekolah atau jam kerja."
+    },
+    {
+      "id": "bab-48-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "来週、福岡へ{{出張}}します。",
+      "options": [
+        "しゅつちょう",
+        "しゅうちょう",
+        "しゅっちょう",
+        "しゅっちょ"
+      ],
+      "answerIndex": 2,
+      "explanation": "`出張` dibaca `しゅっちょう` (shutchou) yang artinya 'perjalanan dinas'."
+    },
+    {
+      "id": "bab-48-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "tata-bahasa",
+      "prompt": "Manakah bentuk kausatif (`使役形`) yang tepat dari `待つ (まつ)`?",
+      "options": [
+        "待させる",
+        "待たせる",
+        "待わせる",
+        "待てさせる"
+      ],
+      "answerIndex": 1,
+      "explanation": "`待つ` adalah Golongan I (`つ` → `た` + `せる`), sehingga menjadi `待たせる` (membuat menunggu)."
+    },
+    {
+      "id": "bab-48-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk arti 'Bolehkah saya memfoto dokumen ini?'.",
+      "options": [
+        "この資料の写真を撮っていただけませんか。",
+        "この資料の写真を撮りさせていただけませんか。",
+        "この資料の写真を撮られていただけませんか。",
+        "この資料の写真を撮らせていただけませんか。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk meminta izin agar *kita sendiri* yang memfoto, gunakan `Vさせていただけませんか` (`撮る` → `撮らせて`)."
+    },
+    {
+      "id": "bab-48-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang paling tepat: `母は弟（　）買い物に行かせました。`",
+      "options": [
+        "を",
+        "が",
+        "で",
+        "から"
+      ],
+      "answerIndex": 0,
+      "explanation": "`行く` adalah kata kerja intransitif (tidak ada objek `を`), sehingga pelaku yang disuruh (`弟`) ditandai dengan partikel `を`."
+    },
+    {
+      "id": "bab-48-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Ibu menyuruh saya makan sayuran setiap hari.",
+      "tokens": [
+        "母[はは]は",
+        "私[わたし]に",
+        "毎日[まいにち]",
+        "野菜[やさい]を",
+        "食[た]べさせます。"
+      ],
+      "answerJp": "母[はは]は私[わたし]に毎日[まいにち]野菜[やさい]を食[た]べさせます。",
+      "answerRomaji": "Haha wa watashi ni mainichi yasai o tabesasemasu.",
+      "explanation": "Karena sudah ada objek `野菜を`, orang yang disuruh memakai `に`: `私に野菜を食べさせます`."
+    },
+    {
+      "id": "bab-48-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-48",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Bolehkah saya merekam percakapan ini?",
+      "tokens": [
+        "この",
+        "会話[かいわ]を",
+        "録音[ろくおん]",
+        "させて",
+        "いただけませんか。"
+      ],
+      "answerJp": "この会話[かいわ]を録音[ろくおん]させていただけませんか。",
+      "answerRomaji": "Kono kaiwa o rokuon sasete itadakemasen ka.",
+      "explanation": "Untuk kata kerja Golongan III `録音する`, bentuk kausatif-て menjadi `録音させて`, lalu diikuti `いただけませんか`."
+    }
+  ]
+}

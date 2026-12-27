@@ -1,0 +1,535 @@
+{
+  "id": "bab-46",
+  "number": 46,
+  "level": "N4",
+  "title": "Baru Saja & Seharusnya",
+  "titleJp": "〜ところです・〜ばかりです・〜はずです",
+  "summary": "Pelajari cara menyatakan momen tepat suatu kejadian (akan, sedang, atau baru saja), kesan baru saja yang bersifat subjektif, serta dugaan logis 'seharusnya' dan bentuk 'mustahil'.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-46-v01",
+      "jp": "焼きます",
+      "reading": "やきます",
+      "romaji": "yakimasu",
+      "meaning": "memanggang (roti, daging, kue)",
+      "pos": "Kata kerja (Gol. I)",
+      "example": {
+        "jp": "パンが{{焼[や]けた}}ところです。",
+        "romaji": "Pan ga yaketa tokoro desu.",
+        "meaning": "Rotinya baru saja selesai dipanggang."
+      }
+    },
+    {
+      "id": "bab-46-v02",
+      "jp": "渡します",
+      "reading": "わたします",
+      "romaji": "watashimasu",
+      "meaning": "menyerahkan, memberikan",
+      "pos": "Kata kerja (Gol. I)",
+      "example": {
+        "jp": "今[いま]、書類[しょるい]を{{渡[わた]す}}ところです。",
+        "romaji": "Ima, shorui o watasu tokoro desu.",
+        "meaning": "Saya baru akan menyerahkan dokumennya sekarang."
+      }
+    },
+    {
+      "id": "bab-46-v03",
+      "jp": "帰ってきます",
+      "reading": "かえってきます",
+      "romaji": "kaette kimasu",
+      "meaning": "kembali pulang",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "父[ちち]はたった今[いま]{{帰[かえ]ってきた}}ところです。",
+        "romaji": "Chichi wa tatta ima kaette kita tokoro desu.",
+        "meaning": "Ayah baru saja tiba kembali di rumah barusan."
+      }
+    },
+    {
+      "id": "bab-46-v04",
+      "jp": "出ます",
+      "reading": "でます",
+      "romaji": "demasu",
+      "meaning": "berangkat, keluar (kereta, bus)",
+      "pos": "Kata kerja (Gol. II)",
+      "example": {
+        "jp": "バスはもうすぐ{{出[で]る}}ところです。",
+        "romaji": "Basu wa mousugu deru tokoro desu.",
+        "meaning": "Busnya sebentar lagi tepat akan berangkat."
+      }
+    },
+    {
+      "id": "bab-46-v05",
+      "jp": "届きます",
+      "reading": "とどきます",
+      "romaji": "todokimasu",
+      "meaning": "sampai, terkirim (paket, surat)",
+      "pos": "Kata kerja (Gol. I)",
+      "example": {
+        "jp": "あした{{届[とど]く}}はずです。",
+        "romaji": "Ashita todoku hazu desu.",
+        "meaning": "Seharusnya sampai besok."
+      }
+    },
+    {
+      "id": "bab-46-v06",
+      "jp": "留守",
+      "reading": "るす",
+      "romaji": "rusu",
+      "meaning": "tidak ada di rumah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "さっき電話[でんわ]しましたが、{{留守[るす]}}でした。",
+        "romaji": "Sakki denwa shimashita ga, rusu deshita.",
+        "meaning": "Tadi saya menelepon, tetapi orangnya tidak ada di rumah."
+      }
+    },
+    {
+      "id": "bab-46-v07",
+      "jp": "宅配便",
+      "reading": "たくはいびん",
+      "romaji": "takuhaibin",
+      "meaning": "jasa pengiriman paket",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "午前中[ごぜんちゅう]に{{宅配便[たくはいびん]}}が来[く]るはずです。",
+        "romaji": "Gozenchuu ni takuhaibin ga kuru hazu desu.",
+        "meaning": "Seharusnya kurir paket datang pada pagi hari."
+      }
+    },
+    {
+      "id": "bab-46-v08",
+      "jp": "原因",
+      "reading": "げんいん",
+      "romaji": "gen'in",
+      "meaning": "penyebab",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "故障[こしょう]の{{原因[げんいん]}}を調[しら]べているところです。",
+        "romaji": "Koshou no gen'in o shirabete iru tokoro desu.",
+        "meaning": "Kami sedang menyelidiki penyebab kerusakannya."
+      }
+    },
+    {
+      "id": "bab-46-v09",
+      "jp": "注射",
+      "reading": "ちゅうしゃ",
+      "romaji": "chuusha",
+      "meaning": "suntikan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{注射[ちゅうしゃ]}}をしてから、熱[ねつ]が下[さ]がるはずです。",
+        "romaji": "Chuusha o shite kara, netsu ga sagaru hazu desu.",
+        "meaning": "Setelah disuntik, demamnya seharusnya turun."
+      }
+    },
+    {
+      "id": "bab-46-v10",
+      "jp": "食欲",
+      "reading": "しょくよく",
+      "romaji": "shokuyoku",
+      "meaning": "nafsu makan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "風邪[かぜ]が治[なお]ったばかりで、{{食欲[しょくよく]}}があまりありません。",
+        "romaji": "Kaze ga naotta bakari de, shokuyoku ga amari arimasen.",
+        "meaning": "Saya baru saja sembuh dari flu, jadi nafsu makan belum begitu ada."
+      }
+    },
+    {
+      "id": "bab-46-v11",
+      "jp": "パンフレット",
+      "reading": "パンフレット",
+      "romaji": "panfuretto",
+      "meaning": "pamflet, brosur",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この{{パンフレット}}を見[み]たばかりです。",
+        "romaji": "Kono panfuretto o mita bakari desu.",
+        "meaning": "Saya baru saja melihat brosur ini."
+      }
+    },
+    {
+      "id": "bab-46-v12",
+      "jp": "ステレオ",
+      "reading": "ステレオ",
+      "romaji": "sutereo",
+      "meaning": "perangkat stereo",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この{{ステレオ}}は昨日[きのう]買[か]ったばかりです。",
+        "romaji": "Kono sutereo wa kinou katta bakari desu.",
+        "meaning": "Stereo ini baru saja saya beli kemarin."
+      }
+    },
+    {
+      "id": "bab-46-v13",
+      "jp": "ガス",
+      "reading": "ガス",
+      "romaji": "gasu",
+      "meaning": "gas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "出[で]かける前[まえ]に{{ガス}}を消[け]したはずです。",
+        "romaji": "Dekakeru mae ni gasu o keshita hazu desu.",
+        "meaning": "Saya yakin seharusnya sudah mematikan gas sebelum berangkat."
+      }
+    },
+    {
+      "id": "bab-46-v14",
+      "jp": "こちら",
+      "reading": "こちら",
+      "romaji": "kochira",
+      "meaning": "sebelah sini, pihak kami",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "{{こちら}}の書類[しょるい]を先[さき]にお願[ねが]いします。",
+        "romaji": "Kochira no shorui o saki ni onegai shimasu.",
+        "meaning": "Tolong dokumen yang sebelah sini terlebih dahulu."
+      }
+    },
+    {
+      "id": "bab-46-v15",
+      "jp": "たった今",
+      "reading": "たったいま",
+      "romaji": "tatta ima",
+      "meaning": "baru saja sekali, barusan",
+      "pos": "Keterangan",
+      "example": {
+        "jp": "会議[かいぎ]は{{たった今[いま]}}終[お]わったところです。",
+        "romaji": "Kaigi wa tatta ima owatta tokoro desu.",
+        "meaning": "Rapatnya baru saja selesai detik ini."
+      }
+    },
+    {
+      "id": "bab-46-v16",
+      "jp": "もうすぐ",
+      "reading": "もうすぐ",
+      "romaji": "mousugu",
+      "meaning": "sebentar lagi, segera",
+      "pos": "Keterangan",
+      "example": {
+        "jp": "{{もうすぐ}}昼休[ひるやす]みが始[はじ]まるはずです。",
+        "romaji": "Mousugu hiruyasumi ga hajimaru hazu desu.",
+        "meaning": "Sebentar lagi jam istirahat siang seharusnya dimulai."
+      }
+    },
+    {
+      "id": "bab-46-v17",
+      "jp": "ちょうど",
+      "reading": "ちょうど",
+      "romaji": "choudo",
+      "meaning": "tepat, pas",
+      "pos": "Keterangan",
+      "example": {
+        "jp": "{{ちょうど}}電車[でんしゃ]に乗[の]っているところです。",
+        "romaji": "Choudo densha ni notte iru tokoro desu.",
+        "meaning": "Saya pas sekali sedang berada di dalam kereta."
+      }
+    },
+    {
+      "id": "bab-46-v18",
+      "jp": "半年",
+      "reading": "はんとし",
+      "romaji": "hantoshi",
+      "meaning": "setengah tahun (6 bulan)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "日本[にほん]へ来[き]て{{半年[はんとし]}}になりますが、まだ慣[な]れません。",
+        "romaji": "Nihon e kite hantoshi ni narimasu ga, mada naremasen.",
+        "meaning": "Sudah setengah tahun sejak datang ke Jepang, tetapi saya belum terbiasa."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-46-g1",
+      "title": "V辞書形 / Vている / Vた + ところです",
+      "formula": "これから + V辞書形 ところです / 今 + Vている ところです / たった今 + Vた ところです",
+      "explanation": "Menunjukkan posisi tepat suatu tindakan pada garis waktu: bentuk kamus (`V辞書形`) berarti 'tepat akan melakukan', bentuk `Vている` berarti 'pas sedang melakukan sekarang', dan bentuk lampau (`Vた`) berarti 'baru saja selesai dilakukan detik/menit ini'.",
+      "nuanceOrTrap": "Pola `Vた ところです` hanya digunakan untuk kejadian yang secara objektif baru saja selesai (hitungan detik atau beberapa menit lalu). Hindari memakainya dengan kata waktu lampau yang jauh seperti `昨日` atau `先週`.",
+      "examples": [
+        {
+          "jp": "これから昼[ひる]ごはんを{{食[た]べるところです}}。",
+          "romaji": "Kore kara hirugohan o taberu tokoro desu.",
+          "meaning": "Saya tepat akan makan siang sekarang."
+        },
+        {
+          "jp": "今[いま]、レポートのグラフを{{作[つく]っているところです}}。",
+          "romaji": "Ima, repooto no gurafu o tsukutte iru tokoro desu.",
+          "meaning": "Sekarang saya pas sedang membuat grafik laporan."
+        },
+        {
+          "jp": "たった今[いま]、空港[くうこう]に{{着[つ]いたところです}}。",
+          "romaji": "Tatta ima, kuukou ni tsuita tokoro desu.",
+          "meaning": "Saya baru saja tiba di bandara barusan."
+        }
+      ]
+    },
+    {
+      "id": "bab-46-g2",
+      "title": "Vた + ばかりです",
+      "formula": "Vた + ばかりです ／ Vた + ばかりの + Kata Benda",
+      "explanation": "Menyatakan bahwa suatu peristiwa 'baru saja terjadi' menurut perasaan subjektif pembicara. Walaupun waktunya sudah beberapa hari, minggu, atau bulan lalu, selama pembicara masih merasakannya 'masih baru', pola ini dapat digunakan.",
+      "nuanceOrTrap": "Perbedaan utama dari `Vた ところです`: `ばかり` dapat dipakai untuk kejadian yang agak lampau (misalnya `先月日本へ来たばかりです`) dan bisa langsung menerangkan kata benda dengan `の` (`買ったばかりの靴`), sedangkan `ところです` tidak bisa dipakai seperti itu.",
+      "examples": [
+        {
+          "jp": "先月[せんげつ]、この会社[かいしゃ]に{{入[はい]ったばかりです}}。",
+          "romaji": "Sengetsu, kono kaisha ni haitta bakari desu.",
+          "meaning": "Saya baru saja masuk ke perusahaan ini bulan lalu."
+        },
+        {
+          "jp": "修理[しゅうり]した{{ばかりの}}パソコンがまた動[うご]かなくなりました。",
+          "romaji": "Shuuri shita bakari no pasokon ga mata ugokanakunarimashita.",
+          "meaning": "Komputer yang baru saja diperbaiki rusak lagi."
+        },
+        {
+          "jp": "まだご飯[はん]を{{食[た]べたばかり}}なので、おなかがいっぱいです。",
+          "romaji": "Mada gohan o tabeta bakari na node, onaka ga ippai desu.",
+          "meaning": "Karena masih baru saja makan, perut saya kenyang."
+        }
+      ]
+    },
+    {
+      "id": "bab-46-g3",
+      "title": "普通形 + はずです (Seharusnya)",
+      "formula": "V/い-Adj(Biasa) + はずです ／ な-Adjな + はずです ／ Nの + はずです",
+      "explanation": "Digunakan untuk menyatakan dugaan atau kepastian yang memiliki alasan objektif, seperti jadwal, aturan, pengalaman, atau bukti kuat. Artinya 'seharusnya ...' atau 'pasti ...'.",
+      "nuanceOrTrap": "Perhatikan penghubung untuk kata sifat-な (`な`) dan kata benda (`の`), misalnya `静かなはずです` dan `休みのはずです`. Jangan gunakan `はずです` untuk rencana pribadi yang bisa Anda putuskan sendiri (`× 私は明日行くはずです`).",
+      "examples": [
+        {
+          "jp": "ミラーさんは東京[とうきょう]に長[なが]く住[す]んでいたから、この店[みせ]を{{知[し]っているはずです}}。",
+          "romaji": "Miraa-san wa Toukyou ni nagaku sunde ita kara, kono mise o shitte iru hazu desu.",
+          "meaning": "Karena Miller-san lama tinggal di Tokyo, ia seharusnya tahu toko ini."
+        },
+        {
+          "jp": "今日[きょう]は祝日[しゅくじつ]なので、銀行[ぎんこう]は{{休[やす]みのはずです}}。",
+          "romaji": "Kyou wa shukujitsu na node, ginkou wa yasumi no hazu desu.",
+          "meaning": "Karena hari ini hari libur nasional, bank seharusnya tutup."
+        },
+        {
+          "jp": "薬[くすり]を飲[の]んだので、もうすぐ楽[らく]に{{なるはずです}}。",
+          "romaji": "Kusuri o nonda node, mousugu raku ni naru hazu desu.",
+          "meaning": "Karena sudah minum obat, seharusnya sebentar lagi akan terasa lebih enak."
+        }
+      ]
+    },
+    {
+      "id": "bab-46-g4",
+      "title": "〜はずがありません & 〜はずでした",
+      "formula": "普通形 (な/の) + はずがありません ／ はずでした",
+      "explanation": "`〜はずがありません` menyatakan penyangkalan kuat ('mustahil ... / tidak mungkin ...') berdasarkan alasan logis. Sementara `〜はずでした` dipakai ketika sesuatu yang seharusnya terjadi ternyata tidak berjalan sesuai dugaan di kenyataan.",
+      "nuanceOrTrap": "`〜ないはずです` berarti 'seharusnya tidak ...' (dugaan negatif), sedangkan `〜はずがありません` jauh lebih tegas ('tidak mungkin begitu!').",
+      "examples": [
+        {
+          "jp": "まじめな佐藤[さとう]さんが約束[やくそく]を{{忘[わす]れるはずがありません}}。",
+          "romaji": "Majime na Satou-san ga yakusoku o wasureru hazu ga arimasen.",
+          "meaning": "Mustahil Satou-san yang tekun melupakan janji."
+        },
+        {
+          "jp": "電車[でんしゃ]は３時[さんじ]に{{着[つ]くはずでした}}が、雪[ゆき]で遅[おく]れました。",
+          "romaji": "Densha wa sanji ni tsuku hazu deshita ga, yuki de okuremashita.",
+          "meaning": "Keretanya seharusnya tiba pukul 3, tetapi terlambat karena salju."
+        },
+        {
+          "jp": "昨日[きのう]確認[かくにん]しましたから、住所[じゅうしょ]が{{間違[まちが]っているはずがありません}}。",
+          "romaji": "Kinou kakunin shimashita kara, juusho ga machigatte iru hazu ga arimasen.",
+          "meaning": "Karena kemarin sudah diperiksa, tidak mungkin alamatnya salah."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Menunggu Paket & Berangkat Rapat",
+    "context": "Dina menelepon rekan kerjanya, Kenji, dari stasiun untuk menanyakan kiriman paket kantor.",
+    "lines": [
+      {
+        "speaker": "Dina",
+        "jp": "もしもし、健二[けんじ]さん。今[いま]、駅[えき]で電車[でんしゃ]を待[ま]っているところです。",
+        "romaji": "Moshi moshi, Kenji-san. Ima, eki de densha o matte iru tokoro desu.",
+        "meaning": "Halo, Kenji-san. Sekarang saya pas sedang menunggu kereta di stasiun."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "お疲れ様[おつかれさま]です。さっき{{宅配便[たくはいびん]}}が{{届[とど]いた}}ところですよ。",
+        "romaji": "Otsukaresama desu. Sakki takuhaibin ga todoita tokoro desu yo.",
+        "meaning": "Terima kasih atas kerja kerasnya. Barusan paket kurirnya baru saja tiba."
+      },
+      {
+        "speaker": "Dina",
+        "jp": "よかった！午前中[ごぜんちゅう]に届[とど]くはずだったので、安心[あんしん]しました。",
+        "romaji": "Yokatta! Gozenchuu ni todoku hazu datta node, anshin shimashita.",
+        "meaning": "Syukurlah! Karena memang seharusnya tiba pagi ini, saya jadi lega."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "はい、パンフレットも中[なか]に入[はい]っているはずですが、確認[かくにん]しましょうか。",
+        "romaji": "Hai, panfuretto mo naka ni haitte iru hazu desu ga, kakunin shimashou ka.",
+        "meaning": "Ya, brosurnya juga seharusnya ada di dalam. Mau saya periksa?"
+      },
+      {
+        "speaker": "Dina",
+        "jp": "お願いします。あ、このステレオの説明書[せつめいしょ]も一緒[いっしょ]に印刷[いんさつ]したばかりです。",
+        "romaji": "Onegai shimasu. A, kono sutereo no setsumeisho mo issho ni insatsu shita bakari desu.",
+        "meaning": "Tolong ya. Oh, buku panduan stereo ini juga baru saja saya cetak bersama."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "わかりました。これからすぐ会議室[かいぎしつ]へ運[はこ]ぶところです。",
+        "romaji": "Wakarimashita. Kore kara sugu kaigishitsu e hakobu tokoro desu.",
+        "meaning": "Baik, saya mengerti. Mulai sekarang saya akan segera membawanya ke ruang rapat."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-46-mc1",
+      "question": "Kalimat mana yang PALING tepat untuk menyatakan 'Saya baru saja masuk universitas bulan lalu' (secara subjektif)?",
+      "options": [
+        "先月、大学に入ったところです。",
+        "先月、大学に入ったばかりです。",
+        "先月、大学に入るはずです。",
+        "先月、大学に入っているところです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena waktunya sudah satu bulan yang lalu (bukan detik/menit lalu), gunakan `Vた ばかりです` yang menyatakan kesan subjektif 'masih baru saja'."
+    },
+    {
+      "id": "bab-46-mc2",
+      "question": "Pilih bentuk sambungan `はずです` yang benar untuk kata benda `休み (libur)`.",
+      "options": [
+        "休みだはずです",
+        "休みなはずです",
+        "休みのはずです",
+        "休みはずです"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata benda dihubungkan dengan partikel `の` sebelum `はずです`, sehingga bentuk yang benar adalah `休みのはずです`."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-46-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "kosakata",
+      "prompt": "Apa arti kata `留守 (るす)`?",
+      "promptJp": "さっき家[いえ]に行[い]きましたが、{{留守[るす]}}でした。",
+      "options": [
+        "Sedang sibuk rapat",
+        "Tidak ada di rumah",
+        "Sedang sakit demam",
+        "Baru saja pindah rumah"
+      ],
+      "answerIndex": 1,
+      "explanation": "`留守 (るす)` berarti tidak ada di rumah / sedang keluar saat ada tamu atau telepon."
+    },
+    {
+      "id": "bab-46-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang disorot pada kalimat berikut?",
+      "promptJp": "故障の{{原因}}を調べています。",
+      "options": [
+        "げんいん",
+        "げんい",
+        "もとゆえ",
+        "げんきん"
+      ],
+      "answerIndex": 0,
+      "explanation": "`原因` dibaca `げんいん` (gen'in) dan artinya 'penyebab'."
+    },
+    {
+      "id": "bab-46-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi bagian rumpang: `たった今、バスが（　　　）ところです。`",
+      "promptJp": "たった今[いま]、バスが（　　　）ところです。",
+      "promptRomaji": "Tatta ima, basu ga (   ) tokoro desu.",
+      "options": [
+        "出る",
+        "出ている",
+        "出た",
+        "出ない"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keterangan waktu `たった今` (baru saja barusan) dipasangkan dengan bentuk `Vた ところです`, jadi `出たところです`."
+    },
+    {
+      "id": "bab-46-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar secara tata bahasa untuk arti 'sepatu yang baru saja dibeli'.",
+      "options": [
+        "買ったところの靴",
+        "買ったばかりの靴",
+        "買うばかりの靴",
+        "買ったばかりな靴"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk menerangkan kata benda, gunakan `Vた + ばかりの + N`. Bentuk `ところの` tidak digunakan untuk modifikasi seperti ini."
+    },
+    {
+      "id": "bab-46-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "tata-bahasa",
+      "prompt": "Pilih ungkapan paling alami untuk 'Karena dia sudah latihan keras, mustahil dia gagal'.",
+      "promptJp": "一生懸命[いっしょうけんめい]練習[れんしゅう]したから、失敗[しっぱい]する（　　　）。",
+      "options": [
+        "ところです",
+        "ばかりです",
+        "はずです",
+        "はずがありません"
+      ],
+      "answerIndex": 3,
+      "explanation": "`〜はずがありません` menyatakan 'mustahil / tidak mungkin' berdasarkan alasan objektif."
+    },
+    {
+      "id": "bab-46-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Saya tepat akan makan malam sekarang.",
+      "tokens": [
+        "これから",
+        "晩[ばん]ごはんを",
+        "食[た]べる",
+        "ところです。"
+      ],
+      "answerJp": "これから晩[ばん]ごはんを食[た]べるところです。",
+      "answerRomaji": "Kore kara bangohan o taberu tokoro desu.",
+      "explanation": "`これから + V辞書形 + ところです` menyatakan tindakan yang tepat akan dilakukan."
+    },
+    {
+      "id": "bab-46-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-46",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Karena hari ini hari Minggu, kantor pos seharusnya tutup.",
+      "tokens": [
+        "今日[きょう]は",
+        "日曜日[にちようび]なので、",
+        "郵便局[ゆうびんきょく]は",
+        "休[やす]みの",
+        "はずです。"
+      ],
+      "answerJp": "今日[きょう]は日曜日[にちようび]なので、郵便局[ゆうびんきょく]は休[やす]みのはずです。",
+      "answerRomaji": "Kyou wa nichiyoubi na node, yuubinkyoku wa yasumi no hazu desu.",
+      "explanation": "Alasan di depan memakai `なので`, lalu kata benda `休み` diikuti `の` sebelum `はずです`."
+    }
+  ]
+}

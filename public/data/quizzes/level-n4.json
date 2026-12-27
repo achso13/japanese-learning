@@ -1,0 +1,1087 @@
+{
+  "level": "N4",
+  "title": "Bank Soal JLPT N4",
+  "description": "Bank soal simulasi JLPT N4 orisinal mencakup 10 soal kosakata, 10 soal kanji, 20 soal tata bahasa (15 pilihan ganda dan 5 susun kalimat), serta 20 soal pemahaman bacaan (Dokkai) dari 5 teks pendek.",
+  "passingScorePercent": 60,
+  "recommendedMinutes": 35,
+  "questions": [
+    {
+      "id": "lvl-n4-q01",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Apa arti kata `経験 (けいけん)` pada kalimat berikut?",
+      "promptJp": "海外[かいがい]で働[はたら]いた{{経験[けいけん]}}があります。",
+      "options": [
+        "Harapan",
+        "Pekerjaan",
+        "Keputusan",
+        "Pengalaman"
+      ],
+      "answerIndex": 3,
+      "explanation": "`経験 (けいけん)` berarti 'pengalaman'. Kalimat tersebut artinya 'Saya memiliki pengalaman bekerja di luar negeri'."
+    },
+    {
+      "id": "lvl-n4-q02",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Kata yang tepat untuk melengkapi kalimat 'Sebelum kelas dimulai, saya selalu mempelajari materinya terlebih dahulu' adalah...",
+      "promptJp": "授業[じゅぎょう]の前[まえ]に、いつも{{（　　　）}}をしておきます。",
+      "options": [
+        "復習",
+        "修理",
+        "故障",
+        "予習"
+      ],
+      "answerIndex": 3,
+      "explanation": "`予習 (よしゅう)` berarti belajar/mempersiapkan pelajaran sebelumnya. `復習 (ふくしゅう)` berarti mengulas kembali setelah pelajaran."
+    },
+    {
+      "id": "lvl-n4-q03",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Apa arti kata sifat `複雑 (ふくざつ)`?",
+      "promptJp": "この機械[きかい]の使[つか]い方[かた]はとても{{複雑[ふくざつ]}}です。",
+      "options": [
+        "Sederhana",
+        "Rumit",
+        "Berbahaya",
+        "Menarik"
+      ],
+      "answerIndex": 1,
+      "explanation": "`複雑 (ふくざつ)` adalah kata sifat-な yang berarti 'rumit / kompleks'."
+    },
+    {
+      "id": "lvl-n4-q04",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Pilih kata yang tepat untuk arti 'kebiasaan'.",
+      "promptJp": "毎朝[まいあさ]走[はし]ることはいい{{（　　　）}}です。",
+      "options": [
+        "計画",
+        "案内",
+        "理由",
+        "習慣"
+      ],
+      "answerIndex": 3,
+      "explanation": "`習慣 (しゅうかん)` berarti 'kebiasaan' (seperti olahraga setiap pagi)."
+    },
+    {
+      "id": "lvl-n4-q05",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Apa lawan kata dari `賛成 (さんせい)` (setuju)?",
+      "options": [
+        "安心",
+        "反対",
+        "注意",
+        "準備"
+      ],
+      "answerIndex": 1,
+      "explanation": "`反対 (はんたい)` berarti 'menentang / berlawanan', lawan kata dari `賛成 (さんせい)` (setuju)."
+    },
+    {
+      "id": "lvl-n4-q06",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Kata kerja yang tepat untuk melengkapi kalimat 'Saya merapikan kamar yang berantakan' adalah...",
+      "promptJp": "散[ち]らかっている部屋[へや]を{{（　　　）}}ました。",
+      "options": [
+        "片付け",
+        "間違え",
+        "壊れ",
+        "続け"
+      ],
+      "answerIndex": 0,
+      "explanation": "`片付けます (かたづけます)` berarti 'merapikan / membereskan'."
+    },
+    {
+      "id": "lvl-n4-q07",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Apa arti kata `故障 (こしょう)` pada kalimat berikut?",
+      "promptJp": "エレベーターが{{故障[こしょう]}}しているので、階段[かいだん]を使[つか]いましょう。",
+      "options": [
+        "Pembersihan",
+        "Perluasan",
+        "Kerusakan (mesin/alat)",
+        "Pemindahan"
+      ],
+      "answerIndex": 2,
+      "explanation": "`故障 (こしょう)` berarti kerusakan atau gangguan pada mesin/alat."
+    },
+    {
+      "id": "lvl-n4-q08",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Pilih kata yang tepat untuk arti 'ekspor' (mengirim barang ke luar negeri).",
+      "promptJp": "日本[にほん]は車[くるま]をいろいろな国[くに]へ{{（　　　）}}しています。",
+      "options": [
+        "輸入",
+        "輸出",
+        "出発",
+        "翻訳"
+      ],
+      "answerIndex": 1,
+      "explanation": "`輸出 (ゆしゅつ)` berarti ekspor. Lawan katanya adalah `輸入 (ゆにゅう)` yang berarti impor."
+    },
+    {
+      "id": "lvl-n4-q09",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Apa arti kata `まじめ`?",
+      "promptJp": "田中[たなか]さんは毎日[まいにち]遅刻[ちこく]しないで働[はたら]く{{まじめ}}な人[ひと]です。",
+      "options": [
+        "Pemalu",
+        "Keras kepala",
+        "Lucu",
+        "Tekun dan serius"
+      ],
+      "answerIndex": 3,
+      "explanation": "`まじめ` (kata sifat-な) berarti tekun, serius, dan bertanggung jawab."
+    },
+    {
+      "id": "lvl-n4-q10",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kosakata",
+      "prompt": "Apa maksud ungkapan `遠慮なくどうぞ`?",
+      "options": [
+        "Mohon tunggu sebentar",
+        "Maaf saya datang terlambat",
+        "Silakan tanpa sungkan",
+        "Tolong periksa sekali lagi"
+      ],
+      "answerIndex": 2,
+      "explanation": "`遠慮なく (えんりょなく)` berarti 'tanpa sungkan / jangan ragu-ragu'."
+    },
+    {
+      "id": "lvl-n4-q11",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "雨[あめ]の日[ひ]は{{運転}}に気[き]をつけてください。",
+      "options": [
+        "うんてん",
+        "うんでん",
+        "うんて",
+        "くもてん"
+      ],
+      "answerIndex": 0,
+      "explanation": "`運転` dibaca `うんてん` (unten) dan berarti 'mengemudi'."
+    },
+    {
+      "id": "lvl-n4-q12",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "このマニュアルの{{説明}}を読[よ]みました。",
+      "options": [
+        "せつみょう",
+        "せっめい",
+        "しつめい",
+        "せつめい"
+      ],
+      "answerIndex": 3,
+      "explanation": "`説明` dibaca `せつめい` (setsumei) dan berarti 'penjelasan'."
+    },
+    {
+      "id": "lvl-n4-q13",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "週末[しゅうまつ]に友[とも]だちと{{美術館}}へ行[い]きました。",
+      "options": [
+        "びじゅつかん",
+        "びじゅつしゃ",
+        "みじゅつかん",
+        "びじゅうかん"
+      ],
+      "answerIndex": 0,
+      "explanation": "`美術館` dibaca `びじゅつかん` (bijutsukan) dan berarti 'museum seni'."
+    },
+    {
+      "id": "lvl-n4-q14",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "この町[まち]は{{交通}}が便利[べんり]です。",
+      "options": [
+        "こうどう",
+        "ごうつう",
+        "こうつう",
+        "こうとう"
+      ],
+      "answerIndex": 2,
+      "explanation": "`交通` dibaca `こうつう` (koutsuu) dan berarti 'lalu lintas / transportasi'."
+    },
+    {
+      "id": "lvl-n4-q15",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata kerja berkanji berikut?",
+      "promptJp": "あした荷物[にもつ]が{{届きます}}。",
+      "options": [
+        "うごきます",
+        "つづきます",
+        "とどけます",
+        "とどきます"
+      ],
+      "answerIndex": 3,
+      "explanation": "`届きます` dibaca `とどきます` (todokimasu, intransitif) yang berarti 'sampai / tiba'."
+    },
+    {
+      "id": "lvl-n4-q16",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "困[こま]ったときは先生[せんせい]に{{相談}}します。",
+      "options": [
+        "そうだん",
+        "しょうだん",
+        "そだん",
+        "そうたん"
+      ],
+      "answerIndex": 0,
+      "explanation": "`相談` dibaca `そうだん` (soudan) dan berarti 'berkonsultasi / berdiskusi'."
+    },
+    {
+      "id": "lvl-n4-q17",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "ホテルの近[ちか]くは買[か]い物[もの]に{{便利}}です。",
+      "options": [
+        "ふべん",
+        "べんり",
+        "べんい",
+        "びんり"
+      ],
+      "answerIndex": 1,
+      "explanation": "`便利` dibaca `べんり` (benri) dan berarti 'praktis / mudah / nyaman'."
+    },
+    {
+      "id": "lvl-n4-q18",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "明日[あした]は{{特別}}なイベントがあります。",
+      "options": [
+        "どくべつ",
+        "とくぺつ",
+        "とくべつ",
+        "とうべつ"
+      ],
+      "answerIndex": 2,
+      "explanation": "`特別` dibaca `とくべつ` (tokubetsu) dan berarti 'khusus / spesial'."
+    },
+    {
+      "id": "lvl-n4-q19",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Pilih penulisan kanji yang tepat untuk kata `じゅんび` (persiapan).",
+      "options": [
+        "注意",
+        "招待",
+        "整理",
+        "準備"
+      ],
+      "answerIndex": 3,
+      "explanation": "`じゅんび` ditulis dengan kanji `準備` (persiapan). `注意` = perhatian, `招待` = undangan, `整理` = penataan."
+    },
+    {
+      "id": "lvl-n4-q20",
+      "type": "mcq",
+      "level": "N4",
+      "category": "kanji",
+      "prompt": "Pilih penulisan kanji yang tepat untuk kata `しゅっぱつ` (keberangkatan).",
+      "options": [
+        "出張",
+        "出発",
+        "出席",
+        "出身"
+      ],
+      "answerIndex": 1,
+      "explanation": "`しゅっぱつ` ditulis dengan kanji `出発` (keberangkatan). `出張` = perjalanan dinas, `出席` = kehadiran, `出身` = asal daerah."
+    },
+    {
+      "id": "lvl-n4-q21",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi percakapan berikut untuk menjelaskan alasan keterlambatan secara alami.",
+      "promptJp": "A: どうして遅[おく]れたんですか。 B: 電車[でんしゃ]が{{（　　　）}}んです。",
+      "options": [
+        "遅れました",
+        "遅れて",
+        "遅れた",
+        "遅れるの"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pola `〜んです` didahului bentuk biasa (普通形). Karena sudah terjadi, gunakan `遅れた` → `遅れたんです`."
+    },
+    {
+      "id": "lvl-n4-q22",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel dan bentuk kata kerja potensial yang paling tepat.",
+      "promptJp": "私[わたし]は日本語[にほんご]の新聞[しんぶん]（　　　）。",
+      "options": [
+        "が読めます",
+        "を読みますか",
+        "に読めます",
+        "を飲めます"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata kerja bentuk potensial (`読めます` = bisa membaca) biasanya mengambil partikel `が` untuk objeknya."
+    },
+    {
+      "id": "lvl-n4-q23",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Pilih pola yang berarti 'sambil mendengarkan musik, saya memasak'.",
+      "promptJp": "音楽[おんがく]を（　　　）、料理[りょうり]を作[つく]ります。",
+      "options": [
+        "聞いてから",
+        "聞く前に",
+        "聞いたあとで",
+        "聞きながら"
+      ],
+      "answerIndex": 3,
+      "explanation": "`V(ます-stem) + ながら` menyatakan dua tindakan yang dilakukan bersamaan oleh pelaku yang sama."
+    },
+    {
+      "id": "lvl-n4-q24",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Untuk menyatakan keadaan 'jendelanya dalam posisi terbuka', kalimat mana yang tepat?",
+      "options": [
+        "窓を開けています。",
+        "窓が開いています。",
+        "窓を開きます。",
+        "窓が開けられました。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gunakan kata kerja intransitif `開く` + `ています` dengan partikel `が` untuk menggambarkan hasil keadaan yang terlihat."
+    },
+    {
+      "id": "lvl-n4-q25",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat persiapan sebelum tamu datang: `お客様が来る前に、部屋を（　　　）。`",
+      "promptJp": "お客[きゃく]様[さま]が来[く]る前[まえ]に、部屋[へや]を（　　　）。",
+      "options": [
+        "掃除してしまいます",
+        "掃除してあります",
+        "掃除してきます",
+        "掃除しておきます"
+      ],
+      "answerIndex": 3,
+      "explanation": "`Vて + おきます` digunakan untuk melakukan suatu tindakan terlebih dahulu sebagai persiapan."
+    },
+    {
+      "id": "lvl-n4-q26",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Saran terbaik untuk teman yang sedang demam: `熱があるなら、今日は早く（　　　）。`",
+      "promptJp": "熱[ねつ]があるなら、今日[きょう]は早[はや]く（　　　）。",
+      "options": [
+        "寝たほうがいいです",
+        "寝ているはずです",
+        "寝るばかりです",
+        "寝られました"
+      ],
+      "answerIndex": 0,
+      "explanation": "`Vた + ほうがいいです` adalah pola standar untuk memberi saran ('sebaiknya ...')."
+    },
+    {
+      "id": "lvl-n4-q27",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat 'Lakukanlah persis sesuai dengan penjelasan saya'.",
+      "promptJp": "私[わたし]が説明[せつめい]した（　　　）、やってみてください。",
+      "options": [
+        "とおりに",
+        "ばかりに",
+        "ために",
+        "代わりに"
+      ],
+      "answerIndex": 0,
+      "explanation": "`Vた + とおりに` berarti 'sesuai dengan / sama persis seperti yang dilakukan atau dikatakan'."
+    },
+    {
+      "id": "lvl-n4-q28",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Manakah bentuk pengandaian `〜ば` yang benar dari kata sifat `安い (やすい)`?",
+      "options": [
+        "安いば",
+        "安くば",
+        "安ければ",
+        "安かったば"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk kata sifat-い, akhiran `い` diganti menjadi `ければ`: `安い` → `安ければ` (kalau murah)."
+    },
+    {
+      "id": "lvl-n4-q29",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat 'Saya membiasakan diri untuk tidak minum kopi di malam hari'.",
+      "promptJp": "夜[よる]はコーヒーを（　　　）しています。",
+      "options": [
+        "飲まないように",
+        "飲めないように",
+        "飲まないために",
+        "飲んだところに"
+      ],
+      "answerIndex": 0,
+      "explanation": "`Vない + ようにしています` menyatakan usaha sadar atau kebiasaan yang terus dijaga agar tidak melakukan sesuatu."
+    },
+    {
+      "id": "lvl-n4-q30",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat pasif (`受身形`) yang tepat untuk arti 'Kaki saya terinjak oleh orang di kereta'.",
+      "promptJp": "電車[でんしゃ]の中[なか]で、知[し]らない人[ひと]に足[あし]を（　　　）。",
+      "options": [
+        "踏ませました",
+        "踏まれました",
+        "踏みました",
+        "踏めました"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bentuk pasif `踏む` (menginjak) adalah `踏まれる` (diinjak). Ini contoh pasif ketidaknyamanan/kerugian (`迷惑の受身`)."
+    },
+    {
+      "id": "lvl-n4-q31",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kata kerja memberi/menerima yang tepat saat guru membantu mengoreksi tugas Anda.",
+      "promptJp": "先生[せんせい]が私[わたし]の作文[さくぶん]を直[なお]して（　　　）。",
+      "options": [
+        "あげました",
+        "もらいました",
+        "くださいました",
+        "さしあげました"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena subjeknya adalah `先生が` (pihak yang dihormati memberi kebaikan kepada saya), gunakan bentuk hormat `くださいました`."
+    },
+    {
+      "id": "lvl-n4-q32",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat tujuan berikut: `自分のお店を持つ（　　　）、毎月貯金しています。`",
+      "promptJp": "自分[じぶん]のお店[みせ]を持[も]つ（　　　）、毎月[まいつき]貯金[ちょきん]しています。",
+      "options": [
+        "のに",
+        "ように",
+        "はずで",
+        "ために"
+      ],
+      "answerIndex": 3,
+      "explanation": "`V辞書形 + ために` menyatakan tujuan yang berada di bawah kendali langsung pembicara (membuka toko sendiri)."
+    },
+    {
+      "id": "lvl-n4-q33",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Pilih ungkapan yang tepat untuk 'Saya terlalu banyak makan semalam sehingga sakit perut'.",
+      "promptJp": "昨日[きのう]の夜[よる]は（　　　）、おなかが痛[いた]くなりました。",
+      "options": [
+        "食べすぎて",
+        "食べやすくて",
+        "食べにくくて",
+        "食べたばかりで"
+      ],
+      "answerIndex": 0,
+      "explanation": "`V(ます-stem) + すぎます` menyatakan sesuatu yang dilakukan secara berlebihan ('terlalu ...')."
+    },
+    {
+      "id": "lvl-n4-q34",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi dugaan berdasarkan pengamatan: `電気が消えていますから、みんなもう（　　　）。`",
+      "promptJp": "電気[でんき]が消[き]えていますから、みんなもう（　　　）。",
+      "options": [
+        "帰ったようです",
+        "帰るところです",
+        "帰りそうです",
+        "帰らせてみます"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dugaan dari bukti yang terlihat langsung (lampu sudah padam) menggunakan `普通形 + ようです`."
+    },
+    {
+      "id": "lvl-n4-q35",
+      "type": "mcq",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat dengan penggunaan bahasa hormat/merendah (`敬語`) yang BENAR.",
+      "options": [
+        "私は明日、社長のお宅へいらっしゃいます。",
+        "明日、私の方からご説明いたします。",
+        "先生は昨日、その本を拝見しました。",
+        "部長、どうぞお茶をいただいてください。"
+      ],
+      "answerIndex": 1,
+      "explanation": "`ご説明いたします` adalah bentuk Kenjougo yang tepat untuk tindakan pembicara. Pilihan lainnya menukar Sonkeigo dan Kenjougo."
+    },
+    {
+      "id": "lvl-n4-q36",
+      "type": "order",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Saya membiasakan diri berolahraga setiap hari.",
+      "tokens": [
+        "毎日[まいにち]",
+        "運動[うんどう]する",
+        "ように",
+        "しています。"
+      ],
+      "answerJp": "毎日[まいにち]運動[うんどう]するようにしています。",
+      "answerRomaji": "Mainichi undou suru you ni shite imasu.",
+      "explanation": "Pola `V辞書形 + ようにしています` menunjukkan kebiasaan atau usaha yang rutin dilakukan."
+    },
+    {
+      "id": "lvl-n4-q37",
+      "type": "order",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Komputer saya dirusak oleh adik laki-laki saya.",
+      "tokens": [
+        "私[わたし]は",
+        "弟[おとうと]に",
+        "パソコンを",
+        "壊[こわ]されました。"
+      ],
+      "answerJp": "私[わたし]は弟[おとうと]にパソコンを壊[こわ]されました。",
+      "answerRomaji": "Watashi wa otouto ni pasokon o kowasaremashita.",
+      "explanation": "Pada kalimat pasif kerugian dengan objek kepemilikan, pola dasarnya adalah `A は B に [objek] を V(pasif)`."
+    },
+    {
+      "id": "lvl-n4-q38",
+      "type": "order",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Saya baru saja datang ke Jepang bulan lalu.",
+      "tokens": [
+        "先月[せんげつ]",
+        "日本[にほん]へ",
+        "来[き]た",
+        "ばかりです。"
+      ],
+      "answerJp": "先月[せんげつ]日本[にほん]へ来[き]たばかりです。",
+      "answerRomaji": "Sengetsu Nihon e kita bakari desu.",
+      "explanation": "Karena waktunya bulan lalu (kesan subjektif pembicara), gunakan `Vた + ばかりです`."
+    },
+    {
+      "id": "lvl-n4-q39",
+      "type": "order",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Bolehkah saya memfotokopi dokumen ini?",
+      "tokens": [
+        "この",
+        "資料[しりょう]を",
+        "コピー",
+        "させて",
+        "いただけませんか。"
+      ],
+      "answerJp": "この資料[しりょう]をコピーさせていただけませんか。",
+      "answerRomaji": "Kono shiryou o kopii sasete itadakemasen ka.",
+      "explanation": "`Vさせていただけませんか` adalah cara paling sopan untuk meminta izin melakukan suatu tindakan."
+    },
+    {
+      "id": "lvl-n4-q40",
+      "type": "order",
+      "level": "N4",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Pak Kepala Bagian ada di ruang rapat.",
+      "tokens": [
+        "部長[ぶちょう]は",
+        "会議室[かいぎしつ]に",
+        "いらっしゃいます。"
+      ],
+      "answerJp": "部長[ぶちょう]は会議室[かいぎしつ]にいらっしゃいます。",
+      "answerRomaji": "Buchou wa kaigishitsu ni irasshaimasu.",
+      "explanation": "`いらっしゃいます` adalah bentuk hormat (尊敬語) dari `います`."
+    },
+    {
+      "id": "lvl-n4-q41",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-1",
+        "title": "Pengumuman Kelas Bahasa Jepang",
+        "jp": "学生[がくせい]のみなさんへ\n今週[こんしゅう]の土曜日[どようび]（１０日[とおか]）の日本語[にほんご]教室[きょうしつ]は、エアコンの修理[しゅうり]のため、日曜日[にちようび]（１１日[じゅういちにち]）の午前[ごぜん]１０時[じゅうじ]に変更[へんこう]します。部屋[へや]はいつもの３０２号室[ごうしつ]です。参加[さんか]できない人[ひと]は、木曜日[もくようび]までにメールで連絡[れんらく]してください。なお、新[あたら]しい教科書[きょうかしょ]は来週[らいしゅう]お渡[わた]しします。\nさくら日本語[にほんご]センター",
+        "romaji": "Gakusei no minasan e. Konshuu no doyoubi (tooka) no Nihongo kyoushitsu wa, eakon no shuuri no tame, nichiyoubi (juuichinichi) no gozen juuji ni henkou shimasu. Heya wa itsumo no 302-goushitsu desu. Sanka dekinai hito wa, mokuyoubi made ni meeru de renraku shite kudasai. Nao, atarashii kyoukasho wa raishuu owatashi shimasu. Sakura Nihongo Sentaa.",
+        "translation": "Kepada seluruh siswa. Kelas bahasa Jepang hari Sabtu minggu ini (tanggal 10) diubah ke hari Minggu (tanggal 11) pukul 10 pagi karena perbaikan AC. Ruangannya tetap ruang 302 seperti biasa. Bagi yang tidak dapat hadir, mohon hubungi melalui email paling lambat hari Kamis. Selain itu, buku pelajaran baru akan dibagikan minggu depan. Sakura Nihongo Center."
+      },
+      "prompt": "Mengapa jadwal kelas bahasa Jepang hari Sabtu diubah?",
+      "options": [
+        "Karena guru sedang perjalanan dinas",
+        "Karena AC sedang diperbaiki",
+        "Karena ruangan dipakai untuk rapat",
+        "Karena buku pelajaran baru belum sampai"
+      ],
+      "answerIndex": 1,
+      "explanation": "Disebutkan secara langsung: `エアコンの修理のため` (karena perbaikan AC)."
+    },
+    {
+      "id": "lvl-n4-q42",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-1",
+        "title": "Pengumuman Kelas Bahasa Jepang",
+        "jp": "学生[がくせい]のみなさんへ\n今週[こんしゅう]の土曜日[どようび]（１０日[とおか]）の日本語[にほんご]教室[きょうしつ]は、エアコンの修理[しゅうり]のため、日曜日[にちようび]（１１日[じゅういちにち]）の午前[ごぜん]１０時[じゅうじ]に変更[へんこう]します。部屋[へや]はいつもの３０２号室[ごうしつ]です。参加[さんか]できない人[ひと]は、木曜日[もくようび]までにメールで連絡[れんらく]してください。なお、新[あたら]しい教科書[きょうかしょ]は来週[らいしゅう]お渡[わた]しします。\nさくら日本語[にほんご]センター",
+        "romaji": "Gakusei no minasan e. Konshuu no doyoubi (tooka) no Nihongo kyoushitsu wa, eakon no shuuri no tame, nichiyoubi (juuichinichi) no gozen juuji ni henkou shimasu. Heya wa itsumo no 302-goushitsu desu. Sanka dekinai hito wa, mokuyoubi made ni meeru de renraku shite kudasai. Nao, atarashii kyoukasho wa raishuu owatashi shimasu. Sakura Nihongo Sentaa.",
+        "translation": "Kepada seluruh siswa. Kelas bahasa Jepang hari Sabtu minggu ini (tanggal 10) diubah ke hari Minggu (tanggal 11) pukul 10 pagi karena perbaikan AC. Ruangannya tetap ruang 302 seperti biasa. Bagi yang tidak dapat hadir, mohon hubungi melalui email paling lambat hari Kamis. Selain itu, buku pelajaran baru akan dibagikan minggu depan. Sakura Nihongo Center."
+      },
+      "prompt": "Kapan kelas pengganti akan diadakan?",
+      "options": [
+        "Kamis pukul 10 pagi",
+        "Sabtu tanggal 10 pukul 10 pagi",
+        "Minggu tanggal 11 pukul 10 pagi",
+        "Minggu depan di ruang berbeda"
+      ],
+      "answerIndex": 2,
+      "explanation": "Jadwal baru adalah `日曜日（１１日）の午前１０時` (Minggu tanggal 11 pukul 10 pagi)."
+    },
+    {
+      "id": "lvl-n4-q43",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-1",
+        "title": "Pengumuman Kelas Bahasa Jepang",
+        "jp": "学生[がくせい]のみなさんへ\n今週[こんしゅう]の土曜日[どようび]（１０日[とおか]）の日本語[にほんご]教室[きょうしつ]は、エアコンの修理[しゅうり]のため、日曜日[にちようび]（１１日[じゅういちにち]）の午前[ごぜん]１０時[じゅうじ]に変更[へんこう]します。部屋[へや]はいつもの３０２号室[ごうしつ]です。参加[さんか]できない人[ひと]は、木曜日[もくようび]までにメールで連絡[れんらく]してください。なお、新[あたら]しい教科書[きょうかしょ]は来週[らいしゅう]お渡[わた]しします。\nさくら日本語[にほんご]センター",
+        "romaji": "Gakusei no minasan e. Konshuu no doyoubi (tooka) no Nihongo kyoushitsu wa, eakon no shuuri no tame, nichiyoubi (juuichinichi) no gozen juuji ni henkou shimasu. Heya wa itsumo no 302-goushitsu desu. Sanka dekinai hito wa, mokuyoubi made ni meeru de renraku shite kudasai. Nao, atarashii kyoukasho wa raishuu owatashi shimasu. Sakura Nihongo Sentaa.",
+        "translation": "Kepada seluruh siswa. Kelas bahasa Jepang hari Sabtu minggu ini (tanggal 10) diubah ke hari Minggu (tanggal 11) pukul 10 pagi karena perbaikan AC. Ruangannya tetap ruang 302 seperti biasa. Bagi yang tidak dapat hadir, mohon hubungi melalui email paling lambat hari Kamis. Selain itu, buku pelajaran baru akan dibagikan minggu depan. Sakura Nihongo Center."
+      },
+      "prompt": "Apa yang harus dilakukan oleh siswa yang TIDAK bisa hadir pada kelas pengganti?",
+      "options": [
+        "Menghubungi melalui email paling lambat hari Kamis",
+        "Datang mengambil buku hari Sabtu",
+        "Menelepon kantor pada Minggu pagi",
+        "Tidak perlu melakukan apa-apa"
+      ],
+      "answerIndex": 0,
+      "explanation": "Teks menyatakan `参加できない人は、木曜日までにメールで連絡してください`."
+    },
+    {
+      "id": "lvl-n4-q44",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-1",
+        "title": "Pengumuman Kelas Bahasa Jepang",
+        "jp": "学生[がくせい]のみなさんへ\n今週[こんしゅう]の土曜日[どようび]（１０日[とおか]）の日本語[にほんご]教室[きょうしつ]は、エアコンの修理[しゅうり]のため、日曜日[にちようび]（１１日[じゅういちにち]）の午前[ごぜん]１０時[じゅうじ]に変更[へんこう]します。部屋[へや]はいつもの３０２号室[ごうしつ]です。参加[さんか]できない人[ひと]は、木曜日[もくようび]までにメールで連絡[れんらく]してください。なお、新[あたら]しい教科書[きょうかしょ]は来週[らいしゅう]お渡[わた]しします。\nさくら日本語[にほんご]センター",
+        "romaji": "Gakusei no minasan e. Konshuu no doyoubi (tooka) no Nihongo kyoushitsu wa, eakon no shuuri no tame, nichiyoubi (juuichinichi) no gozen juuji ni henkou shimasu. Heya wa itsumo no 302-goushitsu desu. Sanka dekinai hito wa, mokuyoubi made ni meeru de renraku shite kudasai. Nao, atarashii kyoukasho wa raishuu owatashi shimasu. Sakura Nihongo Sentaa.",
+        "translation": "Kepada seluruh siswa. Kelas bahasa Jepang hari Sabtu minggu ini (tanggal 10) diubah ke hari Minggu (tanggal 11) pukul 10 pagi karena perbaikan AC. Ruangannya tetap ruang 302 seperti biasa. Bagi yang tidak dapat hadir, mohon hubungi melalui email paling lambat hari Kamis. Selain itu, buku pelajaran baru akan dibagikan minggu depan. Sakura Nihongo Center."
+      },
+      "prompt": "Pernyataan mana yang SESUAI dengan isi pengumuman?",
+      "options": [
+        "Ruang kelas dipindah ke lantai satu",
+        "Buku pelajaran baru dibagikan pada hari Minggu tanggal 11",
+        "Buku pelajaran baru akan dibagikan minggu depan",
+        "Siswa wajib hadir di kedua hari tersebut"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalimat terakhir menjelaskan bahwa buku pelajaran baru akan dibagikan minggu depan (`来週お渡しします`), bukan minggu ini."
+    },
+    {
+      "id": "lvl-n4-q45",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-2",
+        "title": "Email Persiapan Presentasi",
+        "jp": "ルディさん\nお疲れ様[おつかれさま]です。高橋[たかはし]です。\nさっき、パンフレットを直[なお]して、PDFファイルを送[おく]ったところです。明日[あした]の会議[かいぎ]で使[つか]いますから、今日[きょう]のうちに３ページ目[め]の写真[しゃしん]と値段[ねだん]をもういちど確認[かくにん]していただけませんか。\n問題[もんだい]があれば、すぐ私[わたし]に連絡[れんらく]してください。明朝[みょうちょう]は、会議[かいぎ]の前[まえ]に８時[はちじ]４５分[よんじゅうごふん]にロビーでお会[あ]いしましょう。よろしくお願[ねが]いします。",
+        "romaji": "Rudi-san. Otsukaresama desu. Takahashi desu. Sakki, panfuretto o naoshite, PDF fairu o okutta tokoro desu. Ashita no kaigi de tsukaimasu kara, kyou no uchi ni san-peeji-me no shashin to nedan o mou ichido kakunin shite itadakemasen ka. Mondai ga areba, sugu watashi ni renraku shite kudasai. Myouchou wa, kaigi no mae ni hachiji yonjuugofun ni robii de oai shimashou. Yoroshiku onegai shimasu.",
+        "translation": "Rudi-san. Terima kasih atas kerja kerasnya. Ini Takahashi. Barusan saya selesai memperbaiki brosur dan baru saja mengirimkan file PDF-nya. Karena akan dipakai pada rapat besok, bisakah Anda memeriksa sekali lagi foto dan harga di halaman ke-3 hari ini juga? Kalau ada masalah, segera hubungi saya. Besok pagi, sebelum rapat mari kita bertemu di lobi pukul 08.45. Mohon bantuannya."
+      },
+      "prompt": "Apa yang baru saja dilakukan oleh Takahashi?",
+      "options": [
+        "Mencetak 3 lembar brosur untuk rapat",
+        "Bertemu dengan Rudi di lobi kantor",
+        "Mengubah jadwal rapat menjadi pukul 08.45",
+        "Memperbaiki brosur lalu mengirim file PDF"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tertulis `さっき、パンフレットを直して、PDFファイルを送ったところです`."
+    },
+    {
+      "id": "lvl-n4-q46",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-2",
+        "title": "Email Persiapan Presentasi",
+        "jp": "ルディさん\nお疲れ様[おつかれさま]です。高橋[たかはし]です。\nさっき、パンフレットを直[なお]して、PDFファイルを送[おく]ったところです。明日[あした]の会議[かいぎ]で使[つか]いますから、今日[きょう]のうちに３ページ目[め]の写真[しゃしん]と値段[ねだん]をもういちど確認[かくにん]していただけませんか。\n問題[もんだい]があれば、すぐ私[わたし]に連絡[れんらく]してください。明朝[みょうちょう]は、会議[かいぎ]の前[まえ]に８時[はちじ]４５分[よんじゅうごふん]にロビーでお会[あ]いしましょう。よろしくお願[ねが]いします。",
+        "romaji": "Rudi-san. Otsukaresama desu. Takahashi desu. Sakki, panfuretto o naoshite, PDF fairu o okutta tokoro desu. Ashita no kaigi de tsukaimasu kara, kyou no uchi ni san-peeji-me no shashin to nedan o mou ichido kakunin shite itadakemasen ka. Mondai ga areba, sugu watashi ni renraku shite kudasai. Myouchou wa, kaigi no mae ni hachiji yonjuugofun ni robii de oai shimashou. Yoroshiku onegai shimasu.",
+        "translation": "Rudi-san. Terima kasih atas kerja kerasnya. Ini Takahashi. Barusan saya selesai memperbaiki brosur dan baru saja mengirimkan file PDF-nya. Karena akan dipakai pada rapat besok, bisakah Anda memeriksa sekali lagi foto dan harga di halaman ke-3 hari ini juga? Kalau ada masalah, segera hubungi saya. Besok pagi, sebelum rapat mari kita bertemu di lobi pukul 08.45. Mohon bantuannya."
+      },
+      "prompt": "Bagian mana yang diminta untuk diperiksa oleh Rudi?",
+      "options": [
+        "Daftar hadir rapat",
+        "Alamat kantor di sampul depan",
+        "Foto dan harga pada halaman ke-3",
+        "Jadwal keberangkatan kereta"
+      ],
+      "answerIndex": 2,
+      "explanation": "Takahashi meminta `３ページ目の写真と値段` (foto dan harga di halaman ke-3) diperiksa."
+    },
+    {
+      "id": "lvl-n4-q47",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-2",
+        "title": "Email Persiapan Presentasi",
+        "jp": "ルディさん\nお疲れ様[おつかれさま]です。高橋[たかはし]です。\nさっき、パンフレットを直[なお]して、PDFファイルを送[おく]ったところです。明日[あした]の会議[かいぎ]で使[つか]いますから、今日[きょう]のうちに３ページ目[め]の写真[しゃしん]と値段[ねだん]をもういちど確認[かくにん]していただけませんか。\n問題[もんだい]があれば、すぐ私[わたし]に連絡[れんらく]してください。明朝[みょうちょう]は、会議[かいぎ]の前[まえ]に８時[はちじ]４５分[よんじゅうごふん]にロビーでお会[あ]いしましょう。よろしくお願[ねが]いします。",
+        "romaji": "Rudi-san. Otsukaresama desu. Takahashi desu. Sakki, panfuretto o naoshite, PDF fairu o okutta tokoro desu. Ashita no kaigi de tsukaimasu kara, kyou no uchi ni san-peeji-me no shashin to nedan o mou ichido kakunin shite itadakemasen ka. Mondai ga areba, sugu watashi ni renraku shite kudasai. Myouchou wa, kaigi no mae ni hachiji yonjuugofun ni robii de oai shimashou. Yoroshiku onegai shimasu.",
+        "translation": "Rudi-san. Terima kasih atas kerja kerasnya. Ini Takahashi. Barusan saya selesai memperbaiki brosur dan baru saja mengirimkan file PDF-nya. Karena akan dipakai pada rapat besok, bisakah Anda memeriksa sekali lagi foto dan harga di halaman ke-3 hari ini juga? Kalau ada masalah, segera hubungi saya. Besok pagi, sebelum rapat mari kita bertemu di lobi pukul 08.45. Mohon bantuannya."
+      },
+      "prompt": "Kapan Rudi diminta selesai melakukan pengecekan?",
+      "options": [
+        "Hari ini juga",
+        "Besok sore setelah rapat",
+        "Minggu depan",
+        "Dua jam sebelum tidur besok"
+      ],
+      "answerIndex": 0,
+      "explanation": "`今日のうちに` berarti 'hari ini juga / sebelum hari ini berakhir'."
+    },
+    {
+      "id": "lvl-n4-q48",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-2",
+        "title": "Email Persiapan Presentasi",
+        "jp": "ルディさん\nお疲れ様[おつかれさま]です。高橋[たかはし]です。\nさっき、パンフレットを直[なお]して、PDFファイルを送[おく]ったところです。明日[あした]の会議[かいぎ]で使[つか]いますから、今日[きょう]のうちに３ページ目[め]の写真[しゃしん]と値段[ねだん]をもういちど確認[かくにん]していただけませんか。\n問題[もんだい]があれば、すぐ私[わたし]に連絡[れんらく]してください。明朝[みょうちょう]は、会議[かいぎ]の前[まえ]に８時[はちじ]４５分[よんじゅうごふん]にロビーでお会[あ]いしましょう。よろしくお願[ねが]いします。",
+        "romaji": "Rudi-san. Otsukaresama desu. Takahashi desu. Sakki, panfuretto o naoshite, PDF fairu o okutta tokoro desu. Ashita no kaigi de tsukaimasu kara, kyou no uchi ni san-peeji-me no shashin to nedan o mou ichido kakunin shite itadakemasen ka. Mondai ga areba, sugu watashi ni renraku shite kudasai. Myouchou wa, kaigi no mae ni hachiji yonjuugofun ni robii de oai shimashou. Yoroshiku onegai shimasu.",
+        "translation": "Rudi-san. Terima kasih atas kerja kerasnya. Ini Takahashi. Barusan saya selesai memperbaiki brosur dan baru saja mengirimkan file PDF-nya. Karena akan dipakai pada rapat besok, bisakah Anda memeriksa sekali lagi foto dan harga di halaman ke-3 hari ini juga? Kalau ada masalah, segera hubungi saya. Besok pagi, sebelum rapat mari kita bertemu di lobi pukul 08.45. Mohon bantuannya."
+      },
+      "prompt": "Di mana dan jam berapa mereka berencana bertemu besok pagi?",
+      "options": [
+        "Di ruang rapat pukul 09.00",
+        "Di kafe dekat stasiun pukul 08.30",
+        "Di kantor Takahashi pukul 08.00",
+        "Di lobi pukul 08.45"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tertulis `８時４５分にロビーでお会いしましょう` (mari bertemu di lobi pukul 08.45)."
+    },
+    {
+      "id": "lvl-n4-q49",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-3",
+        "title": "Catatan Perjalanan Musim Gugur",
+        "jp": "先週[せんしゅう]の日曜日[にちようび]、電車[でんしゃ]で日光[にっこう]へ行[い]きました。山[やま]の木[き]が赤[あか]や黄色[きいろ]に変[か]わっていて、とてもきれいでした。昼[ひる]ごはんを食[た]べてから、近[ちか]くの滝[たき]を見[み]に行[い]きました。大[おお]きな水[みず]の音[おと]がして、空気[くうき]が冷[つめ]たかったです。午後[ごご]２時[にじ]ごろから急[きゅう]に雨[あめ]が降[ふ]り出[だ]したので、湖[みずうみ]まで歩[ある]くのはやめて、暖[あたた]かいお茶[ちゃ]が飲[の]める喫茶店[きっさてん]に入[はい]りました。お土産[みやげ]に甘[あま]いようかんを買[か]って帰[かえ]りました。少[すこ]し疲[つか]れましたが、楽[たの]しい一日[いちにち]でした。",
+        "romaji": "Senshuu no nichiyoubi, densha de Nikkou e ikimashita. Yama no ki ga aka ya kiiro ni kawatte ite, totemo kirei deshita. Hirugohan o tabete kara, chikaku no taki o mi ni ikimashita. Ookina mizu no oto ga shite, kuuki ga tsumetakatta desu. Gogo niji goro kara kyuu ni ame ga furidashita node, mizuumi made aruku no wa yamete, atatakai ocha ga nomeru kissaten ni hairimashita. Omiyage ni amai youkan o katte kaerimashita. Sukoshi tsukaremashita ga, tanoshii ichinichi deshita.",
+        "translation": "Hari Minggu minggu lalu, saya pergi ke Nikko naik kereta. Pepohonan di gunung sudah berubah warna menjadi merah dan kuning, sangat indah. Setelah makan siang, saya pergi melihat air terjun di dekat sana. Terdengar bunyi air yang besar dan udaranya terasa dingin. Karena sekitar pukul 2 siang tiba-tiba mulai turun hujan, saya membatalkan rencana berjalan ke danau dan masuk ke kedai teh tempat saya bisa minum teh hangat. Saya membeli oleh-oleh youkan manis lalu pulang. Agak lelah, tetapi itu adalah hari yang menyenangkan."
+      },
+      "prompt": "Dengan kendaraan apa penulis pergi ke Nikko?",
+      "options": [
+        "Bus wisata",
+        "Kereta api",
+        "Mobil sewaan",
+        "Sepeda"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kalimat pertama menyatakan `電車で日光へ行きました` (pergi ke Nikko dengan kereta)."
+    },
+    {
+      "id": "lvl-n4-q50",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-3",
+        "title": "Catatan Perjalanan Musim Gugur",
+        "jp": "先週[せんしゅう]の日曜日[にちようび]、電車[でんしゃ]で日光[にっこう]へ行[い]きました。山[やま]の木[き]が赤[あか]や黄色[きいろ]に変[か]わっていて、とてもきれいでした。昼[ひる]ごはんを食[た]べてから、近[ちか]くの滝[たき]を見[み]に行[い]きました。大[おお]きな水[みず]の音[おと]がして、空気[くうき]が冷[つめ]たかったです。午後[ごご]２時[にじ]ごろから急[きゅう]に雨[あめ]が降[ふ]り出[だ]したので、湖[みずうみ]まで歩[ある]くのはやめて、暖[あたた]かいお茶[ちゃ]が飲[の]める喫茶店[きっさてん]に入[はい]りました。お土産[みやげ]に甘[あま]いようかんを買[か]って帰[かえ]りました。少[すこ]し疲[つか]れましたが、楽[たの]しい一日[いちにち]でした。",
+        "romaji": "Senshuu no nichiyoubi, densha de Nikkou e ikimashita. Yama no ki ga aka ya kiiro ni kawatte ite, totemo kirei deshita. Hirugohan o tabete kara, chikaku no taki o mi ni ikimashita. Ookina mizu no oto ga shite, kuuki ga tsumetakatta desu. Gogo niji goro kara kyuu ni ame ga furidashita node, mizuumi made aruku no wa yamete, atatakai ocha ga nomeru kissaten ni hairimashita. Omiyage ni amai youkan o katte kaerimashita. Sukoshi tsukaremashita ga, tanoshii ichinichi deshita.",
+        "translation": "Hari Minggu minggu lalu, saya pergi ke Nikko naik kereta. Pepohonan di gunung sudah berubah warna menjadi merah dan kuning, sangat indah. Setelah makan siang, saya pergi melihat air terjun di dekat sana. Terdengar bunyi air yang besar dan udaranya terasa dingin. Karena sekitar pukul 2 siang tiba-tiba mulai turun hujan, saya membatalkan rencana berjalan ke danau dan masuk ke kedai teh tempat saya bisa minum teh hangat. Saya membeli oleh-oleh youkan manis lalu pulang. Agak lelah, tetapi itu adalah hari yang menyenangkan."
+      },
+      "prompt": "Mengapa penulis tidak jadi berjalan kaki sampai ke danau?",
+      "options": [
+        "Karena sudah merasa sangat lelah",
+        "Karena tiba-tiba turun hujan sekitar pukul 2 siang",
+        "Karena toko oleh-oleh akan tutup",
+        "Karena udara di air terjun terlalu panas"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tertulis `午後２時ごろから急に雨が降り出したので、湖まで歩くのはやめて`."
+    },
+    {
+      "id": "lvl-n4-q51",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-3",
+        "title": "Catatan Perjalanan Musim Gugur",
+        "jp": "先週[せんしゅう]の日曜日[にちようび]、電車[でんしゃ]で日光[にっこう]へ行[い]きました。山[やま]の木[き]が赤[あか]や黄色[きいろ]に変[か]わっていて、とてもきれいでした。昼[ひる]ごはんを食[た]べてから、近[ちか]くの滝[たき]を見[み]に行[い]きました。大[おお]きな水[みず]の音[おと]がして、空気[くうき]が冷[つめ]たかったです。午後[ごご]２時[にじ]ごろから急[きゅう]に雨[あめ]が降[ふ]り出[だ]したので、湖[みずうみ]まで歩[ある]くのはやめて、暖[あたた]かいお茶[ちゃ]が飲[の]める喫茶店[きっさてん]に入[はい]りました。お土産[みやげ]に甘[あま]いようかんを買[か]って帰[かえ]りました。少[すこ]し疲[つか]れましたが、楽[たの]しい一日[いちにち]でした。",
+        "romaji": "Senshuu no nichiyoubi, densha de Nikkou e ikimashita. Yama no ki ga aka ya kiiro ni kawatte ite, totemo kirei deshita. Hirugohan o tabete kara, chikaku no taki o mi ni ikimashita. Ookina mizu no oto ga shite, kuuki ga tsumetakatta desu. Gogo niji goro kara kyuu ni ame ga furidashita node, mizuumi made aruku no wa yamete, atatakai ocha ga nomeru kissaten ni hairimashita. Omiyage ni amai youkan o katte kaerimashita. Sukoshi tsukaremashita ga, tanoshii ichinichi deshita.",
+        "translation": "Hari Minggu minggu lalu, saya pergi ke Nikko naik kereta. Pepohonan di gunung sudah berubah warna menjadi merah dan kuning, sangat indah. Setelah makan siang, saya pergi melihat air terjun di dekat sana. Terdengar bunyi air yang besar dan udaranya terasa dingin. Karena sekitar pukul 2 siang tiba-tiba mulai turun hujan, saya membatalkan rencana berjalan ke danau dan masuk ke kedai teh tempat saya bisa minum teh hangat. Saya membeli oleh-oleh youkan manis lalu pulang. Agak lelah, tetapi itu adalah hari yang menyenangkan."
+      },
+      "prompt": "Apa yang dilakukan penulis sebagai pengganti berjalan ke danau?",
+      "options": [
+        "Langsung naik kereta pulang",
+        "Pergi melihat air terjun lagi",
+        "Masuk ke kedai teh untuk minum teh hangat",
+        "Tidur di penginapan dekat gunung"
+      ],
+      "answerIndex": 2,
+      "explanation": "Penulis memilih masuk ke kedai (`喫茶店`) yang menyajikan teh hangat."
+    },
+    {
+      "id": "lvl-n4-q52",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-3",
+        "title": "Catatan Perjalanan Musim Gugur",
+        "jp": "先週[せんしゅう]の日曜日[にちようび]、電車[でんしゃ]で日光[にっこう]へ行[い]きました。山[やま]の木[き]が赤[あか]や黄色[きいろ]に変[か]わっていて、とてもきれいでした。昼[ひる]ごはんを食[た]べてから、近[ちか]くの滝[たき]を見[み]に行[い]きました。大[おお]きな水[みず]の音[おと]がして、空気[くうき]が冷[つめ]たかったです。午後[ごご]２時[にじ]ごろから急[きゅう]に雨[あめ]が降[ふ]り出[だ]したので、湖[みずうみ]まで歩[ある]くのはやめて、暖[あたた]かいお茶[ちゃ]が飲[の]める喫茶店[きっさてん]に入[はい]りました。お土産[みやげ]に甘[あま]いようかんを買[か]って帰[かえ]りました。少[すこ]し疲[つか]れましたが、楽[たの]しい一日[いちにち]でした。",
+        "romaji": "Senshuu no nichiyoubi, densha de Nikkou e ikimashita. Yama no ki ga aka ya kiiro ni kawatte ite, totemo kirei deshita. Hirugohan o tabete kara, chikaku no taki o mi ni ikimashita. Ookina mizu no oto ga shite, kuuki ga tsumetakatta desu. Gogo niji goro kara kyuu ni ame ga furidashita node, mizuumi made aruku no wa yamete, atatakai ocha ga nomeru kissaten ni hairimashita. Omiyage ni amai youkan o katte kaerimashita. Sukoshi tsukaremashita ga, tanoshii ichinichi deshita.",
+        "translation": "Hari Minggu minggu lalu, saya pergi ke Nikko naik kereta. Pepohonan di gunung sudah berubah warna menjadi merah dan kuning, sangat indah. Setelah makan siang, saya pergi melihat air terjun di dekat sana. Terdengar bunyi air yang besar dan udaranya terasa dingin. Karena sekitar pukul 2 siang tiba-tiba mulai turun hujan, saya membatalkan rencana berjalan ke danau dan masuk ke kedai teh tempat saya bisa minum teh hangat. Saya membeli oleh-oleh youkan manis lalu pulang. Agak lelah, tetapi itu adalah hari yang menyenangkan."
+      },
+      "prompt": "Bagaimana kesan keseluruhan penulis tentang perjalanan itu?",
+      "options": [
+        "Sedikit lelah tetapi menyenangkan",
+        "Sangat mengecewakan karena hujan",
+        "Terlalu mahal dan membosankan",
+        "Tidak ingin pergi ke sana lagi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kalimat penutup menyatakan `少し疲れましたが、楽しい一日でした`."
+    },
+    {
+      "id": "lvl-n4-q53",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-4",
+        "title": "Kebiasaan Sebelum Tidur",
+        "jp": "最近[さいきん]の調査[ちょうさ]によると、寝[ね]る直前[ちょくぜん]までスマートフォンを見[み]る人[ひと]は、よく眠[ねむ]れないことが多[おお]いそうです。画面[がめん]の明[あか]るい光[ひかり]が脳[のう]を起[お]こしてしまうからです。気持[きも]ちよく休[やす]むためには、寝[ね]る１時間[いちじかん]前[まえ]にはスマホを見[み]ないようにするといいと言[い]われています。かわりに、暖[あたた]かい牛乳[ぎゅうにゅう]を飲[の]んだり、紙[かみ]の本[ほん]を読[よ]んだりすると、自然[しぜん]に眠[ねむ]くなるようです。",
+        "romaji": "Saikin no chousa ni yoru to, neru chokuzen made sumaatofon o miru hito wa, yoku nemurenai koto ga ooi sou desu. Gamen no akarui hikari ga nou o okoshite shimau kara desu. Kimochi yoku yasumu tame ni wa, neru ichijikan mae ni wa sumaho o minai you ni suru to ii to iwarete imasu. Kawari ni, atatakai gyuunyuu o nondari, kami no hon o yondari suru to, shizen ni nemuku naru you desu.",
+        "translation": "Menurut survei terbaru, katanya orang yang melihat ponsel pintar hingga tepat sebelum tidur sering kali tidak bisa tidur nyenyak. Itu karena cahaya terang dari layar membuat otak kembali terjaga. Dikatakan bahwa demi beristirahat dengan nyaman, sebaiknya kita berusaha tidak melihat ponsel satu jam sebelum tidur. Sebagai gantinya, tampaknya minum susu hangat atau membaca buku kertas membuat kita mengantuk secara alami."
+      },
+      "prompt": "Menurut survei, apa akibat melihat ponsel tepat sebelum tidur?",
+      "options": [
+        "Sering sulit tidur nyenyak",
+        "Membuat tubuh menjadi lapar",
+        "Langsung merasa sangat mengantuk",
+        "Membuat buku lebih mudah dibaca"
+      ],
+      "answerIndex": 0,
+      "explanation": "Disebutkan `よく眠れないことが多いそうです` (katanya sering tidak bisa tidur nyenyak)."
+    },
+    {
+      "id": "lvl-n4-q54",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-4",
+        "title": "Kebiasaan Sebelum Tidur",
+        "jp": "最近[さいきん]の調査[ちょうさ]によると、寝[ね]る直前[ちょくぜん]までスマートフォンを見[み]る人[ひと]は、よく眠[ねむ]れないことが多[おお]いそうです。画面[がめん]の明[あか]るい光[ひかり]が脳[のう]を起[お]こしてしまうからです。気持[きも]ちよく休[やす]むためには、寝[ね]る１時間[いちじかん]前[まえ]にはスマホを見[み]ないようにするといいと言[い]われています。かわりに、暖[あたた]かい牛乳[ぎゅうにゅう]を飲[の]んだり、紙[かみ]の本[ほん]を読[よ]んだりすると、自然[しぜん]に眠[ねむ]くなるようです。",
+        "romaji": "Saikin no chousa ni yoru to, neru chokuzen made sumaatofon o miru hito wa, yoku nemurenai koto ga ooi sou desu. Gamen no akarui hikari ga nou o okoshite shimau kara desu. Kimochi yoku yasumu tame ni wa, neru ichijikan mae ni wa sumaho o minai you ni suru to ii to iwarete imasu. Kawari ni, atatakai gyuunyuu o nondari, kami no hon o yondari suru to, shizen ni nemuku naru you desu.",
+        "translation": "Menurut survei terbaru, katanya orang yang melihat ponsel pintar hingga tepat sebelum tidur sering kali tidak bisa tidur nyenyak. Itu karena cahaya terang dari layar membuat otak kembali terjaga. Dikatakan bahwa demi beristirahat dengan nyaman, sebaiknya kita berusaha tidak melihat ponsel satu jam sebelum tidur. Sebagai gantinya, tampaknya minum susu hangat atau membaca buku kertas membuat kita mengantuk secara alami."
+      },
+      "prompt": "Mengapa layar ponsel dapat mengganggu tidur?",
+      "options": [
+        "Karena suaranya terlalu keras",
+        "Karena ukurannya terlalu besar",
+        "Karena cahaya terangnya membuat otak terjaga",
+        "Karena harus diisi ulang di luar kamar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Alasan di teks: `画面の明るい光が脳を起こしてしまうからです`."
+    },
+    {
+      "id": "lvl-n4-q55",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-4",
+        "title": "Kebiasaan Sebelum Tidur",
+        "jp": "最近[さいきん]の調査[ちょうさ]によると、寝[ね]る直前[ちょくぜん]までスマートフォンを見[み]る人[ひと]は、よく眠[ねむ]れないことが多[おお]いそうです。画面[がめん]の明[あか]るい光[ひかり]が脳[のう]を起[お]こしてしまうからです。気持[きも]ちよく休[やす]むためには、寝[ね]る１時間[いちじかん]前[まえ]にはスマホを見[み]ないようにするといいと言[い]われています。かわりに、暖[あたた]かい牛乳[ぎゅうにゅう]を飲[の]んだり、紙[かみ]の本[ほん]を読[よ]んだりすると、自然[しぜん]に眠[ねむ]くなるようです。",
+        "romaji": "Saikin no chousa ni yoru to, neru chokuzen made sumaatofon o miru hito wa, yoku nemurenai koto ga ooi sou desu. Gamen no akarui hikari ga nou o okoshite shimau kara desu. Kimochi yoku yasumu tame ni wa, neru ichijikan mae ni wa sumaho o minai you ni suru to ii to iwarete imasu. Kawari ni, atatakai gyuunyuu o nondari, kami no hon o yondari suru to, shizen ni nemuku naru you desu.",
+        "translation": "Menurut survei terbaru, katanya orang yang melihat ponsel pintar hingga tepat sebelum tidur sering kali tidak bisa tidur nyenyak. Itu karena cahaya terang dari layar membuat otak kembali terjaga. Dikatakan bahwa demi beristirahat dengan nyaman, sebaiknya kita berusaha tidak melihat ponsel satu jam sebelum tidur. Sebagai gantinya, tampaknya minum susu hangat atau membaca buku kertas membuat kita mengantuk secara alami."
+      },
+      "prompt": "Berapa lama sebelum tidur kita disarankan berhenti melihat ponsel?",
+      "options": [
+        "10 menit sebelumnya",
+        "1 jam sebelumnya",
+        "3 jam sebelumnya",
+        "Sejak sore hari"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tertulis `寝る１時間前にはスマホを見ないようにするといい`."
+    },
+    {
+      "id": "lvl-n4-q56",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-4",
+        "title": "Kebiasaan Sebelum Tidur",
+        "jp": "最近[さいきん]の調査[ちょうさ]によると、寝[ね]る直前[ちょくぜん]までスマートフォンを見[み]る人[ひと]は、よく眠[ねむ]れないことが多[おお]いそうです。画面[がめん]の明[あか]るい光[ひかり]が脳[のう]を起[お]こしてしまうからです。気持[きも]ちよく休[やす]むためには、寝[ね]る１時間[いちじかん]前[まえ]にはスマホを見[み]ないようにするといいと言[い]われています。かわりに、暖[あたた]かい牛乳[ぎゅうにゅう]を飲[の]んだり、紙[かみ]の本[ほん]を読[よ]んだりすると、自然[しぜん]に眠[ねむ]くなるようです。",
+        "romaji": "Saikin no chousa ni yoru to, neru chokuzen made sumaatofon o miru hito wa, yoku nemurenai koto ga ooi sou desu. Gamen no akarui hikari ga nou o okoshite shimau kara desu. Kimochi yoku yasumu tame ni wa, neru ichijikan mae ni wa sumaho o minai you ni suru to ii to iwarete imasu. Kawari ni, atatakai gyuunyuu o nondari, kami no hon o yondari suru to, shizen ni nemuku naru you desu.",
+        "translation": "Menurut survei terbaru, katanya orang yang melihat ponsel pintar hingga tepat sebelum tidur sering kali tidak bisa tidur nyenyak. Itu karena cahaya terang dari layar membuat otak kembali terjaga. Dikatakan bahwa demi beristirahat dengan nyaman, sebaiknya kita berusaha tidak melihat ponsel satu jam sebelum tidur. Sebagai gantinya, tampaknya minum susu hangat atau membaca buku kertas membuat kita mengantuk secara alami."
+      },
+      "prompt": "Kegiatan mana yang disarankan sebagai pengganti melihat ponsel?",
+      "options": [
+        "Menonton film di komputer",
+        "Berolahraga berat di malam hari",
+        "Minum kopi pahit",
+        "Minum susu hangat atau membaca buku kertas"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kalimat terakhir menyarankan `暖かい牛乳を飲んだり、紙の本を読んだりする`."
+    },
+    {
+      "id": "lvl-n4-q57",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-5",
+        "title": "Pengalaman Bekerja di Toko Roti",
+        "jp": "私[わたし]は半年[はんとし]前[まえ]から、駅[えき]の前[まえ]のパン屋[や]でアルバイトをしています。最初[さいしょ]は日本語[にほんご]の敬語[けいご]がとても難[むずか]しくて、お客[きゃく]様[さま]と話[はな]すたびに緊張[きんちょう]しました。しかし、店長[てんちょう]は私[わたし]に自由[じゆう]に練習[れんしゅう]させてくれて、間[ま]違[ちが]えたときもやさしく教[おし]えてくれました。今[いま]では、よく来[く]るお客[きゃく]様[さま]の好[す]きなパンも覚[おぼ]えることができました。ときどき焼[や]きたてのパンをいただくこともあり、この仕事[しごと]が大好[だいす]きになりました。",
+        "romaji": "Watashi wa hantoshi mae kara, eki no mae no pan-ya de arubaito o shite imasu. Saisho wa Nihongo no keigo ga totemo muzukashikute, okyakusama to hanasu tabi ni kinchou shimashita. Shikashi, tenchou wa watashi ni jiyuu ni renshuu sasete kurete, machigaeta toki mo yasashiku oshiete kuremashita. Ima de wa, yoku kuru okyakusama no suki na pan mo oboeru koto ga dekimashita. Tokidoki yakitate no pan o itadaku koto mo ari, kono shigoto ga daisuki ni narimashita.",
+        "translation": "Sejak setengah tahun yang lalu, saya bekerja paruh waktu di toko roti depan stasiun. Awalnya bahasa hormat Jepang terasa sangat sulit, sehingga setiap kali berbicara dengan pelanggan saya merasa gugup. Namun, kepala toko membiarkan saya berlatih dengan bebas dan ketika saya salah pun beliau mengajari saya dengan ramah. Sekarang, saya bahkan sudah bisa mengingat roti kesukaan pelanggan tetap. Kadang-kadang saya juga diberi roti yang baru dipanggang, dan saya jadi sangat menyukai pekerjaan ini."
+      },
+      "prompt": "Sudah berapa lama penulis bekerja paruh waktu di toko roti?",
+      "options": [
+        "Baru satu bulan",
+        "Sejak setengah tahun lalu",
+        "Sejak dua tahun lalu",
+        "Baru kemarin"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kalimat pertama menjelaskan `半年前から...アルバイトをしています` (sejak setengah tahun yang lalu)."
+    },
+    {
+      "id": "lvl-n4-q58",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-5",
+        "title": "Pengalaman Bekerja di Toko Roti",
+        "jp": "私[わたし]は半年[はんとし]前[まえ]から、駅[えき]の前[まえ]のパン屋[や]でアルバイトをしています。最初[さいしょ]は日本語[にほんご]の敬語[けいご]がとても難[むずか]しくて、お客[きゃく]様[さま]と話[はな]すたびに緊張[きんちょう]しました。しかし、店長[てんちょう]は私[わたし]に自由[じゆう]に練習[れんしゅう]させてくれて、間[ま]違[ちが]えたときもやさしく教[おし]えてくれました。今[いま]では、よく来[く]るお客[きゃく]様[さま]の好[す]きなパンも覚[おぼ]えることができました。ときどき焼[や]きたてのパンをいただくこともあり、この仕事[しごと]が大好[だいす]きになりました。",
+        "romaji": "Watashi wa hantoshi mae kara, eki no mae no pan-ya de arubaito o shite imasu. Saisho wa Nihongo no keigo ga totemo muzukashikute, okyakusama to hanasu tabi ni kinchou shimashita. Shikashi, tenchou wa watashi ni jiyuu ni renshuu sasete kurete, machigaeta toki mo yasashiku oshiete kuremashita. Ima de wa, yoku kuru okyakusama no suki na pan mo oboeru koto ga dekimashita. Tokidoki yakitate no pan o itadaku koto mo ari, kono shigoto ga daisuki ni narimashita.",
+        "translation": "Sejak setengah tahun yang lalu, saya bekerja paruh waktu di toko roti depan stasiun. Awalnya bahasa hormat Jepang terasa sangat sulit, sehingga setiap kali berbicara dengan pelanggan saya merasa gugup. Namun, kepala toko membiarkan saya berlatih dengan bebas dan ketika saya salah pun beliau mengajari saya dengan ramah. Sekarang, saya bahkan sudah bisa mengingat roti kesukaan pelanggan tetap. Kadang-kadang saya juga diberi roti yang baru dipanggang, dan saya jadi sangat menyukai pekerjaan ini."
+      },
+      "prompt": "Apa yang membuat penulis gugup pada awal bekerja?",
+      "options": [
+        "Tidak bisa memakai mesin panggang roti",
+        "Bahasa hormat Jepang yang sulit saat bicara dengan pelanggan",
+        "Kepala toko yang sangat galak",
+        "Jarak rumah yang terlalu jauh dari stasiun"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tertulis `最初は日本語の敬語がとても難しくて、お客様と話すたびに緊張しました`."
+    },
+    {
+      "id": "lvl-n4-q59",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-5",
+        "title": "Pengalaman Bekerja di Toko Roti",
+        "jp": "私[わたし]は半年[はんとし]前[まえ]から、駅[えき]の前[まえ]のパン屋[や]でアルバイトをしています。最初[さいしょ]は日本語[にほんご]の敬語[けいご]がとても難[むずか]しくて、お客[きゃく]様[さま]と話[はな]すたびに緊張[きんちょう]しました。しかし、店長[てんちょう]は私[わたし]に自由[じゆう]に練習[れんしゅう]させてくれて、間[ま]違[ちが]えたときもやさしく教[おし]えてくれました。今[いま]では、よく来[く]るお客[きゃく]様[さま]の好[す]きなパンも覚[おぼ]えることができました。ときどき焼[や]きたてのパンをいただくこともあり、この仕事[しごと]が大好[だいす]きになりました。",
+        "romaji": "Watashi wa hantoshi mae kara, eki no mae no pan-ya de arubaito o shite imasu. Saisho wa Nihongo no keigo ga totemo muzukashikute, okyakusama to hanasu tabi ni kinchou shimashita. Shikashi, tenchou wa watashi ni jiyuu ni renshuu sasete kurete, machigaeta toki mo yasashiku oshiete kuremashita. Ima de wa, yoku kuru okyakusama no suki na pan mo oboeru koto ga dekimashita. Tokidoki yakitate no pan o itadaku koto mo ari, kono shigoto ga daisuki ni narimashita.",
+        "translation": "Sejak setengah tahun yang lalu, saya bekerja paruh waktu di toko roti depan stasiun. Awalnya bahasa hormat Jepang terasa sangat sulit, sehingga setiap kali berbicara dengan pelanggan saya merasa gugup. Namun, kepala toko membiarkan saya berlatih dengan bebas dan ketika saya salah pun beliau mengajari saya dengan ramah. Sekarang, saya bahkan sudah bisa mengingat roti kesukaan pelanggan tetap. Kadang-kadang saya juga diberi roti yang baru dipanggang, dan saya jadi sangat menyukai pekerjaan ini."
+      },
+      "prompt": "Bagaimana sikap kepala toko ketika penulis melakukan kesalahan?",
+      "options": [
+        "Langsung memarahinya di depan pelanggan",
+        "Menyuruhnya pulang lebih awal",
+        "Mengajarinya dengan ramah",
+        "Tidak peduli dan membiarkannya saja"
+      ],
+      "answerIndex": 2,
+      "explanation": "Teks menyebutkan `間違えたときもやさしく教えてくれました` (ketika salah pun beliau mengajari dengan ramah)."
+    },
+    {
+      "id": "lvl-n4-q60",
+      "type": "mcq",
+      "level": "N4",
+      "category": "bacaan",
+      "passage": {
+        "id": "n4-dokkai-5",
+        "title": "Pengalaman Bekerja di Toko Roti",
+        "jp": "私[わたし]は半年[はんとし]前[まえ]から、駅[えき]の前[まえ]のパン屋[や]でアルバイトをしています。最初[さいしょ]は日本語[にほんご]の敬語[けいご]がとても難[むずか]しくて、お客[きゃく]様[さま]と話[はな]すたびに緊張[きんちょう]しました。しかし、店長[てんちょう]は私[わたし]に自由[じゆう]に練習[れんしゅう]させてくれて、間[ま]違[ちが]えたときもやさしく教[おし]えてくれました。今[いま]では、よく来[く]るお客[きゃく]様[さま]の好[す]きなパンも覚[おぼ]えることができました。ときどき焼[や]きたてのパンをいただくこともあり、この仕事[しごと]が大好[だいす]きになりました。",
+        "romaji": "Watashi wa hantoshi mae kara, eki no mae no pan-ya de arubaito o shite imasu. Saisho wa Nihongo no keigo ga totemo muzukashikute, okyakusama to hanasu tabi ni kinchou shimashita. Shikashi, tenchou wa watashi ni jiyuu ni renshuu sasete kurete, machigaeta toki mo yasashiku oshiete kuremashita. Ima de wa, yoku kuru okyakusama no suki na pan mo oboeru koto ga dekimashita. Tokidoki yakitate no pan o itadaku koto mo ari, kono shigoto ga daisuki ni narimashita.",
+        "translation": "Sejak setengah tahun yang lalu, saya bekerja paruh waktu di toko roti depan stasiun. Awalnya bahasa hormat Jepang terasa sangat sulit, sehingga setiap kali berbicara dengan pelanggan saya merasa gugup. Namun, kepala toko membiarkan saya berlatih dengan bebas dan ketika saya salah pun beliau mengajari saya dengan ramah. Sekarang, saya bahkan sudah bisa mengingat roti kesukaan pelanggan tetap. Kadang-kadang saya juga diberi roti yang baru dipanggang, dan saya jadi sangat menyukai pekerjaan ini."
+      },
+      "prompt": "Pernyataan mana yang BENAR tentang keadaan penulis saat ini?",
+      "options": [
+        "Masih belum mampu mengingat satu pun pesanan pelanggan",
+        "Sudah tidak suka bekerja di toko roti",
+        "Bisa mengingat roti kesukaan pelanggan tetap dan sangat menyukai pekerjaannya",
+        "Sudah berhenti bekerja paruh waktu minggu lalu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Penulis menyebutkan kini sudah bisa mengingat roti kesukaan pelanggan tetap (`好きなパンも覚えることができました`) dan sangat menyukai pekerjaan tersebut (`この仕事が大好きになりました`)."
+    }
+  ]
+}

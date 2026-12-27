@@ -1,0 +1,516 @@
+{
+  "id": "bab-22",
+  "number": 22,
+  "level": "N5",
+  "title": "Modifikasi Kata Benda",
+  "titleJp": "名詞修飾[めいししゅうしょく]",
+  "summary": "Mempelajari cara menerangkan kata benda dengan anak kalimat bentuk biasa (普通形 + N), menyusun kalimat seperti NはVることです / Vる場所 / Vる時間, serta membedakan kata kerja memakai pakaian (着ます / はきます / かぶります).",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-22-v01",
+      "jp": "着[き]ます",
+      "reading": "きます",
+      "romaji": "kimasu",
+      "meaning": "memakai (baju, jaket, mantel, kemeja)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "白[しろ]いシャツを{{着[き]ている}}人[ひと]はミラーさんです。",
+        "romaji": "Shiroi shatsu o kite iru hito wa Miraa-san desu.",
+        "meaning": "Orang yang sedang memakai kemeja putih adalah Miller-san."
+      }
+    },
+    {
+      "id": "bab-22-v02",
+      "jp": "はきます",
+      "reading": "はきます",
+      "romaji": "hakimasu",
+      "meaning": "memakai (celana, rok, sepatu, kaus kaki)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "今日[きょう]は新[あたら]しい靴[くつ]を{{はいています}}。",
+        "romaji": "Kyou wa atarashii kutsu o haite imasu.",
+        "meaning": "Hari ini saya sedang memakai sepatu baru."
+      }
+    },
+    {
+      "id": "bab-22-v03",
+      "jp": "かぶります",
+      "reading": "かぶります",
+      "romaji": "kaburimasu",
+      "meaning": "memakai (topi, helm di kepala)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "外[そと]は暑[あつ]いですから、帽子[ぼうし]を{{かぶりました}}。",
+        "romaji": "Soto wa atsui desu kara, boushi o kaburimashita.",
+        "meaning": "Karena di luar panas, saya memakai topi."
+      }
+    },
+    {
+      "id": "bab-22-v04",
+      "jp": "かけます",
+      "reading": "かけます",
+      "romaji": "kakemasu",
+      "meaning": "memakai (kacamata)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "眼鏡[めがね]を{{かけて}}いる人[ひと]が私[わたし]の兄[あに]です。",
+        "romaji": "Megane o kakete iru hito ga watashi no ani desu.",
+        "meaning": "Orang yang sedang memakai kacamata adalah kakak laki-laki saya."
+      }
+    },
+    {
+      "id": "bab-22-v05",
+      "jp": "生[う]まれます",
+      "reading": "うまれます",
+      "romaji": "umaremasu",
+      "meaning": "lahir",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "ここは私[わたし]が{{生[う]まれた}}町[まち]です。",
+        "romaji": "Koko wa watashi ga umareta machi desu.",
+        "meaning": "Ini adalah kota tempat saya lahir."
+      }
+    },
+    {
+      "id": "bab-22-v06",
+      "jp": "コート",
+      "reading": "コート",
+      "romaji": "kooto",
+      "meaning": "mantel",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "冬[ふゆ]に着[き]る{{コート}}を買[か]いました。",
+        "romaji": "Fuyu ni kiru kooto o kaimashita.",
+        "meaning": "Saya membeli mantel untuk dipakai saat musim dingin."
+      }
+    },
+    {
+      "id": "bab-22-v07",
+      "jp": "セーター",
+      "reading": "セーター",
+      "romaji": "seetaa",
+      "meaning": "sweter",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "母[はは]にもらった{{セーター}}は暖[あたた]かいです。",
+        "romaji": "Haha ni moratta seetaa wa atatakai desu.",
+        "meaning": "Sweter yang diberi ibu terasa hangat."
+      }
+    },
+    {
+      "id": "bab-22-v08",
+      "jp": "スーツ",
+      "reading": "スーツ",
+      "romaji": "suutsu",
+      "meaning": "setelan jas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "黒[くろ]い{{スーツ}}を着[き]た人[ひと]が駅[えき]にいます。",
+        "romaji": "Kuroi suutsu o kita hito ga eki ni imasu.",
+        "meaning": "Ada orang yang memakai setelan jas hitam di stasiun."
+      }
+    },
+    {
+      "id": "bab-22-v09",
+      "jp": "帽子[ぼうし]",
+      "reading": "ぼうし",
+      "romaji": "boushi",
+      "meaning": "topi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "赤[あか]い{{帽子[ぼうし]}}をかぶっている子供[こども]は妹[いもうと]です。",
+        "romaji": "Akai boushi o kabutte iru kodomo wa imouto desu.",
+        "meaning": "Anak yang memakai topi merah itu adik perempuan saya."
+      }
+    },
+    {
+      "id": "bab-22-v10",
+      "jp": "眼鏡[めがね]",
+      "reading": "めがね",
+      "romaji": "megane",
+      "meaning": "kacamata",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "本[ほん]を読[よ]むとき、{{眼鏡[めがね]}}をかけます。",
+        "romaji": "Hon o yomu toki, megane o kakemasu.",
+        "meaning": "Saat membaca buku, saya memakai kacamata."
+      }
+    },
+    {
+      "id": "bab-22-v11",
+      "jp": "ケーキ",
+      "reading": "ケーキ",
+      "romaji": "keeki",
+      "meaning": "kue tart, cake",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昨日[きのう]作[つく]った{{ケーキ}}は全部[ぜんぶ]食[た]べました。",
+        "romaji": "Kinou tsukutta keeki wa zenbu tabemashita.",
+        "meaning": "Kue yang saya buat kemarin sudah dimakan habis."
+      }
+    },
+    {
+      "id": "bab-22-v12",
+      "jp": "お弁当[べんとう]",
+      "reading": "おべんとう",
+      "romaji": "obentou",
+      "meaning": "bekal makan siang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今朝[けさ]は{{お弁当[べんとう]}}を作[つく]る時間[じかん]がありませんでした。",
+        "romaji": "Kesa wa obentou o tsukuru jikan ga arimasen deshita.",
+        "meaning": "Pagi ini saya tidak punya waktu untuk membuat bekal."
+      }
+    },
+    {
+      "id": "bab-22-v13",
+      "jp": "場所[ばしょ]",
+      "reading": "ばしょ",
+      "romaji": "basho",
+      "meaning": "tempat, lokasi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ここはゆっくり勉強[べんきょう]する{{場所[ばしょ]}}です。",
+        "romaji": "Koko wa yukkuri benkyou suru basho desu.",
+        "meaning": "Ini adalah tempat untuk belajar dengan tenang."
+      }
+    },
+    {
+      "id": "bab-22-v14",
+      "jp": "約束[やくそく]",
+      "reading": "やくそく",
+      "romaji": "yakusoku",
+      "meaning": "janji",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "夕方[ゆうがた]から友達[ともだち]と会[あ]う{{約束[やくそく]}}があります。",
+        "romaji": "Yuugata kara tomodachi to au yakusoku ga arimasu.",
+        "meaning": "Sore nanti saya ada janji bertemu teman."
+      }
+    },
+    {
+      "id": "bab-22-v15",
+      "jp": "住所[じゅうしょ]",
+      "reading": "じゅうしょ",
+      "romaji": "juusho",
+      "meaning": "alamat",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "住[す]んでいる部屋[へや]の{{住所[じゅうしょ]}}を書[か]いてください。",
+        "romaji": "Sunde iru heya no juusho o kaite kudasai.",
+        "meaning": "Tolong tuliskan alamat kamar tempat tinggal Anda."
+      }
+    },
+    {
+      "id": "bab-22-v16",
+      "jp": "鍵[かぎ]",
+      "reading": "かぎ",
+      "romaji": "kagi",
+      "meaning": "kunci",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昨日[きのう]なくした{{鍵[かぎ]}}が見[み]つかりました。",
+        "romaji": "Kinou nakushita kagi ga mitsukarimashita.",
+        "meaning": "Kunci yang hilang kemarin sudah ditemukan."
+      }
+    },
+    {
+      "id": "bab-22-v17",
+      "jp": "家賃[やちん]",
+      "reading": "やちん",
+      "romaji": "yachin",
+      "meaning": "biaya sewa rumah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "駅[えき]に近[ちか]くて{{家賃[やちん]}}が安[やす]いアパートを探[さが]しています。",
+        "romaji": "Eki ni chikakute yachin ga yasui apaato o sagashite imasu.",
+        "meaning": "Saya sedang mencari apartemen yang dekat stasiun dan sewanya murah."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-22-g1",
+      "title": "普通形 + 名詞 (Anak Kalimat Penjelas Kata Benda)",
+      "formula": "[V / い-Adj (普通形)] + N  |  [な-Adj + な] + N  |  [N + の] + N",
+      "explanation": "Dalam bahasa Jepang, kalimat yang menjelaskan sebuah kata benda SELALU diletakkan di depan kata benda tersebut. Bentuk kata kerja atau kata sifat di dalam anak kalimat wajib menggunakan bentuk biasa (普通形), baik lampau maupun non-lampau.",
+      "nuanceOrTrap": "Subjek DI DALAM anak kalimat penjelas TIDAK boleh memakai partikel は; wajib diganti menjadi が! Contoh salah: 私は買った本 (✗) → Contoh benar: 私が買った本 (✓, 'buku yang saya beli').",
+      "examples": [
+        {
+          "jp": "これは{{私[わたし]が昨日[きのう]買[か]った}}本[ほん]です。",
+          "romaji": "Kore wa watashi ga kinou katta hon desu.",
+          "meaning": "Ini adalah buku yang saya beli kemarin."
+        },
+        {
+          "jp": "{{山田[やまだ]さんが住[す]んでいる}}町[まち]は静[しず]かです。",
+          "romaji": "Yamada-san ga sunde iru machi wa shizuka desu.",
+          "meaning": "Kota tempat Yamada-san tinggal itu tenang."
+        },
+        {
+          "jp": "{{駅[えき]に近[ちか]い}}アパートを借[か]りたいです。",
+          "romaji": "Eki ni chikai apaato o karitai desu.",
+          "meaning": "Saya ingin menyewa apartemen yang dekat dengan stasiun."
+        }
+      ]
+    },
+    {
+      "id": "bab-22-g2",
+      "title": "N は Vることです / Vる場所 / Vる時間",
+      "formula": "Nは [V辞書形] + こと / 場所[ばしょ] / 時間[じかん] / 約束[やくそく]",
+      "explanation": "Frasa kata kerja bentuk kamus dapat langsung memodifikasi kata benda abstrak seperti こと (hal/isi tugas), 場所 (tempat), 時間 (waktu), atau 約束 (janji). Ini sangat berguna untuk menjelaskan jadwal, tugas, fungsi suatu ruangan, atau alasan tidak sempat melakukan sesuatu.",
+      "nuanceOrTrap": "Pada pola waktu dan janji, gunakan bentuk kamus (bukan bentuk ます atau bentuk て) tepat sebelum kata benda: 食べる時間 (waktu untuk makan), 会う約束 (janji untuk bertemu).",
+      "examples": [
+        {
+          "jp": "私[わたし]の仕事[しごと]は日本語[にほんご]を{{教[おし]えること}}です。",
+          "romaji": "Watashi no shigoto wa nihongo o oshieru koto desu.",
+          "meaning": "Pekerjaan saya adalah mengajar bahasa Jepang."
+        },
+        {
+          "jp": "図書館[としょかん]は本[ほん]を{{借[か]りる場所[ばしょ]}}です。",
+          "romaji": "Toshokan wa hon o kariru basho desu.",
+          "meaning": "Perpustakaan adalah tempat untuk meminjam buku."
+        },
+        {
+          "jp": "朝[あさ]は忙[いそが]しくて、朝[あさ]ごはんを{{食[た]べる時間[じかん]}}がありません。",
+          "romaji": "Asa wa isogashikute, asagohan o taberu jikan ga arimasen.",
+          "meaning": "Pagi hari sibuk, jadi saya tidak punya waktu untuk makan sarapan."
+        }
+      ]
+    },
+    {
+      "id": "bab-22-g3",
+      "title": "Posisi Frasa Modifikasi dalam Kalimat",
+      "formula": "[Anak kalimat + N] + は / が / を / に …",
+      "explanation": "Seluruh kesatuan '[Anak kalimat] + N' berfungsi seperti SATU kata benda utuh, sehingga bisa langsung diikuti partikel は (topik), が (subjek keberadaan), を (objek), atau に (lokasi/tujuan).",
+      "nuanceOrTrap": "Perhatikan agar tidak bingung menentukan partikel setelah kata benda utama. Tanyakan peran kata benda utama itu dalam kalimat luarnya (subjek? objek? topik?).",
+      "examples": [
+        {
+          "jp": "{{母[はは]が作[つく]ったケーキ}}をみんなに配[くば]りました。",
+          "romaji": "Haha ga tsukutta keeki o minna ni kubarimashita.",
+          "meaning": "Saya membagikan kue buatan ibu kepada semua orang."
+        },
+        {
+          "jp": "今[いま]{{友達[ともだち]と行[い]くレストラン}}を調[しら]べています。",
+          "romaji": "Ima tomodachi to iku resutoran o shirabete imasu.",
+          "meaning": "Sekarang saya sedang mencari informasi restoran yang akan dikunjungi bersama teman."
+        }
+      ]
+    },
+    {
+      "id": "bab-22-g4",
+      "title": "着ます / はきます / かぶります (Kata Kerja 'Memakai')",
+      "formula": "着[き]ます (atas) | はきます (bawah/kaki) | かぶります (kepala) | かけます (kacamata)",
+      "explanation": "Bahasa Jepang membedakan kata kerja 'memakai' berdasarkan bagian tubuhnya. 着ます dipakai untuk baju, kemeja, jaket, mantel, dan sweter; はきます untuk celana, rok, kaus kaki, dan sepatu; かぶります untuk topi dan helm; sedangkan かけます untuk kacamata.",
+      "nuanceOrTrap": "Untuk menggambarkan penampilan seseorang yang sedang mengenakan pakaian atau aksesori tertentu saat ini (hasil aksi memakai), gunakan bentuk ～ています (着ています, はいています, かぶっています, かけています).",
+      "examples": [
+        {
+          "jp": "青[あお]いコートを{{着[き]ている}}人[ひと]は中村[なかむら]さんです。",
+          "romaji": "Aoi kooto o kite iru hito wa Nakamura-san desu.",
+          "meaning": "Orang yang sedang memakai mantel biru adalah Nakamura-san."
+        },
+        {
+          "jp": "黒[くろ]い帽子[ぼうし]を{{かぶって}}、白[しろ]いスニーカーを{{はいています}}。",
+          "romaji": "Kuroi boushi o kabutte, shiroi suniikaa o haite imasu.",
+          "meaning": "Dia memakai topi hitam dan mengenakan sepatu kets putih."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Melihat Foto Pesta",
+    "context": "Yuki menunjukkan foto acara ulang tahunnya kepada Budi dan menjelaskan siapa saja orang di foto tersebut.",
+    "lines": [
+      {
+        "speaker": "ユキ",
+        "jp": "ブディさん、これは昨日[きのう]のパーティーで撮[と]った写真[しゃしん]です。",
+        "romaji": "Budi-san, kore wa kinou no paatii de totta shashin desu.",
+        "meaning": "Budi-san, ini foto yang diambil saat pesta kemarin."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "にぎやかそうですね！あの赤[あか]いセーターを着[き]ている人[ひと]はだれですか。",
+        "romaji": "Nigiyaka sou desu ne! Ano akai seetaa o kite iru hito wa dare desu ka.",
+        "meaning": "Kelihatannya ramai ya! Siapa orang yang memakai sweter merah itu?"
+      },
+      {
+        "speaker": "ユキ",
+        "jp": "ああ、私[わたし]の姉[あね]です。姉[あね]の隣[となり]で帽子[ぼうし]をかぶっている人[ひと]は高校[こうこう]の友達[ともだち]です。",
+        "romaji": "Aa, watashi no ane desu. Ane no tonari de boushi o kabutte iru hito wa koukou no tomodachi desu.",
+        "meaning": "Oh, itu kakak perempuan saya. Yang memakai topi di sebelah kakak adalah teman SMA."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "机[つくえ]の上[うえ]にあるケーキもおいしそうですね。",
+        "romaji": "Tsukue no ue ni aru keeki mo oishisou desu ne.",
+        "meaning": "Kue yang ada di atas meja juga kelihatan enak ya."
+      },
+      {
+        "speaker": "ユキ",
+        "jp": "ええ、姉[あね]が作[つく]ったケーキなんですよ。私[わたし]は仕事[しごと]で忙[いそが]しくて、手伝[てつだ]う時間[じかん]がありませんでした。",
+        "romaji": "Ee, ane ga tsukutta keeki nan desu yo. Watashi wa shigoto de isogashikute, tetsudau jikan ga arimasen deshita.",
+        "meaning": "Iya, itu kue buatan kakak saya lho. Saya sibuk bekerja jadi tidak sempat membantu."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "次[つぎ]のパーティーは私[わたし]も行[い]きたいです！前[まえ]の日に教[おし]えてくださいね。",
+        "romaji": "Tsugi no paatii wa watashi mo ikitai desu! Mae no hi ni oshiete kudasai ne.",
+        "meaning": "Pesta berikutnya saya juga mau ikut! Tolong beri tahu sehari sebelumnya ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-22-mc1",
+      "question": "Pilih kalimat yang benar untuk menyatakan 'Tas yang dibeli adik ada di kamar.'",
+      "options": [
+        "妹は買ったかばんは部屋にあります。",
+        "妹が買ったかばんは部屋にあります。",
+        "妹が買いましたかばんは部屋にあります。",
+        "妹を買ったかばんは部屋にあります。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Di dalam anak kalimat penjelas kata benda, subjek wajib menggunakan が (妹が) dan kata kerja wajib bentuk biasa (買った)."
+    },
+    {
+      "id": "bab-22-mc2",
+      "question": "Kata kerja yang tepat untuk 'memakai sepatu' dan 'memakai topi' secara berurutan adalah…",
+      "options": [
+        "着ます ・ かぶります",
+        "はきます ・ 着ます",
+        "はきます ・ かぶります",
+        "かけます ・ はきます"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sepatu dipakai di kaki sehingga menggunakan はきます, sedangkan topi dipakai di kepala sehingga menggunakan かぶります."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-22-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang benar untuk subjek di dalam anak kalimat penjelas berikut.",
+      "promptJp": "母[はは]（　）作[つく]ったお弁当[べんとう]はとてもおいしかったです。",
+      "promptRomaji": "Haha (  ) tsukutta obentou wa totemo oishikatta desu.",
+      "options": [
+        "は",
+        "が",
+        "を",
+        "に"
+      ],
+      "answerIndex": 1,
+      "explanation": "Subjek di dalam anak kalimat modifikasi kata benda harus memakai が, bukan は."
+    },
+    {
+      "id": "bab-22-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "kosakata",
+      "prompt": "Pilih kata kerja yang paling tepat untuk melengkapi kalimat 'memakai jaket/mantel'.",
+      "promptJp": "今日[きょう]は寒[さむ]いので、コートを（　）います。",
+      "promptRomaji": "Kyou wa samui node, kooto o (  ) imasu.",
+      "options": [
+        "はいて",
+        "かぶって",
+        "きて",
+        "かけて"
+      ],
+      "answerIndex": 2,
+      "explanation": "コート (mantel) dikenakan di tubuh bagian atas sehingga kata kerjanya adalah 着ます → 着ています."
+    },
+    {
+      "id": "bab-22-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk kata kerja yang tepat sebelum kata benda 「時間」.",
+      "promptJp": "今朝[けさ]は新聞[しんぶん]を（　）時間[じかん]がありませんでした。",
+      "promptRomaji": "Kesa wa shinbun o (  ) jikan ga arimasen deshita.",
+      "options": [
+        "読[よ]む",
+        "読[よ]みます",
+        "読[よ]んで",
+        "読[よ]みたい"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk menyatakan 'waktu untuk melakukan ~', gunakan bentuk kamus (読む) langsung sebelum 時間."
+    },
+    {
+      "id": "bab-22-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji dalam tanda 「」?",
+      "promptJp": "紙[かみ]に「住所」と名前[なまえ]を書[か]いてください。",
+      "promptRomaji": "Kami ni (___) to namae o kaite kudasai.",
+      "options": [
+        "ばしょ",
+        "じゅうしょ",
+        "じゅぎょう",
+        "やくそく"
+      ],
+      "answerIndex": 1,
+      "explanation": "住所 dibaca じゅうしょ (juusho) yang berarti 'alamat'."
+    },
+    {
+      "id": "bab-22-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan 'tugas saya adalah menjawab telepon'.",
+      "promptJp": "私[わたし]の仕事[しごと]は電話[でんわ]に出[で]る（　）です。",
+      "promptRomaji": "Watashi no shigoto wa denwa ni deru (  ) desu.",
+      "options": [
+        "もの",
+        "場所[ばしょ]",
+        "こと",
+        "約束[やくそく]"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk mendefinisikan tugas/hobi/pekerjaan, gunakan pola N は V辞書形 + ことです."
+    },
+    {
+      "id": "bab-22-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Orang yang memakai topi merah itu adalah Sato-san.",
+      "tokens": [
+        "赤[あか]い帽子[ぼうし]を",
+        "かぶっている",
+        "人[ひと]は",
+        "佐藤[さとう]さんです。"
+      ],
+      "answerJp": "赤[あか]い帽子[ぼうし]をかぶっている人[ひと]は佐藤[さとう]さんです。",
+      "answerRomaji": "Akai boushi o kabutte iru hito wa Satou-san desu.",
+      "explanation": "Anak kalimat 赤い帽子をかぶっている menjelaskan 人, kemudian diikuti topik は dan 佐藤さんです。"
+    },
+    {
+      "id": "bab-22-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-22",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Saya ingin tinggal di tempat yang dekat stasiun.",
+      "tokens": [
+        "駅[えき]に",
+        "近[ちか]い",
+        "場所[ばしょ]に",
+        "住[す]みたいです。"
+      ],
+      "answerJp": "駅[えき]に近[ちか]い場所[ばしょ]に住[す]みたいです。",
+      "answerRomaji": "Eki ni chikai basho ni sumitai desu.",
+      "explanation": "Kata sifat-い 近い langsung menerangkan 場所, diikuti partikel に + 住みたいです。"
+    }
+  ]
+}

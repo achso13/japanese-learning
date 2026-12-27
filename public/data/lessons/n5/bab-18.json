@@ -1,0 +1,536 @@
+{
+  "id": "bab-18",
+  "number": 18,
+  "level": "N5",
+  "title": "Bentuk Kamus & Kemampuan",
+  "titleJp": "辞書形と可能表現",
+  "summary": "Belajar aturan perubahan bentuk kamus (辞書形), menyatakan kemampuan (～ことができます), menyebutkan hobi (趣味は～ことです), serta urutan 'sebelum melakukan' dengan ～前に.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-18-v01",
+      "jp": "できます",
+      "reading": "できます",
+      "romaji": "dekimasu",
+      "meaning": "bisa / mampu",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "日本語[にほんご]が 少[すこ]し できます。",
+        "romaji": "Nihongo ga sukoshi dekimasu.",
+        "meaning": "Saya bisa bahasa Jepang sedikit."
+      }
+    },
+    {
+      "id": "bab-18-v02",
+      "jp": "洗[あら]います",
+      "reading": "あらいます",
+      "romaji": "araimasu",
+      "meaning": "mencuci",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "食[た]べる 前[まえ]に 手[て]を 洗[あら]います。",
+        "romaji": "Taberu mae ni te o araimasu.",
+        "meaning": "Sebelum makan saya mencuci tangan."
+      }
+    },
+    {
+      "id": "bab-18-v03",
+      "jp": "弾[ひ]きます",
+      "reading": "ひきます",
+      "romaji": "hikimasu",
+      "meaning": "memainkan (alat musik petik/tuts)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "ギターを 弾[ひ]く ことが できます。",
+        "romaji": "Gitaa o hiku koto ga dekimasu.",
+        "meaning": "Saya bisa bermain gitar."
+      }
+    },
+    {
+      "id": "bab-18-v04",
+      "jp": "歌[うた]います",
+      "reading": "うたいます",
+      "romaji": "utaimasu",
+      "meaning": "menyanyi",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "趣味[しゅみ]は 歌[うた]を 歌[うた]う ことです。",
+        "romaji": "Shumi wa uta o utau koto desu.",
+        "meaning": "Hobi saya adalah bernyanyi."
+      }
+    },
+    {
+      "id": "bab-18-v05",
+      "jp": "集[あつ]めます",
+      "reading": "あつめます",
+      "romaji": "atsumemasu",
+      "meaning": "mengumpulkan",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "趣味[しゅみ]は 切手[きって]を 集[あつ]める ことです。",
+        "romaji": "Shumi wa kitte o atsumeru koto desu.",
+        "meaning": "Hobi saya adalah mengumpulkan perangko."
+      }
+    },
+    {
+      "id": "bab-18-v06",
+      "jp": "捨[す]てます",
+      "reading": "すてます",
+      "romaji": "sutemasu",
+      "meaning": "membuang",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "ここに ごみを 捨[す]てる ことは できません。",
+        "romaji": "Koko ni gomi o suteru koto wa dekimasen.",
+        "meaning": "Di sini tidak bisa membuang sampah."
+      }
+    },
+    {
+      "id": "bab-18-v07",
+      "jp": "換[か]えます",
+      "reading": "かえます",
+      "romaji": "kaemasu",
+      "meaning": "menukar / mengganti",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "空港[くうこう]で ドルを 円[えん]に 換[か]える ことが できます。",
+        "romaji": "Kuukou de doru o en ni kaeru koto ga dekimasu.",
+        "meaning": "Di bandara bisa menukar dolar menjadi yen."
+      }
+    },
+    {
+      "id": "bab-18-v08",
+      "jp": "運転[うんてん]します",
+      "reading": "うんてんします",
+      "romaji": "unten shimasu",
+      "meaning": "mengemudi / menyetir",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "日本[にほん]で 車[くるま]を 運転[うんてん]する ことが できますか。",
+        "romaji": "Nihon de kuruma o unten suru koto ga dekimasu ka.",
+        "meaning": "Apakah Anda bisa menyetir mobil di Jepang?"
+      }
+    },
+    {
+      "id": "bab-18-v09",
+      "jp": "予約[よやく]します",
+      "reading": "よやくします",
+      "romaji": "yoyaku shimasu",
+      "meaning": "memesan (reservasi)",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "インターネットで ホテルを 予約[よやく]する ことが できます。",
+        "romaji": "Intaanetto de hoteru o yoyaku suru koto ga dekimasu.",
+        "meaning": "Bisa memesan hotel lewat internet."
+      }
+    },
+    {
+      "id": "bab-18-v10",
+      "jp": "趣味[しゅみ]",
+      "reading": "しゅみ",
+      "romaji": "shumi",
+      "meaning": "hobi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "私[わたし]の 趣味[しゅみ]は 料理[りょうり]を 作[つく]る ことです。",
+        "romaji": "Watashi no shumi wa ryouri o tsukuru koto desu.",
+        "meaning": "Hobi saya adalah memasak."
+      }
+    },
+    {
+      "id": "bab-18-v11",
+      "jp": "ピアノ",
+      "reading": "ぴあの",
+      "romaji": "piano",
+      "meaning": "piano",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "妹[いもうと]は ピアノが とても 上手[じょうず]です。",
+        "romaji": "Imouto wa piano ga totemo jouzu desu.",
+        "meaning": "Adik perempuan saya sangat pandai bermain piano."
+      }
+    },
+    {
+      "id": "bab-18-v12",
+      "jp": "ギター",
+      "reading": "ぎたー",
+      "romaji": "gitaa",
+      "meaning": "gitar",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "毎晩[まいばん] 寝[ね]る 前[まえ]に ギターを 練習[れんしゅう]します。",
+        "romaji": "Maiban neru mae ni gitaa o renshuu shimasu.",
+        "meaning": "Setiap malam sebelum tidur saya berlatih gitar."
+      }
+    },
+    {
+      "id": "bab-18-v13",
+      "jp": "現金[げんきん]",
+      "reading": "げんきん",
+      "romaji": "genkin",
+      "meaning": "uang tunai",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ここは 現金[げんきん]しか 使[つか]えません。",
+        "romaji": "Koko wa genkin shika tsukaemasen.",
+        "meaning": "Di sini hanya bisa memakai uang tunai."
+      }
+    },
+    {
+      "id": "bab-18-v14",
+      "jp": "動物[どうぶつ]",
+      "reading": "どうぶつ",
+      "romaji": "doubutsu",
+      "meaning": "hewan / binatang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "動物[どうぶつ]の 写真[しゃしん]を 撮[と]る のが 好[す]きです。",
+        "romaji": "Doubutsu no shashin o toru no ga suki desu.",
+        "meaning": "Saya suka memotret hewan."
+      }
+    },
+    {
+      "id": "bab-18-v15",
+      "jp": "日記[にっき]",
+      "reading": "にっき",
+      "romaji": "nikki",
+      "meaning": "buku harian",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "寝[ね]る 前[まえ]に 日本語[にほんご]で 日記[にっき]を 書[か]きます。",
+        "romaji": "Neru mae ni Nihongo de nikki o kakimasu.",
+        "meaning": "Sebelum tidur saya menulis buku harian dalam bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-18-v16",
+      "jp": "祈[いの]ります",
+      "reading": "いのります",
+      "romaji": "inorimasu",
+      "meaning": "berdoa",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "朝[あさ] 起[お]きる と すぐ 祈[いの]ります。",
+        "romaji": "Asa okiru to sugu inorimasu.",
+        "meaning": "Pagi hari begitu bangun saya langsung berdoa."
+      }
+    },
+    {
+      "id": "bab-18-v17",
+      "jp": "国際[こくさい]",
+      "reading": "こくさい",
+      "romaji": "kokusai",
+      "meaning": "internasional",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "来月[らいげつ] 国際[こくさい] 会議[かいぎ]に 参加[さんか]します。",
+        "romaji": "Raigetsu kokusai kaigi ni sanka shimasu.",
+        "meaning": "Bulan depan saya mengikuti konferensi internasional."
+      }
+    },
+    {
+      "id": "bab-18-v18",
+      "jp": "ぜひ",
+      "reading": "ぜひ",
+      "romaji": "zehi",
+      "meaning": "sungguh / sangat (berharap)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "いつか ぜひ 日本[にほん]の 雪[ゆき]を 見[み]たいです。",
+        "romaji": "Itsuka zehi Nihon no yuki o mitai desu.",
+        "meaning": "Suatu hari nanti saya sangat ingin melihat salju Jepang."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-18-g1",
+      "title": "Aturan Perubahan Bentuk Kamus (辞書形)",
+      "formula": "Gol.1: bunyi-i→bunyi-u | Gol.2: ～ます→～る | Gol.3: します→する / 来ます→来る",
+      "explanation": "Bentuk kamus adalah bentuk dasar kata kerja yang dipakai saat mencari arti di kamus dan merangkai banyak tata bahasa. Untuk Golongan 1, ubah vokal baris -i sebelum ます menjadi baris -u (き→く, み→む, い→う, り→る, dll). Golongan 2 cukup buang ます lalu tambah る. Golongan 3: します → する, 来ます → 来る (くる).",
+      "nuanceOrTrap": "Hati-hati pada kata kerja seperti 帰ります (pulang) dan 入ります (masuk): keduanya termasuk Golongan 1 (bukan Gol. 2!), sehingga bentuk kamusnya 帰る dan 入る.",
+      "examples": [
+        {
+          "jp": "書[か]きます → {{書[か]く}}、洗[あら]います → {{洗[あら]う}}",
+          "romaji": "Kakimasu -> kaku, araimasu -> arau",
+          "meaning": "Menulis -> kaku, mencuci -> arau (Gol. 1)."
+        },
+        {
+          "jp": "集[あつ]めます → {{集[あつ]める}}、捨[す]てます → {{捨[す]てる}}",
+          "romaji": "Atsumemasu -> atsumeru, sutemasu -> suteru",
+          "meaning": "Mengumpulkan -> atsumeru, membuang -> suteru (Gol. 2)."
+        },
+        {
+          "jp": "運転[うんてん]します → {{運転[うんてん]する}}、来[き]ます → {{来[く]る}}",
+          "romaji": "Unten shimasu -> unten suru, kimasu -> kuru",
+          "meaning": "Menyetir -> unten suru, datang -> kuru (Gol. 3)."
+        }
+      ]
+    },
+    {
+      "id": "bab-18-g2",
+      "title": "Menyatakan Kemampuan: V(kamus) + ことができます",
+      "formula": "Kata Kerja (bentuk kamus) + ことが できます | N + が できます",
+      "explanation": "Gunakan ～ことができます untuk menyatakan kemampuan atau izin praktis ('bisa ...' / 'mampu ...'). Jika menggunakan kata benda seperti nama bahasa atau olahraga, cukup gunakan Nができます.",
+      "nuanceOrTrap": "Partikel sebelum できます selalu が (atau は pada kalimat negatif: ことができません), bukan を.",
+      "examples": [
+        {
+          "jp": "シンタさんは ピアノを {{弾[ひ]く ことが できます}}。",
+          "romaji": "Shinta-san wa piano o hiku koto ga dekimasu.",
+          "meaning": "Sinta bisa bermain piano."
+        },
+        {
+          "jp": "ここで カードを {{使[つか]う ことが できません}}。",
+          "romaji": "Koko de kaado o tsukau koto ga dekimasen.",
+          "meaning": "Di sini tidak bisa menggunakan kartu."
+        },
+        {
+          "jp": "兄[あに]は 英語[えいご]と 日本語[にほんご]{{が できます}}。",
+          "romaji": "Ani wa Eigo to Nihongo ga dekimasu.",
+          "meaning": "Kakak laki-laki saya bisa bahasa Inggris dan bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bab-18-g3",
+      "title": "Menyatakan Hobi: 趣味は V(kamus) + ことです",
+      "formula": "趣味は [V kamus + こと] です | 趣味は [Kata Benda] です",
+      "explanation": "Kata kerja yang diikuti こと berubah fungsi menjadi frasa kata benda ('hal/kegiatan melakukan ...'). Ini dipakai terutama untuk memperkenalkan hobi dengan pola 趣味は～ことです.",
+      "nuanceOrTrap": "Jika hobinya sudah berbentuk kata benda murni (misal 音楽, 写真, サッカー), Anda tidak perlu menambahkan こと: 趣味は音楽です.",
+      "examples": [
+        {
+          "jp": "私[わたし]の 趣味[しゅみ]は 歌[うた]を {{歌[うた]う こと}}です。",
+          "romaji": "Watashi no shumi wa uta o utau koto desu.",
+          "meaning": "Hobi saya adalah menyanyikan lagu."
+        },
+        {
+          "jp": "友達[ともだち]の 趣味[しゅみ]は 古[ふる]い 切手[きって]を {{集[あつ]める こと}}です。",
+          "romaji": "Tomodachi no shumi wa furui kitte o atsumeru koto desu.",
+          "meaning": "Hobi teman saya adalah mengumpulkan perangko lama."
+        },
+        {
+          "jp": "あなたの 趣味[しゅみ]は 映画[えいが]を {{見[み]る こと}}ですか。",
+          "romaji": "Anata no shumi wa eiga o miru koto desu ka.",
+          "meaning": "Apakah hobi Anda menonton film?"
+        }
+      ]
+    },
+    {
+      "id": "bab-18-g4",
+      "title": "Sebelum Melakukan: V1(kamus) + 前に、V2",
+      "formula": "V1 (bentuk kamus) + 前に、V2 | N + の 前に、V2 | Durasi + 前に",
+      "explanation": "Pola ～前に menyatakan urutan waktu 'sebelum ...'. Pola ini dapat dipakai bersama kata kerja bentuk kamus, kata benda (memakai の), atau durasi waktu ('... yang lalu', tanpa の).",
+      "nuanceOrTrap": "Aturan penting: kata kerja tepat sebelum 前に SELALU berbentuk kamus (non-lampau), walaupun kejadian di akhir kalimat sudah lampau (contoh: 日本へ来る前に勉強しました, bukan 来た前に!).",
+      "examples": [
+        {
+          "jp": "寝[ね]る{{前[まえ]に}}、日記[にっき]を 書[か]きます。",
+          "romaji": "Neru mae ni, nikki o kakimasu.",
+          "meaning": "Sebelum tidur, saya menulis buku harian."
+        },
+        {
+          "jp": "食事[しょくじ]{{の 前[まえ]に}}、手[て]を 洗[あら]いました。",
+          "romaji": "Shokuji no mae ni, te o araimashita.",
+          "meaning": "Sebelum makan, saya mencuci tangan."
+        },
+        {
+          "jp": "二年[にねん]{{前[まえ]に}} 日本[にほん]へ 来[き]ました。",
+          "romaji": "Ninen mae ni Nihon e kimashita.",
+          "meaning": "Saya datang ke Jepang dua tahun yang lalu."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Membicarakan Hobi & Rutinitas Malam",
+    "context": "Saat istirahat makan siang di kantor, Sinta mengobrol dengan rekan kerjanya, Bu Watanabe.",
+    "lines": [
+      {
+        "speaker": "渡辺[わたなべ]",
+        "jp": "シンタさんの 趣味[しゅみ]は 何[なん]ですか。",
+        "romaji": "Shinta-san no shumi wa nan desu ka.",
+        "meaning": "Sinta, apa hobi kamu?"
+      },
+      {
+        "speaker": "シンタ",
+        "jp": "ギターを 弾[ひ]く ことです。毎晩[まいばん] 寝[ね]る 前[まえ]に 練習[れんしゅう]します。",
+        "romaji": "Gitaa o hiku koto desu. Maiban neru mae ni renshuu shimasu.",
+        "meaning": "Bermain gitar. Setiap malam sebelum tidur saya berlatih."
+      },
+      {
+        "speaker": "渡辺[わたなべ]",
+        "jp": "すごいですね！ 歌[うた]も 歌[うた]う ことが できますか。",
+        "romaji": "Sugoi desu ne! Uta mo utau koto ga dekimasu ka.",
+        "meaning": "Hebat ya! Apakah kamu juga bisa menyanyi?"
+      },
+      {
+        "speaker": "シンタ",
+        "jp": "いいえ、少[すこ]しだけです。渡辺[わたなべ]さんは 車[くるま]を 運転[うんてん]する ことが できますか。",
+        "romaji": "Iie, sukoshi dake desu. Watanabe-san wa kuruma o unten suru koto ga dekimasu ka.",
+        "meaning": "Tidak, hanya sedikit saja. Bu Watanabe apakah bisa menyetir mobil?"
+      },
+      {
+        "speaker": "渡辺[わたなべ]",
+        "jp": "はい、できますよ。私[わたし]の 趣味[しゅみ]は ドライブと 動物[どうぶつ]の 写真[しゃしん]を 集[あつ]める ことです。",
+        "romaji": "Hai, dekimasu yo. Watashi no shumi wa doraibu to doubutsu no shashin o atsumeru koto desu.",
+        "meaning": "Ya, bisa kok. Hobi saya adalah berkendara dan mengumpulkan foto hewan."
+      },
+      {
+        "speaker": "シンタ",
+        "jp": "素敵[すてき]ですね。今度[こんど] ぜひ 写真[しゃしん]を 見[み]せて ください。",
+        "romaji": "Suteki desu ne. Kondo zehi shashin o misete kudasai.",
+        "meaning": "Bagus sekali ya. Lain kali tolong perlihatkan fotonya ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-18-mc1",
+      "question": "Bentuk kamus yang benar dari kata kerja 弾きます (memainkan gitar/piano) adalah...",
+      "options": [
+        "弾いて",
+        "弾かない",
+        "弾く",
+        "弾ける"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bunyi き sebelum ます pada Golongan 1 berubah menjadi く: 弾きます → 弾く."
+    },
+    {
+      "id": "bab-18-mc2",
+      "question": "Pilih kalimat 'Sebelum makan malam, saya mandi' yang gramatikal.",
+      "options": [
+        "晩ごはんを食べた前に、シャワーを浴びました。",
+        "晩ごはんを食べる前に、シャワーを浴びました。",
+        "晩ごはんを食べて前に、シャワーを浴びました。",
+        "晩ごはんを食べない前に、シャワーを浴びました。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata kerja tepat sebelum 前に selalu memakai bentuk kamus (食べる), meskipun kalimat berakhir dalam bentuk lampau."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-18-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk kamus yang benar dari kata kerja 換[か]えます.",
+      "options": [
+        "換[か]う",
+        "換[か]える",
+        "換[か]って",
+        "換[か]えない"
+      ],
+      "answerIndex": 1,
+      "explanation": "換えます adalah kata kerja Golongan 2, jadi cukup hapus ます dan tambahkan る: 換える."
+    },
+    {
+      "id": "bab-18-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat untuk menyatakan 'hobi saya adalah menulis buku harian'.",
+      "promptJp": "私[わたし]の 趣味[しゅみ]は 日記[にっき]を （　）。",
+      "promptRomaji": "Watashi no shumi wa nikki o ( ).",
+      "options": [
+        "書[か]き ことです",
+        "書[か]いて ことです",
+        "書[か]く ことです",
+        "書[か]いた ことです"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menyatakan hobi berupa aktivitas, gunakan pola V(bentuk kamus) + ことです: 書くことです."
+    },
+    {
+      "id": "bab-18-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang terdapat pada kalimat berikut?",
+      "promptJp": "ここは 現金 だけ 使[つか]えます。",
+      "promptRomaji": "Koko wa ___ dake tsukaemasu.",
+      "options": [
+        "げんき",
+        "うんてん",
+        "よやく",
+        "げんきん"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kanji 現金 dibaca げんきん dan memiliki arti 'uang tunai'."
+    },
+    {
+      "id": "bab-18-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "kosakata",
+      "prompt": "Apa arti kata kerja 予約[よやく]します?",
+      "options": [
+        "Memesan / reservasi",
+        "Menyetir",
+        "Membuang",
+        "Mengumpulkan"
+      ],
+      "answerIndex": 0,
+      "explanation": "予約します berarti melakukan pemesanan atau reservasi (misalnya hotel, restoran, tiket)."
+    },
+    {
+      "id": "bab-18-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "kosakata",
+      "prompt": "Pilih kata yang tepat untuk melengkapi kalimat berikut.",
+      "promptJp": "ここへ ゴミを （　） ことは できません。",
+      "promptRomaji": "Koko e gomi o ( ) koto wa dekimasen.",
+      "options": [
+        "歌[うた]う",
+        "捨[す]てる",
+        "洗[あら]う",
+        "弾[ひ]く"
+      ],
+      "answerIndex": 1,
+      "explanation": "捨てる berarti membuang, cocok dengan objek sampah (ゴミ)."
+    },
+    {
+      "id": "bab-18-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Adik saya bisa bermain piano.",
+      "tokens": [
+        "妹[いもうと]は",
+        "ピアノを",
+        "弾[ひ]く",
+        "ことが",
+        "できます"
+      ],
+      "answerJp": "妹[いもうと]はピアノを弾[ひ]くことができます。",
+      "answerRomaji": "Imouto wa piano o hiku koto ga dekimasu.",
+      "explanation": "Struktur kemampuan: subjek は + objek を + V(kamus) + ことができます."
+    },
+    {
+      "id": "bab-18-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-18",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Sebelum tidur, saya menulis buku harian.",
+      "tokens": [
+        "寝[ね]る",
+        "前[まえ]に",
+        "日記[にっき]を",
+        "書[か]きます"
+      ],
+      "answerJp": "寝[ね]る前[まえ]に日記[にっき]を書[か]きます。",
+      "answerRomaji": "Neru mae ni nikki o kakimasu.",
+      "explanation": "Gunakan bentuk kamus sebelum 前に (寝る前に), diikuti kegiatan utama (日記を書きます)."
+    }
+  ]
+}

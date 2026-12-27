@@ -1,0 +1,530 @@
+{
+  "id": "bab-50",
+  "number": 50,
+  "level": "N4",
+  "title": "Bahasa Merendah (Kenjougo)",
+  "titleJp": "謙譲語（お〜します・ご〜します・特別謙譲語）・丁寧語",
+  "summary": "Pelajari cara merendahkan tindakan diri sendiri saat berhubungan dengan atasan atau tamu menggunakan お〜します, ご〜します, kata kerja merendah khusus, serta bahasa halus ございます dan よろしいでしょうか.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-50-v01",
+      "jp": "参ります",
+      "reading": "まいります",
+      "romaji": "mairimasu",
+      "meaning": "pergi, datang (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "明日[あした]の午後[ごご]、お宅[たく]へ{{参[まい]ります}}。",
+        "romaji": "Ashita no gogo, otaku e mairimasu.",
+        "meaning": "Besok sore saya akan datang ke rumah Anda."
+      }
+    },
+    {
+      "id": "bab-50-v02",
+      "jp": "おります",
+      "reading": "おります",
+      "romaji": "orimasu",
+      "meaning": "ada (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "日曜日[にちようび]は家[いえ]に{{おります}}。",
+        "romaji": "Nichiyoubi wa ie ni orimasu.",
+        "meaning": "Hari Minggu saya ada di rumah."
+      }
+    },
+    {
+      "id": "bab-50-v03",
+      "jp": "いただきます",
+      "reading": "いただきます",
+      "romaji": "itadakimasu",
+      "meaning": "makan, minum, menerima (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "おいしそうなお菓子[かし]、{{いただきます}}。",
+        "romaji": "Oishisou na okashi, itadakimasu.",
+        "meaning": "Saya terima/nikmati kue yang tampak lezat ini."
+      }
+    },
+    {
+      "id": "bab-50-v04",
+      "jp": "申します",
+      "reading": "もうします",
+      "romaji": "moushimasu",
+      "meaning": "berkata, bernama (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "はじめまして、アンディと{{申[もう]します}}。",
+        "romaji": "Hajimemashite, Andi to moushimasu.",
+        "meaning": "Salam kenal, nama saya Andi."
+      }
+    },
+    {
+      "id": "bab-50-v05",
+      "jp": "申し上げます",
+      "reading": "もうしあげます",
+      "romaji": "moushiagemasu",
+      "meaning": "menyampaikan, mengucapkan (sangat merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "お礼[れい]を{{申[もう]し上[あ]げます}}。",
+        "romaji": "Orei o moushiagemasu.",
+        "meaning": "Saya menyampaikan rasa terima kasih yang sebesar-besarnya."
+      }
+    },
+    {
+      "id": "bab-50-v06",
+      "jp": "いたします",
+      "reading": "いたします",
+      "romaji": "itashimasu",
+      "meaning": "melakukan (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "すぐ準備[じゅんび]を{{いたします}}。",
+        "romaji": "Sugu junbi o itashimasu.",
+        "meaning": "Saya akan segera melakukan persiapannya."
+      }
+    },
+    {
+      "id": "bab-50-v07",
+      "jp": "伺います",
+      "reading": "うかがいます",
+      "romaji": "ukagaimasu",
+      "meaning": "bertanya, mengunjungi, mendengar (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "お名前[なまえ]を{{伺[うかが]って}}もよろしいでしょうか。",
+        "romaji": "Onamae o ukagatte mo yoroshii deshou ka.",
+        "meaning": "Bolehkah saya menanyakan nama Anda?"
+      }
+    },
+    {
+      "id": "bab-50-v08",
+      "jp": "お目にかかります",
+      "reading": "おめにかかります",
+      "romaji": "ome ni kakarimasu",
+      "meaning": "bertemu (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "また{{お目[め]にかかり}}たいです。",
+        "romaji": "Mata ome ni kakaritai desu.",
+        "meaning": "Saya ingin bertemu Anda lagi."
+      }
+    },
+    {
+      "id": "bab-50-v09",
+      "jp": "ございます",
+      "reading": "ございます",
+      "romaji": "gozaimasu",
+      "meaning": "ada, adalah (bahasa sangat halus)",
+      "pos": "Kata kerja halus",
+      "example": {
+        "jp": "お手洗[てあらい]はエレベーターの横[よこ]に{{ございます}}。",
+        "romaji": "Otearai wa erebeetaa no yoko ni gozaimasu.",
+        "meaning": "Toilet ada di sebelah lift."
+      }
+    },
+    {
+      "id": "bab-50-v10",
+      "jp": "案内します",
+      "reading": "あんないします",
+      "romaji": "annai shimasu",
+      "meaning": "memandu, mengantar keliling",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "工場[こうじょう]の中[なか]を{{ご案内[あんない]します}}。",
+        "romaji": "Koujou no naka o goannai shimasu.",
+        "meaning": "Saya akan memandu Anda melihat bagian dalam pabrik."
+      }
+    },
+    {
+      "id": "bab-50-v11",
+      "jp": "説明します",
+      "reading": "せつめいします",
+      "romaji": "setsumei shimasu",
+      "meaning": "menjelaskan",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "スケジュールをご{{説明[せつめい]いたします}}。",
+        "romaji": "Sukejuuru o gosetsumei itashimasu.",
+        "meaning": "Saya akan menjelaskan jadwalnya."
+      }
+    },
+    {
+      "id": "bab-50-v12",
+      "jp": "連絡します",
+      "reading": "れんらくします",
+      "romaji": "renraku shimasu",
+      "meaning": "menghubungi",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "後[あと]ほどお電話[でんわ]でご{{連絡[れんらく]します}}。",
+        "romaji": "Atohodo odenwa de gorenraku shimasu.",
+        "meaning": "Nanti saya akan menghubungi Anda lewat telepon."
+      }
+    },
+    {
+      "id": "bab-50-v13",
+      "jp": "拝見します",
+      "reading": "はいけんします",
+      "romaji": "haiken shimasu",
+      "meaning": "melihat, membaca (merendah)",
+      "pos": "Kata kerja merendah khusus",
+      "example": {
+        "jp": "送[おく]っていただいたメールを{{拝見[はいけん]しました}}。",
+        "romaji": "Okutte itadaita meeru o haiken shimashita.",
+        "meaning": "Saya sudah membaca email yang Anda kirimkan."
+      }
+    },
+    {
+      "id": "bab-50-v14",
+      "jp": "緊張します",
+      "reading": "きんちょうします",
+      "romaji": "kinchou shimasu",
+      "meaning": "merasa gugup",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "面接[めんせつ]の前[まえ]にとても{{緊張[きんちょう]しました}}。",
+        "romaji": "Mensetsu no mae ni totemo kinchou shimashita.",
+        "meaning": "Sebelum wawancara saya merasa sangat gugup."
+      }
+    },
+    {
+      "id": "bab-50-v15",
+      "jp": "失礼します",
+      "reading": "しつれいします",
+      "romaji": "shitsurei shimasu",
+      "meaning": "permisi, pamit dulu",
+      "pos": "Ungkapan sopan",
+      "example": {
+        "jp": "お先[さき]に{{失礼[しつれい]します}}。",
+        "romaji": "Osaki ni shitsurei shimasu.",
+        "meaning": "Permisi, saya pulang duluan."
+      }
+    },
+    {
+      "id": "bab-50-v16",
+      "jp": "よろしいでしょうか",
+      "reading": "よろしいでしょうか",
+      "romaji": "yoroshii deshou ka",
+      "meaning": "bolehkah / apakah tidak apa-apa? (sangat sopan)",
+      "pos": "Ungkapan sopan",
+      "example": {
+        "jp": "こちらのお席[せき]で{{よろしいでしょうか}}。",
+        "romaji": "Kochira no oseki de yoroshii deshou ka.",
+        "meaning": "Apakah kursi yang ini sudah cocok untuk Anda?"
+      }
+    },
+    {
+      "id": "bab-50-v17",
+      "jp": "ご都合",
+      "reading": "ごつごう",
+      "romaji": "gotsugou",
+      "meaning": "ketersediaan waktu, kenyamanan jadwal",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "来週[らいしゅう]の{{ご都合[つごう]}}はいかがですか。",
+        "romaji": "Raishuu no gotsugou wa ikaga desu ka.",
+        "meaning": "Bagaimana ketersediaan waktu Anda minggu depan?"
+      }
+    },
+    {
+      "id": "bab-50-v18",
+      "jp": "少々",
+      "reading": "しょうしょう",
+      "romaji": "shoushou",
+      "meaning": "sebentar, sedikit (sangat sopan)",
+      "pos": "Keterangan",
+      "example": {
+        "jp": "{{少々[しょうしょう]}}お待[ま]ちくださいませ。",
+        "romaji": "Shoushou omachi kudasai mase.",
+        "meaning": "Mohon menunggu sebentar."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-50-g1",
+      "title": "お + V(ます-stem) + します ／ ご + N + します",
+      "formula": "お + V(ます-stem) + します (atau いたします) ／ ご + Kata Benda(漢語) + します",
+      "explanation": "Bentuk merendah (`謙譲語`) yang digunakan pembicara untuk merendahkan tindakannya sendiri yang *melibatkan atau ditujukan kepada orang yang dihormati*. Misalnya membantu membawakan barang, memandu ruangan, atau menghubungi tamu.",
+      "nuanceOrTrap": "Pola ini hanya dipakai jika tindakan itu berkaitan dengan lawan bicara/atasan! Jangan mengatakan `× お帰りします` atau `× お食べします` untuk kegiatan pribadi tanpa objek orang yang dihormati — cukup gunakan `帰ります` / `失礼します`.",
+      "examples": [
+        {
+          "jp": "重[おも]そうですね。お荷物[にもつ]を{{お持[も]ちします}}。",
+          "romaji": "Omosou desu ne. Onimotsu o omochi shimasu.",
+          "meaning": "Tampaknya berat ya. Biar saya bawakan barang Anda."
+        },
+        {
+          "jp": "明日[あした]、駅[えき]まで車で{{お迎[むか]えに参[まい]ります}}。",
+          "romaji": "Ashita, eki made kuruma de omukae ni mairimasu.",
+          "meaning": "Besok saya akan menjemput Anda ke stasiun dengan mobil."
+        },
+        {
+          "jp": "ただいま会議室[かいぎしつ]へ{{ご案内[あんない]いたします}}。",
+          "romaji": "Tadaima kaigishitsu e goannai itashimasu.",
+          "meaning": "Saat ini saya akan memandu Anda ke ruang rapat."
+        }
+      ]
+    },
+    {
+      "id": "bab-50-g2",
+      "title": "Kata Kerja Merendah Khusus (特別謙譲語)",
+      "formula": "行・来→参ります / い→おります / す→いたします / 食・飲・もら→いただきます / 言→申します・申し上げます / 聞・訪→伺います / 会→お目にかかります",
+      "explanation": "Pasangan kata kerja khusus untuk merendahkan tindakan pembicara sendiri (atau rekan internal/keluarga saat berbicara dengan pihak luar).",
+      "nuanceOrTrap": "Hati-hati dengan `伺います`: kata ini punya beberapa arti ('bertanya', 'mendengar', 'mengunjungi rumah/kantor seseorang'), dan semuanya menggunakan partikel `に` untuk orang/tempat tujuan (`先生に伺います`, `明日お宅に伺います`).",
+      "examples": [
+        {
+          "jp": "今[いま]から社長[しゃちょう]の部屋[へや]へ{{参[まい]ります}}。",
+          "romaji": "Ima kara shachou no heya e mairimasu.",
+          "meaning": "Mulai sekarang saya akan pergi ke ruangan Pak Direktur."
+        },
+        {
+          "jp": "今日[きょう]は午後[ごご]ずっと事務所[じむしょ]に{{おります}}。",
+          "romaji": "Kyou wa gogo zutto jimusho ni orimasu.",
+          "meaning": "Hari ini sepanjang sore saya ada di kantor."
+        },
+        {
+          "jp": "明日[あした]先生[せんせい]に{{お目[め]にかかります}}。",
+          "romaji": "Ashita sensei ni ome ni kakarimasu.",
+          "meaning": "Besok saya akan bertemu dengan guru."
+        }
+      ]
+    },
+    {
+      "id": "bab-50-g3",
+      "title": "Bahasa Halus (丁寧語): ございます & よろしいでしょうか",
+      "formula": "〜でございます (= です) ／ 〜がございます (= あります) ／ 〜よろしいでしょうか (= いいですか)",
+      "explanation": "Bahasa halus (`丁寧語`) memperindah gaya bahasa secara umum tanpa memandang siapa pelakunya. `でございます` menggantikan `です`, `がございます` menggantikan `あります`, dan `よろしいでしょうか` memperhalus pertanyaan 'bolehkah / apakah tidak apa-apa?'.",
+      "nuanceOrTrap": "`ございます` dapat dipakai bahkan untuk benda milik sendiri atau toko (`駐車場がございます`, `私は佐藤でございます`) karena fungsinya memperhalus nada bicara, bukan merendahkan/meninggikan status.",
+      "examples": [
+        {
+          "jp": "はい、こちらABC会社[がいしゃ]{{でございます}}。",
+          "romaji": "Hai, kochira ABC-gaisha de gozaimasu.",
+          "meaning": "Halo, di sini Perusahaan ABC."
+        },
+        {
+          "jp": "出口[でぐち]は階段[かいだん]の左[ひだり]に{{ございます}}。",
+          "romaji": "Deguchi wa kaidan no hidari ni gozaimasu.",
+          "meaning": "Pintu keluar berada di sebelah kiri tangga."
+        },
+        {
+          "jp": "明日[あした]１０時[じゅうじ]にお電話[でんわ]しても{{よろしいでしょうか}}。",
+          "romaji": "Ashita juuji ni odenwa shite mo yoroshii deshou ka.",
+          "meaning": "Apakah tidak apa-apa jika saya menelepon Anda besok pukul 10?"
+        }
+      ]
+    },
+    {
+      "id": "bab-50-g4",
+      "title": "Perbandingan 尊敬語 vs 謙譲語 vs 丁寧語",
+      "formula": "尊敬語 (lawan bicara) vs 謙譲語 (diri sendiri/uchi) vs 丁寧語 (memperhalus nada)",
+      "explanation": "Gunakan **Sonkeigo** (`いらっしゃる`, `おっしゃる`, `召し上がる`, `ご覧になる`) untuk meninggikan subjek yang dihormati. Gunakan **Kenjougo** (`参る`, `おる`, `申す/申し上げる`, `いただく`, `拝見する`, `伺う`) untuk merendahkan diri sendiri atau kelompok sendiri di hadapan pihak luar.",
+      "nuanceOrTrap": "Saat menerima telepon dari klien luar, walaupun membicarakan atasan Anda sendiri (orang dalam/`uchi`), gunakan Kenjougo (`社長の山本はただいま外出しております`), bukan Sonkeigo (`× いらっしゃいます`).",
+      "examples": [
+        {
+          "jp": "先生[せんせい]が{{おっしゃった}}ことを、私[わたし]はメモ{{いたしました}}。",
+          "romaji": "Sensei ga osshatta koto o, watashi wa memo itashimashita.",
+          "meaning": "Apa yang dikatakan guru telah saya catat."
+        },
+        {
+          "jp": "お送[おく]り{{いただいた}}資料[しりょう]は、先[さき]ほど{{拝見[はいけん]しました}}。",
+          "romaji": "Ookuri itadaita shiryou wa, sakihodo haiken shimashita.",
+          "meaning": "Dokumen yang Anda kirimkan baru saja saya baca."
+        },
+        {
+          "jp": "田中[たなか]はただいま会議[かいぎ]に{{参[まい]って}}おりまして、後[あと]ほどご{{連絡[れんらく]いたします}}。",
+          "romaji": "Tanaka wa tadaima kaigi ni maitte orimashite, atohodo gorenraku itashimasu.",
+          "meaning": "Tanaka saat ini sedang pergi rapat, dan nanti akan menghubungi Anda kembali."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Kunjungan Bisnis Pertama",
+    "context": "Bagas menghubungi resepsionis perusahaan klien dan bertemu untuk pertama kalinya dengan manajer Suzuki.",
+    "lines": [
+      {
+        "speaker": "Bagas",
+        "jp": "失礼[しつれい]いたします。私[わたし]、インドネシア貿易[ぼうえき]のバガスと{{申[もう]します}}。鈴木[すずき]様[さま]にお目[め]にかかりたいのですが。",
+        "romaji": "Shitsurei itashimasu. Watashi, Indoneshia Boueki no Bagasu to moushimasu. Suzuki-sama ni ome ni kakaritai no desu ga.",
+        "meaning": "Permisi. Nama saya Bagas dari Indonesia Trading. Saya ingin bertemu dengan Bapak Suzuki."
+      },
+      {
+        "speaker": "Resepsionis",
+        "jp": "バガス様[さま]でございますね。鈴木[すずき]はすぐ{{参[まい]ります}}ので、少々[しょうしょう]お待[ま]ちくださいませ。",
+        "romaji": "Bagasu-sama de gozaimasu ne. Suzuki wa sugu mairimasu node, shoushou omachi kudasai mase.",
+        "meaning": "Bapak Bagas ya. Suzuki akan segera datang, jadi mohon menunggu sebentar."
+      },
+      {
+        "speaker": "Suzuki",
+        "jp": "お待[ま]たせいたしました。鈴木[すずき]と申[もう]します。本日[ほんじつ]は遠[とお]くからお越[こ]しいただき、お礼[れい]を{{申[もう]し上[あ]げます}}。",
+        "romaji": "Omatase itashimashita. Suzuki to moushimasu. Honjitsu wa tooku kara okoshi itadaki, orei o moushiagemasu.",
+        "meaning": "Maaf sudah membuat Anda menunggu. Nama saya Suzuki. Saya menyampaikan terima kasih atas kedatangan Anda dari jauh hari ini."
+      },
+      {
+        "speaker": "Bagas",
+        "jp": "こちらこそ、お忙[いそが]しいところお時間[じかん]をいただき、ありがとうございます。",
+        "romaji": "Kochira koso, oisogashii tokoro ojikan o itadaki, arigatou gozaimasu.",
+        "meaning": "Sama-sama, terima kasih telah meluangkan waktu di tengah kesibukan Anda."
+      },
+      {
+        "speaker": "Suzuki",
+        "jp": "それでは会議室[かいぎしつ]をご{{案内[あんない]いたします}}。お荷物[にもつ]をお持ちいたしましょうか。",
+        "romaji": "Sore de wa kaigishitsu o goannai itashimasu. Onimotsu o omochi itashimashou ka.",
+        "meaning": "Kalau begitu saya akan memandu Anda ke ruang rapat. Perlukah saya bawakan barang Anda?"
+      },
+      {
+        "speaker": "Bagas",
+        "jp": "いいえ、大丈夫[だいじょうぶ]でございます。お手数[てすう]をおかけして恐縮[きょうしゅく]です。",
+        "romaji": "Iie, daijoubu de gozaimasu. Otesuu o okake shite kyoushuku desu.",
+        "meaning": "Tidak, tidak apa-apa. Saya merasa tidak enak merepotkan Anda."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-50-mc1",
+      "question": "Ungkapan mana yang TEPAT saat memperkenalkan nama sendiri dalam situasi formal bisnis?",
+      "options": [
+        "ブディとおっしゃいます。",
+        "ブディと申します。",
+        "ブディといらっしゃいます。",
+        "ブディとございます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "`〜と申します` adalah bentuk merendah (Kenjougo) dari `と言います`, digunakan untuk memperkenalkan diri secara sopan."
+    },
+    {
+      "id": "bab-50-mc2",
+      "question": "Saat menjawab telepon dari klien luar, kalimat mana yang benar untuk mengatakan 'Direktur kami sedang pergi keluar'?",
+      "options": [
+        "社長は外出していらっしゃいます。",
+        "社長は外出なさっています。",
+        "社長は外出しております。",
+        "社長はお出かけになりました。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ketika berbicara dengan pihak luar, atasan di perusahaan sendiri dianggap orang dalam (`uchi`), sehingga wajib memakai Kenjougo `おります` (`外出しております`)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-50-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "kosakata",
+      "prompt": "Apa arti kata kerja merendah `お目にかかります`?",
+      "options": [
+        "Melihat",
+        "Bertemu",
+        "Menanyakan",
+        "Menjelaskan"
+      ],
+      "answerIndex": 1,
+      "explanation": "`お目にかかります` adalah bentuk merendah (Kenjougo) dari `会います` (bertemu)."
+    },
+    {
+      "id": "bab-50-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata kerja merendah berikut?",
+      "promptJp": "先生に質問を{{伺います}}。",
+      "options": [
+        "うかがいます",
+        "たずねます",
+        "ききます",
+        "もどります"
+      ],
+      "answerIndex": 0,
+      "explanation": "`伺います` dibaca `うかがいます` (ukagaimasu), bentuk merendah dari bertanya/mengunjungi/mendengar."
+    },
+    {
+      "id": "bab-50-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk merendah `ご〜します` atau `お〜します` yang tepat untuk 'Saya akan memandu Anda'.",
+      "options": [
+        "お案内します",
+        "ご案内になります",
+        "ご案内します",
+        "案内られます"
+      ],
+      "answerIndex": 2,
+      "explanation": "`案内` adalah kata benda serapan kanji (漢語), sehingga memakai awalan `ご`: `ご案内します`."
+    },
+    {
+      "id": "bab-50-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "tata-bahasa",
+      "prompt": "Manakah ungkapan yang PALING sopan untuk bertanya 'Apakah kursi ini boleh/cocok untuk Anda?'?",
+      "options": [
+        "この席でもいいですか。",
+        "この席でおっしゃいますか。",
+        "この席でご存じでしょうか。",
+        "この席でよろしいでしょうか。"
+      ],
+      "answerIndex": 3,
+      "explanation": "`〜でよろしいでしょうか` adalah bentuk sangat halus (Teineigo) dari `〜でもいいですか`."
+    },
+    {
+      "id": "bab-50-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang BENAR menggunakan Kenjougo (`謙譲語`) untuk tindakan diri sendiri.",
+      "options": [
+        "私はお荷物をお運びします。",
+        "私は昨日、京都へいらっしゃいました。",
+        "私はお名前をご存じです。",
+        "私はカレーを召し上がりました。"
+      ],
+      "answerIndex": 0,
+      "explanation": "`お運びします` adalah pola merendah `お + Vます-stem + します` untuk tindakan membantu membawa barang lawan bicara. Pilihan lainnya salah memakai Sonkeigo untuk diri sendiri."
+    },
+    {
+      "id": "bab-50-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Besok saya akan berkunjung ke rumah guru.",
+      "tokens": [
+        "明日[あした]、",
+        "先生[せんせい]の",
+        "お宅[たく]へ",
+        "伺[うかが]います。"
+      ],
+      "answerJp": "明日[あした]、先生[せんせい]のお宅[たく]へ伺[うかが]います。",
+      "answerRomaji": "Ashita, sensei no otaku e ukagaimasu.",
+      "explanation": "Bentuk merendah `伺います` digunakan saat mengunjungi rumah atau tempat orang yang dihormati."
+    },
+    {
+      "id": "bab-50-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-50",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Toilet berada di sebelah lift.",
+      "tokens": [
+        "お手洗[てあらい]は",
+        "エレベーターの",
+        "横[よこ]に",
+        "ございます。"
+      ],
+      "answerJp": "お手洗[てあらい]はエレベーターの横[よこ]にございます。",
+      "answerRomaji": "Otearai wa erebeetaa no yoko ni gozaimasu.",
+      "explanation": "`ございます` adalah bentuk bahasa sangat halus (丁寧語) dari `あります`."
+    }
+  ]
+}

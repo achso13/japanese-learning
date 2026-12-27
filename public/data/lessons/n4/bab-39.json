@@ -1,0 +1,511 @@
+{
+  "id": "bab-39",
+  "number": 39,
+  "level": "N4",
+  "title": "Sebab & Alasan",
+  "titleJp": "原因と理由",
+  "summary": "Mempelajari cara menyatakan sebab munculnya perasaan atau kejadian dengan bentuk て/くて/で, alasan sopan dan objektif dengan ので, serta ungkapan 途中で (di tengah perjalanan atau proses).",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-39-v01",
+      "jp": "答える",
+      "reading": "こたえる",
+      "romaji": "kotaeru",
+      "meaning": "menjawab",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "質問[しつもん]に 答[こた]えられなくて 困[こま]りました。",
+        "romaji": "Shitsumon ni kotaerarenakute komarimashita.",
+        "meaning": "Saya bingung karena tidak bisa menjawab pertanyaan."
+      }
+    },
+    {
+      "id": "bab-39-v02",
+      "jp": "倒れる",
+      "reading": "たおれる",
+      "romaji": "taoreru",
+      "meaning": "roboh; tumbang; jatuh pingsan",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "強[つよ]い 風[かぜ]で 公園[こうえん]の 木[き]が 倒[たお]れました。",
+        "romaji": "Tsuyoi kaze de kouen no ki ga taoremashita.",
+        "meaning": "Pohon di taman tumbang karena angin kencang."
+      }
+    },
+    {
+      "id": "bab-39-v03",
+      "jp": "燃える",
+      "reading": "もえる",
+      "romaji": "moeru",
+      "meaning": "terbakar; menyala",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "火事[かじ]で 古[ふる]い 倉庫[そうこ]が 燃[も]えてしまいました。",
+        "romaji": "Kaji de furui souko ga moete shimaimashita.",
+        "meaning": "Gudang tua itu terbakar akibat kebakaran."
+      }
+    },
+    {
+      "id": "bab-39-v04",
+      "jp": "通る",
+      "reading": "とおる",
+      "romaji": "tooru",
+      "meaning": "melewati; melintas",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "この 道[みち]は 大型[おおがた]の トラックが よく 通[とお]ります。",
+        "romaji": "Kono michi wa oogata no torakku ga yoku toorimasu.",
+        "meaning": "Jalan ini sering dilewati truk besar."
+      }
+    },
+    {
+      "id": "bab-39-v05",
+      "jp": "安心する",
+      "reading": "あんしんする",
+      "romaji": "anshin suru",
+      "meaning": "merasa lega",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "家族[かぞく]から 連絡[れんらく]が 来[き]て 安心[あんしん]しました。",
+        "romaji": "Kazoku kara renraku ga kite anshin shimashita.",
+        "meaning": "Saya merasa lega karena menerima kabar dari keluarga."
+      }
+    },
+    {
+      "id": "bab-39-v06",
+      "jp": "びっくりする",
+      "reading": "びっくりする",
+      "romaji": "bikkuri suru",
+      "meaning": "terkejut; kaget",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "急[きゅう]に 雷[かみなり]が 鳴[な]って びっくりしました。",
+        "romaji": "Kyuu ni kaminari ga natte bikkuri shimashita.",
+        "meaning": "Saya terkejut karena petir tiba-tiba menggelegar."
+      }
+    },
+    {
+      "id": "bab-39-v07",
+      "jp": "がっかりする",
+      "reading": "がっかりする",
+      "romaji": "gakkari suru",
+      "meaning": "kecewa",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "試合[しあい]に 負[ま]けて とても がっかりしました。",
+        "romaji": "Shiai ni makete totemo gakkari shimashita.",
+        "meaning": "Saya sangat kecewa karena kalah dalam pertandingan."
+      }
+    },
+    {
+      "id": "bab-39-v08",
+      "jp": "心配する",
+      "reading": "しんぱいする",
+      "romaji": "shinpai suru",
+      "meaning": "khawatir; cemas",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "兄[あに]が 遅[おそ]くまで 帰[かえ]らなくて 心配[しんぱい]しました。",
+        "romaji": "Ani ga osoku made kaeranakute shinpai shimashita.",
+        "meaning": "Saya khawatir karena kakak laki-laki belum pulang sampai larut."
+      }
+    },
+    {
+      "id": "bab-39-v09",
+      "jp": "複雑",
+      "reading": "ふくざつ",
+      "romaji": "fukuzatsu",
+      "meaning": "rumit; kompleks",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "ルールが 複雑[ふくざつ]で 分[わ]かりにくいです。",
+        "romaji": "Ruuru ga fukuzatsu de wakarinikui desu.",
+        "meaning": "Aturannya rumit sehingga sulit dipahami."
+      }
+    },
+    {
+      "id": "bab-39-v10",
+      "jp": "邪魔",
+      "reading": "じゃま",
+      "romaji": "jama",
+      "meaning": "mengganggu; menghalangi",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "箱[はこ]が 廊下[ろうか]に あって 邪魔[じゃま]なので、片[かた]づけました。",
+        "romaji": "Hako ga rouka ni atte jama na node, katazukemashita.",
+        "meaning": "Karena kotak di koridor menghalangi jalan, saya merapikannya."
+      }
+    },
+    {
+      "id": "bab-39-v11",
+      "jp": "地震",
+      "reading": "じしん",
+      "romaji": "jishin",
+      "meaning": "gempa bumi",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "地震[じしん]で 電車[でんしゃ]が しばらく 止[と]まりました。",
+        "romaji": "Jishin de densha ga shibaraku tomarimashita.",
+        "meaning": "Kereta berhenti sementara karena gempa bumi."
+      }
+    },
+    {
+      "id": "bab-39-v12",
+      "jp": "台風",
+      "reading": "たいふう",
+      "romaji": "taifuu",
+      "meaning": "topan; angin taifun",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "台風[たいふう]が 近[ちか]づいているので、飛行機[ひこうき]が 飛[と]びません。",
+        "romaji": "Taifuu ga chikazuite iru node, hikouki ga tobimasen.",
+        "meaning": "Karena topan mendekat, pesawat tidak terbang."
+      }
+    },
+    {
+      "id": "bab-39-v13",
+      "jp": "火事",
+      "reading": "かじ",
+      "romaji": "kaji",
+      "meaning": "kebakaran",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "昨夜[ゆうべ] 隣[となり]の 町[まち]で 火事[かじ]が ありました。",
+        "romaji": "Yuube tonari no machi de kaji ga arimashita.",
+        "meaning": "Tadi malam terjadi kebakaran di kota sebelah."
+      }
+    },
+    {
+      "id": "bab-39-v14",
+      "jp": "事故",
+      "reading": "じこ",
+      "romaji": "jiko",
+      "meaning": "kecelakaan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "高速道路[こうそくどうろ]で 事故[じこ]が あって 道[みち]が 混[こ]んでいます。",
+        "romaji": "Kousoku douro de jiko ga atte michi ga konde imasu.",
+        "meaning": "Jalanan macet karena ada kecelakaan di jalan tol."
+      }
+    },
+    {
+      "id": "bab-39-v15",
+      "jp": "渋滞",
+      "reading": "じゅうたい",
+      "romaji": "juutai",
+      "meaning": "kemacetan lalu lintas",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "渋滞[じゅうたい]の せいで 30分[ぷん] 遅[おく]れました。",
+        "romaji": "Juutai no sei de sanjuppun okuremashita.",
+        "meaning": "Saya terlambat 30 menit akibat kemacetan."
+      }
+    },
+    {
+      "id": "bab-39-v16",
+      "jp": "途中",
+      "reading": "とちゅう",
+      "romaji": "tochuu",
+      "meaning": "di tengah perjalanan; di tengah proses",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "駅[えき]へ 行[い]く 途中[とちゅう]で 古[ふる]い 友達[ともだち]に 会[あ]いました。",
+        "romaji": "Eki e iku tochuu de furui tomodachi ni aimashita.",
+        "meaning": "Di tengah jalan menuju stasiun saya bertemu teman lama."
+      }
+    },
+    {
+      "id": "bab-39-v17",
+      "jp": "おかげで",
+      "reading": "おかげで",
+      "romaji": "okage de",
+      "meaning": "berkat (penyebab hasil positif)",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "先生[せんせい]の おかげで、試験[しけん]に 合格[ごうかく]できました。",
+        "romaji": "Sensei no okage de, shiken ni goukaku dekimashita.",
+        "meaning": "Berkat guru, saya bisa lulus ujian."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-39-g1",
+      "title": "Vて / いAdjくて / なAdjで (Sebab perasaan)",
+      "formula": "Vて / Vなくて / いAdjくて / なAdjで + Reaksi perasaan (嬉しい・寂しい・安心する・びっくりする・困る)",
+      "explanation": "Digunakan untuk menghubungkan sebab dengan reaksi perasaan atau keadaan emosional yang timbul secara spontan. Diartikan 'karena ..., saya merasa ...'.",
+      "nuanceOrTrap": "Setelah klausa sebab berbentuk ～て / ～くて / ～で, dilarang menaruh kalimat perintah, permintaan, atau ajakan (seperti ～てください, ～ましょう, ～ませんか). Jika ingin membuat permintaan, gunakan ～ので atau ～から.",
+      "examples": [
+        {
+          "jp": "合格[ごうかく]の メールを もらっ{{て}}、とても 安心[あんしん]しました。",
+          "romaji": "Goukaku no meeru o moratte, totemo anshin shimashita.",
+          "meaning": "Saya sangat lega karena menerima email kelulusan."
+        },
+        {
+          "jp": "テストの 点[てん]が 悪[わる]{{くて}}、がっかりしました。",
+          "romaji": "Tesuto no ten ga warukute, gakkari shimashita.",
+          "meaning": "Saya kecewa karena nilai tesnya jelek."
+        },
+        {
+          "jp": "説明[せつめい]が 複雑[ふくざつ]{{で}}、よく 分[わ]かりませんでした。",
+          "romaji": "Setsumei ga fukuzatsu de, yoku wakarimasen deshita.",
+          "meaning": "Saya kurang mengerti karena penjelasannya rumit."
+        }
+      ]
+    },
+    {
+      "id": "bab-39-g2",
+      "title": "Vて / Nで (Sebab kejadian/peristiwa)",
+      "formula": "N (bencana/kondisi) で  /  Vて + Hasil kejadian (tidak terkendali)",
+      "explanation": "Digunakan ketika kata benda peristiwa (seperti 地震, 台風, 事故, 風邪) atau tindakan sebelumnya menyebabkan hasil nyata atau kondisi seperti jalan tutup, pohon tumbang, atau tidak bisa pergi.",
+      "nuanceOrTrap": "Perhatikan bentuk akhir kalimat: biasanya berupa keadaan potensial negatif (行けなかった), kejadian otomatis (止まった, 倒れた), atau penyesalan (～てしまった). Tidak digunakan untuk alasan kehendak seperti 'karena hujan saya akan membawa payung' (gunakan ので/から).",
+      "examples": [
+        {
+          "jp": "地震[じしん]{{で}} 電気[でんき]と 水道[すいどう]が 止[と]まりました。",
+          "romaji": "Jishin de denki to suidou ga tomarimashita.",
+          "meaning": "Listrik dan air mati akibat gempa bumi."
+        },
+        {
+          "jp": "道[みち]が 混[こ]ん{{で}}、飛行機[ひこうき]に 間[ま]に合[あ]いませんでした。",
+          "romaji": "Michi ga konde, hikouki ni maniaimasen deshita.",
+          "meaning": "Karena jalanan macet, saya tidak keburu naik pesawat."
+        }
+      ]
+    },
+    {
+      "id": "bab-39-g3",
+      "title": "普通形 ので (Alasan sopan & objektif)",
+      "formula": "V普通形 / いAdj普通形 / なAdjな / Nな + ので",
+      "explanation": "Menyatakan sebab atau alasan secara objektif, halus, dan sopan. Sangat cocok digunakan saat meminta maaf, meminta izin, atau menjelaskan alasan di kantor maupun tempat umum. Berbeda dengan ～て, setelah ～ので boleh diikuti ajakan, permintaan, atau kehendak.",
+      "nuanceOrTrap": "Ingat! Kata sifat-na dan kata benda memakai な sebelum ので (contoh: 静かなので, 病気なので, 渋滞なので). Jangan menulis だので dalam kalimat standar.",
+      "examples": [
+        {
+          "jp": "頭[あたま]が 痛[いた]い{{ので}}、先[さき]に 帰[かえ]ってもいいですか。",
+          "romaji": "Atama ga itai node, saki ni kaettemo ii desu ka.",
+          "meaning": "Karena kepala saya sakit, bolehkah saya pulang duluan?"
+        },
+        {
+          "jp": "雨[あめ]{{なので}}、今日[きょう]の サッカーは 中止[ちゅうし]に なりました。",
+          "romaji": "Ame na node, kyou no sakkaa wa chuushi ni narimashita.",
+          "meaning": "Karena hujan, sepak bola hari ini dibatalkan."
+        },
+        {
+          "jp": "操作[そうさ]が 複雑[ふくざつ]{{なので}}、もう一度[いちど] 教[おし]えてください。",
+          "romaji": "Sousa ga fukuzatsu na node, mou ichido oshiete kudasai.",
+          "meaning": "Karena pengoperasiannya rumit, tolong ajari sekali lagi."
+        }
+      ]
+    },
+    {
+      "id": "bab-39-g4",
+      "title": "途中で (Di tengah perjalanan / kegiatan)",
+      "formula": "V辞書形 / Nの + 途中で",
+      "explanation": "Digunakan untuk menyatakan bahwa sesuatu terjadi saat sedang berada dalam perjalanan menuju suatu tempat atau di tengah berlangsungnya suatu aktivitas.",
+      "nuanceOrTrap": "Dengan kata benda, selalu tambahkan の (例: 会議の途中で). Dengan kata kerja, gunakan bentuk kamus (例: 帰る途中で = di jalan pulang), bukan bentuk ～ている.",
+      "examples": [
+        {
+          "jp": "会社[かいしゃ]へ 来[く]る{{途中[とちゅう]で}}、バスが 渋滞[じゅうたい]に 巻[ま]き込[こ]まれました。",
+          "romaji": "Kaisha e kuru tochuu de, basu ga juutai ni makikomaremashita.",
+          "meaning": "Di tengah perjalanan ke kantor, bus terjebak kemacetan."
+        },
+        {
+          "jp": "映画[えいが]{{の 途中[とちゅう]で}} 停電[ていでん]に なって びっくりしました。",
+          "romaji": "Eiga no tochuu de teiden ni natte bikkuri shimashita.",
+          "meaning": "Saya terkejut karena terjadi pemadaman listrik di tengah film."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Menelepon Kantor karena Terlambat",
+    "context": "Dika terjebak kemacetan akibat kecelakaan di perjalanan ke kantor dan menelepon manajernya, Sato.",
+    "lines": [
+      {
+        "speaker": "Dika",
+        "jp": "もしもし、佐藤[さとう]部長[ぶちょう]。ディカです。今[いま]、会社[かいしゃ]へ 向[む]かう 途中[とちゅう]なのですが、少[すこ]し 遅[おく]れそうです。",
+        "romaji": "Moshi moshi, Satou buchou. Dika desu. Ima, kaisha e mukau tochuu na no desu ga, sukoshi okuresou desu.",
+        "meaning": "Halo, Pak Sato. Ini Dika. Sekarang saya sedang di jalan menuju kantor, tetapi sepertinya akan sedikit terlambat."
+      },
+      {
+        "speaker": "Sato",
+        "jp": "どうしたんですか。何[なに]か ありましたか。",
+        "romaji": "Doushita n desu ka. Nani ka arimashita ka.",
+        "meaning": "Ada apa? Apakah terjadi sesuatu?"
+      },
+      {
+        "speaker": "Dika",
+        "jp": "はい、大通[おおどお]りで 事故[じこ]が あって、ひどい 渋滞[じゅうたい]なんです。バスが 全然[ぜんぜん] 動[うご]かなくて 困[こま]っています。",
+        "romaji": "Hai, oodoori de jiko ga atte, hidoi juutai nan desu. Basu ga zenzen ugokanakute komatte imasu.",
+        "meaning": "Ya, ada kecelakaan di jalan raya sehingga macet parah. Saya bingung karena bus sama sekali tidak bergerak."
+      },
+      {
+        "speaker": "Sato",
+        "jp": "それは 大変[たいへん]ですね。ディカさんが けがを したのかと 思[おも]って 心配[しんぱい]しましたが、無事[ぶじ]で 安心[あんしん]しました。",
+        "romaji": "Sore wa taihen desu ne. Dika-san ga kega o shita no ka to omotte shinpai shimashita ga, buji de anshin shimashita.",
+        "meaning": "Repot sekali ya. Saya sempat khawatir kamu terluka, tapi lega kamu baik-baik saja."
+      },
+      {
+        "speaker": "Dika",
+        "jp": "ご心配[しんぱい]おかけして すみません。九時[くじ]半[はん]ごろには 着[つ]く 予定[よてい]なので、会議[かいぎ]の 資料[しりょう]は 先[さき]に メールで お送[おく]りします。",
+        "romaji": "Go-shinpai okake shite sumimasen. Kuji-han goro ni wa tsuku yotei na node, kaigi no shiryou wa saki ni meeru de ookuri shimasu.",
+        "meaning": "Maaf sudah membuat Bapak khawatir. Karena saya diperkirakan tiba sekitar jam setengah sepuluh, materi rapat saya kirim duluan lewat email."
+      },
+      {
+        "speaker": "Sato",
+        "jp": "分かりました。焦[あせ]らないで 気[き]をつけて 来[き]てくださいね。",
+        "romaji": "Wakarimashita. Aseranaide ki o tsukete kite kudasai ne.",
+        "meaning": "Baiklah. Jangan terburu-buru, hati-hati di jalan ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-39-mc1",
+      "question": "Pilih bentuk penghubung yang benar sebelum ので: 「今日は 休日 (　　) ので、銀行は 閉まっています。」",
+      "options": [
+        "だ",
+        "な",
+        "の",
+        "で"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata benda dan kata sifat-na wajib memakai な sebelum ので → 休日なので."
+    },
+    {
+      "id": "bab-39-mc2",
+      "question": "Manakah kalimat yang TIDAK tepat menurut aturan ～て penyebab?",
+      "options": [
+        "ニュースを 聞いて びっくりしました。",
+        "道が 混んでいて 遅れました。",
+        "雨が 降って、傘を 持って行ってください。",
+        "テストが 悪くて がっかりしました。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Setelah klausa sebab ～て tidak boleh diikuti kalimat permintaan (～てください). Seharusnya menggunakan ～ので atau ～から."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-39-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「渋滞」?",
+      "options": [
+        "しゅうたい",
+        "じゅうだい",
+        "じゅったい",
+        "じゅうたい"
+      ],
+      "answerIndex": 3,
+      "explanation": "渋滞 dibaca じゅうたい (juutai), artinya 'kemacetan lalu lintas'."
+    },
+    {
+      "id": "bab-39-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "kosakata",
+      "prompt": "Ungkapan mana yang tepat untuk menyatakan 'berkat' pada penyebab hasil yang positif?",
+      "options": [
+        "おかげで",
+        "途中で",
+        "せいで",
+        "邪魔で"
+      ],
+      "answerIndex": 0,
+      "explanation": "おかげで digunakan untuk menyatakan rasa syukur atas hasil positif ('berkat ...')."
+    },
+    {
+      "id": "bab-39-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「操作が (　　)、なかなか 慣れません。」",
+      "promptJp": "操作[そうさ]が (　　)、なかなか 慣[な]れません。",
+      "promptRomaji": "Sousa ga (  ), nakanaka naremasen.",
+      "options": [
+        "複雑だて",
+        "複雑で",
+        "複雑くて",
+        "複雑に"
+      ],
+      "answerIndex": 1,
+      "explanation": "複雑 adalah kata sifat-na, sehingga bentuk sebabnya adalah 複雑で."
+    },
+    {
+      "id": "bab-39-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat sopan yang tepat untuk meminta izin pulang lebih cepat karena tidak enak badan.",
+      "options": [
+        "気分が悪くて、帰ってもいいですか。",
+        "気分が悪いで、帰ってもいいですか。",
+        "気分が悪いので、帰ってもいいですか。",
+        "気分が悪く、帰ってください。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk meminta izin atau permintaan dengan alasan sopan, gunakan ～ので."
+    },
+    {
+      "id": "bab-39-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「駅へ (　　) 途中で、財布を 落としました。」",
+      "promptJp": "駅[えき]へ (　　) 途中[とちゅう]で、財布[さいふ]を 落[お]としました。",
+      "promptRomaji": "Eki e (  ) tochuu de, saifu o otoshimashita.",
+      "options": [
+        "行って",
+        "行った",
+        "行きの",
+        "行く"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kata kerja sebelum 途中で memakai bentuk kamus (辞書形) → 行く途中で."
+    },
+    {
+      "id": "bab-39-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya lega karena mendengar kabar itu.",
+      "tokens": [
+        "その",
+        "ニュースを",
+        "聞[き]いて",
+        "安心[あんしん]しました。"
+      ],
+      "answerJp": "その ニュースを 聞[き]いて 安心[あんしん]しました。",
+      "answerRomaji": "Sono nyuusu o kiite anshin shimashita.",
+      "explanation": "Sebab dengan Vて: そのニュースを聞いて (mendengar berita itu) + reaksi perasaan 安心しました."
+    },
+    {
+      "id": "bab-39-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-39",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Karena besok ada ujian, saya tidak bisa pergi bermain.",
+      "tokens": [
+        "明日[あした]は",
+        "試験[しけん]が",
+        "あるので、",
+        "遊[あそ]びに",
+        "行[い]けません。"
+      ],
+      "answerJp": "明日[あした]は 試験[しけん]が あるので、 遊[あそ]びに 行[い]けません。",
+      "answerRomaji": "Ashita wa shiken ga aru node, asobi ni ikemasen.",
+      "explanation": "Alasan objektif dengan ので: 明日は試験があるので + akibat 遊びに行けません."
+    }
+  ]
+}

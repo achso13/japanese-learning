@@ -1,0 +1,532 @@
+{
+  "id": "bab-08",
+  "number": 8,
+  "level": "N5",
+  "title": "Kata Sifat い & な",
+  "titleJp": "形容詞",
+  "summary": "Belajar mendeskripsikan benda, tempat, dan orang dengan kata sifat い dan な, tingkat intensitas とても/あまり, serta bertanya dengan どうですか dan どんな.",
+  "estimatedMinutes": 26,
+  "vocab": [
+    {
+      "id": "bab-08-v01",
+      "jp": "大きい",
+      "reading": "おおきい",
+      "romaji": "ookii",
+      "meaning": "besar",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "それは大[おお]きい鞄[かばん]ですね。",
+        "romaji": "Sore wa ookii kaban desu ne.",
+        "meaning": "Itu tas yang besar ya."
+      }
+    },
+    {
+      "id": "bab-08-v02",
+      "jp": "小さい",
+      "reading": "ちいさい",
+      "romaji": "chiisai",
+      "meaning": "kecil",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "小[ちい]さい公園[こうえん]があります。",
+        "romaji": "Chiisai kouen ga arimasu.",
+        "meaning": "Ada taman kecil."
+      }
+    },
+    {
+      "id": "bab-08-v03",
+      "jp": "新しい",
+      "reading": "あたらしい",
+      "romaji": "atarashii",
+      "meaning": "baru",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "新[あたら]しいパソコンを買[か]いました。",
+        "romaji": "Atarashii pasokon o kaimashita.",
+        "meaning": "Saya membeli laptop baru."
+      }
+    },
+    {
+      "id": "bab-08-v04",
+      "jp": "古い",
+      "reading": "ふるい",
+      "romaji": "furui",
+      "meaning": "lama / tua (benda)",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "この建物[たてもの]は古[ふる]いです。",
+        "romaji": "Kono tatemono wa furui desu.",
+        "meaning": "Gedung ini tua."
+      }
+    },
+    {
+      "id": "bab-08-v05",
+      "jp": "いい",
+      "reading": "いい",
+      "romaji": "ii",
+      "meaning": "bagus / baik",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "今日[きょう]はいい天気[てんき]ですね。",
+        "romaji": "Kyou wa ii tenki desu ne.",
+        "meaning": "Hari ini cuacanya bagus ya."
+      }
+    },
+    {
+      "id": "bab-08-v06",
+      "jp": "高い",
+      "reading": "たかい",
+      "romaji": "takai",
+      "meaning": "mahal / tinggi",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "この店[みせ]は高[たか]くありません。",
+        "romaji": "Kono mise wa takaku arimasen.",
+        "meaning": "Toko ini tidak mahal."
+      }
+    },
+    {
+      "id": "bab-08-v07",
+      "jp": "安い",
+      "reading": "やすい",
+      "romaji": "yasui",
+      "meaning": "murah",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "安[やす]くておいしい食堂[しょくどう]です。",
+        "romaji": "Yasukute oishii shokudou desu.",
+        "meaning": "Ini kantin yang murah dan enak."
+      }
+    },
+    {
+      "id": "bab-08-v08",
+      "jp": "おいしい",
+      "reading": "おいしい",
+      "romaji": "oishii",
+      "meaning": "enak / lezat",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "このラーメンはとてもおいしいです。",
+        "romaji": "Kono raamen wa totemo oishii desu.",
+        "meaning": "Ramen ini sangat enak."
+      }
+    },
+    {
+      "id": "bab-08-v09",
+      "jp": "忙しい",
+      "reading": "いそがしい",
+      "romaji": "isogashii",
+      "meaning": "sibuk",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "今日[きょう]はあまり忙[いそが]しくないです。",
+        "romaji": "Kyou wa amari isogashikunai desu.",
+        "meaning": "Hari ini tidak begitu sibuk."
+      }
+    },
+    {
+      "id": "bab-08-v10",
+      "jp": "楽しい",
+      "reading": "たのしい",
+      "romaji": "tanoshii",
+      "meaning": "menyenangkan",
+      "pos": "Kata sifat-i",
+      "example": {
+        "jp": "日本語[にほんご]の授業[じゅぎょう]は楽[たの]しいです。",
+        "romaji": "Nihongo no jugyou wa tanoshii desu.",
+        "meaning": "Kelas bahasa Jepang menyenangkan."
+      }
+    },
+    {
+      "id": "bab-08-v11",
+      "jp": "静か",
+      "reading": "しずか",
+      "romaji": "shizuka",
+      "meaning": "tenang / sepi",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "ここは静[しず]かな町[まち]です。",
+        "romaji": "Koko wa shizuka na machi desu.",
+        "meaning": "Di sini adalah kota yang tenang."
+      }
+    },
+    {
+      "id": "bab-08-v12",
+      "jp": "賑やか",
+      "reading": "にぎやか",
+      "romaji": "nigiyaka",
+      "meaning": "ramai / meriah",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "大阪[おおさか]は賑[にぎ]やかな所[ところ]です。",
+        "romaji": "Oosaka wa nigiyaka na tokoro desu.",
+        "meaning": "Osaka adalah tempat yang ramai."
+      }
+    },
+    {
+      "id": "bab-08-v13",
+      "jp": "有名",
+      "reading": "ゆうめい",
+      "romaji": "yuumei",
+      "meaning": "terkenal",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "バリは有名[ゆうめい]な島[しま]です。",
+        "romaji": "Bari wa yuumei na shima desu.",
+        "meaning": "Bali adalah pulau yang terkenal."
+      }
+    },
+    {
+      "id": "bab-08-v14",
+      "jp": "きれい",
+      "reading": "きれい",
+      "romaji": "kirei",
+      "meaning": "cantik / bersih",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "きれいな部屋[へや]ですね。",
+        "romaji": "Kirei na heya desu ne.",
+        "meaning": "Kamar yang bersih/rapi ya."
+      }
+    },
+    {
+      "id": "bab-08-v15",
+      "jp": "親切",
+      "reading": "しんせつ",
+      "romaji": "shinsetsu",
+      "meaning": "ramah / baik hati",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "鈴木[すずき]さんは親切[しんせつ]な人[ひと]です。",
+        "romaji": "Suzuki-san wa shinsetsu na hito desu.",
+        "meaning": "Suzuki adalah orang yang ramah."
+      }
+    },
+    {
+      "id": "bab-08-v16",
+      "jp": "とても",
+      "reading": "とても",
+      "romaji": "totemo",
+      "meaning": "sangat",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "この町[まち]はとても便利[べんり]です。",
+        "romaji": "Kono machi wa totemo benri desu.",
+        "meaning": "Kota ini sangat praktis."
+      }
+    },
+    {
+      "id": "bab-08-v17",
+      "jp": "あまり",
+      "reading": "あまり",
+      "romaji": "amari",
+      "meaning": "tidak begitu (dengan negatif)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "あの映画[えいが]はあまりおもしろくないです。",
+        "romaji": "Ano eiga wa amari omoshirokunai desu.",
+        "meaning": "Film itu tidak begitu menarik."
+      }
+    },
+    {
+      "id": "bab-08-v18",
+      "jp": "どんな",
+      "reading": "どんな",
+      "romaji": "donna",
+      "meaning": "yang seperti apa",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "ジャカルタはどんな町[まち]ですか。",
+        "romaji": "Jakaruta wa donna machi desu ka.",
+        "meaning": "Jakarta kota yang seperti apa?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-08-g1",
+      "title": "Bentuk Positif dan Negatif Kata Sifat い & な",
+      "formula": "KS-i: ～い です ／ ～くない です (KS-na: ～です ／ ～じゃありません)",
+      "explanation": "Kata sifat な berubah seperti kata benda (negatif: じゃありません). Kata sifat い mempertahankan い saat positif, dan mengganti い menjadi くない saat negatif (atau くありません).",
+      "nuanceOrTrap": "Hati-hati dua jebakan populer: きれい (kirei) dan 有名 (yuumei) memang berakhiran 'i', tetapi keduanya adalah kata sifat な! Selain itu, negatif dari いい (bagus) berubah menjadi よくないです (bukan いくないです).",
+      "examples": [
+        {
+          "jp": "この部屋[へや]は{{静[しず]かじゃありません}}。",
+          "romaji": "Kono heya wa shizuka ja arimasen.",
+          "meaning": "Kamar ini tidak tenang."
+        },
+        {
+          "jp": "その辞書[じしょ]は{{新[あたら]しくないです}}。",
+          "romaji": "Sono jisho wa atarashikunai desu.",
+          "meaning": "Kamus itu tidak baru."
+        },
+        {
+          "jp": "今日[きょう]は天気[てんき]が{{よくないです}}。",
+          "romaji": "Kyou wa tenki ga yokunai desu.",
+          "meaning": "Hari ini cuacanya tidak bagus."
+        }
+      ]
+    },
+    {
+      "id": "bab-08-g2",
+      "title": "Menerangkan Kata Benda dengan Kata Sifat",
+      "formula": "KS-い + KB ／ KS-な + な + KB",
+      "explanation": "Ketika langsung diletakkan di depan kata benda, kata sifat い langsung menempel tanpa partikel tambahan, sedangkan kata sifat な wajib menambahkan な di antaranya.",
+      "nuanceOrTrap": "Ingat: きれいな花 (bunga cantik), 有名な大学 (universitas terkenal), tetapi 大きい車 (mobil besar, tanpa な).",
+      "examples": [
+        {
+          "jp": "京都[きょうと]は{{静[しず]かな}}町[まち]です。",
+          "romaji": "Kyouto wa shizuka na machi desu.",
+          "meaning": "Kyoto adalah kota yang tenang."
+        },
+        {
+          "jp": "安[やす]い{{時計[とけい]}}を買[か]いました。",
+          "romaji": "Yasui tokei o kaimashita.",
+          "meaning": "Saya membeli jam yang murah."
+        },
+        {
+          "jp": "リナさんは{{親切[しんせつ]な}}人[ひと]です。",
+          "romaji": "Rina-san wa shinsetsu na hito desu.",
+          "meaning": "Rina adalah orang yang ramah."
+        }
+      ]
+    },
+    {
+      "id": "bab-08-g3",
+      "title": "Kata Keterangan Tingkat: とても dan あまり",
+      "formula": "とても + [Positif] ／ あまり + [Negatif]",
+      "explanation": "Gunakan とても (sangat) bersama kalimat positif untuk memperkuat sifat. Gunakan あまり (tidak begitu / kurang) yang wajib dipasangkan dengan bentuk negatif.",
+      "nuanceOrTrap": "Jangan katakan あまりおいしいです. Selalu pasangkan あまり dengan bentuk negatif: あまりおいしくないです.",
+      "examples": [
+        {
+          "jp": "この店[みせ]の料理[りょうり]は{{とても}}おいしいです。",
+          "romaji": "Kono mise no ryouri wa totemo oishii desu.",
+          "meaning": "Masakan di toko ini sangat enak."
+        },
+        {
+          "jp": "この鞄[かばん]は{{あまり}}高[たか]くないです。",
+          "romaji": "Kono kaban wa amari takakunai desu.",
+          "meaning": "Tas ini tidak begitu mahal."
+        },
+        {
+          "jp": "この辺[へん]は{{あまり}}賑[にぎ]やかじゃありません。",
+          "romaji": "Kono hen wa amari nigiyaka ja arimasen.",
+          "meaning": "Sekitar sini tidak begitu ramai."
+        }
+      ]
+    },
+    {
+      "id": "bab-08-g4",
+      "title": "Menanyakan Kesan dan Ciri: どうですか / どんな",
+      "formula": "KB は どうですか ／ KB は どんな KB ですか",
+      "explanation": "どうですか menanyakan kesan atau pendapat tentang suatu hal ('bagaimana?'). Sementara どんな wajib diikuti kata benda untuk menanyakan gambaran atau sifatnya ('yang seperti apa?').",
+      "nuanceOrTrap": "Sama seperti この/その/あの, kata どんな tidak bisa berdiri sendiri sebelum です; harus ada kata benda (mis. どんな人ですか).",
+      "examples": [
+        {
+          "jp": "日本[にほん]の生活[せいかつ]は{{どうですか}}。",
+          "romaji": "Nihon no seikatsu wa dou desu ka.",
+          "meaning": "Bagaimana kehidupan di Jepang?"
+        },
+        {
+          "jp": "田中[たなか]さんは{{どんな}}先生[せんせい]ですか。",
+          "romaji": "Tanaka-san wa donna sensei desu ka.",
+          "meaning": "Guru Tanaka adalah guru yang seperti apa?"
+        },
+        {
+          "jp": "とても親切[しんせつ]で{{楽[たの]しい}}先生[せんせい]です。",
+          "romaji": "Totemo shinsetsu de tanoshii sensei desu.",
+          "meaning": "Beliau guru yang sangat ramah dan menyenangkan."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Mengenal Kota Asal",
+    "context": "Di waktu istirahat kelas, Andi menceritakan kota asalnya Yogyakarta kepada Kenji.",
+    "lines": [
+      {
+        "speaker": "Kenji",
+        "jp": "アンディさん、日本[にほん]の生活[せいかつ]はどうですか。",
+        "romaji": "Andi-san, Nihon no seikatsu wa dou desu ka.",
+        "meaning": "Andi, bagaimana kehidupan di Jepang?"
+      },
+      {
+        "speaker": "Andi",
+        "jp": "とても楽[たの]しいです。会社[かいしゃ]の人[ひと]はみんな親切[しんせつ]です。",
+        "romaji": "Totemo tanoshii desu. Kaisha no hito wa minna shinsetsu desu.",
+        "meaning": "Sangat menyenangkan. Orang-orang di kantor semuanya ramah."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "アンディさんの町[まち]はどんな町[まち]ですか。",
+        "romaji": "Andi-san no machi wa donna machi desu ka.",
+        "meaning": "Kota asal Andi kota yang seperti apa?"
+      },
+      {
+        "speaker": "Andi",
+        "jp": "ジョグジャカルタは静[しず]かで、有名[ゆうめい]な町[まち]です。",
+        "romaji": "Jogujakaruta wa shizuka de, yuumei na machi desu.",
+        "meaning": "Yogyakarta adalah kota yang tenang dan terkenal."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "物価[ぶっか]は高[たか]いですか。",
+        "romaji": "Bukka wa takai desu ka.",
+        "meaning": "Apakah biaya hidupnya mahal?"
+      },
+      {
+        "speaker": "Andi",
+        "jp": "いいえ、あまり高[たか]くないです。おいしい料理[りょうり]も安[やす]いですよ。",
+        "romaji": "Iie, amari takakunai desu. Oishii ryouri mo yasui desu yo.",
+        "meaning": "Tidak, tidak begitu mahal. Makanan enak pun murah lho."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-08-mc1",
+      "question": "Pilih frasa yang benar untuk 'kamar yang bersih/indah':",
+      "options": [
+        "きれい部屋",
+        "きれいな部屋",
+        "きれくない部屋",
+        "きれいで部屋"
+      ],
+      "answerIndex": 1,
+      "explanation": "Meskipun berakhiran い, きれい adalah kata sifat な sehingga wajib menambahkan な sebelum kata benda."
+    },
+    {
+      "id": "bab-08-mc2",
+      "question": "Kalimat manakah yang benar untuk 'Buku ini tidak begitu menarik'?",
+      "options": [
+        "この本はあまりおもしろいです。",
+        "この本はとてもおもしろくないです。",
+        "この本はあまりおもしろくないです。",
+        "この本はあまりおもしろいじゃありません。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata keterangan あまり selalu dipasangkan dengan bentuk negatif, dan negatif KS-い adalah ～くないです."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-08-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "kosakata",
+      "prompt": "Apa lawan kata dari 古い (furui)?",
+      "options": [
+        "新しい",
+        "小さい",
+        "高い",
+        "静か"
+      ],
+      "answerIndex": 0,
+      "explanation": "古い berarti lama/tua (benda), lawannya adalah 新しい (atarashii = baru)."
+    },
+    {
+      "id": "bab-08-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "kanji",
+      "prompt": "Pilih cara membaca yang benar untuk kata sifat berikut.",
+      "promptJp": "ここは静かな町[まち]です。",
+      "options": [
+        "にぎやかな",
+        "しずかな",
+        "ゆうめいな",
+        "しんせつな"
+      ],
+      "answerIndex": 1,
+      "explanation": "静か dibaca しずか (shizuka) yang berarti tenang/sepi."
+    },
+    {
+      "id": "bab-08-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "tata-bahasa",
+      "prompt": "Bentuk negatif yang benar dari いいです (bagus) adalah:",
+      "options": [
+        "いくないです",
+        "いいじゃありません",
+        "よくないです",
+        "よくありませんな"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata sifat いい merupakan pengecualian; bentuk negatifnya adalah よくないです (atau よくありません)."
+    },
+    {
+      "id": "bab-08-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi pertanyaan: スミスさんは（　）人ですか。",
+      "options": [
+        "どう",
+        "いくら",
+        "いつ",
+        "どんな"
+      ],
+      "answerIndex": 3,
+      "explanation": "Di depan kata benda (人), gunakan どんな untuk menanyakan sifat atau gambaran."
+    },
+    {
+      "id": "bab-08-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "kosakata",
+      "prompt": "Apa arti dari kata 親切 (shinsetsu)?",
+      "options": [
+        "Terkenal",
+        "Sibuk",
+        "Ramah / baik hati",
+        "Menyenangkan"
+      ],
+      "answerIndex": 2,
+      "explanation": "親切 (shinsetsu) adalah kata sifat な yang berarti ramah atau baik hati."
+    },
+    {
+      "id": "bab-08-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang benar.",
+      "meaningHint": "Kamar ini tidak begitu besar.",
+      "tokens": [
+        "この",
+        "部屋[へや]は",
+        "あまり",
+        "大[おお]きくない",
+        "です"
+      ],
+      "answerJp": "この部屋[へや]はあまり大[おお]きくないです。",
+      "answerRomaji": "Kono heya wa amari ookikunai desu.",
+      "explanation": "Pasangkan あまり dengan kata sifat い bentuk negatif (大きくない)."
+    },
+    {
+      "id": "bab-08-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-08",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat deskriptif.",
+      "meaningHint": "Bali adalah tempat yang terkenal.",
+      "tokens": [
+        "バリは",
+        "有名[ゆうめい]",
+        "な",
+        "所[ところ]",
+        "です"
+      ],
+      "answerJp": "バリは有名[ゆうめい]な所[ところ]です。",
+      "answerRomaji": "Bari wa yuumei na tokoro desu.",
+      "explanation": "有名 adalah kata sifat な, jadi wajib disambung dengan な di depan kata benda 所."
+    }
+  ]
+}

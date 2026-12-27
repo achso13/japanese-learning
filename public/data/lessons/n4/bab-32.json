@@ -1,0 +1,514 @@
+{
+  "id": "bab-32",
+  "number": 32,
+  "level": "N4",
+  "title": "Saran & Perkiraan",
+  "titleJp": "助言と推量・可能性",
+  "summary": "Belajar memberi saran dengan ～た/ないほうがいいです, menyatakan perkiraan dengan ～でしょう, mengungkapkan kemungkinan dengan ～かもしれません, serta membedakan tingkat keyakinannya.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-32-v01",
+      "jp": "運動[うんどう]します",
+      "reading": "うんどうします",
+      "romaji": "undou shimasu",
+      "meaning": "berolahraga",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "健康[けんこう]のために、少[すこ]し運動[うんどう]したほうがいいですよ。",
+        "romaji": "Kenkou no tame ni, sukoshi undou shita hou ga ii desu yo.",
+        "meaning": "Demi kesehatan, sebaiknya kamu sedikit berolahraga."
+      }
+    },
+    {
+      "id": "bab-32-v02",
+      "jp": "成功[せいこう]します",
+      "reading": "せいこうします",
+      "romaji": "seikou shimasu",
+      "meaning": "berhasil / sukses",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "みんなで協力[きょうりょく]すれば、きっと成功[せいこう]するでしょう。",
+        "romaji": "Minna de kyouryoku sureba, kitto seikou suru deshou.",
+        "meaning": "Kalau semua bekerja sama, pasti akan berhasil."
+      }
+    },
+    {
+      "id": "bab-32-v03",
+      "jp": "失敗[しっぱい]します",
+      "reading": "しっぱいします",
+      "romaji": "shippai shimasu",
+      "meaning": "gagal",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "急[いそ]ぐと、失敗[しっぱい]するかもしれません。",
+        "romaji": "Isogu to, shippai suru kamoshiremasen.",
+        "meaning": "Kalau terburu-buru, mungkin akan gagal."
+      }
+    },
+    {
+      "id": "bab-32-v04",
+      "jp": "合格[ごうかく]します",
+      "reading": "ごうかくします",
+      "romaji": "goukaku shimasu",
+      "meaning": "lulus (ujian)",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "毎日[まいにち]頑張[がんば]っていますから、合格[ごうかく]するでしょう。",
+        "romaji": "Mainichi ganbatte imasu kara, goukaku suru deshou.",
+        "meaning": "Karena berusaha setiap hari, kemungkinan besar akan lulus."
+      }
+    },
+    {
+      "id": "bab-32-v05",
+      "jp": "治[なお]ります",
+      "reading": "なおります",
+      "romaji": "naorimasu",
+      "meaning": "sembuh (penyakit/luka)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "ゆっくり休[やす]めば、熱[ねつ]もすぐ治[なお]るでしょう。",
+        "romaji": "Yukkuri yasumeba, netsu mo sugu naoru deshou.",
+        "meaning": "Kalau istirahat dengan cukup, demamnya juga akan segera sembuh."
+      }
+    },
+    {
+      "id": "bab-32-v06",
+      "jp": "やみます",
+      "reading": "やみます",
+      "romaji": "yamimasu",
+      "meaning": "berhenti / reda (hujan, angin)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "夕方[ゆうがた]には雨[あめ]がやむかもしれません。",
+        "romaji": "Yuugata ni wa ame ga yamu kamoshiremasen.",
+        "meaning": "Menjelang sore mungkin hujannya akan reda."
+      }
+    },
+    {
+      "id": "bab-32-v07",
+      "jp": "晴[は]れます",
+      "reading": "はれます",
+      "romaji": "haremasu",
+      "meaning": "menjadi cerah (cuaca)",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "天気予報[てんきよほう]によると、明日[あした]は晴[は]れるでしょう。",
+        "romaji": "Tenkiyohou ni yoru to, ashita wa hareru deshou.",
+        "meaning": "Menurut prakiraan cuaca, besok akan cerah."
+      }
+    },
+    {
+      "id": "bab-32-v08",
+      "jp": "曇[くも]ります",
+      "reading": "くもります",
+      "romaji": "kumorimasu",
+      "meaning": "menjadi mendung",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "午後[ごご]から空[そら]が曇[くも]るかもしれません。",
+        "romaji": "Gogo kara sora ga kumoru kamoshiremasen.",
+        "meaning": "Mulai siang langit mungkin akan mendung."
+      }
+    },
+    {
+      "id": "bab-32-v09",
+      "jp": "吹[ふ]きます",
+      "reading": "ふきます",
+      "romaji": "fukimasu",
+      "meaning": "bertiup (angin)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "今夜[こんや]は強[つよ]い風[かぜ]が吹[ふ]くでしょう。",
+        "romaji": "Kon'ya wa tsuyoi kaze ga fuku deshou.",
+        "meaning": "Malam ini diperkirakan akan bertiup angin kencang."
+      }
+    },
+    {
+      "id": "bab-32-v10",
+      "jp": "続[つづ]きます",
+      "reading": "つづきます",
+      "romaji": "tsuzukimasu",
+      "meaning": "berlanjut / terus berlangsung",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "今週[こんしゅう]は暑[あつ]い日[ひ]が続[つづ]くそうです。",
+        "romaji": "Konshuu wa atsui hi ga tsuzuku sou desu.",
+        "meaning": "Katanya minggu ini hari-hari panas akan terus berlanjut."
+      }
+    },
+    {
+      "id": "bab-32-v11",
+      "jp": "無理[むり]",
+      "reading": "むり",
+      "romaji": "muri",
+      "meaning": "memaksakan diri / mustahil",
+      "pos": "kata sifat-na / kata benda",
+      "example": {
+        "jp": "無理[むり]をしないほうがいいですよ。",
+        "romaji": "Muri o shinai hou ga ii desu yo.",
+        "meaning": "Sebaiknya jangan memaksakan diri, ya."
+      }
+    },
+    {
+      "id": "bab-32-v12",
+      "jp": "十分[じゅうぶん]",
+      "reading": "じゅうぶん",
+      "romaji": "juubun",
+      "meaning": "cukup",
+      "pos": "kata sifat-na / kata keterangan",
+      "example": {
+        "jp": "睡眠[すいみん]は十分[じゅうぶん]に取[と]ったほうがいいです。",
+        "romaji": "Suimin wa juubun ni totta hou ga ii desu.",
+        "meaning": "Sebaiknya kamu tidur dengan cukup."
+      }
+    },
+    {
+      "id": "bab-32-v13",
+      "jp": "熱[ねつ]",
+      "reading": "ねつ",
+      "romaji": "netsu",
+      "meaning": "demam / panas",
+      "pos": "kata benda",
+      "example": {
+        "jp": "熱[ねつ]があるときは、お風呂[ふろ]に入[はい]らないほうがいいです。",
+        "romaji": "Netsu ga aru toki wa, ofuro ni hairanai hou ga ii desu.",
+        "meaning": "Saat sedang demam, sebaiknya tidak berendam di bak mandi."
+      }
+    },
+    {
+      "id": "bab-32-v14",
+      "jp": "咳[せき]",
+      "reading": "せき",
+      "romaji": "seki",
+      "meaning": "batuk",
+      "pos": "kata benda",
+      "example": {
+        "jp": "咳[せき]が続[つづ]くなら、病院[びょういん]へ行[い]ったほうがいいですよ。",
+        "romaji": "Seki ga tsuzuku nara, byouin e itta hou ga ii desu yo.",
+        "meaning": "Kalau batuknya terus berlanjut, sebaiknya pergi ke rumah sakit."
+      }
+    },
+    {
+      "id": "bab-32-v15",
+      "jp": "喉[のど]",
+      "reading": "のど",
+      "romaji": "nodo",
+      "meaning": "tenggorokan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "喉[のど]が痛[いた]いので、暖[あたた]かいお茶[ちゃ]を飲[の]みます。",
+        "romaji": "Nodo ga itai node, atatakai ocha o nomimasu.",
+        "meaning": "Karena tenggorokan sakit, saya minum teh hangat."
+      }
+    },
+    {
+      "id": "bab-32-v16",
+      "jp": "ストレス",
+      "reading": "ストレス",
+      "romaji": "sutoresu",
+      "meaning": "stres",
+      "pos": "kata benda",
+      "example": {
+        "jp": "仕事[しごと]のストレスがたまりやすい時期[じき]です。",
+        "romaji": "Shigoto no sutoresu ga tamariyasui jiki desu.",
+        "meaning": "Ini masa-masa stres kerja mudah menumpuk."
+      }
+    },
+    {
+      "id": "bab-32-v17",
+      "jp": "天気予報[てんきよほう]",
+      "reading": "てんきよほう",
+      "romaji": "tenkiyohou",
+      "meaning": "prakiraan cuaca",
+      "pos": "kata benda",
+      "example": {
+        "jp": "出[で]かける前[まえ]に天気予報[てんきよほう]を見[み]ておきましょう。",
+        "romaji": "Dekakeru mae ni tenkiyohou o mite okimashou.",
+        "meaning": "Mari cek prakiraan cuaca dulu sebelum berangkat."
+      }
+    },
+    {
+      "id": "bab-32-v18",
+      "jp": "もしかしたら",
+      "reading": "もしかしたら",
+      "romaji": "moshikashitara",
+      "meaning": "barangkali / jangan-jangan",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "もしかしたら、電車[でんしゃ]が混[こ]んでいるかもしれません。",
+        "romaji": "Moshikashitara, densha ga konde iru kamoshiremasen.",
+        "meaning": "Barangkali keretanya sedang penuh."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-32-g1",
+      "title": "Vた / Vない + ほうがいいです (Memberi Saran)",
+      "formula": "KK bentuk た / KK bentuk ない + ほうがいいです",
+      "explanation": "Digunakan untuk memberi saran kuat kepada seseorang: sebaiknya melakukan (bentuk た) atau sebaiknya tidak melakukan (bentuk ない). Sangat lazim untuk nasihat kesehatan, keamanan, atau tips praktis.",
+      "nuanceOrTrap": "Meskipun memakai bentuk た, maknanya bukan lampau. Selain itu, pola ini cukup tegas sehingga kurang cocok untuk atasan; kepada atasan gunakan ～たほうがいいと思います atau saran tidak langsung.",
+      "examples": [
+        {
+          "jp": "今日[きょう]は早[はや]く{{寝[ね]たほうがいいです}}よ。",
+          "romaji": "Kyou wa hayaku neta hou ga ii desu yo.",
+          "meaning": "Hari ini sebaiknya kamu tidur lebih awal."
+        },
+        {
+          "jp": "冷[つめ]たい飲[の]み物[もの]はあまり{{飲[の]まないほうがいいです}}。",
+          "romaji": "Tsumetai nomimono wa amari nomanai hou ga ii desu.",
+          "meaning": "Sebaiknya jangan terlalu banyak minum minuman dingin."
+        }
+      ]
+    },
+    {
+      "id": "bab-32-g2",
+      "title": "普通形 + でしょう (Perkiraan & Dugaan)",
+      "formula": "KK / KS-i (普通形) + でしょう ・ KS-na / KB (tanpa だ) + でしょう",
+      "explanation": "Menyatakan dugaan atau perkiraan pembicara berdasarkan informasi atau tanda yang cukup kuat (sekitar 70-80% yakin). Sangat sering dipakai dalam prakiraan cuaca dan berita.",
+      "nuanceOrTrap": "Untuk kata sifat-na dan kata benda non-lampau positif, hapus だ sebelum でしょう! Contoh: 明日も雨でしょう (bukan 雨だでしょう).",
+      "examples": [
+        {
+          "jp": "夕方[ゆうがた]から雨[あめ]が{{降[ふ]るでしょう}}。",
+          "romaji": "Yuugata kara ame ga furu deshou.",
+          "meaning": "Diperkirakan hujan akan turun mulai sore."
+        },
+        {
+          "jp": "あの試験[しけん]は少[すこ]し{{難[むずか]しいでしょう}}。",
+          "romaji": "Ano shiken wa sukoshi muzukashii deshou.",
+          "meaning": "Ujian itu sepertinya akan sedikit sulit."
+        }
+      ]
+    },
+    {
+      "id": "bab-32-g3",
+      "title": "普通形 + かもしれません (Kemungkinan)",
+      "formula": "KK / KS-i (普通形) + かもしれません ・ KS-na / KB (tanpa だ) + かもしれません",
+      "explanation": "Menyatakan kemungkinan yang belum pasti (sekitar 30-50%, arti: 'mungkin / bisa jadi'). Bentuk biasanya adalah ～かもしれない.",
+      "nuanceOrTrap": "Sama seperti でしょう, kata sifat-na dan kata benda bentuk non-lampau positif tidak memakai だ (contoh: 休みかもしれません, bukan 休みだかもしれません).",
+      "examples": [
+        {
+          "jp": "道[みち]が混[こ]んでいるので、少[すこ]し{{遅[おく]れるかもしれません}}。",
+          "romaji": "Michi ga konde iru node, sukoshi okureru kamoshiremasen.",
+          "meaning": "Karena jalanan macet, mungkin saya akan sedikit terlambat."
+        },
+        {
+          "jp": "この店[みせ]、今日[きょう]は{{休[やす]みかもしれません}}。",
+          "romaji": "Kono mise, kyou wa yasumi kamoshiremasen.",
+          "meaning": "Toko ini mungkin hari ini tutup."
+        }
+      ]
+    },
+    {
+      "id": "bab-32-g4",
+      "title": "Perbandingan でしょう vs かもしれません",
+      "formula": "きっと～でしょう (yakin tinggi) vs もしかしたら～かもしれません (yakin sedang/rendah)",
+      "explanation": "Keduanya dipakai untuk menduga, tetapi でしょう memiliki dasar/alasan lebih kuat dan sering dipasangkan dengan たぶん atau きっと. Sebaliknya, かもしれません membuka ruang kemungkinan lain dan sering dipasangkan dengan もしかしたら.",
+      "nuanceOrTrap": "Saat menyebut rencana diri sendiri dengan nada tidak pasti (seperti mungkin akan terlambat), lebih wajar menggunakan かもしれません daripada でしょう.",
+      "examples": [
+        {
+          "jp": "予報[よほう]で言[い]っていたから、明日[あした]はきっと{{晴[は]れるでしょう}}。",
+          "romaji": "Yohou de itte ita kara, ashita wa kitto hareru deshou.",
+          "meaning": "Karena sudah disebut di prakiraan, besok pasti akan cerah."
+        },
+        {
+          "jp": "もしかしたら、午後[ごご]は{{曇[くも]るかもしれません}}。",
+          "romaji": "Moshikashitara, gogo wa kumoru kamoshiremasen.",
+          "meaning": "Barangkali sore nanti langit akan mendung."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Khawatir Terkena Flu",
+    "context": "Intan terlihat lesu dan batuk di kantor. Rekan kerjanya, Matsuda-san, memberikan saran.",
+    "lines": [
+      {
+        "speaker": "松田[まつだ]",
+        "jp": "インタンさん、顔色[かおいろ]がよくなさそうですね。大丈夫[だいじょうぶ]ですか。",
+        "romaji": "Intan-san, kaoiro ga yokunasasou desu ne. Daijoubu desu ka.",
+        "meaning": "Intan, wajahmu kelihatan kurang sehat ya. Apakah kamu baik-baik saja?"
+      },
+      {
+        "speaker": "インタン",
+        "jp": "すみません、朝[あさ]から咳[せき]が出[で]て、喉[のど]も少[すこ]し痛[いた]いんです。",
+        "romaji": "Sumimasen, asa kara seki ga dete, nodo mo sukoshi itai n desu.",
+        "meaning": "Maaf, sejak pagi saya batuk dan tenggorokan juga agak sakit."
+      },
+      {
+        "speaker": "松田[まつだ]",
+        "jp": "もしかしたら、風邪[かぜ]かもしれませんね。今日[きょう]は無理[むり]をしないほうがいいですよ。",
+        "romaji": "Moshikashitara, kaze kamoshiremasen ne. Kyou wa muri o shinai hou ga ii desu yo.",
+        "meaning": "Jangan-jangan kamu kena flu ya. Hari ini sebaiknya jangan memaksakan diri."
+      },
+      {
+        "speaker": "インタン",
+        "jp": "ありがとうございます。でも、夕方[ゆうがた]に打[う]ち合[あ]わせがあるんです。",
+        "romaji": "Arigatou gozaimasu. Demo, yuugata ni uchiawase ga aru n desu.",
+        "meaning": "Terima kasih. Tapi sore nanti ada rapat koordinasi."
+      },
+      {
+        "speaker": "松田[まつだ]",
+        "jp": "早[はや]く病院[びょういん]へ行[い]ったほうがいいですよ。薬[くすり]を飲[の]めば、明日[あした]は楽[らく]になるでしょう。",
+        "romaji": "Hayaku byouin e itta hou ga ii desu yo. Kusuri o nomeba, ashita wa raku ni naru deshou.",
+        "meaning": "Sebaiknya cepat pergi ke klinik saja. Kalau minum obat, besok pasti lebih enakan."
+      },
+      {
+        "speaker": "インタン",
+        "jp": "そうですね。課長[かちょう]に相談[そうだん]して、早[はや]く帰[かえ]るかもしれません。",
+        "romaji": "Sou desu ne. Kachou ni soudan shite, hayaku kaeru kamoshiremasen.",
+        "meaning": "Betul juga. Saya akan diskusikan dengan kepala seksi, mungkin saya pulang lebih awal."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-32-mc1",
+      "question": "Pilih kalimat saran yang tepat untuk teman yang sakit perut.",
+      "options": [
+        "冷たい水は飲まないほうがいいです。",
+        "冷たい水を飲むほうがいいです。",
+        "冷たい水を飲まなかったほうがいいです。",
+        "冷たい水は飲みないほうがいいです。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Saran negatif memakai KK bentuk ない + ほうがいいです → 飲まないほうがいいです."
+    },
+    {
+      "id": "bab-32-mc2",
+      "question": "Kalimat mana yang gramatikal untuk mengatakan \"Besok mungkin hari libur\"?",
+      "options": [
+        "明日は休みだかもしれません。",
+        "明日は休みのかもしれません。",
+        "明日は休みかもしれません。",
+        "明日は休みなかもしれません。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata benda (休み) langsung diikuti かもしれません tanpa だ maupun の."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-32-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "kosakata",
+      "prompt": "Apa arti kata kerja 「やみます」 dalam kalimat tentang cuaca?",
+      "promptJp": "午後[ごご]には雨[あめ]が{{やむ}}でしょう。",
+      "promptRomaji": "Gogo ni wa ame ga yamu deshou.",
+      "options": [
+        "Berhenti / reda",
+        "Turun deras",
+        "Bertambah dingin",
+        "Berawan tebal"
+      ],
+      "answerIndex": 0,
+      "explanation": "やみます (yamimasu) dipakai untuk hujan, salju, atau angin yang berhenti / reda."
+    },
+    {
+      "id": "bab-32-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「合格」?",
+      "promptJp": "きっと試験に合格するでしょう。",
+      "promptRomaji": "Kitto shiken ni ____ suru deshou.",
+      "options": [
+        "こうかく",
+        "あいかく",
+        "ごうかく",
+        "ごかく"
+      ],
+      "answerIndex": 2,
+      "explanation": "合格 dibaca ごうかく (goukaku) yang artinya lulus ujian."
+    },
+    {
+      "id": "bab-32-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi saran berikut: 「道が暗いですから、一人で＿＿ほうがいいですよ。」",
+      "options": [
+        "歩いた",
+        "歩かなかった",
+        "歩く",
+        "歩かない"
+      ],
+      "answerIndex": 3,
+      "explanation": "Karena jalannya gelap, saran yang logis adalah sebaiknya tidak berjalan sendirian → 歩かないほうがいいですよ."
+    },
+    {
+      "id": "bab-32-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk melengkapi: 「ここは静かだから、勉強しやすい＿＿。」",
+      "options": [
+        "だでしょう",
+        "でしょう",
+        "なでしょう",
+        "たでしょう"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata sifat-i (勉強しやすい) langsung diikuti でしょう tanpa tambahan だ atau な."
+    },
+    {
+      "id": "bab-32-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "tata-bahasa",
+      "prompt": "Kalimat mana yang menunjukkan kemungkinan sekitar 50% (tidak yakin)?",
+      "options": [
+        "駅は今とても混んでいるはずです。",
+        "駅は今とても混んだほうがいいです。",
+        "駅は今とても混んでいるかもしれません。",
+        "駅は今とても混んでいます。"
+      ],
+      "answerIndex": 2,
+      "explanation": "～かもしれません menyatakan kemungkinan yang masih belum pasti (mungkin / barangkali)."
+    },
+    {
+      "id": "bab-32-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat saran berikut dengan benar!",
+      "meaningHint": "Sebaiknya jangan memaksakan diri hari ini.",
+      "tokens": [
+        "今日[きょう]は",
+        "無理[むり]を",
+        "しない",
+        "ほうが",
+        "いいですよ。"
+      ],
+      "answerJp": "今日[きょう]は無理[むり]をしないほうがいいですよ。",
+      "answerRomaji": "Kyou wa muri o shinai hou ga ii desu yo.",
+      "explanation": "Bentuk negatif しない diikuti ほうがいいですよ untuk memberi saran agar tidak memaksakan diri."
+    },
+    {
+      "id": "bab-32-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-32",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat perkiraan cuaca berikut!",
+      "meaningHint": "Menurut prakiraan, besok mungkin akan turun hujan.",
+      "tokens": [
+        "明日[あした]は",
+        "もしかしたら",
+        "雨[あめ]",
+        "かもしれません。"
+      ],
+      "answerJp": "明日[あした]はもしかしたら雨[あめ]かもしれません。",
+      "answerRomaji": "Ashita wa moshikashitara ame kamoshiremasen.",
+      "explanation": "Kata keterangan もしかしたら berpasangan dengan KB + かもしれません (tanpa だ)."
+    }
+  ]
+}

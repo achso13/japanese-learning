@@ -1,0 +1,531 @@
+{
+  "id": "bab-04",
+  "number": 4,
+  "level": "N5",
+  "title": "Waktu & Aktivitas Harian",
+  "titleJp": "今何時ですか",
+  "summary": "Belajar menyebutkan jam dan menit, mengubah kata kerja ke bentuk ます/ません/ました/ませんでした, memakai partikel に untuk waktu, dan rentang から～まで.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-04-v01",
+      "jp": "今",
+      "reading": "いま",
+      "romaji": "ima",
+      "meaning": "sekarang",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "今[いま]、何時[なんじ]ですか。",
+        "romaji": "Ima, nan-ji desu ka.",
+        "meaning": "Sekarang jam berapa?"
+      }
+    },
+    {
+      "id": "bab-04-v02",
+      "jp": "時",
+      "reading": "じ",
+      "romaji": "ji",
+      "meaning": "jam / pukul",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "今[いま]7時[しちじ]です。",
+        "romaji": "Ima shichi-ji desu.",
+        "meaning": "Sekarang pukul 7."
+      }
+    },
+    {
+      "id": "bab-04-v03",
+      "jp": "分",
+      "reading": "ふん",
+      "romaji": "fun",
+      "meaning": "menit",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "9時[くじ]10分[じゅっぷん]に会議[かいぎ]が始[はじ]まります。",
+        "romaji": "Ku-ji juppun ni kaigi ga hajimarimasu.",
+        "meaning": "Rapat mulai pukul 9 lewat 10 menit."
+      }
+    },
+    {
+      "id": "bab-04-v04",
+      "jp": "半",
+      "reading": "はん",
+      "romaji": "han",
+      "meaning": "setengah (30 menit)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昼休[ひるやす]みは12時[じゅうにじ]半[はん]からです。",
+        "romaji": "Hiruyasumi wa juuni-ji han kara desu.",
+        "meaning": "Istirahat siang mulai dari jam 12.30."
+      }
+    },
+    {
+      "id": "bab-04-v05",
+      "jp": "午前",
+      "reading": "ごぜん",
+      "romaji": "gozen",
+      "meaning": "pagi / AM (sebelum jam 12 siang)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "午前[ごぜん]8時[はちじ]に家[いえ]を出[で]ます。",
+        "romaji": "Gozen hachi-ji ni ie o demasu.",
+        "meaning": "Saya keluar rumah jam 8 pagi."
+      }
+    },
+    {
+      "id": "bab-04-v06",
+      "jp": "午後",
+      "reading": "ごご",
+      "romaji": "gogo",
+      "meaning": "siang / sore / malam (PM)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "午後[ごご]3時[さんじ]に終[お]わります。",
+        "romaji": "Gogo san-ji ni owarimasu.",
+        "meaning": "Selesai pukul 3 sore."
+      }
+    },
+    {
+      "id": "bab-04-v07",
+      "jp": "朝",
+      "reading": "あさ",
+      "romaji": "asa",
+      "meaning": "pagi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "毎朝[まいあさ]6時[ろくじ]に起[お]きます。",
+        "romaji": "Maiasa roku-ji ni okimasu.",
+        "meaning": "Setiap pagi bangun pukul 6."
+      }
+    },
+    {
+      "id": "bab-04-v08",
+      "jp": "夜",
+      "reading": "よる",
+      "romaji": "yoru",
+      "meaning": "malam",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "夜[よる]11時[じゅういちじ]に寝[ね]ます。",
+        "romaji": "Yoru juuichi-ji ni nemasu.",
+        "meaning": "Tidur pukul 11 malam."
+      }
+    },
+    {
+      "id": "bab-04-v09",
+      "jp": "起きます",
+      "reading": "おきます",
+      "romaji": "okimasu",
+      "meaning": "bangun (tidur)",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "今日[きょう]は5時[ごじ]半[はん]に起[お]きました。",
+        "romaji": "Kyou wa go-ji han ni okimashita.",
+        "meaning": "Hari ini saya bangun jam 5.30."
+      }
+    },
+    {
+      "id": "bab-04-v10",
+      "jp": "寝ます",
+      "reading": "ねます",
+      "romaji": "nemasu",
+      "meaning": "tidur",
+      "pos": "Kata kerja (G2)",
+      "example": {
+        "jp": "昨日[きのう]は10時[じゅうじ]に寝[ね]ました。",
+        "romaji": "Kinou wa juu-ji ni nemashita.",
+        "meaning": "Kemarin saya tidur pukul 10."
+      }
+    },
+    {
+      "id": "bab-04-v11",
+      "jp": "働きます",
+      "reading": "はたらきます",
+      "romaji": "hatarakimasu",
+      "meaning": "bekerja",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "9時[くじ]から5時[ごじ]まで働[はたら]きます。",
+        "romaji": "Ku-ji kara go-ji made hatarakimasu.",
+        "meaning": "Saya bekerja dari jam 9 sampai jam 5."
+      }
+    },
+    {
+      "id": "bab-04-v12",
+      "jp": "休みます",
+      "reading": "やすみます",
+      "romaji": "yasumimasu",
+      "meaning": "istirahat / libur",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "土曜日[どようび]は休[やす]みます。",
+        "romaji": "Doyoubi wa yasumimasu.",
+        "meaning": "Hari Sabtu saya libur."
+      }
+    },
+    {
+      "id": "bab-04-v13",
+      "jp": "勉強します",
+      "reading": "べんきょうします",
+      "romaji": "benkyou shimasu",
+      "meaning": "belajar",
+      "pos": "Kata kerja (G3)",
+      "example": {
+        "jp": "毎晩[まいばん]日本語[にほんご]を勉強[べんきょう]します。",
+        "romaji": "Maiban nihongo o benkyou shimasu.",
+        "meaning": "Setiap malam saya belajar bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-04-v14",
+      "jp": "終わります",
+      "reading": "おわります",
+      "romaji": "owarimasu",
+      "meaning": "selesai / berakhir",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "授業[じゅぎょう]は4時[よじ]に終[お]わります。",
+        "romaji": "Jugyou wa yo-ji ni owarimasu.",
+        "meaning": "Kelas berakhir pukul 4."
+      }
+    },
+    {
+      "id": "bab-04-v15",
+      "jp": "今日",
+      "reading": "きょう",
+      "romaji": "kyou",
+      "meaning": "hari ini",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今日[きょう]は働[はたら]きません。",
+        "romaji": "Kyou wa hatarakimasen.",
+        "meaning": "Hari ini saya tidak bekerja."
+      }
+    },
+    {
+      "id": "bab-04-v16",
+      "jp": "昨日",
+      "reading": "きのう",
+      "romaji": "kinou",
+      "meaning": "kemarin",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昨日[きのう]勉強[べんきょう]しませんでした。",
+        "romaji": "Kinou benkyou shimasen deshita.",
+        "meaning": "Kemarin saya tidak belajar."
+      }
+    },
+    {
+      "id": "bab-04-v17",
+      "jp": "明日",
+      "reading": "あした",
+      "romaji": "ashita",
+      "meaning": "besok",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "明日[あした]は休[やす]みです。",
+        "romaji": "Ashita wa yasumi desu.",
+        "meaning": "Besok hari libur."
+      }
+    },
+    {
+      "id": "bab-04-v18",
+      "jp": "毎日",
+      "reading": "まいにち",
+      "romaji": "mainichi",
+      "meaning": "setiap hari",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "毎日[まいにち]7時[しちじ]に起[お]きます。",
+        "romaji": "Mainichi shichi-ji ni okimasu.",
+        "meaning": "Setiap hari bangun pukul 7."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-04-g1",
+      "title": "Menyebutkan Jam dan Menit (今～時～分です)",
+      "formula": "今 [Angka] 時 [Angka] 分 です",
+      "explanation": "Tambahkan 時 (ji) setelah jam dan 分 (fun/pun) setelah menit. Gunakan 半 (han) untuk 30 menit, serta 午前 (AM) atau 午後 (PM) di depan jam bila perlu.",
+      "nuanceOrTrap": "Hafalkan bacaan khusus jam: 4時 (yo-ji), 7時 (shichi-ji), 9時 (ku-ji). Untuk menit: 1分 (ippun), 3分 (sanpun), 4分 (yonpun), 6分 (roppun), 8分 (happun), 10分 (juppun).",
+      "examples": [
+        {
+          "jp": "今[いま]{{4時[よじ]}}{{半[はん]}}です。",
+          "romaji": "Ima yo-ji han desu.",
+          "meaning": "Sekarang pukul 4.30."
+        },
+        {
+          "jp": "ジャカルタは今[いま]{{午前[ごぜん]}}{{9時[くじ]}}{{10分[じゅっぷん]}}です。",
+          "romaji": "Jakaruta wa ima gozen ku-ji juppun desu.",
+          "meaning": "Di Jakarta sekarang pukul 09.10 pagi."
+        },
+        {
+          "jp": "東京[とうきょう]は{{午後[ごご]}}{{1時[いちじ]}}{{5分[ごふん]}}です。",
+          "romaji": "Toukyou wa gogo ichi-ji gofun desu.",
+          "meaning": "Di Tokyo pukul 13.05 siang."
+        }
+      ]
+    },
+    {
+      "id": "bab-04-g2",
+      "title": "Bentuk Sopan Kata Kerja (ます / ません / ました / ませんでした)",
+      "formula": "Vます (sekarang/kebiasaan/akan) ／ Vません (negatif) ／ Vました (lampau) ／ Vませんでした (negatif lampau)",
+      "explanation": "Kata kerja sopan berakhiran ます. Bentuk ます dipakai baik untuk kebiasaan sehari-hari maupun kejadian yang akan datang. Untuk waktu lampau, ubah ます menjadi ました (positif) atau ませんでした (negatif).",
+      "nuanceOrTrap": "Tidak ada bentuk 'masa depan' terpisah; keterangan waktu seperti 明日 (besok) atau 毎日 (setiap hari) membedakan arti Vます.",
+      "examples": [
+        {
+          "jp": "毎日[まいにち]日本語[にほんご]を{{勉強[べんきょう]します}}。",
+          "romaji": "Mainichi nihongo o benkyou shimasu.",
+          "meaning": "Setiap hari saya belajar bahasa Jepang."
+        },
+        {
+          "jp": "今日[きょう]は{{働[はたら]きません}}。",
+          "romaji": "Kyou wa hatarakimasen.",
+          "meaning": "Hari ini saya tidak bekerja."
+        },
+        {
+          "jp": "昨日[きのう]は早[はや]く{{寝[ね]ませんでした}}。",
+          "romaji": "Kinou wa hayaku nemasen deshita.",
+          "meaning": "Kemarin saya tidak tidur cepat."
+        }
+      ]
+    },
+    {
+      "id": "bab-04-g3",
+      "title": "Partikel に untuk Waktu Spesifik",
+      "formula": "[Waktu Angka/Hari] に Vます",
+      "explanation": "Gunakan partikel に setelah keterangan waktu yang punya angka atau nama hari tertentu (seperti jam, tanggal, atau hari dalam seminggu) untuk menyatakan kapan suatu aksi terjadi.",
+      "nuanceOrTrap": "Jangan memakai に setelah kata waktu relatif atau berulang seperti 今日 (hari ini), 明日 (besok), 昨日 (kemarin), 毎日 (setiap hari), 朝 (pagi), atau 今 (sekarang).",
+      "examples": [
+        {
+          "jp": "毎朝[まいあさ]6時[ろくじ]{{に}}起[お]きます。",
+          "romaji": "Maiasa roku-ji ni okimasu.",
+          "meaning": "Setiap pagi saya bangun pukul 6."
+        },
+        {
+          "jp": "日曜日[にちようび]{{に}}休[やす]みます。",
+          "romaji": "Nichiyoubi ni yasumimasu.",
+          "meaning": "Saya beristirahat pada hari Minggu."
+        },
+        {
+          "jp": "昨日[きのう]11時[じゅういちじ]半[はん]{{に}}寝[ね]ました。",
+          "romaji": "Kinou juuichi-ji han ni nemashita.",
+          "meaning": "Kemarin saya tidur pukul 11.30."
+        }
+      ]
+    },
+    {
+      "id": "bab-04-g4",
+      "title": "Rentang Waktu: から ～ まで",
+      "formula": "[Awal] から [Akhir] まで Vます / です",
+      "explanation": "Partikel から menandai titik awal ('dari / mulai'), sedangkan まで menandai titik akhir ('sampai'). Keduanya bisa dipakai bersama maupun berdiri sendiri.",
+      "nuanceOrTrap": "から dan まで juga berlaku untuk rentang hari (contoh: 月曜日から金曜日まで = dari Senin sampai Jumat).",
+      "examples": [
+        {
+          "jp": "仕事[しごと]は9時[くじ]{{から}}5時[ごじ]{{まで}}です。",
+          "romaji": "Shigoto wa ku-ji kara go-ji made desu.",
+          "meaning": "Jam kerja dari pukul 9 sampai pukul 5."
+        },
+        {
+          "jp": "月曜日[げつようび]{{から}}金曜日[きんようび]{{まで}}働[はたら]きます。",
+          "romaji": "Getsuyoubi kara kinyoubi made hatarakimasu.",
+          "meaning": "Saya bekerja dari hari Senin sampai hari Jumat."
+        },
+        {
+          "jp": "図書館[としょかん]は8時[はちじ]{{まで}}です。",
+          "romaji": "Toshokan wa hachi-ji made desu.",
+          "meaning": "Perpustakaan buka sampai pukul 8."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Jadwal Kerja dan Belajar",
+    "context": "Dimas mengobrol dengan Yumi tentang jam buka perpustakaan kampus dan rutinitas belajarnya.",
+    "lines": [
+      {
+        "speaker": "Dimas",
+        "jp": "ユミさん、図書館[としょかん]は何時[なんじ]から何時[なんじ]までですか。",
+        "romaji": "Yumi-san, toshokan wa nan-ji kara nan-ji made desu ka.",
+        "meaning": "Yumi, perpustakaan buka dari jam berapa sampai jam berapa?"
+      },
+      {
+        "speaker": "Yumi",
+        "jp": "午前[ごぜん]9時[くじ]から午後[ごご]7時[しちじ]までです。",
+        "romaji": "Gozen ku-ji kara gogo shichi-ji made desu.",
+        "meaning": "Dari jam 9 pagi sampai jam 7 malam."
+      },
+      {
+        "speaker": "Dimas",
+        "jp": "昨日[きのう]も図書館[としょかん]で勉強[べんきょう]しましたか。",
+        "romaji": "Kinou mo toshokan de benkyou shimashita ka.",
+        "meaning": "Apakah kemarin juga belajar di perpustakaan?"
+      },
+      {
+        "speaker": "Yumi",
+        "jp": "いいえ、昨日[きのう]は勉強[べんきょう]しませんでした。早[はや]く休[やす]みました。",
+        "romaji": "Iie, kinou wa benkyou shimasen deshita. Hayaku yasumimashita.",
+        "meaning": "Tidak, kemarin saya tidak belajar. Saya istirahat lebih awal."
+      },
+      {
+        "speaker": "Dimas",
+        "jp": "毎朝[まいあさ]何時[なんじ]に起[お]きますか。",
+        "romaji": "Maiasa nan-ji ni okimasu ka.",
+        "meaning": "Setiap pagi kamu bangun jam berapa?"
+      },
+      {
+        "speaker": "Yumi",
+        "jp": "6時[ろくじ]半[はん]に起[お]きます。今[いま]もう4時[よじ]ですね。",
+        "romaji": "Roku-ji han ni okimasu. Ima mou yo-ji desu ne.",
+        "meaning": "Saya bangun jam 6.30. Sekarang sudah jam 4 ya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-04-mc1",
+      "question": "Kalimat manakah yang benar dalam penggunaan partikel に?",
+      "options": [
+        "毎日に7時に起きます。",
+        "明日に働きます。",
+        "6時30分に起きます。",
+        "今日に勉強しませんでした。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Partikel に dipakai untuk waktu spesifik berangka seperti 6時30分, bukan untuk kata 毎日, 明日, atau 今日."
+    },
+    {
+      "id": "bab-04-mc2",
+      "question": "Bagaimana bentuk negatif lampau dari 勉強します (belajar)?",
+      "options": [
+        "勉強しません",
+        "勉強しました",
+        "勉強しませんでした",
+        "勉強じゃありません"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk bentuk negatif lampau kata kerja sopan, ubah ます menjadi ませんでした."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-04-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "kanji",
+      "prompt": "Pilih cara membaca yang benar untuk jam berikut.",
+      "promptJp": "今[いま]4時です。",
+      "options": [
+        "しじ",
+        "よんじ",
+        "よじ",
+        "ななじ"
+      ],
+      "answerIndex": 2,
+      "explanation": "4時 memiliki bacaan khusus yaitu よじ (yo-ji), bukan よんじ atau しじ."
+    },
+    {
+      "id": "bab-04-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 起きます?",
+      "options": [
+        "Tidur",
+        "Bangun",
+        "Bekerja",
+        "Selesai"
+      ],
+      "answerIndex": 1,
+      "explanation": "起きます (okimasu) berarti bangun tidur."
+    },
+    {
+      "id": "bab-04-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 会社は9時（　）5時までです。",
+      "options": [
+        "に",
+        "を",
+        "の",
+        "から"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pasangan untuk まで (sampai) adalah から (mulai/dari)."
+    },
+    {
+      "id": "bab-04-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "kosakata",
+      "prompt": "Apa arti dari 午後?",
+      "options": [
+        "Pagi (AM)",
+        "Siang/sore/malam (PM)",
+        "Kemarin",
+        "Setiap hari"
+      ],
+      "answerIndex": 1,
+      "explanation": "午後 (gogo) menunjukkan waktu setelah pukul 12 siang (PM)."
+    },
+    {
+      "id": "bab-04-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang menyatakan 'Kemarin saya tidak tidur pukul 10'.",
+      "options": [
+        "昨日10時に寝ません。",
+        "昨日10時に寝ませんでした。",
+        "昨日10時に寝ました。",
+        "昨日10時で寝ませんでした。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Keterangan 昨日 (kemarin) membutuhkan bentuk lampau; negatif lampau sopan adalah 寝ませんでした."
+    },
+    {
+      "id": "bab-04-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang benar.",
+      "meaningHint": "Setiap pagi saya bangun pukul 6.",
+      "tokens": [
+        "毎朝[まいあさ]",
+        "6時[ろくじ]",
+        "に",
+        "起[お]きます"
+      ],
+      "answerJp": "毎朝[まいあさ]6時[ろくじ]に起[お]きます。",
+      "answerRomaji": "Maiasa roku-ji ni okimasu.",
+      "explanation": "Letakkan keterangan waktu umum (毎朝) lalu jam spesifik diikuti partikel に sebelum kata kerja."
+    },
+    {
+      "id": "bab-04-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-04",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat tentang jam kerja.",
+      "meaningHint": "Bekerja dari pukul 9 sampai pukul 5.",
+      "tokens": [
+        "9時[くじ]",
+        "から",
+        "5時[ごじ]",
+        "まで",
+        "働[はたら]きます"
+      ],
+      "answerJp": "9時[くじ]から5時[ごじ]まで働[はたら]きます。",
+      "answerRomaji": "Ku-ji kara go-ji made hatarakimasu.",
+      "explanation": "Susunan rentang waktu adalah (waktu awal) から (waktu akhir) まで lalu kata kerja."
+    }
+  ]
+}

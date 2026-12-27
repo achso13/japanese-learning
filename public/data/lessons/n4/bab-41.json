@@ -1,0 +1,518 @@
+{
+  "id": "bab-41",
+  "number": 41,
+  "level": "N4",
+  "title": "Sopan Memberi & Menerima",
+  "titleJp": "授受表現（敬語）と依頼",
+  "summary": "Mempelajari ungkapan memberi dan menerima secara sopan (いただきます, くださいます, やります), menerima/memberi pertolongan (Vていただきます・くださいます), meminta tolong dengan sangat sopan (Vていただけませんか・くださいますか), serta menyampaikan pesan/perintah tak langsung dengan ように言います.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-41-v01",
+      "jp": "いただく",
+      "reading": "いただく",
+      "romaji": "itadaku",
+      "meaning": "menerima (merendah dari もらう)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "部長[ぶちょう]に 九州[きゅうしゅう]の お土産[みやげ]を いただきました。",
+        "romaji": "Buchou ni Kyuushuu no omiyage o itadakimashita.",
+        "meaning": "Saya menerima oleh-oleh Kyushu dari kepala departemen."
+      }
+    },
+    {
+      "id": "bab-41-v02",
+      "jp": "くださる",
+      "reading": "くださる",
+      "romaji": "kudasaru",
+      "meaning": "memberi kepada saya/kami (hormat dari くれる)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "先生[せんせい]が 詳[くわ]しい 資料[しりょう]を くださいました。",
+        "romaji": "Sensei ga kuwashii shiryou o kudasaimashita.",
+        "meaning": "Guru telah memberikan materi yang rinci kepada saya."
+      }
+    },
+    {
+      "id": "bab-41-v03",
+      "jp": "やる",
+      "reading": "やる",
+      "romaji": "yaru",
+      "meaning": "memberi (kepada bawahan, anak, hewan, tanaman)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "毎朝[まいあさ] 庭[にわ]の 花[はな]に 水[みず]を やります。",
+        "romaji": "Maiasa niwa no hana ni mizu o yarimasu.",
+        "meaning": "Setiap pagi saya menyiram air ke bunga di kebun."
+      }
+    },
+    {
+      "id": "bab-41-v04",
+      "jp": "預かる",
+      "reading": "あずかる",
+      "romaji": "azukaru",
+      "meaning": "menerima titipan; menjaga sementara",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "フロントで 荷物[にもつ]を 預[あず]かっていただきました。",
+        "romaji": "Furonto de nimotsu o azukatte itadakimashita.",
+        "meaning": "Barang saya berkenan dijaga sementara di resepsionis."
+      }
+    },
+    {
+      "id": "bab-41-v05",
+      "jp": "迎える",
+      "reading": "むかえる",
+      "romaji": "mukaeru",
+      "meaning": "menjemput; menyambut",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "山田[やまだ]さんが 空港[くうこう]まで 迎[むか]えに 来[き]てくださいました。",
+        "romaji": "Yamada-san ga kuukou made mukae ni kite kudasaimashita.",
+        "meaning": "Pak Yamada berkenan datang menjemput saya sampai ke bandara."
+      }
+    },
+    {
+      "id": "bab-41-v06",
+      "jp": "紹介する",
+      "reading": "しょうかいする",
+      "romaji": "shoukai suru",
+      "meaning": "memperkenalkan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "課長[かちょう]に 新[あたら]しい 取引先[とりひきさき]を 紹介[しょうかい]していただきました。",
+        "romaji": "Kachou ni atarashii torihikisaki o shoukai shite itadakimashita.",
+        "meaning": "Saya diperkenalkan kepada klien baru oleh kepala seksi."
+      }
+    },
+    {
+      "id": "bab-41-v07",
+      "jp": "案内する",
+      "reading": "あんないする",
+      "romaji": "annai suru",
+      "meaning": "memandu; mengantar keliling",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "工場[こうじょう]の 中[なか]を 丁寧[ていねい]に 案内[あんない]してくださいました。",
+        "romaji": "Koujou no naka o teinei ni annai shite kudasaimashita.",
+        "meaning": "Beliau berkenan memandu saya berkeliling pabrik dengan ramah."
+      }
+    },
+    {
+      "id": "bab-41-v08",
+      "jp": "説明する",
+      "reading": "せつめいする",
+      "romaji": "setsumei suru",
+      "meaning": "menjelaskan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "もう一度[いちど] ゆっくり 説明[せつめい]していただけませんか。",
+        "romaji": "Mou ichido yukkuri setsumei shite itadakemasen ka.",
+        "meaning": "Bisakah Anda berkenan menjelaskan sekali lagi secara perlahan?"
+      }
+    },
+    {
+      "id": "bab-41-v09",
+      "jp": "お祝い",
+      "reading": "おいわい",
+      "romaji": "oiwai",
+      "meaning": "hadiah ucapan selamat; perayaan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "結婚[けっこん]の お祝[いわ]いに お皿[さら]の セットを いただきました。",
+        "romaji": "Kekkon no oiwai ni osara no setto o itadakimashita.",
+        "meaning": "Saya menerima satu set piring sebagai hadiah pernikahan."
+      }
+    },
+    {
+      "id": "bab-41-v10",
+      "jp": "お土産",
+      "reading": "おみやげ",
+      "romaji": "omiyage",
+      "meaning": "oleh-oleh",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "社長[しゃちょう]から お土産[みやげ]の 抹茶[まっちゃ]クッキーを いただきました。",
+        "romaji": "Shachou kara omiyage no matcha kukkii o itadakimashita.",
+        "meaning": "Saya menerima kue kering matcha oleh-oleh dari direktur utama."
+      }
+    },
+    {
+      "id": "bab-41-v11",
+      "jp": "お見舞い",
+      "reading": "おみまい",
+      "romaji": "omimai",
+      "meaning": "hadiah menjenguk orang sakit",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "入院[にゅういん]した 友達[ともだち]に お見舞[みま]いを 持[も]って行[い]きました。",
+        "romaji": "Nyuuin shita tomodachi ni omimai o motte ikimashita.",
+        "meaning": "Saya membawa bingkisan jenguk untuk teman yang dirawat di rumah sakit."
+      }
+    },
+    {
+      "id": "bab-41-v12",
+      "jp": "部長",
+      "reading": "ぶちょう",
+      "romaji": "buchou",
+      "meaning": "kepala departemen",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "部長[ぶちょう]に 会議[かいぎ]へ 出席[しゅっせき]するように 言[い]われました。",
+        "romaji": "Buchou ni kaigi e shusseki suru you ni iwaremashita.",
+        "meaning": "Saya diminta kepala departemen untuk menghadiri rapat."
+      }
+    },
+    {
+      "id": "bab-41-v13",
+      "jp": "課長",
+      "reading": "かちょう",
+      "romaji": "kachou",
+      "meaning": "kepala seksi",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "課長[かちょう]が レポートの 間違[まちが]いを 直[なお]してくださいました。",
+        "romaji": "Kachou ga repooto no machigai o naoshite kudasaimashita.",
+        "meaning": "Kepala seksi berkenan memperbaiki kesalahan pada laporan saya."
+      }
+    },
+    {
+      "id": "bab-41-v14",
+      "jp": "社長",
+      "reading": "しゃちょう",
+      "romaji": "shachou",
+      "meaning": "direktur utama",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "社長[しゃちょう]は 社員[しゃいん]に 丁寧[ていねい]な 言葉[ことば]を 使[つか]います。",
+        "romaji": "Shachou wa shain ni teinei na kotoba o tsukaimasu.",
+        "meaning": "Direktur utama memakai bahasa yang sopan kepada para karyawan."
+      }
+    },
+    {
+      "id": "bab-41-v15",
+      "jp": "孫",
+      "reading": "まご",
+      "romaji": "mago",
+      "meaning": "cucu",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "祖父[そふ]は 孫[まご]に 絵本[えほん]を やりました。",
+        "romaji": "Sofu wa mago ni ehon o yarimashita.",
+        "meaning": "Kakek memberikan buku bergambar kepada cucunya."
+      }
+    },
+    {
+      "id": "bab-41-v16",
+      "jp": "ペット",
+      "reading": "ぺっと",
+      "romaji": "petto",
+      "meaning": "hewan peliharaan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "毎日[まいにち] 仕事[しごと]の 後[あと]で ペットに えさを やります。",
+        "romaji": "Mainichi shigoto no ato de petto ni esa o yarimasu.",
+        "meaning": "Setiap hari sepulang kerja saya memberi makan hewan peliharaan."
+      }
+    },
+    {
+      "id": "bab-41-v17",
+      "jp": "親切",
+      "reading": "しんせつ",
+      "romaji": "shinsetsu",
+      "meaning": "ramah; baik hati",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "駅員[えきいん]さんが 親切[しんせつ]に 道[みち]を 教[おし]えてくださいました。",
+        "romaji": "Ekiin-san ga shinsetsu ni michi o oshiete kudasaimashita.",
+        "meaning": "Petugas stasiun dengan ramah memberi tahu arah jalan kepada saya."
+      }
+    },
+    {
+      "id": "bab-41-v18",
+      "jp": "丁寧",
+      "reading": "ていねい",
+      "romaji": "teinei",
+      "meaning": "sopan; teliti",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "お客様[きゃくさま]には 丁寧[ていねい]に 話[はな]すようにしています。",
+        "romaji": "Okyakusama ni wa teinei ni hanasu you ni shite imasu.",
+        "meaning": "Saya berusaha berbicara dengan sopan kepada pelanggan."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-41-g1",
+      "title": "いただきます / くださいます / やります",
+      "formula": "私 は Atasan に N を いただきます | Atasan は 私 に N を くださいます | 私 は Bawahan/Hewan/Tanaman に N を やります",
+      "explanation": "Ini adalah versi tingkat sopan/hierarki dari もらいます, くれます, dan あげます. Gunakan いただきます saat menerima dari atasan/orang yang dihormati, くださいます saat atasan/orang yang dihormati memberi kepada kita, dan やります saat memberi kepada hewan, tanaman, atau orang yang jauh lebih muda/anak sendiri.",
+      "nuanceOrTrap": "Perhatikan bentuk ます dari くださる adalah くださいます (BUKAN くださります — akhiran る berubah tak beraturan menjadi い!). Selain itu, jangan pernah memakai やります untuk teman sebaya atau orang dewasa lain karena terdengar merendahkan; gunakan あげます.",
+      "examples": [
+        {
+          "jp": "私[わたし]は 部長[ぶちょう]に お土産[みやげ]を {{いただきました}}。",
+          "romaji": "Watashi wa buchou ni omiyage o itadakimashita.",
+          "meaning": "Saya menerima oleh-oleh dari kepala departemen."
+        },
+        {
+          "jp": "先生[せんせい]は 私[わたし]に 辞書[じしょ]を {{くださいました}}。",
+          "romaji": "Sensei wa watashi ni jisho o kudasaimashita.",
+          "meaning": "Guru telah memberi saya kamus."
+        },
+        {
+          "jp": "弟[おとうと]は 毎日[まいにち] 猫[ねこ]に ミルクを {{やっています}}。",
+          "romaji": "Otouto wa mainichi neko ni miruku o yatte imasu.",
+          "meaning": "Adik laki-laki setiap hari memberi susu kepada kucing."
+        }
+      ]
+    },
+    {
+      "id": "bab-41-g2",
+      "title": "Vて いただきます / くださいます / やります",
+      "formula": "Vて形 + いただきます / くださいます / やります",
+      "explanation": "Digunakan untuk menyatakan rasa terima kasih atas bantuan atau tindakan yang diberikan oleh orang yang dihormati (～ていただきます / ～てくださいます), atau tindakan kita kepada hewan/anak/tanaman (～てやります).",
+      "nuanceOrTrap": "Dengan ～ていただきます, subjeknya adalah penerima tindakan ('saya'), sedangkan pelaku ditandai に. Dengan ～てくださいます, subjeknya adalah pemberi tindakan (atasan/guru) yang ditandai が atau は.",
+      "examples": [
+        {
+          "jp": "田中[たなか]先生[せんせい]に 推薦状[すいせんじょう]を 書[か]い{{ていただきました}}。",
+          "romaji": "Tanaka-sensei ni suisenjou o kaite itadakimashita.",
+          "meaning": "Saya mendapat bantuan surat rekomendasi yang ditulis oleh Pak Guru Tanaka."
+        },
+        {
+          "jp": "山田[やまだ]課長[かちょう]が 駅[えき]まで 送[おく]っ{{てくださいました}}。",
+          "romaji": "Yamada kachou ga eki made okutte kudasaimashita.",
+          "meaning": "Kepala Seksi Yamada berkenan mengantar saya sampai stasiun."
+        }
+      ]
+    },
+    {
+      "id": "bab-41-g3",
+      "title": "Vて いただけませんか / くださいますか (Permintaan sangat sopan)",
+      "formula": "Vて形 + いただけませんか  /  Vて形 + くださいますか",
+      "explanation": "Pola permintaan yang jauh lebih sopan dibandingkan ～てください. Gunakan kepada atasan, guru, klien, atau orang yang baru dikenal ketika meminta bantuan.",
+      "nuanceOrTrap": "Tingkat kesopanan dari yang biasa ke paling sopan: Vてください ＜ Vてくれませんか ＜ Vてくださいますか ＜ Vていただけますか ＜ Vていただけませんか.",
+      "examples": [
+        {
+          "jp": "すみませんが、この 書類[しょるい]を チェックし{{ていただけませんか}}。",
+          "romaji": "Sumimasen ga, kono shorui o chekku shite itadakemasen ka.",
+          "meaning": "Permisi, apakah Anda berkenan memeriksa dokumen ini?"
+        },
+        {
+          "jp": "シャッターを 押[お]し{{てくださいますか}}。",
+          "romaji": "Shattaa o oshite kudasaimasu ka.",
+          "meaning": "Bersediakah Anda menekan tombol kamera untuk saya?"
+        }
+      ]
+    },
+    {
+      "id": "bab-41-g4",
+      "title": "V辞書形 / Vない形 ように 言います・伝えます",
+      "formula": "Pesan (V辞書形 / Vない形) + ように + 言います / 伝えます",
+      "explanation": "Digunakan untuk menyampaikan ulang perintah, imbauan, atau pesan kepada orang ketiga secara tidak langsung. Diartikan 'mengatakan/berpesan supaya (melakukan/tidak melakukan) ...'.",
+      "nuanceOrTrap": "Jangan tertukar dengan ～と言いました (mengutip pernyataan fakta). Untuk perintah atau saran tak langsung seperti 'Diminta untuk hadir tepat waktu', selalu gunakan ～ように言いました / 伝えてください.",
+      "examples": [
+        {
+          "jp": "課長[かちょう]は 明日[あした] 九時[くじ]に 集[あつ]まる{{ように 言[い]いました}}。",
+          "romaji": "Kachou wa ashita kuji ni atsumaru you ni iimashita.",
+          "meaning": "Kepala seksi berpesan agar besok berkumpul jam 9."
+        },
+        {
+          "jp": "鈴木[すずき]さんに 書類[しょるい]を 忘[わす]れない{{ように 伝[つた]えて}}いただけませんか。",
+          "romaji": "Suzuki-san ni shorui o wasurenai you ni tsutaete itadakemasen ka.",
+          "meaning": "Bisakah Anda berkenan menyampaikan kepada Suzuki agar tidak lupa dokumennya?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Bantuan dari Kepala Seksi di Kantor",
+    "context": "Hendra mengucapkan terima kasih kepada Kepala Seksi Yamada yang telah membantunya dan menitipkan pesan untuk rekan kerjanya.",
+    "lines": [
+      {
+        "speaker": "Hendra",
+        "jp": "山田[やまだ]課長[かちょう]、先[さき]ほどは お客様[きゃくさま]を 案内[あんない]してくださって、本当[ほんとう]にありがとうございました。",
+        "romaji": "Yamada kachou, sakihodo wa okyakusama o annai shite kudasatte, hontou ni arigatou gozaimashita.",
+        "meaning": "Pak Yamada, terima kasih banyak karena tadi sudah berkenan memandu tamu."
+      },
+      {
+        "speaker": "Yamada",
+        "jp": "いいえ、どういたしまして。ヘンドラさんからも お土産[みやげ]を いただきましたね。ごちそうさまでした。",
+        "romaji": "Iie, dou itashimashite. Hendora-san kara mo omiyage o itadakimashita ne. Gochisousama deshita.",
+        "meaning": "Tidak masalah, sama-sama. Saya juga menerima oleh-oleh dari Hendra ya. Terima kasih makanannya."
+      },
+      {
+        "speaker": "Hendra",
+        "jp": "お口[くち]に 合[あ]って よかったです。ところで、この 契約書[けいやくしょ]の 漢字[かんじ]を チェックしていただけませんか。",
+        "romaji": "Okuchi ni atte yokatta desu. Tokoro de, kono keiyakusho no kanji o chekku shite itadakemasen ka.",
+        "meaning": "Syukurlah kalau cocok dengan selera Bapak. Ngomong-ngomong, apakah Bapak berkenan memeriksa kanji di surat kontrak ini?"
+      },
+      {
+        "speaker": "Yamada",
+        "jp": "ええ、いいですよ。今[いま] すぐ 見[み]ますね。あ、この 漢字[かんじ]は 違[ちが]いますよ。",
+        "romaji": "Ee, ii desu yo. Ima sugu mimasu ne. A, kono kanji wa chigaimasu yo.",
+        "meaning": "Ya, boleh. Saya lihat sekarang ya. Oh, kanji ini keliru."
+      },
+      {
+        "speaker": "Hendra",
+        "jp": "直[なお]していただいて 助[たす]かりました！あと、鈴木[すずき]さんに 午後[ごご]三時[さんじ]の 会議室[かいぎしつ]が Bに変更[へんこう]になったと 伝[つた]えておきます。",
+        "romaji": "Naoshite itadaite tasukarimashita! Ato, Suzuki-san ni gogo san-ji no kaigishitsu ga bii ni henkou ni natta to tsutaete okimasu.",
+        "meaning": "Sangat terbantu Bapak koreksi! Lalu, saya akan menyampaikan ke Suzuki bahwa ruang rapat jam 3 sore berubah ke ruang B."
+      },
+      {
+        "speaker": "Yamada",
+        "jp": "ありがとう。それと、資料[しりょう]を 忘[わす]れずに 持[も]ってくるように 伝[つた]えてください。",
+        "romaji": "Arigatou. Sore to, shiryou o wasurezu ni motte kuru you ni tsutaete kudasai.",
+        "meaning": "Terima kasih. Selain itu, tolong sampaikan supaya membawa materinya jangan sampai lupa."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-41-mc1",
+      "question": "Pilih bentuk yang tepat: 「社長は 私に 本を (　　)。」",
+      "options": [
+        "いただきました",
+        "くださりました",
+        "やりました",
+        "くださいました"
+      ],
+      "answerIndex": 3,
+      "explanation": "Subjek pemberi adalah 社長 (atasan) yang memberi kepada saya, sehingga gunakan くださる → bentuk lampau sopan くださいました (bukan くださりました)."
+    },
+    {
+      "id": "bab-41-mc2",
+      "question": "Pilih ungkapan paling tepat untuk meminta bos mengecek email Anda dengan sangat sopan.",
+      "options": [
+        "メールを 見ていただけませんか。",
+        "メールを 見てくださいませんか。",
+        "メールを 見てやりませんか。",
+        "メールを 見てあげませんか。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vていただけませんか adalah bentuk permintaan yang sangat sopan dan tepat digunakan kepada atasan."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-41-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「お見舞い」?",
+      "options": [
+        "おいわい",
+        "おみまい",
+        "おみやげ",
+        "おてつだい"
+      ],
+      "answerIndex": 1,
+      "explanation": "お見舞い dibaca おみまい (omimai), yaitu hadiah atau kunjungan untuk menjenguk orang sakit."
+    },
+    {
+      "id": "bab-41-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "kosakata",
+      "prompt": "Dalam situasi mana kata kerja 「やる」 tepat digunakan untuk arti 'memberi'?",
+      "options": [
+        "Memberi hadiah kepada direktur perusahaan",
+        "Memberi buku kepada guru universitas",
+        "Memberi air kepada tanaman atau makanan kepada hewan peliharaan",
+        "Menerima surat rekomendasi dari atasan"
+      ],
+      "answerIndex": 2,
+      "explanation": "やる digunakan saat memberi ke bawah hierarki seperti hewan peliharaan, tanaman, atau anak kecil."
+    },
+    {
+      "id": "bab-41-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya mendapat bantuan dari Pak Guru berupa penjelasan peta'.",
+      "options": [
+        "私は 先生に 地図を 説明して くださいました。",
+        "私は 先生に 地図を 説明して やりました。",
+        "先生は 私に 地図を 説明して いただきました。",
+        "私は 先生に 地図を 説明して いただきました。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Saat subjek adalah 私 (penerima) dan pelaku adalah 先生に, gunakan Vていただきました."
+    },
+    {
+      "id": "bab-41-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat penyampaian pesan: 「受付で 名前を 書く (　　) 言われました。」",
+      "promptJp": "受付[うけつけ]で 名前[なまえ]を 書[か]く (　　) 言[い]われました。",
+      "promptRomaji": "Uketsuke de namae o kaku (  ) iwaremashita.",
+      "options": [
+        "ように",
+        "そうに",
+        "ために",
+        "ことに"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk menyampaikan instruksi atau perintah tak langsung, gunakan V辞書形/Vない形 + ように 言います/言われました."
+    },
+    {
+      "id": "bab-41-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "tata-bahasa",
+      "prompt": "Kalimat mana yang paling sopan saat meminta orang asing meminjamkan pulpen?",
+      "options": [
+        "ペンを 貸してください。",
+        "ペンを 貸していただけませんか。",
+        "ペンを 貸してあげませんか。",
+        "ペンを 貸してくれる？"
+      ],
+      "answerIndex": 1,
+      "explanation": "Vていただけませんか merupakan cara paling sopan untuk meminta bantuan kepada orang lain yang belum dikenal atau atasan."
+    },
+    {
+      "id": "bab-41-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Kepala seksi berkenan mengantar saya ke stasiun.",
+      "tokens": [
+        "課長[かちょう]が",
+        "私[わたし]を",
+        "駅[えき]まで",
+        "送[おく]って",
+        "くださいました。"
+      ],
+      "answerJp": "課長[かちょう]が 私[わたし]を 駅[えき]まで 送[おく]って くださいました。",
+      "answerRomaji": "Kachou ga watashi o eki made okutte kudasaimashita.",
+      "explanation": "Pemberi bantuan (課長が) + penerima (私を) + tujuan (駅まで) + Vてくださる (送ってくださいました)."
+    },
+    {
+      "id": "bab-41-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-41",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Tolong sampaikan kepada Budi supaya tidak terlambat.",
+      "tokens": [
+        "ブディさんに",
+        "遅刻[ちこく]しない",
+        "ように",
+        "伝[つた]えて",
+        "ください。"
+      ],
+      "answerJp": "ブディさんに 遅刻[ちこく]しない ように 伝[つた]えて ください。",
+      "answerRomaji": "Budi-san ni chikoku shinai you ni tsutaete kudasai.",
+      "explanation": "Pesan negatif tak langsung: Penerima pesan に + Vない形 + ように + 伝えてください."
+    }
+  ]
+}

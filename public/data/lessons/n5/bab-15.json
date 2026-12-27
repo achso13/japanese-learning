@@ -1,0 +1,538 @@
+{
+  "id": "bab-15",
+  "number": 15,
+  "level": "N5",
+  "title": "Izin, Larangan & Keadaan",
+  "titleJp": "許可・禁止・状態",
+  "summary": "Belajar meminta dan memberi izin (～てもいいです), menyatakan larangan (～てはいけません), serta memakai bentuk ～ています untuk menjelaskan status, profesi, dan tempat tinggal.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-15-v01",
+      "jp": "立[た]ちます",
+      "reading": "たちます",
+      "romaji": "tachimasu",
+      "meaning": "berdiri",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "ここに 立[た]っても いいですか。",
+        "romaji": "Koko ni tatte mo ii desu ka.",
+        "meaning": "Bolehkah saya berdiri di sini?"
+      }
+    },
+    {
+      "id": "bab-15-v02",
+      "jp": "座[すわ]ります",
+      "reading": "すわります",
+      "romaji": "suwarimasu",
+      "meaning": "duduk",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "どうぞ ここに 座[すわ]って ください。",
+        "romaji": "Douzo koko ni suwatte kudasai.",
+        "meaning": "Silakan duduk di sini."
+      }
+    },
+    {
+      "id": "bab-15-v03",
+      "jp": "置[お]きます",
+      "reading": "おきます",
+      "romaji": "okimasu",
+      "meaning": "meletakkan / menaruh",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "かばんを 机[つくえ]の 下[した]に 置[お]いて ください。",
+        "romaji": "Kaban o tsukue no shita ni oite kudasai.",
+        "meaning": "Tolong letakkan tas di bawah meja."
+      }
+    },
+    {
+      "id": "bab-15-v04",
+      "jp": "作[つく]ります",
+      "reading": "つくります",
+      "romaji": "tsukurimasu",
+      "meaning": "membuat / memproduksi",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "この 工場[こうじょう]は 車[くるま]の 部品[ぶひん]を 作[つく]って います。",
+        "romaji": "Kono koujou wa kuruma no buhin o tsukutte imasu.",
+        "meaning": "Pabrik ini memproduksi suku cadang mobil."
+      }
+    },
+    {
+      "id": "bab-15-v05",
+      "jp": "売[う]ります",
+      "reading": "うります",
+      "romaji": "urimasu",
+      "meaning": "menjual",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "あの 店[みせ]は 安[やす]い パンを 売[う]って います。",
+        "romaji": "Ano mise wa yasui pan o utte imasu.",
+        "meaning": "Toko itu menjual roti murah."
+      }
+    },
+    {
+      "id": "bab-15-v06",
+      "jp": "知[し]ります",
+      "reading": "しります",
+      "romaji": "shirimasu",
+      "meaning": "mengetahui / mengenal",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "鈴木[すずき]さんの 電話番号[でんわばんごう]を 知[し]って いますか。",
+        "romaji": "Suzuki-san no denwa bangou o shitte imasu ka.",
+        "meaning": "Apakah kamu tahu nomor telepon Suzuki?"
+      }
+    },
+    {
+      "id": "bab-15-v07",
+      "jp": "住[す]みます",
+      "reading": "すみます",
+      "romaji": "sumimasu",
+      "meaning": "tinggal / bermukim",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "私[わたし]は 今[いま] 大阪[おおさか]に 住[す]んで います。",
+        "romaji": "Watashi wa ima Oosaka ni sunde imasu.",
+        "meaning": "Saya sekarang tinggal di Osaka."
+      }
+    },
+    {
+      "id": "bab-15-v08",
+      "jp": "働[はたら]きます",
+      "reading": "はたらきます",
+      "romaji": "hatarakimasu",
+      "meaning": "bekerja",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "兄[あに]は 銀行[ぎんこう]で 働[はたら]いて います。",
+        "romaji": "Ani wa ginkou de hataraite imasu.",
+        "meaning": "Kakak laki-laki saya bekerja di bank."
+      }
+    },
+    {
+      "id": "bab-15-v09",
+      "jp": "研究[けんきゅう]します",
+      "reading": "けんきゅうします",
+      "romaji": "kenkyuu shimasu",
+      "meaning": "meneliti",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "大学[だいがく]で 日本[にほん]の 経済[けいざい]を 研究[けんきゅう]して います。",
+        "romaji": "Daigaku de Nihon no keizai o kenkyuu shite imasu.",
+        "meaning": "Saya sedang meneliti ekonomi Jepang di universitas."
+      }
+    },
+    {
+      "id": "bab-15-v10",
+      "jp": "結婚[けっこん]します",
+      "reading": "けっこんします",
+      "romaji": "kekkon shimasu",
+      "meaning": "menikah",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "姉[あね]は 去年[きょねん] 結婚[けっこん]して、今[いま] 名古屋[なごや]に います。",
+        "romaji": "Ane wa kyonen kekkon shite, ima Nagoya ni imasu.",
+        "meaning": "Kakak perempuan saya menikah tahun lalu dan sekarang berada di Nagoya."
+      }
+    },
+    {
+      "id": "bab-15-v11",
+      "jp": "写真[しゃしん]",
+      "reading": "しゃしん",
+      "romaji": "shashin",
+      "meaning": "foto",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ここで 写真[しゃしん]を 撮[と]っては いけません。",
+        "romaji": "Koko de shashin o totte wa ikemasen.",
+        "meaning": "Di sini dilarang mengambil foto."
+      }
+    },
+    {
+      "id": "bab-15-v12",
+      "jp": "規則[きそく]",
+      "reading": "きそく",
+      "romaji": "kisoku",
+      "meaning": "peraturan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "図書館[としょかん]の 規則[きそく]を 守[まも]って ください。",
+        "romaji": "Toshokan no kisoku o mamotte kudasai.",
+        "meaning": "Tolong patuhi peraturan perpustakaan."
+      }
+    },
+    {
+      "id": "bab-15-v13",
+      "jp": "禁煙[きんえん]",
+      "reading": "きんえん",
+      "romaji": "kin'en",
+      "meaning": "dilarang merokok",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この 建物[たてもの]の 中[なか]は 禁煙[きんえん]です。",
+        "romaji": "Kono tatemono no naka wa kin'en desu.",
+        "meaning": "Di dalam gedung ini dilarang merokok."
+      }
+    },
+    {
+      "id": "bab-15-v14",
+      "jp": "駐車場[ちゅうしゃじょう]",
+      "reading": "ちゅうしゃじょう",
+      "romaji": "chuushajou",
+      "meaning": "tempat parkir",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この 駐車場[ちゅうしゃじょう]に 車[くるま]を 置[お]いても いいですか。",
+        "romaji": "Kono chuushajou ni kuruma o oite mo ii desu ka.",
+        "meaning": "Bolehkah memarkir mobil di tempat parkir ini?"
+      }
+    },
+    {
+      "id": "bab-15-v15",
+      "jp": "病院[びょういん]",
+      "reading": "びょういん",
+      "romaji": "byouin",
+      "meaning": "rumah sakit",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "病院[びょういん]の 中[なか]で 走[はし]っては いけません。",
+        "romaji": "Byouin no naka de hashitte wa ikemasen.",
+        "meaning": "Di dalam rumah sakit tidak boleh berlari."
+      }
+    },
+    {
+      "id": "bab-15-v16",
+      "jp": "独身[どくしん]",
+      "reading": "どくしん",
+      "romaji": "dokushin",
+      "meaning": "lajang / belum menikah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "弟[おとうと]は まだ 独身[どくしん]です。",
+        "romaji": "Otouto wa mada dokushin desu.",
+        "meaning": "Adik laki-laki saya masih lajang."
+      }
+    },
+    {
+      "id": "bab-15-v17",
+      "jp": "資料[しりょう]",
+      "reading": "しりょう",
+      "romaji": "shiryou",
+      "meaning": "dokumen / materi referensi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この 資料[しりょう]を コピーしても いいですか。",
+        "romaji": "Kono shiryou o kopii shite mo ii desu ka.",
+        "meaning": "Bolehkah saya memfotokopi dokumen ini?"
+      }
+    },
+    {
+      "id": "bab-15-v18",
+      "jp": "製品[せいひん]",
+      "reading": "せいひん",
+      "romaji": "seihin",
+      "meaning": "produk",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あちらで 新[あたら]しい 製品[せいひん]を 売[う]って います。",
+        "romaji": "Achira de atarashii seihin o utte imasu.",
+        "meaning": "Di sebelah sana sedang dijual produk baru."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-15-g1",
+      "title": "Meminta & Memberi Izin: Vて + もいいです",
+      "formula": "Kata Kerja (bentuk て) + も いいです / も いいですか",
+      "explanation": "Pola ～てもいいです dipakai untuk memberi izin ('boleh ...'). Bila diubah menjadi pertanyaan (～てもいいですか), artinya menjadi permintaan izin yang sopan ('bolehkah saya ...?').",
+      "nuanceOrTrap": "Jika ingin menjawab 'ya, silakan', ucapkan はい、いいですよ atau はい、どうぞ. Jika menolak, hindari mengatakan langsung ～てはいけません kepada teman atau atasan; lebih sopan menjawab すみません、ちょっと...",
+      "examples": [
+        {
+          "jp": "ここに 座[すわ]って{{も いいですか}}。",
+          "romaji": "Koko ni suwatte mo ii desu ka.",
+          "meaning": "Bolehkah saya duduk di sini?"
+        },
+        {
+          "jp": "辞書[じしょ]を 使[つか]って{{も いいです}}。",
+          "romaji": "Jisho o tsukatte mo ii desu.",
+          "meaning": "Anda boleh menggunakan kamus."
+        },
+        {
+          "jp": "写真[しゃしん]を 撮[と]って{{も いいですか}}。",
+          "romaji": "Shashin o totte mo ii desu ka.",
+          "meaning": "Bolehkah saya mengambil foto?"
+        }
+      ]
+    },
+    {
+      "id": "bab-15-g2",
+      "title": "Menyatakan Larangan: Vて + はいけません",
+      "formula": "Kata Kerja (bentuk て) + は いけません",
+      "explanation": "Gunakan ～てはいけません untuk menyatakan peraturan atau larangan ('tidak boleh ...' / 'dilarang ...'). Perhatikan bahwa partikel は di sini dibaca 'wa'.",
+      "nuanceOrTrap": "Dalam percakapan biasa dengan orang yang dihormati, pola ini terasa cukup tegas. Umumnya dipakai untuk aturan tertulis, tanda peringatan, atau nasihat kepada anak/bawahan.",
+      "examples": [
+        {
+          "jp": "ここで たばこを 吸[す]って{{は いけません}}。",
+          "romaji": "Koko de tabako o sutte wa ikemasen.",
+          "meaning": "Di sini tidak boleh merokok."
+        },
+        {
+          "jp": "試験[しけん]の 時[とき]、スマホを 見[み]て{{は いけません}}。",
+          "romaji": "Shiken no toki, sumaho o mite wa ikemasen.",
+          "meaning": "Saat ujian tidak boleh melihat ponsel."
+        },
+        {
+          "jp": "ここへ 入[はい]って{{は いけません}}。",
+          "romaji": "Koko e haitte wa ikemasen.",
+          "meaning": "Dilarang masuk ke sini."
+        }
+      ]
+    },
+    {
+      "id": "bab-15-g3",
+      "title": "Status, Profesi & Tempat Tinggal: Vて + います",
+      "formula": "Kata Kerja (bentuk て) + います",
+      "explanation": "Selain aksi yang sedang berlangsung (Bab 14), ～ています juga menyatakan keadaan tetap akibat peristiwa masa lalu, seperti status pernikahan (結婚しています), kepemilikan (持っています), tempat tinggal (住んでいます), serta pekerjaan atau usaha (働いています, 売っています).",
+      "nuanceOrTrap": "Perhatikan partikel tempat tinggal: 住んでいます selalu berpasangan dengan に (東京に住んでいます), bukan で! Sedangkan 働いています memakai で (会社で働いています).",
+      "examples": [
+        {
+          "jp": "私[わたし]は 家族[かぞく]と バンドンに {{住[す]んで います}}。",
+          "romaji": "Watashi wa kazoku to Bandon ni sunde imasu.",
+          "meaning": "Saya tinggal di Bandung bersama keluarga."
+        },
+        {
+          "jp": "兄[あに]は もう {{結婚[けっこん]して います}}。",
+          "romaji": "Ani wa mou kekkon shite imasu.",
+          "meaning": "Kakak laki-laki saya sudah menikah."
+        },
+        {
+          "jp": "田中[たなか]さんは 病院[びょういん]で {{働[はたら]いて います}}。",
+          "romaji": "Tanaka-san wa byouin de hataraite imasu.",
+          "meaning": "Tanaka bekerja di rumah sakit."
+        }
+      ]
+    },
+    {
+      "id": "bab-15-g4",
+      "title": "Jebakan Penting: 知っています vs 知りません",
+      "formula": "Positif: 知って います | Negatif: 知りません",
+      "explanation": "Kata kerja 知ります (mengetahui) digunakan dalam bentuk 知っています saat Anda sudah tahu atau kenal. Namun, saat mengatakan 'tidak tahu / tidak kenal', gunakan bentuk negatif sederhana 知りません.",
+      "nuanceOrTrap": "Jangan pernah berkata 知っていません! Bentuk negatif standar untuk 'tidak tahu' selalu 知りません (dengan objek ditandai を).",
+      "examples": [
+        {
+          "jp": "はい、その 店[みせ]の 場所[ばしょ]を {{知[し]って います}}。",
+          "romaji": "Hai, sono mise no basho o shitte imasu.",
+          "meaning": "Ya, saya tahu lokasi toko itu."
+        },
+        {
+          "jp": "いいえ、電話番号[でんわばんごう]は {{知[し]りません}}。",
+          "romaji": "Iie, denwa bangou wa shirimasen.",
+          "meaning": "Tidak, saya tidak tahu nomor teleponnya."
+        },
+        {
+          "jp": "あの 先生[せんせい]を {{知[し]って いますか}}。 — いいえ、{{知[し]りません}}。",
+          "romaji": "Ano sensei o shitte imasu ka. - Iie, shirimasen.",
+          "meaning": "Apakah Anda mengenal guru itu? — Tidak, saya tidak kenal."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Aturan di Ruang Pameran",
+    "context": "Rina mengunjungi ruang pameran desain bersama temannya, dan bertanya kepada petugas Suzuki mengenai aturan di dalam ruangan.",
+    "lines": [
+      {
+        "speaker": "リナ",
+        "jp": "すみません、ここで 写真[しゃしん]を 撮[と]っても いいですか。",
+        "romaji": "Sumimasen, koko de shashin o totte mo ii desu ka.",
+        "meaning": "Permisi, bolehkah saya mengambil foto di sini?"
+      },
+      {
+        "speaker": "鈴木[すずき]",
+        "jp": "申[もう]し訳[わけ]ありませんが、写真[しゃしん]を 撮[と]っては いけません。",
+        "romaji": "Moushiwake arimasen ga, shashin o totte wa ikemasen.",
+        "meaning": "Mohon maaf, di sini tidak boleh mengambil foto."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "わかりました。あの、この 資料[しりょう]は 持[も]って 帰[かえ]っても いいですか。",
+        "romaji": "Wakarimashita. Ano, kono shiryou wa motte kaette mo ii desu ka.",
+        "meaning": "Baik. Anu, apakah dokumen ini boleh saya bawa pulang?"
+      },
+      {
+        "speaker": "鈴木[すずき]",
+        "jp": "はい、どうぞ。無料[むりょう]ですから、お持[も]ちください。リナさんは お住[す]まいは どちらですか。",
+        "romaji": "Hai, douzo. Muryou desu kara, omochi kudasai. Rina-san wa osumai wa dochira desu ka.",
+        "meaning": "Ya, silakan. Gratis, jadi silakan ambil. Kalau Rina tinggalnya di mana?"
+      },
+      {
+        "speaker": "リナ",
+        "jp": "京都[きょうと]に 住[す]んで います。デザイン会社[がいしゃ]で 働[はたら]いて います。",
+        "romaji": "Kyouto ni sunde imasu. Dezain gaisha de hataraite imasu.",
+        "meaning": "Saya tinggal di Kyoto. Saya bekerja di perusahaan desain."
+      },
+      {
+        "speaker": "鈴木[すずき]",
+        "jp": "そうなんですね。ぜひ ゆっくり 見[み]て ください。",
+        "romaji": "Sou nan desu ne. Zehi yukkuri mite kudasai.",
+        "meaning": "Begitu ya. Silakan lihat-lihat dengan santai."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-15-mc1",
+      "question": "Jawaban negatif yang benar untuk pertanyaan 住所を知っていますか adalah...",
+      "options": [
+        "いいえ、知っていません。",
+        "いいえ、知りません。",
+        "いいえ、知らなくてもいいです。",
+        "いいえ、知ってはいけません。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lawan bentuk positif 知っています (tahu) adalah 知りません (tidak tahu), bukan 知っていません."
+    },
+    {
+      "id": "bab-15-mc2",
+      "question": "Pilih kalimat yang menyatakan larangan parkir di depan rumah sakit.",
+      "options": [
+        "病院の前に車を置いてもいいです。",
+        "病院の前に車を置いてください。",
+        "病院の前に車を置いてはいけません。",
+        "病院の前に車を置いています。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pola larangan ('tidak boleh / dilarang') menggunakan Vて + はいけません."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-15-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat izin berikut dengan akhiran yang tepat.",
+      "promptJp": "この ペンを 使[つか]って（　）。",
+      "promptRomaji": "Kono pen o tsukatte ( ).",
+      "options": [
+        "くださいですか",
+        "は いけませんか",
+        "から 行[い]きますか",
+        "も いいですか"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk meminta izin dengan sopan, gunakan pola Vて + もいいですか."
+    },
+    {
+      "id": "bab-15-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel tempat yang benar untuk kata kerja 住[す]んで います.",
+      "promptJp": "私[わたし]の 家族[かぞく]は 福岡[ふくおか]（　） 住[す]んで います。",
+      "promptRomaji": "Watashi no kazoku wa Fukuoka ( ) sunde imasu.",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata kerja 住んでいます (tinggal) selalu berpasangan dengan partikel に untuk menandai tempat tinggal."
+    },
+    {
+      "id": "bab-15-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada pada kalimat berikut?",
+      "promptJp": "ここは 禁煙 ですから、すわないで ください。",
+      "promptRomaji": "Koko wa ___ desu kara, suwanaide kudasai.",
+      "options": [
+        "けっこん",
+        "きんえん",
+        "きそく",
+        "どくしん"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kanji 禁煙 dibaca きんえん dan memiliki arti 'dilarang merokok'."
+    },
+    {
+      "id": "bab-15-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 独身[どくしん]?",
+      "options": [
+        "Sudah menikah",
+        "Bekerja paruh waktu",
+        "Lajang / belum menikah",
+        "Sedang meneliti"
+      ],
+      "answerIndex": 2,
+      "explanation": "独身 (どくしん) berarti lajang atau belum menikah. Menikah adalah 結婚します."
+    },
+    {
+      "id": "bab-15-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "kosakata",
+      "prompt": "Pilih kata kerja yang paling tepat untuk mengisi bagian kosong.",
+      "promptJp": "あの デパートは いい 服[ふく]を （　） います。",
+      "promptRomaji": "Ano depaato wa ii fuku o ( ) imasu.",
+      "options": [
+        "立[た]って",
+        "住[す]んで",
+        "座[すわ]って",
+        "売[う]って"
+      ],
+      "answerIndex": 3,
+      "explanation": "売っています berarti 'menjual' (sebagai usaha/kegiatan tetap toko tersebut)."
+    },
+    {
+      "id": "bab-15-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Di sini tidak boleh mengambil foto.",
+      "tokens": [
+        "ここで",
+        "写真[しゃしん]を",
+        "撮[と]っては",
+        "いけません"
+      ],
+      "answerJp": "ここで写真[しゃしん]を撮[と]ってはいけません。",
+      "answerRomaji": "Koko de shashin o totte wa ikemasen.",
+      "explanation": "Pola larangan: lokasi で + objek を + Vては + いけません."
+    },
+    {
+      "id": "bab-15-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-15",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Kakak bekerja di sebuah rumah sakit besar.",
+      "tokens": [
+        "兄[あに]は",
+        "大[おお]きい",
+        "病院[びょういん]で",
+        "働[はたら]いて",
+        "います"
+      ],
+      "answerJp": "兄[あに]は大[おお]きい病院[びょういん]で働[はたら]いています。",
+      "answerRomaji": "Ani wa ookii byouin de hataraite imasu.",
+      "explanation": "Tempat bekerja ditandai dengan で, diikuti kata kerja 働いています untuk menyatakan profesi/aktivitas rutin."
+    }
+  ]
+}

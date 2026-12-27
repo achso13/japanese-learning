@@ -1,0 +1,507 @@
+{
+  "id": "bab-24",
+  "number": 24,
+  "level": "N5",
+  "title": "Memberi & Menerima Bantuan",
+  "titleJp": "授受表現[じゅじゅひょうげん]",
+  "summary": "Menguasai ungkapan memberi dan menerima tindakan/bantuan dalam bahasa Jepang: くれます, Vてあげます, Vてもらいます, serta Vてくれます beserta arah subjek dan partikelnya yang tepat.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-24-v01",
+      "jp": "くれます",
+      "reading": "くれます",
+      "romaji": "kuremasu",
+      "meaning": "memberi (kepada saya atau keluarga saya)",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "母[はは]が私[わたし]に新[あたら]しい辞書[じしょ]を{{くれました}}。",
+        "romaji": "Haha ga watashi ni atarashii jisho o kuremashita.",
+        "meaning": "Ibu memberi saya kamus baru."
+      }
+    },
+    {
+      "id": "bab-24-v02",
+      "jp": "連[つ]れていきます",
+      "reading": "つれていきます",
+      "romaji": "tsurete ikimasu",
+      "meaning": "mengajak / membawa pergi (orang)",
+      "pos": "Frasa kata kerja",
+      "example": {
+        "jp": "友達[ともだち]が私[わたし]を京都[きょうと]へ{{連[つ]れていって}}くれました。",
+        "romaji": "Tomodachi ga watashi o Kyouto e tsurete itte kuremashita.",
+        "meaning": "Teman mengajak saya pergi ke Kyoto."
+      }
+    },
+    {
+      "id": "bab-24-v03",
+      "jp": "連[つ]れてきます",
+      "reading": "つれてきます",
+      "romaji": "tsurete kimasu",
+      "meaning": "mengajak / membawa datang (orang)",
+      "pos": "Frasa kata kerja",
+      "example": {
+        "jp": "今度[こんど]の日曜日[にちようび]、妹[いもうと]をパーティーに{{連[つ]れてきます}}。",
+        "romaji": "Kondo no nichiyoubi, imouto o paatii ni tsurete kimasu.",
+        "meaning": "Hari Minggu nanti saya akan membawa adik perempuan ke pesta."
+      }
+    },
+    {
+      "id": "bab-24-v04",
+      "jp": "送[おく]ります",
+      "reading": "おくります",
+      "romaji": "okurimasu",
+      "meaning": "mengantar (orang sampai tujuan) / mengirim",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "雨[あめ]だったので、部長[ぶちょう]が駅[えき]まで車[くるま]で{{送[おく]って}}くれました。",
+        "romaji": "Ame datta node, buchou ga eki made kuruma de okutte kuremashita.",
+        "meaning": "Karena hujan, kepala bagian mengantar saya ke stasiun dengan mobil."
+      }
+    },
+    {
+      "id": "bab-24-v05",
+      "jp": "紹介[しょうかい]します",
+      "reading": "しょうかいします",
+      "romaji": "shoukai shimasu",
+      "meaning": "memperkenalkan",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "佐藤[さとう]さんに日本[にほん]の先生[せんせい]を{{紹介[しょうかい]して}}もらいました。",
+        "romaji": "Satou-san ni Nihon no sensei o shoukai shite moraimashita.",
+        "meaning": "Saya diperkenalkan kepada guru Jepang oleh Sato-san."
+      }
+    },
+    {
+      "id": "bab-24-v06",
+      "jp": "案内[あんない]します",
+      "reading": "あんないします",
+      "romaji": "annai shimasu",
+      "meaning": "memandu, mengajak berkeliling",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "私[わたし]が新[あたら]しい町[まち]を{{案内[あんない]して}}あげますよ。",
+        "romaji": "Watashi ga atarashii machi o annai shite agemasu yo.",
+        "meaning": "Saya akan memandu kamu berkeliling kota baru."
+      }
+    },
+    {
+      "id": "bab-24-v07",
+      "jp": "説明[せつめい]します",
+      "reading": "せつめいします",
+      "romaji": "setsumei shimasu",
+      "meaning": "menjelaskan, menerangkan",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "先輩[せんぱい]が使[つか]い方[かた]をていねいに{{説明[せつめい]して}}くれました。",
+        "romaji": "Senpai ga tsukaikata o teinei ni setsumei shite kuremashita.",
+        "meaning": "Senior menjelaskan cara pakainya dengan saksama kepada saya."
+      }
+    },
+    {
+      "id": "bab-24-v08",
+      "jp": "準備[じゅんび]します",
+      "reading": "じゅんびします",
+      "romaji": "junbi shimasu",
+      "meaning": "mempersiapkan",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "みんなが会議[かいぎ]の資料[しりょう]を{{準備[じゅんび]して}}くれました。",
+        "romaji": "Minna ga kaigi no shiryou o junbi shite kuremashita.",
+        "meaning": "Semua orang membantu menyiapkan materi rapat untuk saya."
+      }
+    },
+    {
+      "id": "bab-24-v09",
+      "jp": "修理[しゅうり]します",
+      "reading": "しゅうりします",
+      "romaji": "shuuri shimasu",
+      "meaning": "memperbaiki",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "父[ちち]に自転車[じてんしゃ]を{{修理[しゅうり]して}}もらいました。",
+        "romaji": "Chichi ni jitensha o shuuri shite moraimashita.",
+        "meaning": "Sepeda saya diperbaiki oleh ayah."
+      }
+    },
+    {
+      "id": "bab-24-v10",
+      "jp": "運[はこ]びます",
+      "reading": "はこびます",
+      "romaji": "hakobimasu",
+      "meaning": "mengangkut, memindahkan, membawa barang",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "重[おも]い箱[はこ]を車[くるま]まで{{運[はこ]んで}}あげましょうか。",
+        "romaji": "Omoi hako o kuruma made hakonde agemashou ka.",
+        "meaning": "Maukah saya bantu mengangkut kotak berat itu ke mobil?"
+      }
+    },
+    {
+      "id": "bab-24-v11",
+      "jp": "引[ひ]っ越[こ]しします",
+      "reading": "ひっこしします",
+      "romaji": "hikkoshi shimasu",
+      "meaning": "pindah rumah",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "来週[らいしゅう]の日曜日[にちようび]に{{引[ひ]っ越[こ]しします}}。",
+        "romaji": "Raishuu no nichiyoubi ni hikkoshi shimasu.",
+        "meaning": "Saya akan pindah rumah pada hari Minggu depan."
+      }
+    },
+    {
+      "id": "bab-24-v12",
+      "jp": "手伝[てつだ]います",
+      "reading": "てつだいます",
+      "romaji": "tetsudaimasu",
+      "meaning": "membantu",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "友達[ともだち]が引[ひ]っ越[こ]しを{{手伝[てつだ]って}}くれました。",
+        "romaji": "Tomodachi ga hikkoshi o tetsudatte kuremashita.",
+        "meaning": "Teman membantu saya pindahan."
+      }
+    },
+    {
+      "id": "bab-24-v13",
+      "jp": "おじさん",
+      "reading": "おじさん",
+      "romaji": "ojisan",
+      "meaning": "paman (milik orang lain / sapaan)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ケンジさんの{{おじさん}}は私[わたし]たちを空港[くうこう]まで送[おく]ってくださいました。",
+        "romaji": "Kenji-san no ojisan wa watashitachi o kuukou made okutte kudasaimashita.",
+        "meaning": "Paman Kenji-san mengantar kami sampai bandara."
+      }
+    },
+    {
+      "id": "bab-24-v14",
+      "jp": "おばさん",
+      "reading": "おばさん",
+      "romaji": "obasan",
+      "meaning": "bibi (milik orang lain / sapaan)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "近所[きんじょ]の{{おばさん}}がみかんをくれました。",
+        "romaji": "Kinjo no obasan ga mikan o kuremashita.",
+        "meaning": "Ibu/bibi tetangga memberi saya jeruk."
+      }
+    },
+    {
+      "id": "bab-24-v15",
+      "jp": "おじいさん",
+      "reading": "おじいさん",
+      "romaji": "ojiisan",
+      "meaning": "kakek",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{おじいさん}}に昔[むかし]の話[はなし]を聞[き]かせてあげました。",
+        "romaji": "Ojiisan ni mukashi no hanashi o kikasete agemashita.",
+        "meaning": "Saya menemani kakek bercerita kisah masa lalu."
+      }
+    },
+    {
+      "id": "bab-24-v16",
+      "jp": "準備[じゅんび]",
+      "reading": "じゅんび",
+      "romaji": "junbi",
+      "meaning": "persiapan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "旅行[りょこう]の{{準備[じゅんび]}}はもう終[お]わりましたか。",
+        "romaji": "Ryokou no junbi wa mou owarimashita ka.",
+        "meaning": "Apakah persiapan perjalanan sudah selesai?"
+      }
+    },
+    {
+      "id": "bab-24-v17",
+      "jp": "説明書[せつめいしょ]",
+      "reading": "せつめいしょ",
+      "romaji": "setsumeisho",
+      "meaning": "buku panduan / manual",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この{{説明書[せつめいしょ]}}を読[よ]んで、私[わたし]に説明[せつめい]してもらいました。",
+        "romaji": "Kono setsumeisho o yonde, watashi ni setsumei shite moraimashita.",
+        "meaning": "Setelah membaca buku panduan ini, saya meminta dia menjelaskannya kepada saya."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-24-g1",
+      "title": "くれます (Orang Lain Memberi ke Saya / Keluarga Saya)",
+      "formula": "[Pemberi] が/は (私[わたし]に) [Benda] を くれます",
+      "explanation": "Sama-sama berarti 'memberi', tetapi くれます HANYA dipakai ketika arah pemberiannya menuju SAYA (pembicara) atau anggota keluarga/kelompok dalam (uchi) pembicara. Pemberi menjadi subjek dengan が atau は.",
+      "nuanceOrTrap": "Jangan pernah memakai あげます saat seseorang memberi sesuatu kepada Anda! 'Sato-san memberi saya bunga' → 佐藤さんが私に花をくれました (✓), bukan 佐藤さんが私に花をあげました (✗).",
+      "examples": [
+        {
+          "jp": "山田[やまだ]さんが私[わたし]に日本[にほん]のお菓子[かし]を{{くれました}}。",
+          "romaji": "Yamada-san ga watashi ni Nihon no okashi o kuremashita.",
+          "meaning": "Yamada-san memberi saya kue khas Jepang."
+        },
+        {
+          "jp": "友達[ともだち]が妹[いもうと]に誕生日[たんじょうび]のプレゼントを{{くれました}}。",
+          "romaji": "Tomodachi ga imouto ni tanjoubi no purezento o kuremashita.",
+          "meaning": "Teman memberi adik perempuan saya hadiah ulang tahun."
+        }
+      ]
+    },
+    {
+      "id": "bab-24-g2",
+      "title": "Vて + あげます (Melakukan Bantuan untuk Orang Lain)",
+      "formula": "[Pelaku] は [Penerima] に [Vて] + あげます",
+      "explanation": "Dipakai ketika subjek (biasanya 'saya') melakukan sebuah tindakan demi kebaikan atau untuk membantu orang lain. Nuansanya ramah apabila diucapkan ke teman dekat, adik, atau orang lain tentang bantuan kita ke pihak ketiga.",
+      "nuanceOrTrap": "HATI-HATI: Jangan mengatakan ～てあげましょうか langsung kepada atasan atau guru karena bisa terdengar seolah-olah kita merendahkan atau merasa berjasa. Untuk menawarkan bantuan secara sopan ke atasan, gunakan ～ましょうか atau ～手伝いましょうか.",
+      "examples": [
+        {
+          "jp": "私[わたし]は弟[おとうと]に英語[えいご]を{{教[おし]えてあげました}}。",
+          "romaji": "Watashi wa otouto ni eigo o oshiete agemashita.",
+          "meaning": "Saya mengajari adik laki-laki saya bahasa Inggris."
+        },
+        {
+          "jp": "おばあさんの荷物[にもつ]を駅[えき]まで{{運[はこ]んであげました}}。",
+          "romaji": "Obaasan no nimotsu o eki made hakonde agemashita.",
+          "meaning": "Saya membantu membawakan barang nenek sampai ke stasiun."
+        }
+      ]
+    },
+    {
+      "id": "bab-24-g3",
+      "title": "Vて + もらいます (Menerima Bantuan dari Orang Lain)",
+      "formula": "[Penerima] は [Pemberi] に [Vて] + もらいます",
+      "explanation": "Sudut pandangnya berada pada PENERIMA bantuan (biasanya 私, yang sering dihilangkan). Pemberi bantuan ditandai partikel に. Polanya bermakna 'saya mendapat bantuan ... dari ~' atau 'saya dibantu ... oleh ~'.",
+      "nuanceOrTrap": "Jika kita meminta tolong kepada seseorang di awal kalimat, もらえますか？ atau もらえませんか？ sering dipakai sebagai permintaan sopan ('bisakah Anda ... untuk saya?').",
+      "examples": [
+        {
+          "jp": "私[わたし]は先生[せんせい]にレポートを{{直[なお]してもらいました}}。",
+          "romaji": "Watashi wa sensei ni repooto o naoshite moraimashita.",
+          "meaning": "Laporan saya dikoreksi oleh guru (saya menerima koreksi dari guru)."
+        },
+        {
+          "jp": "友達[ともだち]に引[ひ]っ越[こ]しの準備[じゅんび]を{{手伝[てつだ]ってもらいました}}。",
+          "romaji": "Tomodachi ni hikkoshi no junbi o tetsudatte moraimashita.",
+          "meaning": "Saya dibantu teman menyiapkan pindahan."
+        }
+      ]
+    },
+    {
+      "id": "bab-24-g4",
+      "title": "Vて + くれます (Orang Lain Membantu Saya)",
+      "formula": "[Pemberi] が/は (私[わたし]に) [Vて] + くれます",
+      "explanation": "Sudut pandangnya berada pada PEMBERI bantuan yang dengan sukarela berbuat baik kepada saya atau keluarga saya. Partikel pada pemberi adalah が atau は (bukan に!). Pola ini sangat menonjolkan rasa terima kasih pembicara.",
+      "nuanceOrTrap": "Bandingkan maknanya yang hampir sama: 友達に駅まで送ってもらいました (fokus: saya diantar oleh teman → に) vs 友達が駅まで送ってくれました (fokus: teman berbaik hati mengantar saya → が).",
+      "examples": [
+        {
+          "jp": "木村[きむら]さんが私[わたし]を空港[くうこう]まで{{送[おく]ってくれました}}。",
+          "romaji": "Kimura-san ga watashi o kuukou made okutte kuremashita.",
+          "meaning": "Kimura-san (dengan baik hati) mengantar saya sampai bandara."
+        },
+        {
+          "jp": "先輩[せんぱい]がこの説明書[せつめいしょ]を{{説明[せつめい]してくれました}}。",
+          "romaji": "Senpai ga kono setsumeisho o setsumei shite kuremashita.",
+          "meaning": "Senior menjelaskan buku panduan ini kepada saya."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Bantuan Saat Pindahan Rumah",
+    "context": "Maya baru saja pindah ke apartemen baru dan bercerita kepada rekan kerjanya, Haruto, tentang siapa saja yang membantunya.",
+    "lines": [
+      {
+        "speaker": "ハルト",
+        "jp": "マヤさん、引[ひ]っ越[こ]しはお疲[つか]れさまでした！一人[ひとり]で大変[たいへん]だったでしょう？",
+        "romaji": "Maya-san, hikkoshi wa otsukaresama deshita! Hitori de taihen datta deshou?",
+        "meaning": "Maya-san, terima kasih kerja kerasnya pindahan! Pasti repot ya kalau sendirian?"
+      },
+      {
+        "speaker": "マヤ",
+        "jp": "ありがとうございます。でも、友達[ともだち]が手伝[てつだ]ってくれましたから、大丈夫[だいじょうぶ]でした。",
+        "romaji": "Arigatou gozaimasu. Demo, tomodachi ga tetsudatte kuremashita kara, daijoubu deshita.",
+        "meaning": "Terima kasih. Tapi teman saya membantu saya, jadi aman-aman saja."
+      },
+      {
+        "speaker": "ハルト",
+        "jp": "それはよかったですね。重[おも]い荷物[にもつ]はどうしましたか。",
+        "romaji": "Sore wa yokatta desu ne. Omoi nimotsu wa dou shimashita ka.",
+        "meaning": "Syukurlah kalau begitu. Bagaimana dengan barang-barang yang berat?"
+      },
+      {
+        "speaker": "マヤ",
+        "jp": "近所[きんじょ]のおじさんに車[くるま]で運[はこ]んでもらいました。とても親切[しんせつ]でしたよ。",
+        "romaji": "Kinjo no ojisan ni kuruma de hakonde moraimashita. Totemo shinsetsu deshita yo.",
+        "meaning": "Saya dibantu paman tetangga mengangkutnya dengan mobil. Beliau sangat ramah lho."
+      },
+      {
+        "speaker": "ハルト",
+        "jp": "今度[こんど]、新[あたら]しい町[まち]のおいしいお店[みせ]を案内[あんない]してあげますよ。",
+        "romaji": "Kondo, atarashii machi no oishii omise o annai shite agemasu yo.",
+        "meaning": "Lain kali, saya akan mengajakmu berkeliling ke toko-toko enak di kota baru itu ya."
+      },
+      {
+        "speaker": "マヤ",
+        "jp": "わあ、本当[ほんとう]ですか？ぜひ私[わたし]を連[つ]れていってください！",
+        "romaji": "Waa, hontou desu ka? Zehi watashi o tsurete itte kudasai!",
+        "meaning": "Wah, benarkah? Tolong sekali ajak saya pergi ke sana ya!"
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-24-mc1",
+      "question": "Pilih kalimat yang benar untuk arti 'Budi memberi saya oleh-oleh.'",
+      "options": [
+        "ブディさんが私にお土産をあげました。",
+        "ブディさんが私にお土産をくれました。",
+        "ブディさんに私がお土産をくれました。",
+        "私はブディさんにお土産をくれました。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ketika orang lain memberi sesuatu kepada pembicara (私), gunakan くれました dengan pemberi ditandai が/は."
+    },
+    {
+      "id": "bab-24-mc2",
+      "question": "Partikel yang benar untuk kalimat 「私は兄（　）パソコンを修理してもらいました。」 adalah…",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "へ"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dengan pola ～てもらいます, subjek adalah penerima (私) dan orang yang memberi bantuan ditandai partikel に (兄に)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-24-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat berdasarkan partikel pemberi 「が」.",
+      "promptJp": "田中[たなか]さんが私[わたし]に駅[えき]の地図[ちず]を（　）。",
+      "promptRomaji": "Tanaka-san ga watashi ni eki no chizu o (  ).",
+      "options": [
+        "描[か]いてあげました",
+        "描[か]いてもらいました",
+        "描[か]いてくれました",
+        "描[か]きませんでした"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena subjek bertanda が adalah pemberi (田中さん) dan penerimanya adalah 私, pola yang tepat adalah ～てくれました."
+    },
+    {
+      "id": "bab-24-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel yang tepat untuk melengkapi kalimat bantuan ini.",
+      "promptJp": "私[わたし]は山田[やまだ]さん（　）荷物[にもつ]を運[はこ]んでもらいました。",
+      "promptRomaji": "Watashi wa Yamada-san (  ) nimotsu o hakonde moraimashita.",
+      "options": [
+        "が",
+        "に",
+        "を",
+        "で"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dalam pola ～てもらいます, pelaku yang membantu kita ditandai partikel に."
+    },
+    {
+      "id": "bab-24-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「案内[あんない]します」?",
+      "promptJp": "友達[ともだち]が奈良[なら]のお寺[てら]を案内[あんない]してくれました。",
+      "promptRomaji": "Tomodachi ga Nara no otera o annai shite kuremashita.",
+      "options": [
+        "memperbaiki",
+        "memandu / mengajak berkeliling",
+        "meminjamkan",
+        "memindahkan"
+      ],
+      "answerIndex": 1,
+      "explanation": "案内します (annai shimasu) berarti 'memandu / menunjukkan jalan keliling tempat'."
+    },
+    {
+      "id": "bab-24-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji dalam tanda 「」?",
+      "promptJp": "母[はは]にパーティーの「準備」を手伝[てつだ]ってもらいました。",
+      "promptRomaji": "Haha ni paatii no (___) o tetsudatte moraimashita.",
+      "options": [
+        "しゅうり",
+        "じゅんび",
+        "しょうかい",
+        "せつめい"
+      ],
+      "answerIndex": 1,
+      "explanation": "準備 dibaca じゅんび (junbi) yang berarti 'persiapan'."
+    },
+    {
+      "id": "bab-24-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang sopan dan tepat saat kamu membantu adikmu mengerjakan PR.",
+      "promptJp": "私[わたし]は妹[いもうと]に漢字[かんじ]を（　）。",
+      "promptRomaji": "Watashi wa imouto ni kanji o (  ).",
+      "options": [
+        "教[おし]えてくれました",
+        "教[おし]えてもらいました",
+        "教[おし]えてあげました",
+        "教[おし]えてください"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karena 私 (saya) melakukan bantuan untuk 妹 (orang lain), pola yang benar adalah ～てあげました."
+    },
+    {
+      "id": "bab-24-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Senior menjelaskan cara pakainya kepada saya.",
+      "tokens": [
+        "先輩[せんぱい]が",
+        "私[わたし]に",
+        "使[つか]い方[かた]を",
+        "説明[せつめい]して",
+        "くれました。"
+      ],
+      "answerJp": "先輩[せんぱい]が私[わたし]に使[つか]い方[かた]を説明[せつめい]してくれました。",
+      "answerRomaji": "Senpai ga watashi ni tsukaikata o setsumei shite kuremashita.",
+      "explanation": "Struktur Vてくれました: [Pemberi が] + [Penerima に] + [Objek を] + [Vてくれました]."
+    },
+    {
+      "id": "bab-24-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-24",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Sepeda saya diperbaiki oleh teman.",
+      "tokens": [
+        "友達[ともだち]に",
+        "自転車[じてんしゃ]を",
+        "修理[しゅうり]して",
+        "もらいました。"
+      ],
+      "answerJp": "友達[ともだち]に自転車[じてんしゃ]を修理[しゅうり]してもらいました。",
+      "answerRomaji": "Tomodachi ni jitensha o shuuri shite moraimashita.",
+      "explanation": "Pada Vてもらいます, pelaku pemberi bantuan bertanda に (友達に) lalu diikuti objek を dan 修理してもらいました."
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "bab-47",
+  "number": 47,
+  "level": "N4",
+  "title": "Kabar Angin & Dugaan",
+  "titleJp": "〜そうです・〜によると・〜ようです・〜がします",
+  "summary": "Pelajari cara menyampaikan informasi dengar-dengar ('katanya'), menyebutkan sumber berita, membuat dugaan berdasarkan pengamatan panca indra, dan menggambarkan bunyi, suara, bau, serta rasa.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-47-v01",
+      "jp": "集まります",
+      "reading": "あつまります",
+      "romaji": "atsumarimasu",
+      "meaning": "berkumpul",
+      "pos": "Kata kerja (Gol. I)",
+      "example": {
+        "jp": "明日[あした]、たくさん人[ひと]が{{集[あつ]まる}}そうです。",
+        "romaji": "Ashita, takusan hito ga atsumaru sou desu.",
+        "meaning": "Katanya besok akan berkumpul banyak orang."
+      }
+    },
+    {
+      "id": "bab-47-v02",
+      "jp": "別れます",
+      "reading": "わかれます",
+      "romaji": "wakaremasu",
+      "meaning": "berpisah",
+      "pos": "Kata kerja (Gol. II)",
+      "example": {
+        "jp": "二人[ふたり]は駅[えき]の前[まえ]で{{別[わか]れた}}そうです。",
+        "romaji": "Futari wa eki no mae de wakareta sou desu.",
+        "meaning": "Katanya mereka berdua berpisah di depan stasiun."
+      }
+    },
+    {
+      "id": "bab-47-v03",
+      "jp": "長生きします",
+      "reading": "ながいきします",
+      "romaji": "nagaiki shimasu",
+      "meaning": "berumur panjang",
+      "pos": "Kata kerja (Gol. III)",
+      "example": {
+        "jp": "毎日[まいにち]歩[ある]く人[ひと]は{{長生[ながい]きする}}そうです。",
+        "romaji": "Mainichi aruku hito wa nagaiki suru sou desu.",
+        "meaning": "Katanya orang yang berjalan kaki setiap hari berumur panjang."
+      }
+    },
+    {
+      "id": "bab-47-v04",
+      "jp": "音",
+      "reading": "おと",
+      "romaji": "oto",
+      "meaning": "bunyi, suara benda",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "外[そと]から変[へん]な{{音[おと]}}がします。",
+        "romaji": "Soto kara hen na oto ga shimasu.",
+        "meaning": "Terdengar bunyi aneh dari luar."
+      }
+    },
+    {
+      "id": "bab-47-v05",
+      "jp": "声",
+      "reading": "こえ",
+      "romaji": "koe",
+      "meaning": "suara (manusia, hewan)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "隣[となり]の部屋[へや]から笑[わら]う{{声[こえ]}}がします。",
+        "romaji": "Tonari no heya kara warau koe ga shimasu.",
+        "meaning": "Terdengar suara tertawa dari kamar sebelah."
+      }
+    },
+    {
+      "id": "bab-47-v06",
+      "jp": "味",
+      "reading": "あじ",
+      "romaji": "aji",
+      "meaning": "rasa",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "このスープは少[すこ]し辛[から]い{{味[あじ]}}がします。",
+        "romaji": "Kono suupu wa sukoshi karai aji ga shimasu.",
+        "meaning": "Sup ini terasa agak pedas."
+      }
+    },
+    {
+      "id": "bab-47-v07",
+      "jp": "におい",
+      "reading": "におい",
+      "romaji": "nioi",
+      "meaning": "bau, aroma",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "台所[だいどころ]からいい{{におい}}がします。",
+        "romaji": "Daidokoro kara ii nioi ga shimasu.",
+        "meaning": "Tercium aroma sedap dari dapur."
+      }
+    },
+    {
+      "id": "bab-47-v08",
+      "jp": "天気予報",
+      "reading": "てんきよほう",
+      "romaji": "tenki yohou",
+      "meaning": "prakiraan cuaca",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{天気予報[てんきよほう]}}によると、午後[ごご]から雨[あめ]だそうです。",
+        "romaji": "Tenki yohou ni yoru to, gogo kara ame da sou desu.",
+        "meaning": "Menurut prakiraan cuaca, katanya mulai sore akan hujan."
+      }
+    },
+    {
+      "id": "bab-47-v09",
+      "jp": "発表",
+      "reading": "はっぴょう",
+      "romaji": "happyou",
+      "meaning": "pengumuman, presentasi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "明日[あした]の{{発表[はっぴょう]}}は中止[ちゅうし]になったようです。",
+        "romaji": "Ashita no happyou wa chuushi ni natta you desu.",
+        "meaning": "Tampaknya presentasi besok dibatalkan."
+      }
+    },
+    {
+      "id": "bab-47-v10",
+      "jp": "実験",
+      "reading": "じっけん",
+      "romaji": "jikken",
+      "meaning": "eksperimen, percobaan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "研究室[けんきゅうしつ]の{{実験[じっけん]}}は成功[せいこう]したそうです。",
+        "romaji": "Kenkyuushitsu no jikken wa seikou shita sou desu.",
+        "meaning": "Katanya eksperimen di laboratorium berhasil."
+      }
+    },
+    {
+      "id": "bab-47-v11",
+      "jp": "人口",
+      "reading": "じんこう",
+      "romaji": "jinkou",
+      "meaning": "populasi, jumlah penduduk",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ニュースによると、この町[まち]の{{人口[じんこう]}}が増[ふ]えているそうです。",
+        "romaji": "Nyuusu ni yoru to, kono machi no jinkou ga fuete iru sou desu.",
+        "meaning": "Menurut berita, katanya populasi kota ini sedang bertambah."
+      }
+    },
+    {
+      "id": "bab-47-v12",
+      "jp": "科学",
+      "reading": "かがく",
+      "romaji": "kagaku",
+      "meaning": "ilmu pengetahuan, sains",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "姉[あね]は大学[だいがく]で{{科学[かがく]}}を勉強[べんきょう]しているそうです。",
+        "romaji": "Ane wa daigaku de kagaku o benkyou shite iru sou desu.",
+        "meaning": "Katanya kakak perempuan saya belajar sains di universitas."
+      }
+    },
+    {
+      "id": "bab-47-v13",
+      "jp": "医学",
+      "reading": "いがく",
+      "romaji": "igaku",
+      "meaning": "ilmu kedokteran",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "弟[おとうと]は{{医学[いがく]}}に興味[きょうみ]があるようです。",
+        "romaji": "Otouto wa igaku ni kyoumi ga aru you desu.",
+        "meaning": "Tampaknya adik laki-laki saya tertarik pada ilmu kedokteran."
+      }
+    },
+    {
+      "id": "bab-47-v14",
+      "jp": "文学",
+      "reading": "ぶんがく",
+      "romaji": "bungaku",
+      "meaning": "sastra",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "日本[にほん]の{{文学[ぶんがく]}}は深[ふか]い意味[いみ]があるそうです。",
+        "romaji": "Nihon no bungaku wa fukai imi ga aru sou desu.",
+        "meaning": "Katanya sastra Jepang memiliki makna yang dalam."
+      }
+    },
+    {
+      "id": "bab-47-v15",
+      "jp": "理由",
+      "reading": "りゆう",
+      "romaji": "riyuu",
+      "meaning": "alasan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "遅[おく]れた{{理由[りゆう]}}を聞[き]いたばかりです。",
+        "romaji": "Okureta riyuu o kiita bakari desu.",
+        "meaning": "Saya baru saja mendengar alasan keterlambatannya."
+      }
+    },
+    {
+      "id": "bab-47-v16",
+      "jp": "ひどい",
+      "reading": "ひどい",
+      "romaji": "hidoi",
+      "meaning": "parah, kejam, buruk sekali",
+      "pos": "Kata sifat-い",
+      "example": {
+        "jp": "今朝[けさ]は風[かぜ]が{{ひどい}}そうです。",
+        "romaji": "Kesa wa kaze ga hidoi sou desu.",
+        "meaning": "Katanya pagi ini anginnya sangat kencang."
+      }
+    },
+    {
+      "id": "bab-47-v17",
+      "jp": "こわい",
+      "reading": "こわい",
+      "romaji": "kowai",
+      "meaning": "menakutkan, seram",
+      "pos": "Kata sifat-い",
+      "example": {
+        "jp": "あの映画[えいが]はとても{{こわい}}そうです。",
+        "romaji": "Ano eiga wa totemo kowai sou desu.",
+        "meaning": "Katanya film itu sangat menyeramkan."
+      }
+    },
+    {
+      "id": "bab-47-v18",
+      "jp": "賛成",
+      "reading": "さんせい",
+      "romaji": "sansei",
+      "meaning": "setuju",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "みんなその意見[いけん]に{{賛成[さんせい]}}のようです。",
+        "romaji": "Minna sono iken ni sansei no you desu.",
+        "meaning": "Tampaknya semua orang setuju dengan pendapat itu."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-47-g1",
+      "title": "普通形 + そうです (Kabar Angin / Katanya)",
+      "formula": "V/い-Adj/な-Adj/N (Bentuk Biasa lengkap, termasuk だ) + そうです",
+      "explanation": "Digunakan untuk menyampaikan informasi yang didengar dari orang lain atau dibaca di media tanpa menambahkan pendapat pribadi ('katanya ...', 'kabarnya ...').",
+      "nuanceOrTrap": "Hati-hati! Berbeda dengan `そうです` yang berarti 'tampaknya' (yang membuang `ます`/`い`/`だ`), `そうです` yang berarti 'katanya' selalu menempel pada bentuk biasa LENGKAP, sehingga kata sifat-な dan kata benda WAJIB memakai `だ` (misalnya `暇だそうです`, `雨だそうです`).",
+      "examples": [
+        {
+          "jp": "来月[らいげつ]から電気代[でんきだい]が{{高[たか]くなるそうです}}。",
+          "romaji": "Raigetsu kara denkidai ga takaku naru sou desu.",
+          "meaning": "Katanya mulai bulan depan tarif listrik akan naik."
+        },
+        {
+          "jp": "バリ島[とう]の海[うみ]はとても{{きれいだそうです}}。",
+          "romaji": "Bari-tou no umi wa totemo kirei da sou desu.",
+          "meaning": "Katanya laut di Pulau Bali sangat indah."
+        },
+        {
+          "jp": "あの新[あたら]しいラーメン屋[や]はいつも{{にぎやかだそうです}}。",
+          "romaji": "Ano atarashii raamen-ya wa itsumo nigiyaka da sou desu.",
+          "meaning": "Katanya kedai ramen baru itu selalu ramai."
+        }
+      ]
+    },
+    {
+      "id": "bab-47-g2",
+      "title": "〜によると、〜そうです (Menurut...)",
+      "formula": "Kata Benda (sumber informasi) + によると、普通形 + そうです",
+      "explanation": "Dipakai bersama `そうです` (kabar angin) untuk menyebutkan dengan jelas sumber berita atau informasi, seperti koran, TV, prakiraan cuaca, atau cerita seseorang.",
+      "nuanceOrTrap": "Di belakang `によると`, kalimat hampir selalu diakhiri dengan ungkapan kabar angin seperti `〜そうです` atau `〜とのことです`.",
+      "examples": [
+        {
+          "jp": "{{天気予報[てんきよほう]}}によると、明日[あした]は雪[ゆき]が{{降[ふ]るそうです}}。",
+          "romaji": "Tenki yohou ni yoru to, ashita wa yuki ga furu sou desu.",
+          "meaning": "Menurut prakiraan cuaca, katanya besok akan turun salju."
+        },
+        {
+          "jp": "{{新聞[しんぶん]}}によると、先週[せんしゅう]ひどい地震[じしん]が{{あったそうです}}。",
+          "romaji": "Shinbun ni yoru to, senshuu hidoi jishin ga atta sou desu.",
+          "meaning": "Menurut koran, katanya minggu lalu terjadi gempa yang parah."
+        },
+        {
+          "jp": "{{山田[やまだ]さんの話[はなし]}}によると、会議[かいぎ]は{{中止[ちゅうし]だそうです}}。",
+          "romaji": "Yamada-san no hanashi ni yoru to, kaigi wa chuushi da sou desu.",
+          "meaning": "Menurut cerita Yamada-san, katanya rapatnya dibatalkan."
+        }
+      ]
+    },
+    {
+      "id": "bab-47-g3",
+      "title": "普通形 + ようです (Seperti / Tampaknya)",
+      "formula": "V/い-Adj(Biasa) + ようです ／ な-Adjな + ようです ／ Nの + ようです",
+      "explanation": "Menyatakan dugaan atau kesimpulan pribadi pembicara berdasarkan apa yang dilihat, didengar, dicium, atau dirasakan langsung dengan panca indra.",
+      "nuanceOrTrap": "Berbeda dengan `〜そうです` (meneruskan kabar dari sumber lain), `〜ようです` adalah hasil pengamatan sendiri. Untuk penghubungnya, kata sifat-な memakai `な` (`静かなようです`) dan kata benda memakai `の` (`風邪のようです`).",
+      "examples": [
+        {
+          "jp": "部屋[へや]の電気[でんき]が消[き]えています。もう{{寝[ね]ているようです}}。",
+          "romaji": "Heya no denki ga kiete imasu. Mou nete iru you desu.",
+          "meaning": "Lampu kamarnya mati. Tampaknya dia sudah tidur."
+        },
+        {
+          "jp": "道[みち]が濡[ぬ]れています。夜[よる]の間[あいだ]に{{雨[あめ]が降[ふ]ったようです}}。",
+          "romaji": "Michi ga nurete imasu. Yoru no aida ni ame ga futta you desu.",
+          "meaning": "Jalannya basah. Sepertinya semalam turun hujan."
+        },
+        {
+          "jp": "このレストランは値段[ねだん]が高[たか]くて、{{有名[ゆうめい]なようです}}。",
+          "romaji": "Kono resutoran wa nedan ga takakute, yuumei na you desu.",
+          "meaning": "Restoran ini harganya mahal dan tampaknya terkenal."
+        }
+      ]
+    },
+    {
+      "id": "bab-47-g4",
+      "title": "声 / 音 / におい / 味 が します",
+      "formula": "[Kata Sifat / Kata Kerja +] 声・音・におい・味 + が + します",
+      "explanation": "Digunakan untuk menyatakan persepsi panca indra yang tertangkap secara alami oleh pembicara: suara manusia/hewan (`声`), bunyi benda (`音`), bau (`におい`), dan rasa (`味`).",
+      "nuanceOrTrap": "Partikel yang dipakai SELALU `が`, bukan `を`! Pastikan juga tidak tertukar antara `声` (suara makhluk hidup) dan `音` (bunyi benda seperti pintu, hujan, musik).",
+      "examples": [
+        {
+          "jp": "どこからか赤[あか]ちゃんの泣[な]き{{声[こえ]がします}}。",
+          "romaji": "Doko kara ka akachan no nakigoe ga shimasu.",
+          "meaning": "Entah dari mana terdengar suara tangisan bayi."
+        },
+        {
+          "jp": "コーヒーのいい{{においがします}}ね。",
+          "romaji": "Koohii no ii nioi ga shimasu ne.",
+          "meaning": "Tercium aroma kopi yang harum ya."
+        },
+        {
+          "jp": "この果物[くだもの]は甘[あま]くて酸[す]っぱい{{味[あじ]がします}}。",
+          "romaji": "Kono kudamono wa amakute suppai aji ga shimasu.",
+          "meaning": "Buah ini terasa manis dan asam."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Aroma dari Restoran Baru",
+    "context": "Rani dan Yuka berjalan pulang melewati sebuah kedai baru dekat stasiun.",
+    "lines": [
+      {
+        "speaker": "Rani",
+        "jp": "ゆかさん、ちょっと待[ま]って。いい{{においがします}}ね。",
+        "romaji": "Yuka-san, chotto matte. Ii nioi ga shimasu ne.",
+        "meaning": "Yuka-san, tunggu sebentar. Tercium bau yang sedap ya."
+      },
+      {
+        "speaker": "Yuka",
+        "jp": "本当[ほんとう]だ。あそこに新[あたら]しいパン屋[や]ができたようですよ。",
+        "romaji": "Hontou da. Asoko ni atarashii pan-ya ga dekita you desu yo.",
+        "meaning": "Benar juga. Tampaknya di sana baru dibuka toko roti baru."
+      },
+      {
+        "speaker": "Rani",
+        "jp": "中[なか]からにぎやかな{{声[こえ]がします}}から、お客[きゃく]さんがたくさん集[あつ]まっているようですね。",
+        "romaji": "Naka kara nigiyaka na koe ga shimasu kara, okyakusan ga takusan atsumatte iru you desu ne.",
+        "meaning": "Karena terdengar suara ramai dari dalam, tampaknya banyak pelanggan yang berkumpul."
+      },
+      {
+        "speaker": "Yuka",
+        "jp": "友達[ともだち]の話[はなし]によると、ここのチーズパンがとてもおいしいそうです。",
+        "romaji": "Tomodachi no hanashi ni yoru to, koko no chiizupan ga totemo oishii sou desu.",
+        "meaning": "Menurut cerita teman saya, katanya roti keju di sini sangat enak."
+      },
+      {
+        "speaker": "Rani",
+        "jp": "へえ、夕方[ゆうがた]にはもう売[う]り切[き]れるそうですね。今[いま]買[か]ってみましょうか。",
+        "romaji": "Hee, yuugata ni wa mou urikireru sou desu ne. Ima katte mimashou ka.",
+        "meaning": "Oh begitu, katanya sore hari sudah habis terjual ya. Bagaimana kalau kita coba beli sekarang?"
+      },
+      {
+        "speaker": "Yuka",
+        "jp": "賛成[さんせい]！あ、ちょうど焼[や]きたてのパンが出[で]てきたようです。",
+        "romaji": "Sansei! A, choudo yakitate no pan ga dete kita you desu.",
+        "meaning": "Setuju! Oh, tampaknya roti yang baru matang pas keluar."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-47-mc1",
+      "question": "Kalimat mana yang benar untuk menyampaikan kabar angin 'Katanya besok libur'?",
+      "options": [
+        "明日は休みのそうです。",
+        "明日は休みだそうです。",
+        "明日は休みなそうです。",
+        "明日は休むそうです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk `そうです` kabar angin ('katanya'), kata benda dan kata sifat-な wajib memakai `だ`: `休みだそうです`."
+    },
+    {
+      "id": "bab-47-mc2",
+      "question": "Partikel apa yang tepat pada kalimat: `外から変な音（　）します。`?",
+      "options": [
+        "を",
+        "に",
+        "が",
+        "で"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ungkapan persepsi indra (`声/音/におい/味 が します`) selalu menggunakan partikel `が`."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-47-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "kosakata",
+      "prompt": "Kata mana yang tepat untuk menggambarkan suara mesin mobil atau bel pintu?",
+      "options": [
+        "声 (こえ)",
+        "音 (おと)",
+        "におい",
+        "味 (あじ)"
+      ],
+      "answerIndex": 1,
+      "explanation": "`音 (おと)` digunakan untuk bunyi benda atau alat, sedangkan `声 (こえ)` digunakan untuk suara manusia dan hewan."
+    },
+    {
+      "id": "bab-47-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji berikut?",
+      "promptJp": "{{天気予報}}を見ましたか。",
+      "options": [
+        "てんきよほう",
+        "てんきゆほう",
+        "でんきよほう",
+        "てんきようほう"
+      ],
+      "answerIndex": 0,
+      "explanation": "`天気予報` dibaca `てんきよほう` (tenki yohou) yang berarti 'prakiraan cuaca'."
+    },
+    {
+      "id": "bab-47-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: `ニュース（　　　）、新しい駅ができるそうです。`",
+      "promptJp": "ニュース（　　　）、新[あたら]しい駅[えき]ができるそうです。",
+      "options": [
+        "について",
+        "にとって",
+        "によると",
+        "にしたがって"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menyebutkan sumber informasi bagi `〜そうです` (katanya), gunakan `〜によると`."
+    },
+    {
+      "id": "bab-47-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang tepat berdasarkan pengamatan langsung ('Melihat orang itu tampak seperti guru').",
+      "options": [
+        "あの人は先生だそうです。",
+        "あの人は先生ようです。",
+        "あの人は先生なようです。",
+        "あの人は先生のようです。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Dugaan dari pengamatan langsung memakai `ようです`. Kata benda diikuti `の` sebelum `ようです`, sehingga menjadi `先生のようです`."
+    },
+    {
+      "id": "bab-47-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "tata-bahasa",
+      "prompt": "Manakah yang BUKAN kalimat yang benar secara tata bahasa?",
+      "options": [
+        "隣の部屋から歌う声がします。",
+        "このお茶は苦い味がします。",
+        "キッチンからいいにおいをします。",
+        "窓の外から雨の音がします。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pola indra harus menggunakan partikel `が` (`いいにおいがします`), bukan `を`."
+    },
+    {
+      "id": "bab-47-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Menurut prakiraan cuaca, katanya besok akan turun hujan.",
+      "tokens": [
+        "天気予報[てんきよほう]",
+        "によると、",
+        "明日[あした]は",
+        "雨[あめ]が",
+        "降[ふ]るそうです。"
+      ],
+      "answerJp": "天気予報[てんきよほう]によると、明日[あした]は雨[あめ]が降[ふ]るそうです。",
+      "answerRomaji": "Tenki yohou ni yoru to, ashita wa ame ga furu sou desu.",
+      "explanation": "Sumber berita diikuti `によると、`, lalu kalimat bentuk biasa + `そうです`."
+    },
+    {
+      "id": "bab-47-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-47",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang tepat!",
+      "meaningHint": "Tampaknya tidak ada siapa pun di ruang rapat itu.",
+      "tokens": [
+        "あの",
+        "会議室[かいぎしつ]には",
+        "だれも",
+        "いない",
+        "ようです。"
+      ],
+      "answerJp": "あの会議室[かいぎしつ]にはだれもいないようです。",
+      "answerRomaji": "Ano kaigishitsu ni wa dare mo inai you desu.",
+      "explanation": "Bentuk negatif biasa `いない` langsung diikuti `ようです` untuk menyatakan dugaan."
+    }
+  ]
+}

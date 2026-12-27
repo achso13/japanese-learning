@@ -1,0 +1,525 @@
+{
+  "id": "bab-44",
+  "number": 44,
+  "level": "N4",
+  "title": "Terlalu & Mudah/Sulit",
+  "titleJp": "過度「すぎます」と「やすい・にくい」",
+  "summary": "Mempelajari cara menyatakan sesuatu yang berlebihan dengan すぎます, kemudahan atau kesulitan melakukan tindakan dengan Vます-stem やすい/にくい, perubahan kondisi secara sengaja dengan Adj-く/にします, serta memilih sesuatu dengan Nにします.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-44-v01",
+      "jp": "泣く",
+      "reading": "なく",
+      "romaji": "naku",
+      "meaning": "menangis",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "映画[えいが]が 悲[かな]しくて 泣[な]きすぎました。",
+        "romaji": "Eiga ga kanashikute nakisugimashita.",
+        "meaning": "Filmnya sedih sampai saya menangis berlebihan."
+      }
+    },
+    {
+      "id": "bab-44-v02",
+      "jp": "笑う",
+      "reading": "わらう",
+      "romaji": "warau",
+      "meaning": "tertawa",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "友[とも]だちの 冗談[じょうだん]で たくさん 笑[わら]いました。",
+        "romaji": "Tomodachi no joudan de takusan waraimashita.",
+        "meaning": "Saya banyak tertawa karena lelucon teman."
+      }
+    },
+    {
+      "id": "bab-44-v03",
+      "jp": "乾く",
+      "reading": "かわく",
+      "romaji": "kawaku",
+      "meaning": "mengering",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "この タオルは 薄[うす]いので 乾[かわ]きやすいです。",
+        "romaji": "Kono taoru wa usui node kawaki yasui desu.",
+        "meaning": "Handuk ini tipis sehingga mudah kering."
+      }
+    },
+    {
+      "id": "bab-44-v04",
+      "jp": "濡れる",
+      "reading": "ぬれる",
+      "romaji": "nureru",
+      "meaning": "menjadi basah",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "雨[あめ]で 服[ふく]が 濡[ぬ]れてしまいました。",
+        "romaji": "Ame de fuku ga nurete shimaimashita.",
+        "meaning": "Baju saya jadi basah karena hujan."
+      }
+    },
+    {
+      "id": "bab-44-v05",
+      "jp": "滑る",
+      "reading": "すべる",
+      "romaji": "suberu",
+      "meaning": "tergelincir; licin",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "雪[ゆき]の 道[みち]は 滑[すべ]りやすいので 気[き]をつけてください。",
+        "romaji": "Yuki no michi wa suberi yasui node ki o tsukete kudasai.",
+        "meaning": "Jalan bersalju mudah licin, jadi harap berhati-hati."
+      }
+    },
+    {
+      "id": "bab-44-v06",
+      "jp": "折る",
+      "reading": "おる",
+      "romaji": "oru",
+      "meaning": "mematahkan; melipat (kertas)",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "この 紙[かみ]は 固[かた]くて 折[お]りにくいです。",
+        "romaji": "Kono kami wa katakute ori nikui desu.",
+        "meaning": "Kertas ini keras sehingga sulit dilipat."
+      }
+    },
+    {
+      "id": "bab-44-v07",
+      "jp": "焼く",
+      "reading": "やく",
+      "romaji": "yaku",
+      "meaning": "memanggang; membakar",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "パンを 焼[や]きすぎて 黒[くろ]く なってしまいました。",
+        "romaji": "Pan o yakisugite kuroku natte shimaimashita.",
+        "meaning": "Karena memanggang roti terlalu lama, jadi gosong menghitam."
+      }
+    },
+    {
+      "id": "bab-44-v08",
+      "jp": "切る",
+      "reading": "きる",
+      "romaji": "kiru",
+      "meaning": "memotong",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "野菜[やさい]を 小[ちい]さく 切[き]って 炒[いた]めます。",
+        "romaji": "Yasai o chiisaku kitte itamemasu.",
+        "meaning": "Sayuran dipotong kecil lalu ditumis."
+      }
+    },
+    {
+      "id": "bab-44-v09",
+      "jp": "込む",
+      "reading": "こむ",
+      "romaji": "komu",
+      "meaning": "ramai; padat sesak",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "週末[しゅうまつ]は この カフェが 込[こ]みすぎています。",
+        "romaji": "Shuumatsu wa kono kafe ga komisugite imasu.",
+        "meaning": "Akhir pekan kafe ini terlalu penuh sesak."
+      }
+    },
+    {
+      "id": "bab-44-v10",
+      "jp": "空く",
+      "reading": "すく",
+      "romaji": "suku",
+      "meaning": "sepi; lengang; kosong",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "平日[へいじつ]の 朝[あさ]は 公園[こうえん]が 空[す]いています。",
+        "romaji": "Heijitsu no asa wa kouen ga suite imasu.",
+        "meaning": "Pada pagi hari kerja, taman terasa lengang."
+      }
+    },
+    {
+      "id": "bab-44-v11",
+      "jp": "濃い",
+      "reading": "こい",
+      "romaji": "koi",
+      "meaning": "kental; pekat; tua (warna/rasa)",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "この コーヒーは 濃[こ]すぎますね。少[すこ]し ミルクを 入[い]れます。",
+        "romaji": "Kono koohii wa kosugimasu ne. Sukoshi miruku o iremasu.",
+        "meaning": "Kopi ini terlalu pekat ya. Saya tambahkan sedikit susu."
+      }
+    },
+    {
+      "id": "bab-44-v12",
+      "jp": "薄い",
+      "reading": "うすい",
+      "romaji": "usui",
+      "meaning": "encer; tipis; pucat (warna)",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "この スープは 味[あじ]が 薄[うす]いです。",
+        "romaji": "Kono suupu wa aji ga usui desu.",
+        "meaning": "Sup ini rasanya hambar/encer."
+      }
+    },
+    {
+      "id": "bab-44-v13",
+      "jp": "固い",
+      "reading": "かたい",
+      "romaji": "katai",
+      "meaning": "keras (tekstur)",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "パンが 固[かた]くて かみにくいです。",
+        "romaji": "Pan ga katakute kaminikui desu.",
+        "meaning": "Rotinya keras sehingga sulit dikunyah."
+      }
+    },
+    {
+      "id": "bab-44-v14",
+      "jp": "柔らかい",
+      "reading": "やわらかい",
+      "romaji": "yawarakai",
+      "meaning": "lembut; empuk",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "この お肉[にく]は 柔[やわ]らかくて 食[た]べやすいです。",
+        "romaji": "Kono oniku wa yawarakakute tabeyasui desu.",
+        "meaning": "Daging ini empuk sehingga mudah dimakan."
+      }
+    },
+    {
+      "id": "bab-44-v15",
+      "jp": "酸っぱい",
+      "reading": "すっぱい",
+      "romaji": "suppai",
+      "meaning": "asam",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "レモンを 入[い]れすぎて 酸[す]っぱくなりました。",
+        "romaji": "Remon o iresugite suppaku narimashita.",
+        "meaning": "Karena terlalu banyak memasukkan lemon, rasanya jadi asam."
+      }
+    },
+    {
+      "id": "bab-44-v16",
+      "jp": "苦い",
+      "reading": "にがい",
+      "romaji": "nigai",
+      "meaning": "pahit",
+      "pos": "Kata Sifat-i",
+      "example": {
+        "jp": "この 抹茶[まっちゃ]は 少[すこ]し 苦[にが]いですが、好[す]きです。",
+        "romaji": "Kono matcha wa sukoshi nigai desu ga, suki desu.",
+        "meaning": "Matcha ini agak pahit, tetapi saya suka."
+      }
+    },
+    {
+      "id": "bab-44-v17",
+      "jp": "安全",
+      "reading": "あんぜん",
+      "romaji": "anzen",
+      "meaning": "aman",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "この 町[まち]は 夜[よる]も 安全[あんぜん]で 住[す]みやすいです。",
+        "romaji": "Kono machi wa yoru mo anzen de sumiyasui desu.",
+        "meaning": "Kota ini aman bahkan di malam hari sehingga nyaman ditinggali."
+      }
+    },
+    {
+      "id": "bab-44-v18",
+      "jp": "危険",
+      "reading": "きけん",
+      "romaji": "kiken",
+      "meaning": "berbahaya",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "ここは 危険[きけん]すぎますから 入[はい]らないでください。",
+        "romaji": "Koko wa kikensugimasu kara hairanaide kudasai.",
+        "meaning": "Karena di sini terlalu berbahaya, jangan masuk."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-44-g1",
+      "title": "Vます-stem / Adj-stem すぎます (Terlalu / berlebihan)",
+      "formula": "Vます-stem / いAdj (buang い) / なAdj (tanpa な) + すぎます",
+      "explanation": "Menyatakan tindakan yang berlebihan atau sifat yang melebihi batas wajar ('terlalu ...'). Setelah ditambah すぎます, kata berubah menjadi kata kerja Golongan II (contoh: すぎました, すぎて).",
+      "nuanceOrTrap": "Pengecualian untuk いい adalah よすぎます (bukan いすぎます). Kata ini umumnya bernuansa negatif/kurang baik (mis. terlalu mahal, terlalu banyak makan).",
+      "examples": [
+        {
+          "jp": "昨日[きのう]は ケーキを 食[た]べ{{すぎました}}。",
+          "romaji": "Kinou wa keeki o tabesugimashita.",
+          "meaning": "Kemarin saya makan kue terlalu banyak."
+        },
+        {
+          "jp": "この カバンは 大[おお]き{{すぎて}}、持[も]ちにくいです。",
+          "romaji": "Kono kaban wa ookisugite, mochinikui desu.",
+          "meaning": "Tas ini terlalu besar sehingga sulit dibawa."
+        },
+        {
+          "jp": "ここは 静[しず]か{{すぎて}}、少[すこ]し 寂[さび]しいです。",
+          "romaji": "Koko wa shizukasugite, sukoshi sabishii desu.",
+          "meaning": "Di sini terlalu sepi sehingga terasa agak kesepian."
+        }
+      ]
+    },
+    {
+      "id": "bab-44-g2",
+      "title": "Vます-stem やすい / にくい (Mudah / sulit dilakukan)",
+      "formula": "Vます-stem (tanpa ます) + やすい (mudah) / にくい (sulit)",
+      "explanation": "Digunakan untuk menjelaskan sifat fisik atau kecenderungan suatu benda/aktivitas apakah mudah atau sulit dilakukan (seperti mudah ditulis, sulit dimengerti, mudah kering, sulit pecah).",
+      "nuanceOrTrap": "Setelah ditambah やすい/にくい, bentuknya berperilaku seperti kata sifat-i (contoh: 書きやすく, 書きやすい ペン, 書きにくいです).",
+      "examples": [
+        {
+          "jp": "この ボールペンは 軽[かる]くて 書[か]き{{やすい}}です。",
+          "romaji": "Kono boorupen wa karukute kakiyasui desu.",
+          "meaning": "Pulpen ini ringan dan mudah dipakai menulis."
+        },
+        {
+          "jp": "ガラスの コップは 落[お]とすと 割[わ]れ{{やすい}}です。",
+          "romaji": "Garasu no koppu wa otosu to wareyasui desu.",
+          "meaning": "Gelas kaca mudah pecah jika dijatuhkan."
+        },
+        {
+          "jp": "この 漢字[かんじ]は 画数[かくすう]が 多[おお]くて 覚[おぼ]え{{にくい}}です。",
+          "romaji": "Kono kanji wa kakusuu ga ookute oboenikui desu.",
+          "meaning": "Kanji ini jumlah goresannya banyak sehingga sulit dihafal."
+        }
+      ]
+    },
+    {
+      "id": "bab-44-g3",
+      "title": "いAdj-く / なAdj-に します (Sengaja mengubah keadaan)",
+      "formula": "O を + いAdj (い→く) / なAdj + に + します",
+      "explanation": "Digunakan ketika pelaku dengan sengaja mengubah keadaan suatu objek menjadi sifat tertentu (contoh: mengecilkan volume suara, merapikan kamar agar bersih, memotong rambut menjadi pendek).",
+      "nuanceOrTrap": "Bandingkan dengan ～くなります / ～になります yang terjadi secara otomatis (tanpa menyebut siapa pelakunya). Dengan します, ada subjek yang sengaja melakukan perubahan!",
+      "examples": [
+        {
+          "jp": "エアコンの 温度[おんど]を 少[すこ]し 高[たか]{{く しました}}。",
+          "romaji": "Eakon no ondo o sukoshi takaku shimashita.",
+          "meaning": "Saya sengaja menaikkan suhu AC sedikit."
+        },
+        {
+          "jp": "お客[きゃく]さんが 来[く]るので、部屋[へや]を きれい{{に します}}。",
+          "romaji": "Okyakusan ga kuru node, heya o kirei ni shimasu.",
+          "meaning": "Karena tamu akan datang, saya akan membersihkan kamar (membuatnya bersih)."
+        }
+      ]
+    },
+    {
+      "id": "bab-44-g4",
+      "title": "N に します (Memutuskan / memilih)",
+      "formula": "Kata Benda + に します",
+      "explanation": "Digunakan saat mengambil keputusan atau menentukan pilihan di antara beberapa opsi, misalnya ketika memesan makanan/minuman di restoran atau memilih jadwal rapat.",
+      "nuanceOrTrap": "Gunakan に します (bukan を します!) saat memesan di kafe: 例: 私は アイスティーにします (Saya pilih es teh).",
+      "examples": [
+        {
+          "jp": "私[わたし]は カフェラテ{{に します}}。",
+          "romaji": "Watashi wa kaferate ni shimasu.",
+          "meaning": "Saya pesan/pilih kafe latte."
+        },
+        {
+          "jp": "打[う]ち合[あ]わせの 日[ひ]は 木曜日[もくようび]{{に しましょう}}。",
+          "romaji": "Uchiawase no hi wa mokuyoubi ni shimashou.",
+          "meaning": "Mari kita tentukan hari pertemuannya pada hari Kamis."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Memesan Kopi dan Memilih Cangkir",
+    "context": "Tara dan Misaki sedang berkunjung ke kedai kopi yang juga menjual mug keramik sebagai oleh-oleh.",
+    "lines": [
+      {
+        "speaker": "Tara",
+        "jp": "みさきさん、何[なに]を 飲[の]みますか。私[わたし]は 苦[にが]すぎる コーヒーが 苦手[にがて]なので、ミルクティーに します。",
+        "romaji": "Misaki-san, nani o nomimasu ka. Watashi wa nigasugiru koohii ga nigate na node, mirukutii ni shimasu.",
+        "meaning": "Misaki, kamu mau minum apa? Karena saya tidak tahan kopi yang terlalu pahit, saya pesan teh susu saja."
+      },
+      {
+        "speaker": "Misaki",
+        "jp": "私[わたし]は アイスコーヒーに します。あ、こっちの ケーキ、甘[あま]すぎないか 気[き]になりますね。",
+        "romaji": "Watashi wa aisukoohii ni shimasu. A, kocchi no keeki, amasuginai ka ki ni narimasu ne.",
+        "meaning": "Saya pesan es kopi. Oh ya, kue yang ini saya penasaran apakah tidak terlalu manis."
+      },
+      {
+        "speaker": "Tara",
+        "jp": "店員[てんいん]さんに 聞[き]いたら、レモンを 使[つか]って 少[すこ]し 酸[す]っぱく したそうですよ。",
+        "romaji": "Ten'in-san ni kiitara, remon o tsukatte sukoshi suppaku shita sou desu yo.",
+        "meaning": "Tadi saya tanya pegawai toko, katanya mereka memakai lemon untuk membuatnya sedikit asam."
+      },
+      {
+        "speaker": "Misaki",
+        "jp": "わあ、おいしそう！あ、レジの 横[よこ]に ある マグカップ、見[み]てみましょうよ。",
+        "romaji": "Waa, oishisou! A, reji no yoko ni aru magukappu, mite mimashou yo.",
+        "meaning": "Wah, kelihatan enak! Eh, ayo lihat mug yang ada di sebelah kasir."
+      },
+      {
+        "speaker": "Tara",
+        "jp": "この 白[しろ]い カップは 持[も]ちやすくて、軽[かる]くて 割[わ]れにくそうです。",
+        "romaji": "Kono shiroi kappu wa mochiyasukute, karukute warenikusou desu.",
+        "meaning": "Cangkir putih ini mudah dipegang, ringan, dan tampaknya sulit pecah."
+      },
+      {
+        "speaker": "Misaki",
+        "jp": "本当[ほんとう]ですね。じゃあ、妹[いもうと]への お土産[みやげ]は この カップに します。もっと 音[おと]を 小[ちい]さく した 店[みせ]なら 毎日[まいにち] 来[き]たいくらいです。",
+        "romaji": "Hontou desu ne. Jaa, imouto e no omiyage wa kono kappu ni shimasu. Motto oto o chiisaku shita mise nara mainichi kitai kurai desu.",
+        "meaning": "Benar sekali. Kalau begitu, oleh-oleh untuk adik perempuan saya pilih cangkir ini. Andaikan musik tokonya lebih dipelankan, saya ingin datang setiap hari."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-44-mc1",
+      "question": "Pilih bentuk perubahan yang benar: 「エアコンで 部屋を (　　) しました。」 (membuat kamar menjadi dingin)",
+      "options": [
+        "涼しく",
+        "涼しいに",
+        "涼しいく",
+        "涼し"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata sifat-i mengubah い menjadi く sebelum します → 涼しくしました."
+    },
+    {
+      "id": "bab-44-mc2",
+      "question": "Ungkapan mana yang benar saat memilih menu jus jeruk di restoran?",
+      "options": [
+        "オレンジジュースを します。",
+        "オレンジジュースに します。",
+        "オレンジジュースが します。",
+        "オレンジジュースに なります。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk menyatakan keputusan/pilihan pesanan, gunakan pola Nにします."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-44-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「乾く」?",
+      "options": [
+        "すべる",
+        "ぬれる",
+        "かわく",
+        "こむ"
+      ],
+      "answerIndex": 2,
+      "explanation": "乾く dibaca かわく (kawaku), artinya 'mengering'."
+    },
+    {
+      "id": "bab-44-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "kosakata",
+      "prompt": "Apa lawan kata dari 「濃い」 (kental/pekat/tua warnanya)?",
+      "promptJp": "濃[こ]い",
+      "promptRomaji": "koi",
+      "options": [
+        "酸っぱい",
+        "固い",
+        "苦い",
+        "薄い"
+      ],
+      "answerIndex": 3,
+      "explanation": "濃い (pekat/kental) berlawanan dengan 薄い (encer/tipis/pucat)."
+    },
+    {
+      "id": "bab-44-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「この マニュアルは 図が 多くて (　　) です。」",
+      "promptJp": "この マニュアルは 図[ず]が 多[おお]くて (　　) です。",
+      "promptRomaji": "Kono manyuaru wa zu ga ookute (  ) desu.",
+      "options": [
+        "分かりやすい",
+        "分かるやすい",
+        "分かってやすい",
+        "分かりすぎます"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola mudah dilakukan: Vます-stem (分かり) + やすい → 分かりやすい."
+    },
+    {
+      "id": "bab-44-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「夜は 危ないですから、部屋を (　　) してください。」 (membuat lebih terang)",
+      "promptJp": "夜[よる]は 危[あぶ]ないですから、部屋[へや]を (　　) してください。",
+      "promptRomaji": "Yoru wa abunai desu kara, heya o (  ) shite kudasai.",
+      "options": [
+        "明るいに",
+        "明るく",
+        "明るすぎ",
+        "明るい"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mengubah keadaan dengan kata sifat-i: 明るい → 明るくしてください."
+    },
+    {
+      "id": "bab-44-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "tata-bahasa",
+      "prompt": "Manakah bentuk 「すぎます」 yang tepat untuk kata sifat 「いい」?",
+      "options": [
+        "いすぎます",
+        "いいすぎます",
+        "よすぎます",
+        "よくすぎます"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pengecualian いい sebelum すぎます adalah よすぎます."
+    },
+    {
+      "id": "bab-44-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Kamus ini tulisannya kecil sehingga sulit dibaca.",
+      "tokens": [
+        "この 辞書[じしょ]は",
+        "字[じ]が",
+        "小[ちい]さくて",
+        "読[よ]みにくいです。"
+      ],
+      "answerJp": "この 辞書[じしょ]は 字[じ]が 小[ちい]さくて 読[よ]みにくいです。",
+      "answerRomaji": "Kono jisho wa ji ga chiisakute yominikui desu.",
+      "explanation": "Sebab (字が小さくて) + Vます-stem にくいです (読みにくいです)."
+    },
+    {
+      "id": "bab-44-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-44",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Karena suara televisi terlalu keras, saya mengecilkannya.",
+      "tokens": [
+        "テレビの 音[おと]が",
+        "大[おお]きすぎたので、",
+        "小[ちい]さく",
+        "しました。"
+      ],
+      "answerJp": "テレビの 音[おと]が 大[おお]きすぎたので、 小[ちい]さく しました。",
+      "answerRomaji": "Terebi no oto ga ookisugita node, chiisaku shimashita.",
+      "explanation": "Alasan (大きすぎたので) + tindakan mengubah keadaan (小さくしました)."
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "id": "bab-42",
+  "number": 42,
+  "level": "N4",
+  "title": "Tujuan 「ために」 & Kegunaan",
+  "titleJp": "目的「ために」と用途",
+  "summary": "Mempelajari cara menyatakan tujuan terencana dengan V辞書形 / Nの ために, menjelaskan fungsi atau kegunaan benda dengan Nに / Vのに使います, menilai manfaat/kecocokan dengan にいいです・便利です・役に立ちます, serta menyatakan waktu/biaya yang dibutuhkan dengan ～のにかかります.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-42-v01",
+      "jp": "貯める",
+      "reading": "ためる",
+      "romaji": "tameru",
+      "meaning": "mengumpulkan; menabung (uang)",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "留学[りゅうがく]する ために、毎月[まいつき] お金[かね]を 貯[た]めています。",
+        "romaji": "Ryuugaku suru tame ni, maitsuki okane o tamete imasu.",
+        "meaning": "Demi studi di luar negeri, saya mengumpulkan uang setiap bulan."
+      }
+    },
+    {
+      "id": "bab-42-v02",
+      "jp": "包む",
+      "reading": "つつむ",
+      "romaji": "tsutsumu",
+      "meaning": "membungkus",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "この 紙[かみ]は プレゼントを 包[つつ]むのに 使[つか]います。",
+        "romaji": "Kono kami wa purezento o tsutsumu no ni tsukaimasu.",
+        "meaning": "Kertas ini digunakan untuk membungkus kado."
+      }
+    },
+    {
+      "id": "bab-42-v03",
+      "jp": "沸かす",
+      "reading": "わかす",
+      "romaji": "wakasu",
+      "meaning": "merebus / mendidihkan air",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "お湯[ゆ]を 沸[わ]かすのに 五分[ごふん] くらい かかります。",
+        "romaji": "Oyu o wakasu no ni go-fun kurai kakarimasu.",
+        "meaning": "Dibutuhkan sekitar 5 menit untuk mendidihkan air."
+      }
+    },
+    {
+      "id": "bab-42-v04",
+      "jp": "混ぜる",
+      "reading": "まぜる",
+      "romaji": "mazeru",
+      "meaning": "mencampur; mengaduk",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "卵[たまご]と 砂糖[さとう]を よく 混[ま]ぜてください。",
+        "romaji": "Tamago to satou o yoku mazete kudasai.",
+        "meaning": "Tolong aduk telur dan gula sampai merata."
+      }
+    },
+    {
+      "id": "bab-42-v05",
+      "jp": "貼る",
+      "reading": "はる",
+      "romaji": "haru",
+      "meaning": "menempelkan",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "切手[きって]を 封筒[ふうとう]に 貼[は]って 送[おく]りました。",
+        "romaji": "Kitte o fuutou ni hatte okurimashita.",
+        "meaning": "Saya menempelkan prangko pada amplop lalu mengirimkannya."
+      }
+    },
+    {
+      "id": "bab-42-v06",
+      "jp": "調べる",
+      "reading": "しらべる",
+      "romaji": "shiraberu",
+      "meaning": "memeriksa; mencari tahu; meneliti",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "この アプリは 漢字[かんじ]を 調[しら]べるのに とても 便利[べんり]です。",
+        "romaji": "Kono apuri wa kanji o shiraberu no ni totemo benri desu.",
+        "meaning": "Aplikasi ini sangat praktis untuk mencari kanji."
+      }
+    },
+    {
+      "id": "bab-42-v07",
+      "jp": "留学する",
+      "reading": "りゅうがくする",
+      "romaji": "ryuugaku suru",
+      "meaning": "studi di luar negeri",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "来年[らいねん] 京都[きょうと]の 大学[だいがく]へ 留学[りゅうがく]する ために 準備[じゅんび]しています。",
+        "romaji": "Rainen Kyouto no daigaku e ryuugaku suru tame ni junbi shite imasu.",
+        "meaning": "Saya sedang bersiap demi kuliah ke luar negeri di universitas Kyoto tahun depan."
+      }
+    },
+    {
+      "id": "bab-42-v08",
+      "jp": "引っ越し",
+      "reading": "ひっこし",
+      "romaji": "hikkoshi",
+      "meaning": "pindahan rumah",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "引[ひ]っ越[こ]しの ために、丈夫[じょうぶ]な 段[だん]ボールを 買[か]いました。",
+        "romaji": "Hikkoshi no tame ni, joubu na danbooru o kaimashita.",
+        "meaning": "Untuk pindahan rumah, saya membeli kardus yang kuat."
+      }
+    },
+    {
+      "id": "bab-42-v09",
+      "jp": "道具",
+      "reading": "どうぐ",
+      "romaji": "dougu",
+      "meaning": "alat; perkakas",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "料理[りょうり]の 道具[どうぐ]を きちんと 並[なら]べてあります。",
+        "romaji": "Ryouri no dougu o kichinto narabete arimasu.",
+        "meaning": "Peralatan memasak sudah tertata rapi."
+      }
+    },
+    {
+      "id": "bab-42-v10",
+      "jp": "目的",
+      "reading": "もくてき",
+      "romaji": "mokuteki",
+      "meaning": "tujuan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "今回[こんかい]の 旅行[りょこう]の 目的[もくてき]は 温泉[おんせん]と 料理[りょうり]です。",
+        "romaji": "Konkai no ryokou no mokuteki wa onsen to ryouri desu.",
+        "meaning": "Tujuan perjalanan kali ini adalah pemandian air panas dan kuliner."
+      }
+    },
+    {
+      "id": "bab-42-v11",
+      "jp": "費用",
+      "reading": "ひよう",
+      "romaji": "hiyou",
+      "meaning": "biaya",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "修理[しゅうり]の 費用[ひよう]は だいたい 二万円[にまんえん] くらいです。",
+        "romaji": "Shuuri no hiyou wa daitai ni-man-en kurai desu.",
+        "meaning": "Biaya perbaikan sekitar 20.000 yen."
+      }
+    },
+    {
+      "id": "bab-42-v12",
+      "jp": "教育",
+      "reading": "きょういく",
+      "romaji": "kyouiku",
+      "meaning": "pendidikan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "子[こ]どもの 教育[きょういく]の ために お金[かね]を 貯[た]めています。",
+        "romaji": "Kodomo no kyouiku no tame ni okane o tamete imasu.",
+        "meaning": "Saya menabung demi pendidikan anak."
+      }
+    },
+    {
+      "id": "bab-42-v13",
+      "jp": "健康",
+      "reading": "けんこう",
+      "romaji": "kenkou",
+      "meaning": "kesehatan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "緑茶[りょくちゃ]は 健康[けんこう]に いいと 言[い]われています。",
+        "romaji": "Ryokucha wa kenkou ni ii to iwarete imasu.",
+        "meaning": "Teh hijau dikatakan baik untuk kesehatan."
+      }
+    },
+    {
+      "id": "bab-42-v14",
+      "jp": "便利",
+      "reading": "べんり",
+      "romaji": "benri",
+      "meaning": "praktis; nyaman digunakan",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "この 小[ちい]さい かばんは 通勤[つうきん]に 便利[べんり]です。",
+        "romaji": "Kono chiisai kaban wa tsuukin ni benri desu.",
+        "meaning": "Tas kecil ini praktis untuk pergi bekerja."
+      }
+    },
+    {
+      "id": "bab-42-v15",
+      "jp": "役に立つ",
+      "reading": "やくにたつ",
+      "romaji": "yaku ni tatsu",
+      "meaning": "berguna; bermanfaat",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "この 本[ほん]は 仕事[しごと]の 役[やく]に 立[た]ちます。",
+        "romaji": "Kono hon wa shigoto no yaku ni tachimasu.",
+        "meaning": "Buku ini bermanfaat untuk pekerjaan."
+      }
+    },
+    {
+      "id": "bab-42-v16",
+      "jp": "丈夫",
+      "reading": "じょうぶ",
+      "romaji": "joubu",
+      "meaning": "kuat; kokoh; awet",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "この 靴[くつ]は 丈夫[じょうぶ]で 山登[やまのぼ]りに ぴったりです。",
+        "romaji": "Kono kutsu wa joubu de yamanobori ni pittari desu.",
+        "meaning": "Sepatu ini awet dan pas untuk mendaki gunung."
+      }
+    },
+    {
+      "id": "bab-42-v17",
+      "jp": "しっかり",
+      "reading": "しっかり",
+      "romaji": "shikkari",
+      "meaning": "dengan kuat; sungguh-sungguh",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "箱[はこ]が 開[あ]かないように テープで しっかり 貼[は]りました。",
+        "romaji": "Hako ga akanai you ni teepu de shikkari harimashita.",
+        "meaning": "Saya merekatkan kotak dengan selotip kuat-kuat supaya tidak terbuka."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-42-g1",
+      "title": "V辞書形 / Nの ために (Tujuan sadar / demi)",
+      "formula": "V辞書形 (kata kerja kehendak) + ために  |  N + のために",
+      "explanation": "Menyatakan tujuan yang jelas dan direncanakan dengan sadar ('untuk / demi ...'). Kedua klausa wajib memiliki subjek yang sama (kecuali arti 'demi keuntungan orang lain', mis. 子どもの ために).",
+      "nuanceOrTrap": "Bandingkan dengan ように (Bab 36): gunakan ために untuk kata kerja kehendak/rencana (建てるために, 買うために, 留学するために). Gunakan ように untuk kata kerja potensial, non-kehendak, atau negatif (話せるように, 忘れないように).",
+      "examples": [
+        {
+          "jp": "自分[じぶん]の 店[みせ]を 開[ひら]く{{ために}}、お金[かね]を 貯[た]めています。",
+          "romaji": "Jibun no mise o hiraku tame ni, okane o tamete imasu.",
+          "meaning": "Demi membuka toko sendiri, saya menabung uang."
+        },
+        {
+          "jp": "健康[けんこう]{{のために}}、毎朝[まいあさ] ストレッチを しています。",
+          "romaji": "Kenkou no tame ni, maiasa sutoretchi o shite imasu.",
+          "meaning": "Demi kesehatan, saya melakukan peregangan setiap pagi."
+        },
+        {
+          "jp": "家族[かぞく]{{のために}}、休[やす]みの 日[ひ]に 手料理[てりょうり]を 作[つく]ります。",
+          "romaji": "Kazoku no tame ni, yasumi no hi ni teryouri o tsukurimasu.",
+          "meaning": "Demi keluarga, saya membuat masakan rumahan di hari libur."
+        }
+      ]
+    },
+    {
+      "id": "bab-42-g2",
+      "title": "V辞書形 のに / Nに 使います (Kegunaan benda/alat)",
+      "formula": "V辞書形 + のに 使います  |  N + に 使います",
+      "explanation": "Menjelaskan fungsi atau tujuan penggunaan suatu alat, benda, atau sarana ('digunakan untuk ...').",
+      "nuanceOrTrap": "Jangan memakai ために setelah V辞書形 saat subjek klausa pertama adalah benda mati yang dipakai sebagai alat (例: このはさみは紙を切るのに使います adalah benar, bukan 切るために).",
+      "examples": [
+        {
+          "jp": "この ナイフは 野菜[やさい]を 切[き]る{{のに 使[つか]います}}。",
+          "romaji": "Kono naifu wa yasai o kiru no ni tsukaimasu.",
+          "meaning": "Pisau ini digunakan untuk memotong sayuran."
+        },
+        {
+          "jp": "この 部屋[へや]は 会議[かいぎ]{{に 使[つか]います}}。",
+          "romaji": "Kono heya wa kaigi ni tsukaimasu.",
+          "meaning": "Ruangan ini digunakan untuk rapat."
+        }
+      ]
+    },
+    {
+      "id": "bab-42-g3",
+      "title": "V辞書形 のに / Nに いいです・便利です・役に立ちます",
+      "formula": "V辞書形 + のに / N + に + いいです・便利です・役に立ちます",
+      "explanation": "Menyatakan bahwa suatu benda, aplikasi, atau kegiatan cocok, praktis, baik, atau bermanfaat untuk keperluan tertentu.",
+      "nuanceOrTrap": "Perhatikan partikel pada 役に立つ: jika memakai kata benda sebelum 役に立つ secara langsung, sering berbentuk Nの 役に立ちます (mis. 仕事の 役に立つ), sedangkan jika berbentuk klausa kata kerja gunakan Vのに 役に立ちます (mis. 勉強するのに 役に立つ).",
+      "examples": [
+        {
+          "jp": "早[はや]く 歩[ある]く{{のに}} この スニーカーは {{いいです}}よ。",
+          "romaji": "Hayaku aruku no ni kono suniikaa wa ii desu yo.",
+          "meaning": "Untuk berjalan cepat, sepatu kets ini bagus lho."
+        },
+        {
+          "jp": "オンライン辞書[じしょ]は 漢字[かんじ]を 調[しら]べる{{のに 便利[べんり]です}}。",
+          "romaji": "Onrain jisho wa kanji o shiraberu no ni benri desu.",
+          "meaning": "Kamus daring praktis untuk mencari kanji."
+        },
+        {
+          "jp": "この 動画[どうが]は 発音[はつおん]を 練習[れんしゅう]する{{のに 役[やく]に 立[た]ちます}}。",
+          "romaji": "Kono douga wa hatsuon o renshuu suru no ni yaku ni tachimasu.",
+          "meaning": "Video ini bermanfaat untuk melatih pelafalan."
+        }
+      ]
+    },
+    {
+      "id": "bab-42-g4",
+      "title": "V辞書形 のに + 時間 / お金 が かかります",
+      "formula": "V辞書形 + のに + Durasi / Biaya + が かかります",
+      "explanation": "Menyatakan jumlah waktu atau biaya yang diperlukan untuk menyelesaikan suatu tindakan.",
+      "nuanceOrTrap": "Jangan tertukar dengan のに yang berarti 'padahal/meskipun' (Bab 45)! Di sini のに selalu berpasangan dengan kata kerja seperti 使います, 便利です, 役に立ちます, atau かかります.",
+      "examples": [
+        {
+          "jp": "家[いえ]から 空港[くうこう]へ 行[い]く{{のに}} 一時間[いちじかん]半[はん] {{かかります}}。",
+          "romaji": "Ie kara kuukou e iku no ni ichi-jikan han kakarimasu.",
+          "meaning": "Dibutuhkan satu setengah jam untuk pergi dari rumah ke bandara."
+        },
+        {
+          "jp": "アパートを 引[ひ]っ越[こ]す{{のに}} かなり お金[かね]が {{かかりました}}。",
+          "romaji": "Apaato o hikkosu no ni kanari okane ga kakarimashita.",
+          "meaning": "Untuk pindah apartemen memakan cukup banyak biaya."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Persiapan Tabungan dan Alat Masak",
+    "context": "Nadia dan Haruka berbincang di dapur asrama sambil membungkus kue buatan mereka.",
+    "lines": [
+      {
+        "speaker": "Nadia",
+        "jp": "はるかさん、その 細[ほそ]い 道具[どうぐ]は 何[なに]に 使[つか]うんですか。",
+        "romaji": "Haruka-san, sono hosoi dougu wa nani ni tsukau n desu ka.",
+        "meaning": "Haruka, alat tipis itu dipakai untuk apa?"
+      },
+      {
+        "speaker": "Haruka",
+        "jp": "これは クリームを 混[ま]ぜるのに 使[つか]うんですよ。軽[かる]くて ケーキ作[づく]りに 便利[べんり]なんです。",
+        "romaji": "Kore wa kuriimu o mazeru no ni tsukau n desu yo. Karukute keeki-zukuri ni benri nan desu.",
+        "meaning": "Ini dipakai untuk mengaduk krim. Ringan dan praktis untuk membuat kue."
+      },
+      {
+        "speaker": "Nadia",
+        "jp": "へえ、いいですね。ところで、はるかさんは 毎日[まいにち] 節約[せつやく]していますね。",
+        "romaji": "Hee, ii desu ne. Tokoro de, Haruka-san wa mainichi setsuyaku shite imasu ne.",
+        "meaning": "Wah, bagus ya. Ngomong-ngomong, kamu berhemat setiap hari ya."
+      },
+      {
+        "speaker": "Haruka",
+        "jp": "ええ、来年[らいねん] オーストラリアへ 留学[りゅうがく]する ために お金[かね]を 貯[た]めているんです。",
+        "romaji": "Ee, rainen Oosutoraria e ryuugaku suru tame ni okane o tamete iru n desu.",
+        "meaning": "Ya, saya sedang mengumpulkan uang demi kuliah di Australia tahun depan."
+      },
+      {
+        "speaker": "Nadia",
+        "jp": "すてきな 目的[もくてき]ですね。留学[りゅうがく]の 費用[ひよう]を 貯[た]めるのに、どのくらい かかりますか。",
+        "romaji": "Suteki na mokuteki desu ne. Ryuugaku no hiyou o tameru no ni, dono kurai kakarimasu ka.",
+        "meaning": "Tujuan yang luar biasa ya. Kira-kira berapa lama untuk mengumpulkan biaya kuliah di luar negeri?"
+      },
+      {
+        "speaker": "Haruka",
+        "jp": "二年[にねん]ぐらい かかりそうですが、がんばります！この ノートも 英語[えいご]の 勉強[べんきょう]に 役[やく]に 立[た]っているんですよ。",
+        "romaji": "Ninen gurai kakarisou desu ga, ganbarimasu! Kono nooto mo eigo no benkyou ni yaku ni tatte iru n desu yo.",
+        "meaning": "Sepertinya butuh sekitar 2 tahun, tapi saya akan bersemangat! Catatan ini juga bermanfaat untuk belajar bahasa Inggris."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-42-mc1",
+      "question": "Pilih bentuk yang tepat untuk menyatakan fungsi benda: 「この はさみは 布を (　　) 使います。」",
+      "options": [
+        "切るために",
+        "切るように",
+        "切るのに",
+        "切って"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menjelaskan kegunaan/fungsi benda (～を使う / ～に使う), gunakan V辞書形 + のに."
+    },
+    {
+      "id": "bab-42-mc2",
+      "question": "Manakah kalimat yang tepat untuk 'Demi kesehatan, saya berlari setiap pagi'?",
+      "options": [
+        "健康を ために、毎朝 走ります。",
+        "健康 ために、毎朝 走ります。",
+        "健康に ために、毎朝 走ります。",
+        "健康の ために、毎朝 走ります。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kata benda wajib memakai の sebelum ために → 健康のために."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-42-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「沸かす」?",
+      "options": [
+        "わかす",
+        "まぜる",
+        "つつむ",
+        "ためる"
+      ],
+      "answerIndex": 0,
+      "explanation": "沸かす dibaca わかす (wakasu), artinya 'merebus / mendidihkan air'."
+    },
+    {
+      "id": "bab-42-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "kosakata",
+      "prompt": "Apa arti kata sifat-na 「丈夫」 dalam bahasa Indonesia?",
+      "promptJp": "丈夫[じょうぶ]",
+      "promptRomaji": "joubu",
+      "options": [
+        "Mahal; mewah",
+        "Kuat; kokoh; awet",
+        "Tipis; rapuh",
+        "Sempit; penuh"
+      ],
+      "answerIndex": 1,
+      "explanation": "丈夫 (じょうぶ) berarti 'kuat / kokoh / awet / sehat jasmani'."
+    },
+    {
+      "id": "bab-42-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「この カレンダーは 予定を 確認する (　　) 便利です。」",
+      "promptJp": "この カレンダーは 予定[よてい]を 確認[かくにん]する (　　) 便利[べんり]です。",
+      "promptRomaji": "Kono karendaa wa yotei o kakunin suru (  ) benri desu.",
+      "options": [
+        "ために",
+        "ように",
+        "のに",
+        "ので"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dengan kata sifat 便利 (praktis), gunakan V辞書形 + のに."
+    },
+    {
+      "id": "bab-42-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "tata-bahasa",
+      "prompt": "Pilih pasangan yang paling tepat antara tujuan terencana (volitional) dan kemampuan (potensial).",
+      "options": [
+        "車を買うので貯金する ／ 日本語が話せるために勉強する",
+        "車を買うように貯金する ／ 日本語が話せるために勉強する",
+        "車を買うのに貯金する ／ 日本語が話せることに勉強する",
+        "車を買うために貯金する ／ 日本語が話せるように勉強する"
+      ],
+      "answerIndex": 3,
+      "explanation": "買う adalah kata kerja kehendak (pakai ために), sedangkan 話せる adalah kata kerja potensial (pakai ように)."
+    },
+    {
+      "id": "bab-42-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「この レポートを 書く (　　) 3時間 かかりました。」",
+      "promptJp": "この レポートを 書[か]く (　　) 三時間[さんじかん] かかりました。",
+      "promptRomaji": "Kono repooto o kaku (  ) san-jikan kakarimashita.",
+      "options": [
+        "のに",
+        "ために",
+        "ことに",
+        "ように"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk menyatakan waktu atau biaya yang diperlukan untuk melakukan sesuatu, gunakan V辞書形 + のに + かかります."
+    },
+    {
+      "id": "bab-42-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Buku ini bermanfaat untuk belajar bahasa Jepang.",
+      "tokens": [
+        "この 本[ほん]は",
+        "日本語[にほんご]を",
+        "勉強[べんきょう]する",
+        "のに",
+        "役[やく]に 立[た]ちます。"
+      ],
+      "answerJp": "この 本[ほん]は 日本語[にほんご]を 勉強[べんきょう]する のに 役[やく]に 立[た]ちます。",
+      "answerRomaji": "Kono hon wa Nihongo o benkyou suru no ni yaku ni tachimasu.",
+      "explanation": "Topik (この本は) + V辞書形 (日本語を勉強する) + のに + 役に立ちます."
+    },
+    {
+      "id": "bab-42-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-42",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya menabung uang demi pindahan rumah.",
+      "tokens": [
+        "引[ひ]っ越[こ]しの",
+        "ために",
+        "お金[かね]を",
+        "貯[た]めています。"
+      ],
+      "answerJp": "引[ひ]っ越[こ]しの ために お金[かね]を 貯[た]めています。",
+      "answerRomaji": "Hikkoshi no tame ni okane o tamete imasu.",
+      "explanation": "Pola tujuan kata benda: 引っ越しの + ために + お金を貯めています."
+    }
+  ]
+}

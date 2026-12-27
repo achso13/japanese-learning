@@ -1,0 +1,513 @@
+{
+  "id": "bab-34",
+  "number": 34,
+  "level": "N4",
+  "title": "Urutan & Tanpa Melakukan",
+  "titleJp": "～とおりに・～あとで・～ないで",
+  "summary": "Belajar mengikuti instruksi dengan ～とおりに, menyatakan urutan dengan ～あとで, melakukan sesuatu disertai atau tanpa aksi lain dengan V1て/ないでV2, serta memakai ～かわりに.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-34-v01",
+      "jp": "磨[みが]きます",
+      "reading": "みがきます",
+      "romaji": "migakimasu",
+      "meaning": "menggosok / menyikat (gigi, sepatu)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "食事[しょくじ]のあとで、歯[は]を磨[みが]きます。",
+        "romaji": "Shokuji no ato de, ha o migakimasu.",
+        "meaning": "Setelah makan, saya menggosok gigi."
+      }
+    },
+    {
+      "id": "bab-34-v02",
+      "jp": "組[く]み立[た]てます",
+      "reading": "くみたてます",
+      "romaji": "kumitatemasu",
+      "meaning": "merakit",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "説明書[せつめいしょ]のとおりに、棚[たな]を組[く]み立[た]てました。",
+        "romaji": "Setsumeisho no toori ni, tana o kumitatemashita.",
+        "meaning": "Saya merakit rak persis sesuai buku petunjuk."
+      }
+    },
+    {
+      "id": "bab-34-v03",
+      "jp": "折[お]ります",
+      "reading": "おります",
+      "romaji": "orimasu",
+      "meaning": "melipat / mematahkan",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "点線[てんせん]のとおりに紙[かみ]を折[お]ってください。",
+        "romaji": "Tensen no toori ni kami o otte kudasai.",
+        "meaning": "Tolong lipat kertasnya sesuai garis putus-putus."
+      }
+    },
+    {
+      "id": "bab-34-v04",
+      "jp": "差[さ]します",
+      "reading": "さします",
+      "romaji": "sashimasu",
+      "meaning": "memakai (payung)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "小雨[こさめ]だったので、傘[かさ]を差[さ]さないで歩[ある]きました。",
+        "romaji": "Kosame datta node, kasa o sasanaide arukimashita.",
+        "meaning": "Karena hanya gerimis, saya berjalan tanpa memakai payung."
+      }
+    },
+    {
+      "id": "bab-34-v05",
+      "jp": "付[つ]けます",
+      "reading": "つけます",
+      "romaji": "tsukemasu",
+      "meaning": "mencelupkan / memberi saus",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "すしは醤油[しょうゆ]を付[つ]けて食[た]べます。",
+        "romaji": "Sushi wa shouyu o tsukete tabemasu.",
+        "meaning": "Sushi dimakan dengan mencelupkannya ke kecap asin."
+      }
+    },
+    {
+      "id": "bab-34-v06",
+      "jp": "見[み]つかります",
+      "reading": "みつかります",
+      "romaji": "mitsukarimasu",
+      "meaning": "ditemukan",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "さがしていた指輪[ゆびわ]が見[み]つかりました。",
+        "romaji": "Sagashite ita yubiwa ga mitsukarimashita.",
+        "meaning": "Cincin yang dicari akhirnya ditemukan."
+      }
+    },
+    {
+      "id": "bab-34-v07",
+      "jp": "質問[しつもん]します",
+      "reading": "しつもんします",
+      "romaji": "shitsumon shimasu",
+      "meaning": "bertanya",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "説明[せつめい]を聞[き]いたあとで、質問[しつもん]しました。",
+        "romaji": "Setsumei o kiita ato de, shitsumon shimashita.",
+        "meaning": "Setelah mendengarkan penjelasan, saya bertanya."
+      }
+    },
+    {
+      "id": "bab-34-v08",
+      "jp": "説明書[せつめいしょ]",
+      "reading": "せつめいしょ",
+      "romaji": "setsumeisho",
+      "meaning": "buku petunjuk / manual",
+      "pos": "kata benda",
+      "example": {
+        "jp": "使[つか]う前[まえ]に説明書[せつめいしょ]を読[よ]んでください。",
+        "romaji": "Tsukau mae ni setsumeisho o yonde kudasai.",
+        "meaning": "Tolong baca buku petunjuk sebelum menggunakannya."
+      }
+    },
+    {
+      "id": "bab-34-v09",
+      "jp": "図[ず]",
+      "reading": "ず",
+      "romaji": "zu",
+      "meaning": "diagram / gambar skema",
+      "pos": "kata benda",
+      "example": {
+        "jp": "この図[ず]のとおりに作[つく]れば簡単[かんたん]です。",
+        "romaji": "Kono zu no toori ni tsukureba kantan desu.",
+        "meaning": "Kalau dibuat persis seperti diagram ini, mudah kok."
+      }
+    },
+    {
+      "id": "bab-34-v10",
+      "jp": "線[せん]",
+      "reading": "せん",
+      "romaji": "sen",
+      "meaning": "garis",
+      "pos": "kata benda",
+      "example": {
+        "jp": "線[せん]に沿[そ]ってまっすぐ切[き]ってください。",
+        "romaji": "Sen ni sotte massugu kitte kudasai.",
+        "meaning": "Tolong gunting lurus mengikuti garis."
+      }
+    },
+    {
+      "id": "bab-34-v11",
+      "jp": "矢印[やじるし]",
+      "reading": "やじるし",
+      "romaji": "yajirushi",
+      "meaning": "tanda panah",
+      "pos": "kata benda",
+      "example": {
+        "jp": "矢印[やじるし]のとおりに進[すす]んでください。",
+        "romaji": "Yajirushi no toori ni susunde kudasai.",
+        "meaning": "Tolong jalan mengikuti tanda panah."
+      }
+    },
+    {
+      "id": "bab-34-v12",
+      "jp": "醤油[しょうゆ]",
+      "reading": "しょうゆ",
+      "romaji": "shouyu",
+      "meaning": "kecap asin Jepang",
+      "pos": "kata benda",
+      "example": {
+        "jp": "刺身[さしみ]は醤油[しょうゆ]を付[つ]けないで食[た]べる人[ひと]もいます。",
+        "romaji": "Sashimi wa shouyu o tsukenaide taberu hito mo imasu.",
+        "meaning": "Ada juga orang yang makan sashimi tanpa kecap asin."
+      }
+    },
+    {
+      "id": "bab-34-v13",
+      "jp": "ソース",
+      "reading": "ソース",
+      "romaji": "soosu",
+      "meaning": "saus",
+      "pos": "kata benda",
+      "example": {
+        "jp": "ソースの代[か]わりに塩[しお]を少[すこ]しかけます。",
+        "romaji": "Soosu no kawari ni shio o sukoshi kakemasu.",
+        "meaning": "Sebagai ganti saus, saya taburkan sedikit garam."
+      }
+    },
+    {
+      "id": "bab-34-v14",
+      "jp": "砂糖[さとう]",
+      "reading": "さとう",
+      "romaji": "satou",
+      "meaning": "gula",
+      "pos": "kata benda",
+      "example": {
+        "jp": "いつも砂糖[さとう]を入[い]れないで紅茶[こうちゃ]を飲[の]みます。",
+        "romaji": "Itsumo satou o irenaide koucha o nomimasu.",
+        "meaning": "Saya selalu minum teh hitam tanpa memasukkan gula."
+      }
+    },
+    {
+      "id": "bab-34-v15",
+      "jp": "塩[しお]",
+      "reading": "しお",
+      "romaji": "shio",
+      "meaning": "garam",
+      "pos": "kata benda",
+      "example": {
+        "jp": "塩[しお]を少[すこ]し入[い]れて茹[ゆ]でます。",
+        "romaji": "Shio o sukoshi irete yudemasu.",
+        "meaning": "Direbus dengan menambahkan sedikit garam."
+      }
+    },
+    {
+      "id": "bab-34-v16",
+      "jp": "折[お]り紙[がみ]",
+      "reading": "おりがみ",
+      "romaji": "origami",
+      "meaning": "origami (seni melipat kertas)",
+      "pos": "kata benda",
+      "example": {
+        "jp": "動画[どうが]を見[み]ながら折[お]り紙[がみ]で鶴[つる]を折[お]りました。",
+        "romaji": "Douga o minagara origami de tsuru o orimashita.",
+        "meaning": "Saya melipat bangau origami sambil menonton video."
+      }
+    },
+    {
+      "id": "bab-34-v17",
+      "jp": "手袋[てぶくろ]",
+      "reading": "てぶくろ",
+      "romaji": "tebukuro",
+      "meaning": "sarung tangan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "寒[さむ]いですから、手袋[てぶくろ]をはめて出[で]かけます。",
+        "romaji": "Samui desu kara, tebukuro o hamete dekakemasu.",
+        "meaning": "Karena dingin, saya keluar dengan memakai sarung tangan."
+      }
+    },
+    {
+      "id": "bab-34-v18",
+      "jp": "細[ほそ]く",
+      "reading": "ほそく",
+      "romaji": "hosoku",
+      "meaning": "tipis / kecil memanjang",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "にんじんを細[ほそ]く切[き]ってから炒[いた]めます。",
+        "romaji": "Ninjin o hosoku kitte kara itamemasu.",
+        "meaning": "Potong wortel tipis memanjang lalu tumis."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-34-g1",
+      "title": "～とおりに (Persis Sesuai / Seperti)",
+      "formula": "KK bentuk kamus / た + とおりに ・ KB + の + とおりに",
+      "explanation": "Menyatakan melakukan suatu aksi persis sama dengan contoh, perintah, tulisan, atau gambar yang dilihat maupun didengar.",
+      "nuanceOrTrap": "Saat mengikuti petunjuk berupa kata benda (seperti 説明書 atau 図), wajib selipkan partikel の menjadi 説明書のとおりに (bukan 説明書とおりに).",
+      "examples": [
+        {
+          "jp": "私[わたし]が{{やるとおりに}}、折[お]ってください。",
+          "romaji": "Watashi ga yaru toori ni, otte kudasai.",
+          "meaning": "Tolong lipat persis seperti yang saya lakukan."
+        },
+        {
+          "jp": "図[ず]{{のとおりに}}、部品[ぶひん]を組[く]み立[た]てました。",
+          "romaji": "Zu no toori ni, buhin o kumitatemashita.",
+          "meaning": "Saya merakit komponennya persis sesuai gambar skema."
+        }
+      ]
+    },
+    {
+      "id": "bab-34-g2",
+      "title": "～あとで (Setelah Melakukan)",
+      "formula": "KK bentuk た + あとで ・ KB + の + あとで",
+      "explanation": "Menyatakan urutan waktu bahwa kegiatan kedua dilakukan setelah kegiatan pertama selesai. Lawannya adalah ～まえに (sebelum).",
+      "nuanceOrTrap": "Jangan terbalik! まえに selalu memakai bentuk kamus (食べるまえに), sedangkan あとで selalu memakai bentuk lampau た (食べたあとで).",
+      "examples": [
+        {
+          "jp": "仕事[しごと]が{{終[お]わったあとで}}、映画[えいが]を見[み]に行[い]きました。",
+          "romaji": "Shigoto ga owatta ato de, eiga o mi ni ikimashita.",
+          "meaning": "Setelah pekerjaan selesai, saya pergi menonton film."
+        },
+        {
+          "jp": "食事[しょくじ]{{のあとで}}、必[かなら]ず歯[は]を磨[みが]きます。",
+          "romaji": "Shokuji no ato de, kanarazu ha o migakimasu.",
+          "meaning": "Setelah makan, saya pasti menggosok gigi."
+        }
+      ]
+    },
+    {
+      "id": "bab-34-g3",
+      "title": "V1て / V1ないで + V2 (Disertai / Tanpa Melakukan)",
+      "formula": "KK1 bentuk て + KK2 ・ KK1 bentuk ないで + KK2",
+      "explanation": "Menjelaskan cara atau keadaan saat melakukan kegiatan kedua (KK2). Jika KK2 dilakukan dengan menyertakan KK1, gunakan ～て. Jika KK2 dilakukan tanpa melakukan KK1, gunakan ～ないで.",
+      "nuanceOrTrap": "Bedakan dengan ～なくて (alasan). Untuk arti 'tanpa melakukan sesuatu', gunakan ～ないで (contoh: 砂糖を入れないで飲みます = minum tanpa menambahkan gula).",
+      "examples": [
+        {
+          "jp": "天[てん]ぷらはつゆを{{付[つ]けて}}食[た]べます。",
+          "romaji": "Tenpura wa tsuyu o tsukete tabemasu.",
+          "meaning": "Tempura dimakan dengan mencelupkannya ke saus tsuyu."
+        },
+        {
+          "jp": "辞書[じしょ]を{{使[つか]わないで}}、この新聞[しんぶん]を読[よ]んでみました。",
+          "romaji": "Jisho o tsukawanaide, kono shinbun o yonde mimashita.",
+          "meaning": "Saya mencoba membaca koran ini tanpa menggunakan kamus."
+        }
+      ]
+    },
+    {
+      "id": "bab-34-g4",
+      "title": "～かわりに (Sebagai Ganti / Daripada)",
+      "formula": "KK bentuk kamus + かわりに ・ KB + の + かわりに",
+      "explanation": "Menyatakan substitusi: memilih melakukan atau menggunakan satu hal sebagai pengganti hal lainnya.",
+      "nuanceOrTrap": "Pada pola ini, bentuk kata kerja sebelum かわりに menggunakan bentuk kamus (bukan bentuk た maupun ます).",
+      "examples": [
+        {
+          "jp": "今日[きょう]は電車[でんしゃ]に{{乗[の]るかわりに}}、自転車[じてんしゃ]で行[い]きます。",
+          "romaji": "Kyou wa densha ni noru kawari ni, jitensha de ikimasu.",
+          "meaning": "Hari ini daripada naik kereta, saya pergi naik sepeda."
+        },
+        {
+          "jp": "砂糖[さとう]{{のかわりに}}、はちみつを入[い]れます。",
+          "romaji": "Satou no kawari ni, hachimitsu o iremasu.",
+          "meaning": "Sebagai pengganti gula, saya memasukkan madu."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Merakit Rak Buku Bersama",
+    "context": "Dika dan Endo-san sedang merakit rak buku baru di ruang tamu apartemen.",
+    "lines": [
+      {
+        "speaker": "遠藤[えんどう]",
+        "jp": "ディカさん、説明書[せつめいしょ]はもう読[よ]みましたか。",
+        "romaji": "Dika-san, setsumeisho wa mou yomimashita ka.",
+        "meaning": "Dika, apakah buku petunjuknya sudah dibaca?"
+      },
+      {
+        "speaker": "ディカ",
+        "jp": "ええ。この図[ず]のとおりに組[く]み立[た]てれば、三十分[さんじゅっぷん]でできると思[おも]います。",
+        "romaji": "Ee. Kono zu no toori ni kumitatereba, sanjuppun de dekiru to omoimasu.",
+        "meaning": "Ya. Kalau dirakit persis sesuai diagram ini, saya rasa selesai dalam 30 menit."
+      },
+      {
+        "speaker": "遠藤[えんどう]",
+        "jp": "なるほど。最初[さいしょ]に小[ちい]さい板[いた]を付[つ]けたあとで、横[よこ]の板[いた]を止[と]めるんですね。",
+        "romaji": "Naruhodo. Saisho ni chiisai ita o tsuketa ato de, yoko no ita o tomeru n desu ne.",
+        "meaning": "Begitu ya. Setelah memasang papan kecil di awal, baru mengencangkan papan sampingnya."
+      },
+      {
+        "speaker": "ディカ",
+        "jp": "そうです。あ、強[つよ]く押[お]さないで、ゆっくりねじるんですって。",
+        "romaji": "Sou desu. A, tsuyoku osanaide, yukkuri nejiru n desu tte.",
+        "meaning": "Betul. Oh, katanya jangan ditekan keras-keras, tapi diputar pelan-pelan."
+      },
+      {
+        "speaker": "遠藤[えんどう]",
+        "jp": "わかりました。電動[でんどう]ドライバーを使[つか]うかわりに、手[て]で締[し]めましょう。",
+        "romaji": "Wakarimashita. Dendou doraibaa o tsukau kawari ni, te de shimemashou.",
+        "meaning": "Baik. Sebagai ganti obeng listrik, mari kencangkan dengan tangan."
+      },
+      {
+        "speaker": "ディカ",
+        "jp": "いい考[かんが]えですね。終[お]わったあとで、冷[つめ]たいお茶[ちゃ]を飲[の]みましょう。",
+        "romaji": "Ii kangae desu ne. Owatta ato de, tsumetai ocha o nomimashou.",
+        "meaning": "Ide bagus. Setelah selesai, mari minum teh dingin."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-34-mc1",
+      "question": "Pilih kalimat yang benar untuk mengatakan \"Setelah pulang ke rumah, saya menelepon ibu\".",
+      "options": [
+        "家へ帰るあとで、母に電話します。",
+        "家へ帰ってあとで、母に電話します。",
+        "家へ帰ったあとで、母に電話します。",
+        "家へ帰りあとで、母に電話します。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sebelum あとで selalu menggunakan bentuk lampau た → 帰ったあとで."
+    },
+    {
+      "id": "bab-34-mc2",
+      "question": "Arti yang paling tepat dari 「砂糖を入れないでコーヒーを飲みます」 adalah...",
+      "options": [
+        "Karena tidak ada gula, saya tidak minum kopi",
+        "Sebagai ganti gula, saya minum kopi",
+        "Saya menambahkan gula setelah minum kopi",
+        "Saya minum kopi tanpa menambahkan gula"
+      ],
+      "answerIndex": 3,
+      "explanation": "V1ないで + V2 menyatakan melakukan V2 tanpa melakukan V1."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-34-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「組み立てます」?",
+      "promptJp": "新[あたら]しいいすを自分[じぶん]で{{組[く]み立[た]てました}}。",
+      "promptRomaji": "Atarashii isu o jibun de kumitatemashita.",
+      "options": [
+        "Membongkar",
+        "Mengecat",
+        "Merakit",
+        "Memperbaiki"
+      ],
+      "answerIndex": 2,
+      "explanation": "組み立てます (くみたてます) artinya merakit bagian-bagian menjadi satu benda utuh."
+    },
+    {
+      "id": "bab-34-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「矢印」?",
+      "promptJp": "矢印のとおりに右へ曲がってください。",
+      "promptRomaji": "____ no toori ni migi e magatte kudasai.",
+      "options": [
+        "やいん",
+        "やじり",
+        "しるし",
+        "やじるし"
+      ],
+      "answerIndex": 3,
+      "explanation": "矢印 dibaca やじるし (yajirushi) yang artinya tanda panah."
+    },
+    {
+      "id": "bab-34-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「先生の書いた＿＿書いてください。」",
+      "options": [
+        "あとで",
+        "とおりに",
+        "かわりに",
+        "ないで"
+      ],
+      "answerIndex": 1,
+      "explanation": "Menyalin persis sesuai contoh guru menggunakan pola KK bentuk た + とおりに → 書いたとおりに."
+    },
+    {
+      "id": "bab-34-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk mengganti satu barang dengan barang lain.",
+      "options": [
+        "醤油のかわりに、塩を使います。",
+        "醤油をかわりに、塩を使います。",
+        "醤油のあとで、塩を使います。",
+        "醤油のとおりに、塩を使います。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata benda diikuti のかわりに untuk menyatakan 'sebagai pengganti'."
+    },
+    {
+      "id": "bab-34-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar tentang melakukan perjalanan tanpa membawa kamera.",
+      "options": [
+        "カメラのとおりに出かけました。",
+        "カメラを持って出かけました。",
+        "カメラを持たったあとで出かけました。",
+        "カメラを持たないで出かけました。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tanpa membawa kamera dinyatakan dengan V1ないで + V2 → 持たないで出かけました."
+    },
+    {
+      "id": "bab-34-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat instruksi dengan ～とおりに!",
+      "meaningHint": "Tolong lipat kertasnya persis seperti diagram ini.",
+      "tokens": [
+        "この図[ず]の",
+        "とおりに",
+        "紙[かみ]を",
+        "折[お]ってください。"
+      ],
+      "answerJp": "この図[ず]のとおりに紙[かみ]を折[お]ってください。",
+      "answerRomaji": "Kono zu no toori ni kami o otte kudasai.",
+      "explanation": "KB + のとおりに (この図のとおりに) diletakkan sebelum aksi yang diikuti (紙を折ってください)."
+    },
+    {
+      "id": "bab-34-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-34",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat berpola V1ないで + V2!",
+      "meaningHint": "Saya selalu minum teh tanpa memasukkan gula.",
+      "tokens": [
+        "砂糖[さとう]を",
+        "入[い]れないで",
+        "お茶[ちゃ]を",
+        "飲[の]みます。"
+      ],
+      "answerJp": "砂糖[さとう]を入[い]れないでお茶[ちゃ]を飲[の]みます。",
+      "answerRomaji": "Satou o irenaide ocha o nomimasu.",
+      "explanation": "Aksi yang dilewatkan (砂糖を入れないで) mendahului aksi utama (お茶を飲みます)."
+    }
+  ]
+}

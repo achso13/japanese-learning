@@ -1,0 +1,538 @@
+{
+  "id": "bab-12",
+  "number": 12,
+  "level": "N5",
+  "title": "Lampau Kata Sifat & Perbandingan",
+  "titleJp": "形容詞の過去形と比較",
+  "summary": "Menguasai perubahan bentuk lampau kata sifat -い dan -な, membandingkan dua hal dengan より dan どちらが, serta menyatakan yang paling unggul dengan ～で一番.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-12-v01",
+      "jp": "季節[きせつ]",
+      "reading": "きせつ",
+      "romaji": "kisetsu",
+      "meaning": "musim",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "日本[にほん]には 四[よっ]つの 季節[きせつ]が あります。",
+        "romaji": "Nihon ni wa yottsu no kisetsu ga arimasu.",
+        "meaning": "Di Jepang ada empat musim."
+      }
+    },
+    {
+      "id": "bab-12-v02",
+      "jp": "春[はる]",
+      "reading": "はる",
+      "romaji": "haru",
+      "meaning": "musim semi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "春[はる]は 桜[さくら]が きれいです。",
+        "romaji": "Haru wa sakura ga kirei desu.",
+        "meaning": "Pada musim semi bunga sakura indah."
+      }
+    },
+    {
+      "id": "bab-12-v03",
+      "jp": "夏[なつ]",
+      "reading": "なつ",
+      "romaji": "natsu",
+      "meaning": "musim panas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "去年[きょねん]の 夏[なつ]は とても 暑[あつ]かったです。",
+        "romaji": "Kyonen no natsu wa totemo atsukatta desu.",
+        "meaning": "Musim panas tahun lalu sangat panas."
+      }
+    },
+    {
+      "id": "bab-12-v04",
+      "jp": "秋[あき]",
+      "reading": "あき",
+      "romaji": "aki",
+      "meaning": "musim gugur",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "秋[あき]は 涼[すず]しくて 歩[ある]きやすいです。",
+        "romaji": "Aki wa suzushikute arukiyasui desu.",
+        "meaning": "Musim gugur sejuk dan nyaman untuk berjalan kaki."
+      }
+    },
+    {
+      "id": "bab-12-v05",
+      "jp": "冬[ふゆ]",
+      "reading": "ふゆ",
+      "romaji": "fuyu",
+      "meaning": "musim dingin",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "冬[ふゆ]の 北海道[ほっかいどう]は 寒[さむ]いです。",
+        "romaji": "Fuyu no Hokkaidou wa samui desu.",
+        "meaning": "Hokkaido pada musim dingin itu dingin."
+      }
+    },
+    {
+      "id": "bab-12-v06",
+      "jp": "天気[てんき]",
+      "reading": "てんき",
+      "romaji": "tenki",
+      "meaning": "cuaca",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昨日[きのう]の 天気[てんき]は よかったです。",
+        "romaji": "Kinou no tenki wa yokatta desu.",
+        "meaning": "Cuaca kemarin bagus."
+      }
+    },
+    {
+      "id": "bab-12-v07",
+      "jp": "雨[あめ]",
+      "reading": "あめ",
+      "romaji": "ame",
+      "meaning": "hujan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "おとといは 雨[あめ]でした。",
+        "romaji": "Ototoi wa ame deshita.",
+        "meaning": "Dua hari yang lalu hujan."
+      }
+    },
+    {
+      "id": "bab-12-v08",
+      "jp": "曇[くも]り",
+      "reading": "くもり",
+      "romaji": "kumori",
+      "meaning": "mendung / berawan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今日[きょう]の 午後[ごご]は 曇[くも]りでした。",
+        "romaji": "Kyou no gogo wa kumori deshita.",
+        "meaning": "Siang tadi cuacanya mendung."
+      }
+    },
+    {
+      "id": "bab-12-v09",
+      "jp": "暖[あたた]かい",
+      "reading": "あたたかい",
+      "romaji": "atatakai",
+      "meaning": "hangat",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "今日[きょう]は 昨日[きのう]より 暖[あたた]かいです。",
+        "romaji": "Kyou wa kinou yori atatakai desu.",
+        "meaning": "Hari ini lebih hangat daripada kemarin."
+      }
+    },
+    {
+      "id": "bab-12-v10",
+      "jp": "涼[すず]しい",
+      "reading": "すずしい",
+      "romaji": "suzushii",
+      "meaning": "sejuk",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "バンドンは ジャカルタより 涼[すず]しいです。",
+        "romaji": "Bandon wa Jakaruta yori suzushii desu.",
+        "meaning": "Bandung lebih sejuk daripada Jakarta."
+      }
+    },
+    {
+      "id": "bab-12-v11",
+      "jp": "寒[さむ]い",
+      "reading": "さむい",
+      "romaji": "samui",
+      "meaning": "dingin (cuaca/udara)",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "今朝[けさ]は あまり 寒[さむ]くなかったです。",
+        "romaji": "Kesa wa amari samukunakatta desu.",
+        "meaning": "Pagi tadi tidak terlalu dingin."
+      }
+    },
+    {
+      "id": "bab-12-v12",
+      "jp": "暑[あつ]い",
+      "reading": "あつい",
+      "romaji": "atsui",
+      "meaning": "panas (cuaca/udara)",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "八月[はちがつ]は とても 暑[あつ]かったです。",
+        "romaji": "Hachigatsu wa totemo atsukatta desu.",
+        "meaning": "Bulan Agustus sangat panas."
+      }
+    },
+    {
+      "id": "bab-12-v13",
+      "jp": "甘[あま]い",
+      "reading": "あまい",
+      "romaji": "amai",
+      "meaning": "manis",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "この ケーキは 少[すこ]し 甘[あま]いです。",
+        "romaji": "Kono keeki wa sukoshi amai desu.",
+        "meaning": "Kue ini sedikit manis."
+      }
+    },
+    {
+      "id": "bab-12-v14",
+      "jp": "辛[から]い",
+      "reading": "からい",
+      "romaji": "karai",
+      "meaning": "pedas",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "インドネシアの 料理[りょうり]は 辛[から]いです。",
+        "romaji": "Indoneshia no ryouri wa karai desu.",
+        "meaning": "Masakan Indonesia itu pedas."
+      }
+    },
+    {
+      "id": "bab-12-v15",
+      "jp": "簡単[かんたん]",
+      "reading": "かんたん",
+      "romaji": "kantan",
+      "meaning": "mudah / sederhana",
+      "pos": "Kata sifat -な",
+      "example": {
+        "jp": "先週[せんしゅう]の テストは 簡単[かんたん]でした。",
+        "romaji": "Senshuu no tesuto wa kantan deshita.",
+        "meaning": "Ujian minggu lalu mudah."
+      }
+    },
+    {
+      "id": "bab-12-v16",
+      "jp": "ずっと",
+      "reading": "ずっと",
+      "romaji": "zutto",
+      "meaning": "jauh lebih (dalam perbandingan)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "新幹線[しんかんせん]は バスより ずっと 速[はや]いです。",
+        "romaji": "Shinkansen wa basu yori zutto hayai desu.",
+        "meaning": "Shinkansen jauh lebih cepat daripada bus."
+      }
+    },
+    {
+      "id": "bab-12-v17",
+      "jp": "どちら",
+      "reading": "どちら",
+      "romaji": "dochira",
+      "meaning": "yang mana (dari dua pilihan)",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "お茶[ちゃ]と コーヒーと どちらが 好[す]きですか。",
+        "romaji": "Ocha to koohii to dochira ga suki desu ka.",
+        "meaning": "Antara teh dan kopi, mana yang Anda suka?"
+      }
+    },
+    {
+      "id": "bab-12-v18",
+      "jp": "一番[いちばん]",
+      "reading": "いちばん",
+      "romaji": "ichiban",
+      "meaning": "paling / nomor satu",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "スポーツの 中[なか]で サッカーが 一番[いちばん] 好[す]きです。",
+        "romaji": "Supootsu no naka de sakkaa ga ichiban suki desu.",
+        "meaning": "Di antara olahraga, saya paling suka sepak bola."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-12-g1",
+      "title": "Bentuk Lampau Kata Sifat -い dan -な",
+      "formula": "Adj-い: ～かったです / ～くなかったです | Adj-な: ～でした / ～じゃありませんでした",
+      "explanation": "Untuk mengubah kata sifat -い ke bentuk lampau positif, ganti い menjadi かったです. Untuk lampau negatif, ganti い menjadi くなかったです. Sementara itu, kata sifat -な berubah seperti kata benda: tambahkan でした (positif) atau じゃありませんでした (negatif).",
+      "nuanceOrTrap": "Pengecualian wajib dihafal: kata sifat いい (bagus) berubah dari pangkal よ: いい → よかったです (lampau positif) dan よくなかったです (lampau negatif). Jangan berkata いかったです.",
+      "examples": [
+        {
+          "jp": "昨日[きのう]の 映画[えいが]は とても {{おもしろかったです}}。",
+          "romaji": "Kinou no eiga wa totemo omoshirokatta desu.",
+          "meaning": "Film kemarin sangat menarik."
+        },
+        {
+          "jp": "旅行[りょこう]は あまり {{暑[あつ]くなかったです}}。",
+          "romaji": "Ryokou wa amari atsukunakatta desu.",
+          "meaning": "Saat perjalanan tidak terlalu panas."
+        },
+        {
+          "jp": "日曜[にちよう]の 公園[こうえん]は {{静[しず]かじゃありませんでした}}。",
+          "romaji": "Nichiyou no kouen wa shizuka ja arimasen deshita.",
+          "meaning": "Taman pada hari Minggu tidak sepi."
+        }
+      ]
+    },
+    {
+      "id": "bab-12-g2",
+      "title": "Perbandingan Dua Hal: Aは Bより Adjです",
+      "formula": "Aは Bより [Kata Sifat] です",
+      "explanation": "Pola ini digunakan untuk membandingkan A terhadap B sebagai patokan ('A lebih ... daripada B'). Partikel より selalu menempel pada pembanding (B). Anda bisa menambahkan ずっと sebelum kata sifat untuk menekankan 'jauh lebih'.",
+      "nuanceOrTrap": "Jangan menerjemahkan kata 'lebih' dengan もっと dalam pola ini; より sudah cukup menunjukkan perbandingan. Gunakan ずっと bila selisihnya sangat besar.",
+      "examples": [
+        {
+          "jp": "この かばんは あの かばん{{より}} 重[おも]いです。",
+          "romaji": "Kono kaban wa ano kaban yori omoi desu.",
+          "meaning": "Tas ini lebih berat daripada tas itu."
+        },
+        {
+          "jp": "飛行機[ひこうき]は 電車[でんしゃ]{{より}} {{ずっと}} 速[はや]いです。",
+          "romaji": "Hikouki wa densha yori zutto hayai desu.",
+          "meaning": "Pesawat jauh lebih cepat daripada kereta."
+        },
+        {
+          "jp": "今日[きょう]の 試験[しけん]は 先月[せんげつ]{{より}} 簡単[かんたん]でした。",
+          "romaji": "Kyou no shiken wa sengetsu yori kantan deshita.",
+          "meaning": "Ujian hari ini lebih mudah daripada bulan lalu."
+        }
+      ]
+    },
+    {
+      "id": "bab-12-g3",
+      "title": "Memilih dari Dua Hal: Aと Bと どちらが Adjですか",
+      "formula": "Aと Bと どちらが [Adj] ですか → Aの ほうが [Adj] です",
+      "explanation": "Gunakan どちらが saat menanyakan pilihan mana di antara tepat dua benda atau tempat. Untuk menjawab, sebutkan pilihan yang unggul lalu tambahkan のほうが sebelum kata sifat.",
+      "nuanceOrTrap": "Untuk menanyakan dua hal, selalu pakai どちらが (bukan どれが atau 何が). Bila kedua pilihan sama kuat, jawab: どちらも [Adj] です (keduanya sama-sama ...).",
+      "examples": [
+        {
+          "jp": "春[はる]と 秋[あき]と {{どちらが}} 好[す]きですか。",
+          "romaji": "Haru to aki to dochira ga suki desu ka.",
+          "meaning": "Antara musim semi dan musim gugur, mana yang Anda suka?"
+        },
+        {
+          "jp": "秋[あき]{{の ほうが}} 涼[すず]しいです。",
+          "romaji": "Aki no hou ga suzushii desu.",
+          "meaning": "Musim gugur lebih sejuk."
+        },
+        {
+          "jp": "ラーメンと うどんと {{どちらが}} 辛[から]いですか。",
+          "romaji": "Raamen to udon to dochira ga karai desu ka.",
+          "meaning": "Antara ramen dan udon, mana yang lebih pedas?"
+        }
+      ]
+    },
+    {
+      "id": "bab-12-g4",
+      "title": "Tingkat Paling (Superlatif): ～で 一番 Adjです",
+      "formula": "Kelompok/Lingkup + で + [Subjek]が + 一番 + [Adj] です",
+      "explanation": "Untuk memilih yang paling unggul dari tiga hal atau lebih, nyatakan ruang lingkupnya diikuti partikel で (atau の中で untuk kelompok benda sejenis), lalu tambahkan 一番 sebelum kata sifat.",
+      "nuanceOrTrap": "Kata tanya menyesuaikan jenis kelompoknya: orang → だれが, tempat → どこが, waktu → いつが, benda/makanan → 何が.",
+      "examples": [
+        {
+          "jp": "一年[いちねん]{{で}} 八月[はちがつ]が {{一番[いちばん]}} 暑[あつ]いです。",
+          "romaji": "Ichinen de hachigatsu ga ichiban atsui desu.",
+          "meaning": "Dalam satu tahun, bulan Agustus yang paling panas."
+        },
+        {
+          "jp": "日本[にほん]料理[りょうり]{{の 中[なか]で}} すしが {{一番[いちばん]}} 好[す]きです。",
+          "romaji": "Nihon ryouri no naka de sushi ga ichiban suki desu.",
+          "meaning": "Di antara masakan Jepang, saya paling suka sushi."
+        },
+        {
+          "jp": "クラス{{で}} だれが {{一番[いちばん]}} 背[せ]が 高[たか]いですか。",
+          "romaji": "Kurasu de dare ga ichiban se ga takai desu ka.",
+          "meaning": "Di kelas, siapa yang paling tinggi?"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Membandingkan Musim & Makanan Pedas",
+    "context": "Adi dan temannya Yuki sedang berbincang di kantin tentang cuaca akhir pekan lalu serta makanan favorit masing-masing.",
+    "lines": [
+      {
+        "speaker": "ユキ",
+        "jp": "アディさん、昨日[きのう]の 京都[きょうと]旅行[りょこう]は どうでしたか。",
+        "romaji": "Adi-san, kinou no Kyouto ryokou wa dou deshita ka.",
+        "meaning": "Adi, bagaimana perjalanan ke Kyoto kemarin?"
+      },
+      {
+        "speaker": "アディ",
+        "jp": "とても 楽[たの]しかったです！ 天気[てんき]も よかったです。",
+        "romaji": "Totemo tanoshikatta desu! Tenki mo yokatta desu.",
+        "meaning": "Sangat menyenangkan! Cuacanya juga bagus."
+      },
+      {
+        "speaker": "ユキ",
+        "jp": "秋[あき]の 京都[きょうと]は 夏[なつ]より ずっと 涼[すず]しいですね。日本[にほん]で どの 季節[きせつ]が 一番[いちばん] 好[す]きですか。",
+        "romaji": "Aki no Kyouto wa natsu yori zutto suzushii desu ne. Nihon de dono kisetsu ga ichiban suki desu ka.",
+        "meaning": "Kyoto pada musim gugur jauh lebih sejuk daripada musim panas ya. Di Jepang musim mana yang paling kamu suka?"
+      },
+      {
+        "speaker": "アディ",
+        "jp": "秋[あき]が 一番[いちばん] 好[す]きです。インドネシアの 料理[りょうり]と 日本[にほん]の 料理[りょうり]と どちらが 好[す]きですか。",
+        "romaji": "Aki ga ichiban suki desu. Indoneshia no ryouri to Nihon no ryouri to dochira ga suki desu ka.",
+        "meaning": "Saya paling suka musim gugur. Antara masakan Indonesia dan Jepang, mana yang kamu suka?"
+      },
+      {
+        "speaker": "ユキ",
+        "jp": "どちらも 好[す]きですが、辛[から]い 料理[りょうり]は 少[すこ]し 苦手[にがて]です。",
+        "romaji": "Dochira mo suki desu ga, karai ryouri wa sukoshi nigate desu.",
+        "meaning": "Saya suka keduanya, tapi saya agak kurang kuat dengan masakan pedas."
+      },
+      {
+        "speaker": "アディ",
+        "jp": "じゃ、甘[あま]い 日本[にほん]の お菓子[かし]を 一緒[いっしょ]に 食[た]べましょう。",
+        "romaji": "Ja, amai Nihon no okashi o issho ni tabemashou.",
+        "meaning": "Kalau begitu, ayo makan kue manis Jepang bersama."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-12-mc1",
+      "question": "Bentuk lampau positif dari 天気がいいです adalah...",
+      "options": [
+        "天気がいかったです。",
+        "天気がいいでした。",
+        "天気がよかったです。",
+        "天気がよくなかったです。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata sifat いい adalah pengecualian yang selalu dikonjugasikan dari bentuk よ-: lampau positifnya adalah よかったです."
+    },
+    {
+      "id": "bab-12-mc2",
+      "question": "Untuk bertanya 'Antara teh hijau dan kopi, mana yang lebih panas?', kata tanya yang tepat adalah...",
+      "options": [
+        "どれが",
+        "どちらが",
+        "いくつが",
+        "だれが"
+      ],
+      "answerIndex": 1,
+      "explanation": "Saat membandingkan tepat dua pilihan (AとBと), kata tanya yang digunakan adalah どちらが."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-12-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk lampau negatif kata sifat -な yang benar.",
+      "promptJp": "先週[せんしゅう]の テストは （　）。",
+      "promptRomaji": "Senshuu no tesuto wa ( ).",
+      "options": [
+        "簡単[かんたん]くなかったです",
+        "簡単[かんたん]じゃありませんでした",
+        "簡単[かんたん]でした",
+        "簡単[かんたん]かったです"
+      ],
+      "answerIndex": 1,
+      "explanation": "簡単 adalah kata sifat -な. Bentuk lampau negatifnya memakai じゃありませんでした."
+    },
+    {
+      "id": "bab-12-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "kosakata",
+      "prompt": "Apa lawan kata dari 甘[あま]い (manis) pada konteks rasa makanan?",
+      "options": [
+        "寒[さむ]い",
+        "涼[すず]しい",
+        "辛[から]い",
+        "暑[あつ]い"
+      ],
+      "answerIndex": 2,
+      "explanation": "辛[から]い berarti pedas (atau asin pekat), sedangkan 寒い, 涼しい, dan 暑い berkaitan dengan suhu udara."
+    },
+    {
+      "id": "bab-12-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang terdapat dalam kalimat ini?",
+      "promptJp": "この 季節 が 好[す]きです。",
+      "promptRomaji": "Kono ___ ga suki desu.",
+      "options": [
+        "いちばん",
+        "てんき",
+        "くもり",
+        "きせつ"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kanji 季節 dibaca きせつ dan memiliki arti 'musim'."
+    },
+    {
+      "id": "bab-12-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi partikel yang tepat untuk kalimat perbandingan berikut.",
+      "promptJp": "東京[とうきょう]は 札幌[さっぽろ]（　） 暖[あたた]かいです。",
+      "promptRomaji": "Toukyou wa Sapporo ( ) atatakai desu.",
+      "options": [
+        "より",
+        "ほど",
+        "だけ",
+        "から"
+      ],
+      "answerIndex": 0,
+      "explanation": "Partikel より ditempatkan setelah objek pembanding (B): Aは Bより Adjです."
+    },
+    {
+      "id": "bab-12-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "kosakata",
+      "prompt": "Pilih kata yang tepat untuk menekankan arti 'jauh lebih cepat' dalam perbandingan.",
+      "promptJp": "メールは 手紙[てがみ]より （　） 速[はや]いです。",
+      "promptRomaji": "Meeru wa tegami yori ( ) hayai desu.",
+      "options": [
+        "一番[いちばん]",
+        "ずっと",
+        "あまり",
+        "ぜんぜん"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata keterangan ずっと diletakkan sebelum kata sifat dalam kalimat perbandingan ～より untuk memberi makna 'jauh lebih'."
+    },
+    {
+      "id": "bab-12-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Kereta lebih cepat daripada bus.",
+      "tokens": [
+        "電車[でんしゃ]は",
+        "バスより",
+        "速[はや]い",
+        "です"
+      ],
+      "answerJp": "電車[でんしゃ]はバスより速[はや]いです。",
+      "answerRomaji": "Densha wa basu yori hayai desu.",
+      "explanation": "Pola perbandingan dua hal: Aは (電車は) + Bより (バスより) + kata sifat + です."
+    },
+    {
+      "id": "bab-12-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-12",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Di antara buah-buahan, saya paling suka apel.",
+      "tokens": [
+        "果物[くだもの]の",
+        "中[なか]で",
+        "りんごが",
+        "一番[いちばん]",
+        "好[す]きです"
+      ],
+      "answerJp": "果物[くだもの]の中[なか]でりんごが一番[いちばん]好[す]きです。",
+      "answerRomaji": "Kudamono no naka de ringo ga ichiban suki desu.",
+      "explanation": "Untuk menyatakan pilihan paling unggul dari kelompok benda sejenis, gunakan 'kelompok + の中で + pilihan + が + 一番 + kata sifat'."
+    }
+  ]
+}

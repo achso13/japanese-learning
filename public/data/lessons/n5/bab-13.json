@@ -1,0 +1,539 @@
+{
+  "id": "bab-13",
+  "number": 13,
+  "level": "N5",
+  "title": "Keinginan & Tujuan",
+  "titleJp": "希望と目的",
+  "summary": "Belajar mengungkapkan keinginan memiliki benda (ほしいです), keinginan melakukan tindakan (～たいです), tujuan pergi/datang/pulang (～に行きます), serta penggunaan 何か dan どこか.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-13-v01",
+      "jp": "ほしい",
+      "reading": "ほしい",
+      "romaji": "hoshii",
+      "meaning": "ingin / mau (benda)",
+      "pos": "Kata sifat -い",
+      "example": {
+        "jp": "新[あたら]しい カメラが ほしいです。",
+        "romaji": "Atarashii kamera ga hoshii desu.",
+        "meaning": "Saya ingin kamera baru."
+      }
+    },
+    {
+      "id": "bab-13-v02",
+      "jp": "遊[あそ]びます",
+      "reading": "あそびます",
+      "romaji": "asobimasu",
+      "meaning": "bermain / berjalan-jalan santai",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "日曜日[にちようび]は 公園[こうえん]で 遊[あそ]びます。",
+        "romaji": "Nichiyoubi wa kouen de asobimasu.",
+        "meaning": "Pada hari Minggu saya bermain di taman."
+      }
+    },
+    {
+      "id": "bab-13-v03",
+      "jp": "泳[およ]ぎます",
+      "reading": "およぎます",
+      "romaji": "oyogimasu",
+      "meaning": "berenang",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "夏[なつ]は 海[うみ]へ 泳[およ]ぎに 行[い]きたいです。",
+        "romaji": "Natsu wa umi e oyogi ni ikitai desu.",
+        "meaning": "Pada musim panas saya ingin pergi ke laut untuk berenang."
+      }
+    },
+    {
+      "id": "bab-13-v04",
+      "jp": "迎[むか]えます",
+      "reading": "むかえます",
+      "romaji": "mukaemasu",
+      "meaning": "menjemput / menyambut",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "駅[えき]へ 友達[ともだち]を 迎[むか]えに 行[い]きます。",
+        "romaji": "Eki e tomodachi o mukae ni ikimasu.",
+        "meaning": "Saya pergi ke stasiun untuk menjemput teman."
+      }
+    },
+    {
+      "id": "bab-13-v05",
+      "jp": "疲[つか]れます",
+      "reading": "つかれます",
+      "romaji": "tsukaremasu",
+      "meaning": "menjadi lelah",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "今日[きょう]は とても 疲[つか]れました。",
+        "romaji": "Kyou wa totemo tsukaremashita.",
+        "meaning": "Hari ini saya sangat lelah."
+      }
+    },
+    {
+      "id": "bab-13-v06",
+      "jp": "散歩[さんぽ]します",
+      "reading": "さんぽします",
+      "romaji": "sanpo shimasu",
+      "meaning": "jalan-jalan santai",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "朝[あさ] 公園[こうえん]を 散歩[さんぽ]します。",
+        "romaji": "Asa kouen o sanpo shimasu.",
+        "meaning": "Pagi hari saya jalan-jalan santai di taman."
+      }
+    },
+    {
+      "id": "bab-13-v07",
+      "jp": "買[か]い物[もの]します",
+      "reading": "かいものします",
+      "romaji": "kaimono shimasu",
+      "meaning": "berbelanja",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "デパートへ 買[か]い物[もの]に 行[い]きました。",
+        "romaji": "Depaato e kaimono ni ikimashita.",
+        "meaning": "Saya pergi ke mal untuk berbelanja."
+      }
+    },
+    {
+      "id": "bab-13-v08",
+      "jp": "食事[しょくじ]します",
+      "reading": "しょくじします",
+      "romaji": "shokuji shimasu",
+      "meaning": "makan bersama / bersantap",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "夜[よる] 家族[かぞく]と 食事[しょくじ]に 行[い]きます。",
+        "romaji": "Yoru kazoku to shokuji ni ikimasu.",
+        "meaning": "Malam hari saya pergi makan bersama keluarga."
+      }
+    },
+    {
+      "id": "bab-13-v09",
+      "jp": "美術館[びじゅつかん]",
+      "reading": "びじゅつかん",
+      "romaji": "bijutsukan",
+      "meaning": "museum seni",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "週末[しゅうまつ]は 美術館[びじゅつかん]へ 行[い]きたいです。",
+        "romaji": "Shuumatsu wa bijutsukan e ikitai desu.",
+        "meaning": "Akhir pekan saya ingin pergi ke museum seni."
+      }
+    },
+    {
+      "id": "bab-13-v10",
+      "jp": "プール",
+      "reading": "ぷーる",
+      "romaji": "puuru",
+      "meaning": "kolam renang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "プールで 一時間[いちじかん] 泳[およ]ぎました。",
+        "romaji": "Puuru de ichijikan oyogimashita.",
+        "meaning": "Saya berenang selama satu jam di kolam renang."
+      }
+    },
+    {
+      "id": "bab-13-v11",
+      "jp": "温泉[おんせん]",
+      "reading": "おんせん",
+      "romaji": "onsen",
+      "meaning": "pemandian air panas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "冬[ふゆ]に 温泉[おんせん]へ 行[い]きたいです。",
+        "romaji": "Fuyu ni onsen e ikitai desu.",
+        "meaning": "Saat musim dingin saya ingin pergi ke onsen."
+      }
+    },
+    {
+      "id": "bab-13-v12",
+      "jp": "靴[くつ]",
+      "reading": "くつ",
+      "romaji": "kutsu",
+      "meaning": "sepatu",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "黒[くろ]い 靴[くつ]が ほしいです。",
+        "romaji": "Kuroi kutsu ga hoshii desu.",
+        "meaning": "Saya ingin sepatu hitam."
+      }
+    },
+    {
+      "id": "bab-13-v13",
+      "jp": "カメラ",
+      "reading": "かめら",
+      "romaji": "kamera",
+      "meaning": "kamera",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "旅行[りょこう]の ために カメラを 買[か]いたいです。",
+        "romaji": "Ryokou no tame ni kamera o kaitai desu.",
+        "meaning": "Saya ingin membeli kamera untuk perjalanan."
+      }
+    },
+    {
+      "id": "bab-13-v14",
+      "jp": "週末[しゅうまつ]",
+      "reading": "しゅうまつ",
+      "romaji": "shuumatsu",
+      "meaning": "akhir pekan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "週末[しゅうまつ]は どこか 行[い]きますか。",
+        "romaji": "Shuumatsu wa dokoka ikimasu ka.",
+        "meaning": "Akhir pekan apakah kamu pergi ke suatu tempat?"
+      }
+    },
+    {
+      "id": "bab-13-v15",
+      "jp": "何[なに]か",
+      "reading": "なにか",
+      "romaji": "nanika",
+      "meaning": "sesuatu",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "何[なに]か 冷[つめ]たい ものを 飲[の]みたいです。",
+        "romaji": "Nanika tsumetai mono o nomitai desu.",
+        "meaning": "Saya ingin minum sesuatu yang dingin."
+      }
+    },
+    {
+      "id": "bab-13-v16",
+      "jp": "どこか",
+      "reading": "どこか",
+      "romaji": "dokoka",
+      "meaning": "suatu tempat",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "休[やす]みに どこか 遠[とお]くへ 行[い]きたいです。",
+        "romaji": "Yasumi ni dokoka tooku e ikitai desu.",
+        "meaning": "Saat liburan saya ingin pergi ke suatu tempat yang jauh."
+      }
+    },
+    {
+      "id": "bab-13-v17",
+      "jp": "おなかが すきます",
+      "reading": "おなかが すきます",
+      "romaji": "onaka ga sukimasu",
+      "meaning": "merasa lapar",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "おなかが すきましたから、早[はや]く 食[た]べましょう。",
+        "romaji": "Onaka ga sukimashita kara, hayaku tabemashou.",
+        "meaning": "Karena sudah lapar, ayo cepat makan."
+      }
+    },
+    {
+      "id": "bab-13-v18",
+      "jp": "のどが 渇[かわ]きます",
+      "reading": "のどが かわきます",
+      "romaji": "nodo ga kawakimasu",
+      "meaning": "merasa haus",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "のどが 渇[かわ]きましたね。お茶[ちゃ]を 飲[の]みませんか。",
+        "romaji": "Nodo ga kawakimashita ne. Ocha o nomimasen ka.",
+        "meaning": "Haus ya. Mau minum teh?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-13-g1",
+      "title": "Keinginan Memiliki Benda: Nが ほしいです",
+      "formula": "Kata Benda + が + ほしいです",
+      "explanation": "Gunakan ほしいです (sifatnya seperti kata sifat -い) untuk menyatakan benda yang ingin Anda miliki. Objek yang diinginkan ditandai partikel が (bukan を). Bentuk negatifnya adalah ほしくないです, dan lampaunya ほしかったです.",
+      "nuanceOrTrap": "Pola langsung ～がほしいです hanya dipakai untuk perasaan diri sendiri (saya) atau bertanya kepada lawan bicara. Jangan langsung menebak perasaan orang ketiga seperti 田中さんは車がほしいです pada tingkat N5.",
+      "examples": [
+        {
+          "jp": "私[わたし]は 安[やす]い パソコン{{が}} {{ほしいです}}。",
+          "romaji": "Watashi wa yasui pasokon ga hoshii desu.",
+          "meaning": "Saya ingin komputer yang murah."
+        },
+        {
+          "jp": "今[いま]は 何[なに]も {{ほしくないです}}。",
+          "romaji": "Ima wa nani mo hoshikunai desu.",
+          "meaning": "Sekarang saya tidak menginginkan apa pun."
+        },
+        {
+          "jp": "誕生日[たんじょうび]に どんな プレゼント{{が}} {{ほしいですか}}。",
+          "romaji": "Tanjoubi ni donna purezento ga hoshii desu ka.",
+          "meaning": "Pada hari ulang tahun, hadiah seperti apa yang kamu inginkan?"
+        }
+      ]
+    },
+    {
+      "id": "bab-13-g2",
+      "title": "Keinginan Melakukan Aktivitas: V(ます-stem) + たいです",
+      "formula": "Kata Kerja (hapus ます) + たいです",
+      "explanation": "Untuk mengatakan 'ingin melakukan ...', buang akhiran ます dari kata kerja lalu tambahkan たいです. Perubahan negatif dan lampaunya mengikuti kata sifat -い (～たくないです, ～たかったです).",
+      "nuanceOrTrap": "Untuk objek langsung kata kerja transitif dalam bentuk ～たい, Anda boleh memakai partikel を maupun が (contoh: ラーメンを食べたいです / ラーメンが食べたいです). Partikel が sedikit lebih menonjolkan benda yang diinginkan.",
+      "examples": [
+        {
+          "jp": "今度[こんど] 北海道[ほっかいどう]へ {{行[い]きたいです}}。",
+          "romaji": "Kondo Hokkaidou e ikitai desu.",
+          "meaning": "Lain kali saya ingin pergi ke Hokkaido."
+        },
+        {
+          "jp": "疲[つか]れましたから、今日[きょう]は 料理[りょうり]を {{したくないです}}。",
+          "romaji": "Tsukaremashita kara, kyou wa ryouri o shitakunai desu.",
+          "meaning": "Karena lelah, hari ini saya tidak ingin memasak."
+        },
+        {
+          "jp": "冷[つめ]たい 水[みず]{{が}} {{飲[の]みたいです}}。",
+          "romaji": "Tsumetai mizu ga nomitai desu.",
+          "meaning": "Saya ingin minum air dingin."
+        }
+      ]
+    },
+    {
+      "id": "bab-13-g3",
+      "title": "Tujuan Pergi/Datang/Pulang: N / V(ます-stem) に 行きます",
+      "formula": "Tempat + へ + [N aktivitas / Vます-stem] + に + 行きます/来ます/帰ります",
+      "explanation": "Partikel に menyatakan tujuan perpindahan saat dipasangkan dengan kata kerja gerak seperti 行きます, 来ます, dan 帰ります. Untuk kata kerja ～します (misalnya 買い物します), Anda cukup memakai kata bendanya (買い物に行きます).",
+      "nuanceOrTrap": "Jangan memakai で atau ために sebelum 行きます untuk pola tujuan sederhana ini; cukup V(stem) + に (contoh: 映画を見に行きます, bukan 見に行くに).",
+      "examples": [
+        {
+          "jp": "スーパーへ 野菜[やさい]を {{買[か]いに}} {{行[い]きます}}。",
+          "romaji": "Suupaa e yasai o kai ni ikimasu.",
+          "meaning": "Saya pergi ke supermarket untuk membeli sayuran."
+        },
+        {
+          "jp": "来月[らいげつ] 姉[あね]が 東京[とうきょう]へ {{遊[あそ]びに}} {{来[き]ます}}。",
+          "romaji": "Raigetsu ane ga Toukyou e asobi ni kimasu.",
+          "meaning": "Bulan depan kakak perempuan saya datang ke Tokyo untuk bermain."
+        },
+        {
+          "jp": "夕方[ゆうがた] 駅[えき]へ {{買[か]い物[もの]に}} {{行[い]きました}}。",
+          "romaji": "Yuugata eki e kaimono ni ikimashita.",
+          "meaning": "Sore hari saya pergi ke stasiun untuk berbelanja."
+        }
+      ]
+    },
+    {
+      "id": "bab-13-g4",
+      "title": "Sesuatu & Suatu Tempat: 何か・どこか",
+      "formula": "何か + [objek/kata kerja] | どこか + [kata kerja gerak]",
+      "explanation": "Tambahkan か setelah 何 atau どこ untuk menyatakan hal atau tempat yang tidak spesifik: 何か ('sesuatu') dan どこか ('suatu tempat'). Partikel を atau へ biasanya dihilangkan tepat setelah 何か dan どこか dalam percakapan alami.",
+      "nuanceOrTrap": "Dalam kalimat tanya seperti 何か食べますか atau どこか行きますか, artinya berubah menjadi 'Apakah makan sesuatu?' atau 'Apakah pergi ke suatu tempat?'.",
+      "examples": [
+        {
+          "jp": "おなかが すきました。{{何[なに]か}} 食[た]べたいです。",
+          "romaji": "Onaka ga sukimashita. Nanika tabetai desu.",
+          "meaning": "Saya lapar. Saya ingin makan sesuatu."
+        },
+        {
+          "jp": "日曜日[にちようび]は {{どこか}} 行[い]きますか。",
+          "romaji": "Nichiyoubi wa dokoka ikimasu ka.",
+          "meaning": "Pada hari Minggu apakah kamu pergi ke suatu tempat?"
+        },
+        {
+          "jp": "のどが 渇[かわ]きましたから、{{何[なに]か}} 買[か]いに 行[い]きます。",
+          "romaji": "Nodo ga kawakimashita kara, nanika kai ni ikimasu.",
+          "meaning": "Karena haus, saya pergi untuk membeli sesuatu."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Rencana Akhir Pekan Sinta & Kenji",
+    "context": "Saat pulang kuliah pada hari Jumat sore, Sinta dan Kenji mendiskusikan rencana akhir pekan mereka.",
+    "lines": [
+      {
+        "speaker": "ケンジ",
+        "jp": "シンタさん、週末[しゅうまつ]は どこか 行[い]きますか。",
+        "romaji": "Shinta-san, shuumatsu wa dokoka ikimasu ka.",
+        "meaning": "Sinta, akhir pekan apakah kamu pergi ke suatu tempat?"
+      },
+      {
+        "speaker": "シンタ",
+        "jp": "ええ、土曜日[どようび]に 渋谷[しぶや]へ 靴[くつ]を 買[か]いに 行[い]きたいです。",
+        "romaji": "Ee, doyoubi ni Shibuya e kutsu o kai ni ikitai desu.",
+        "meaning": "Ya, hari Sabtu saya ingin pergi ke Shibuya untuk membeli sepatu."
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "どんな 靴[くつ]が ほしいですか。",
+        "romaji": "Donna kutsu ga hoshii desu ka.",
+        "meaning": "Sepatu seperti apa yang kamu inginkan?"
+      },
+      {
+        "speaker": "シンタ",
+        "jp": "軽[かる]くて 歩[ある]きやすい 靴[くつ]が ほしいです。ケンジさんは？",
+        "romaji": "Karukute arukiyasui kutsu ga hoshii desu. Kenji-san wa?",
+        "meaning": "Saya ingin sepatu yang ringan dan nyaman untuk berjalan. Kalau Kenji?"
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "私[わたし]は 美術館[びじゅつかん]へ 絵[え]を 見[み]に 行[い]きます。あとで 一緒[いっしょ]に 食事[しょくじ]に 行[い]きませんか。",
+        "romaji": "Watashi wa bijutsukan e e o mi ni ikimasu. Ato de issho ni shokuji ni ikimasen ka.",
+        "meaning": "Saya mau pergi ke museum seni untuk melihat lukisan. Nanti mau pergi makan bersama?"
+      },
+      {
+        "speaker": "シンタ",
+        "jp": "いいですね！ おなかが すいたら 連絡[れんらく]します。",
+        "romaji": "Ii desu ne! Onaka ga suitara renraku shimasu.",
+        "meaning": "Bagus ya! Nanti kalau sudah lapar saya kabari."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-13-mc1",
+      "question": "Partikel mana yang paling tepat untuk kalimat 'Saya ingin sepeda baru'?",
+      "options": [
+        "新しい自転車をほしいです。",
+        "新しい自転車がほしいです。",
+        "新しい自転車にほしいです。",
+        "新しい自転車でほしいです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena ほしい adalah kata sifat -い, benda yang diinginkan ditandai partikel が: 新しい自転車がほしいです."
+    },
+    {
+      "id": "bab-13-mc2",
+      "question": "Ubah kalimat 'pergi ke kolam renang untuk berenang' ke bahasa Jepang yang tepat.",
+      "options": [
+        "プールへ泳ぐに行きます。",
+        "プールへ泳ぎに行きます。",
+        "プールへ泳いで行きます。",
+        "プールへ泳ぐが行きます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rumus tujuan adalah bentuk ます-stem + に + kata kerja gerak: 泳ぎます → 泳ぎに行きます."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-13-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan 'tidak ingin menonton film'.",
+      "promptJp": "今日[きょう]は 映画[えいが]を （　）。",
+      "promptRomaji": "Kyou wa eiga o ( ).",
+      "options": [
+        "見[み]たいです",
+        "見[み]に行[い]きます",
+        "見[み]てほしいです",
+        "見[み]たくないです"
+      ],
+      "answerIndex": 3,
+      "explanation": "Akhiran ～たい mengikuti perubahan kata sifat -い, sehingga bentuk negatifnya adalah ～たくないです (見たくないです)."
+    },
+    {
+      "id": "bab-13-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "kosakata",
+      "prompt": "Apa arti ungkapan のどが 渇[かわ]きました?",
+      "options": [
+        "Saya haus",
+        "Saya mengantuk",
+        "Saya lapar",
+        "Saya lelah"
+      ],
+      "answerIndex": 0,
+      "explanation": "のどが 渇きます berarti 'merasa haus'. Lapar adalah おなかが すきます, dan lelah adalah 疲れます."
+    },
+    {
+      "id": "bab-13-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada pada kalimat berikut?",
+      "promptJp": "美術館 へ 絵[え]を 見[み]に 行[い]きます。",
+      "promptRomaji": "___ e e o mi ni ikimasu.",
+      "options": [
+        "としょかん",
+        "びじゅつかん",
+        "たいいくかん",
+        "えいがかん"
+      ],
+      "answerIndex": 1,
+      "explanation": "美術館 dibaca びじゅつかん dan artinya adalah 'museum seni'."
+    },
+    {
+      "id": "bab-13-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi bagian kosong dengan bentuk tujuan yang benar.",
+      "promptJp": "デパートへ （　） 行[い]きました。",
+      "promptRomaji": "Depaato e ( ) ikimashita.",
+      "options": [
+        "買[か]い物[もの]しに",
+        "買[か]い物[もの]を",
+        "買[か]い物[もの]に",
+        "買[か]い物[もの]で"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk kata kerja kelompok 3 seperti 買い物します, gunakan kata benda kegiatannya langsung diikuti に: 買い物に行きます."
+    },
+    {
+      "id": "bab-13-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "kosakata",
+      "prompt": "Pilih kata yang tepat untuk melengkapi kalimat berikut.",
+      "promptJp": "あしたは （　） 静[しず]かな ところへ 行[い]きたいです。",
+      "promptRomaji": "Ashita wa ( ) shizuka na tokoro e ikitai desu.",
+      "options": [
+        "何[なに]か",
+        "だれか",
+        "いつか",
+        "どこか"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk menyebut 'suatu tempat' yang tidak spesifik, gunakan どこか."
+    },
+    {
+      "id": "bab-13-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Saya ingin pergi ke Jepang untuk belajar bahasa Jepang.",
+      "tokens": [
+        "日本[にほん]へ",
+        "日本語[にほんご]を",
+        "勉強[べんきょう]に",
+        "行[い]きたい",
+        "です"
+      ],
+      "answerJp": "日本[にほん]へ日本語[にほんご]を勉強[べんきょう]に行[い]きたいです。",
+      "answerRomaji": "Nihon e Nihongo o benkyou ni ikitai desu.",
+      "explanation": "Struktur tujuan dengan keinginan: tempat へ + objek を + tujuan (勉強) に + kata kerja bentuk ～たいです."
+    },
+    {
+      "id": "bab-13-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-13",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Saya ingin minum sesuatu yang hangat.",
+      "tokens": [
+        "何[なに]か",
+        "暖[あたた]かい",
+        "ものを",
+        "飲[の]みたい",
+        "です"
+      ],
+      "answerJp": "何[なに]か暖[あたた]かいものを飲[の]みたいです。",
+      "answerRomaji": "Nanika atatakai mono o nomitai desu.",
+      "explanation": "Gabungan 何か + kata sifat (暖かい) + もの + を + V(stem)たいです."
+    }
+  ]
+}

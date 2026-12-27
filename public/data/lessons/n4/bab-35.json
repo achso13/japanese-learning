@@ -1,0 +1,520 @@
+{
+  "id": "bab-35",
+  "number": 35,
+  "level": "N4",
+  "title": "Bentuk Syarat ば",
+  "titleJp": "ば形・～ば～ほど・なら",
+  "summary": "Menguasai perubahan bentuk syarat ば pada kata kerja, kata sifat, dan kata benda, pola ～ば～ほど (semakin... semakin...), ～なら untuk topik konteks, serta bertanya solusi dengan どうしたらいいですか.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-35-v01",
+      "jp": "咲[さ]きます",
+      "reading": "さきます",
+      "romaji": "sakimasu",
+      "meaning": "mekar (bunga)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "春[はる]になれば、公園[こうえん]の桜[さくら]が咲[さ]きます。",
+        "romaji": "Haru ni nareba, kouen no sakura ga sakimasu.",
+        "meaning": "Kalau sudah musim semi, bunga sakura di taman akan mekar."
+      }
+    },
+    {
+      "id": "bab-35-v02",
+      "jp": "変[か]わります",
+      "reading": "かわります",
+      "romaji": "kawarimasu",
+      "meaning": "berubah (intransitif)",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "季節[きせつ]が変[か]われば、街[まち]の景色[けしき]も変[か]わります。",
+        "romaji": "Kisetsu ga kawareba, machi no keshiki mo kawarimasu.",
+        "meaning": "Kalau musim berubah, pemandangan kota juga berubah."
+      }
+    },
+    {
+      "id": "bab-35-v03",
+      "jp": "直[なお]します",
+      "reading": "なおします",
+      "romaji": "naoshimasu",
+      "meaning": "memperbaiki / mengoreksi",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "ここを直[なお]せば、もっと分[わ]かりやすくなります。",
+        "romaji": "Koko o naoseba, motto wakariyasuku narimasu.",
+        "meaning": "Kalau bagian ini diperbaiki, akan menjadi jauh lebih mudah dipahami."
+      }
+    },
+    {
+      "id": "bab-35-v04",
+      "jp": "増[ふ]えます",
+      "reading": "ふえます",
+      "romaji": "fuemasu",
+      "meaning": "bertambah / meningkat",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "毎日[まいにち]読[よ]めば、分[わ]かる漢字[かんじ]が増[ふ]えます。",
+        "romaji": "Mainichi yomeba, wakaru kanji ga fuemasu.",
+        "meaning": "Kalau membaca setiap hari, kanji yang dipahami akan bertambah."
+      }
+    },
+    {
+      "id": "bab-35-v05",
+      "jp": "減[へ]ります",
+      "reading": "へります",
+      "romaji": "herimasu",
+      "meaning": "berkurang / menurun",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "電車[でんしゃ]が増[ふ]えれば、道路[どうろ]の車[くるま]が減[へ]ります。",
+        "romaji": "Densha ga fuereba, douro no kuruma ga herimasu.",
+        "meaning": "Kalau kereta bertambah, mobil di jalan akan berkurang."
+      }
+    },
+    {
+      "id": "bab-35-v06",
+      "jp": "相談[そうだん]します",
+      "reading": "そうだんします",
+      "romaji": "soudan shimasu",
+      "meaning": "berkonsultasi / berdiskusi",
+      "pos": "kata kerja (III)",
+      "example": {
+        "jp": "困[こま]ったときは、すぐ先生[せんせい]に相談[そうだん]すればいいですよ。",
+        "romaji": "Komatta toki wa, sugu sensei ni soudan sureba ii desu yo.",
+        "meaning": "Saat kesulitan, tinggal langsung berkonsultasi dengan guru."
+      }
+    },
+    {
+      "id": "bab-35-v07",
+      "jp": "引[ひ]っ越[こ]します",
+      "reading": "ひっこします",
+      "romaji": "hikkoshimasu",
+      "meaning": "pindah rumah",
+      "pos": "kata kerja (I)",
+      "example": {
+        "jp": "駅[えき]の近[ちか]くへ引[ひ]っ越[こ]せば、通勤[つうきん]が楽[らく]になります。",
+        "romaji": "Eki no chikaku e hikkoseba, tsuukin ga raku ni narimasu.",
+        "meaning": "Kalau pindah dekat stasiun, perjalanan ke kantor menjadi nyaman."
+      }
+    },
+    {
+      "id": "bab-35-v08",
+      "jp": "慣[な]れます",
+      "reading": "なれます",
+      "romaji": "naremasu",
+      "meaning": "terbiasa",
+      "pos": "kata kerja (II)",
+      "example": {
+        "jp": "生活[せいかつ]に慣[な]れれば、毎日[まいにち]がもっと楽[たの]しくなります。",
+        "romaji": "Seikatsu ni narereba, mainichi ga motto tanoshiku narimasu.",
+        "meaning": "Kalau sudah terbiasa dengan kehidupannya, hari-hari jadi makin menyenangkan."
+      }
+    },
+    {
+      "id": "bab-35-v09",
+      "jp": "機会[きかい]",
+      "reading": "きかい",
+      "romaji": "kikai",
+      "meaning": "kesempatan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "機会[きかい]があれば、ぜひ京都[きょうと]へ来[き]てください。",
+        "romaji": "Kikai ga areba, zehi Kyouto e kite kudasai.",
+        "meaning": "Kalau ada kesempatan, silakan berkunjung ke Kyoto."
+      }
+    },
+    {
+      "id": "bab-35-v10",
+      "jp": "意見[いけん]",
+      "reading": "いけん",
+      "romaji": "iken",
+      "meaning": "pendapat",
+      "pos": "kata benda",
+      "example": {
+        "jp": "いい意見[いけん]があれば、遠慮[えんりょ]しないで言[い]ってください。",
+        "romaji": "Ii iken ga areba, enryo shinaide itte kudasai.",
+        "meaning": "Kalau ada pendapat bagus, silakan sampaikan tanpa sungkan."
+      }
+    },
+    {
+      "id": "bab-35-v11",
+      "jp": "関係[かんけい]",
+      "reading": "かんけい",
+      "romaji": "kankei",
+      "meaning": "hubungan / kaitan",
+      "pos": "kata benda",
+      "example": {
+        "jp": "日本[にほん]の文化[ぶんか]と季節[きせつ]は深[ふか]い関係[かんけい]があります。",
+        "romaji": "Nihon no bunka to kisetsu wa fukai kankei ga arimasu.",
+        "meaning": "Budaya Jepang dan musim memiliki hubungan yang erat."
+      }
+    },
+    {
+      "id": "bab-35-v12",
+      "jp": "予算[よさん]",
+      "reading": "よさん",
+      "romaji": "yosan",
+      "meaning": "anggaran / bujet",
+      "pos": "kata benda",
+      "example": {
+        "jp": "旅行[りょこう]の予算[よさん]が少[すく]ないなら、バスで行[い]きましょう。",
+        "romaji": "Ryokou no yosan ga sukunai nara, basu de ikimashou.",
+        "meaning": "Kalau anggaran liburannya terbatas, ayo naik bus saja."
+      }
+    },
+    {
+      "id": "bab-35-v13",
+      "jp": "季節[きせつ]",
+      "reading": "きせつ",
+      "romaji": "kisetsu",
+      "meaning": "musim",
+      "pos": "kata benda",
+      "example": {
+        "jp": "紅葉[こうよう]なら、秋[あき]がいちばんいい季節[きせつ]です。",
+        "romaji": "Kouyou nara, aki ga ichiban ii kisetsu desu.",
+        "meaning": "Kalau soal daun musim gugur, musim gugur adalah waktu terbaik."
+      }
+    },
+    {
+      "id": "bab-35-v14",
+      "jp": "桜[さくら]",
+      "reading": "さくら",
+      "romaji": "sakura",
+      "meaning": "bunga sakura",
+      "pos": "kata benda",
+      "example": {
+        "jp": "暖[あたた]かければ、来週[らいしゅう]には桜[さくら]が咲[さ]くでしょう。",
+        "romaji": "Atatakakereba, raishuu ni wa sakura ga saku deshou.",
+        "meaning": "Kalau cuacanya hangat, minggu depan sakura mungkin akan mekar."
+      }
+    },
+    {
+      "id": "bab-35-v15",
+      "jp": "紅葉[こうよう]",
+      "reading": "こうよう",
+      "romaji": "kouyou",
+      "meaning": "daun musim gugur (merah/kuning)",
+      "pos": "kata benda",
+      "example": {
+        "jp": "紅葉[こうよう]を見[み]に行[い]くなら、朝[あさ]早[はや]く出[で]たほうがいいですよ。",
+        "romaji": "Kouyou o mi ni iku nara, asa hayaku deta hou ga ii desu yo.",
+        "meaning": "Kalau mau pergi melihat daun musim gugur, sebaiknya berangkat pagi-pagi."
+      }
+    },
+    {
+      "id": "bab-35-v16",
+      "jp": "楽[らく]な",
+      "reading": "らくな",
+      "romaji": "raku na",
+      "meaning": "nyaman / mudah / tidak melelahkan",
+      "pos": "kata sifat-na",
+      "example": {
+        "jp": "荷[に]物[もつ]は軽[かる]ければ軽[かる]いほど楽[らく]です。",
+        "romaji": "Nimotsu wa karukereba karui hodo raku desu.",
+        "meaning": "Semakin ringan barang bawaan, semakin nyaman."
+      }
+    },
+    {
+      "id": "bab-35-v17",
+      "jp": "正[ただ]しい",
+      "reading": "ただしい",
+      "romaji": "tadashii",
+      "meaning": "benar / tepat",
+      "pos": "kata sifat-i",
+      "example": {
+        "jp": "答[こた]えが正[ただ]しければ、次[つぎ]の問題[もんだい]に進[すす]めます。",
+        "romaji": "Kotae ga tadashikereba, tsugi no mondai ni susumemasu.",
+        "meaning": "Kalau jawabannya benar, bisa lanjut ke soal berikutnya."
+      }
+    },
+    {
+      "id": "bab-35-v18",
+      "jp": "もっと",
+      "reading": "もっと",
+      "romaji": "motto",
+      "meaning": "lebih (lagi)",
+      "pos": "kata keterangan",
+      "example": {
+        "jp": "もっと練習[れんしゅう]すれば、自然[しぜん]に話[はな]せるようになります。",
+        "romaji": "Motto renshuu sureba, shizen ni hanaseru you ni narimasu.",
+        "meaning": "Kalau lebih banyak berlatih, akan bisa berbicara dengan alami."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-35-g1",
+      "title": "Perubahan Bentuk Syarat ば (ば形)",
+      "formula": "Gr I: -u→-eba ・ Gr II: -ru→-reba ・ する→すれば / 来る→来れば ・ KS-i: -い→-ければ ・ Negatif: -なければ ・ KS-na/KB: なら",
+      "explanation": "Bentuk ば menyatakan syarat umum: 'jika kondisi A terpenuhi, maka B akan terjadi'. Untuk kata sifat-i いい (bagus), bentuknya berubah menjadi よければ.",
+      "nuanceOrTrap": "Saat klausa A menyatakan aksi atau perubahan (mis. 行けば, 食べれば), hindari mengakhiri kalimat dengan perintah, ajakan, atau keinginan (seperti ～てください, ～たいです). Untuk situasi itu, gunakan ～たら atau ～なら.",
+      "examples": [
+        {
+          "jp": "このボタンを押[お]{{せば}}、お釣[つ]りが出[で]ます。",
+          "romaji": "Kono botan o oseba, otsuri ga demasu.",
+          "meaning": "Kalau menekan tombol ini, uang kembaliannya akan keluar."
+        },
+        {
+          "jp": "天気[てんき]が{{よければ}}、山[やま]へ登[のぼ]ります。",
+          "romaji": "Tenki ga yokereba, yama e noborimasu.",
+          "meaning": "Kalau cuacanya bagus, saya akan mendaki gunung."
+        },
+        {
+          "jp": "わからない漢字[かんじ]は辞書[じしょ]で{{調[しら]べなければ}}、覚[おぼ]えられません。",
+          "romaji": "Wakaranai kanji wa jisho de shirabenakereba, oboeraremasen.",
+          "meaning": "Kalau tidak mencari tahu kanji yang tidak diketahui di kamus, kita tidak akan bisa menghafalnya."
+        }
+      ]
+    },
+    {
+      "id": "bab-35-g2",
+      "title": "～ば～ほど (Semakin ... Semakin ...)",
+      "formula": "KKば + KK辞書形 + ほど ・ KS-iければ + KS-iい + ほど ・ KS-naなら + KS-naな + ほど",
+      "explanation": "Digunakan untuk menyatakan hubungan sebanding: semakin tinggi tingkat suatu hal, semakin besar pula akibat atau perubahan yang menyertainya.",
+      "nuanceOrTrap": "Kata yang sama diulang dua kali: bentuk ば terlebih dahulu, diikuti bentuk kamus / dasar sebelum ほど (contoh: 練習すればするほど, 安ければ安いほど, 静かなら静かなほど).",
+      "examples": [
+        {
+          "jp": "日本語[にほんご]は{{練習[れんしゅう]すればするほど}}、上手[じょうず]になります。",
+          "romaji": "Nihongo wa renshuu sureba suru hodo, jouzu ni narimasu.",
+          "meaning": "Bahasa Jepang semakin dilatih semakin mahir."
+        },
+        {
+          "jp": "部屋[へや]は{{広[ひろ]ければ広[ひろ]いほど}}、気持[きも]ちがいいです。",
+          "romaji": "Heya wa hirokereba hiroi hodo, kimochi ga ii desu.",
+          "meaning": "Kamar itu semakin luas semakin nyaman."
+        }
+      ]
+    },
+    {
+      "id": "bab-35-g3",
+      "title": "～なら (Kalau Soal / Mengambil Topik Lawan Bicara)",
+      "formula": "KB / KS-na + なら ・ KK / KS-i (普通形) + なら",
+      "explanation": "Digunakan saat menanggapi topik atau konteks yang baru saja disebutkan lawan bicara ('kalau soal itu...'), lalu memberi saran, rekomendasi, atau penilaian.",
+      "nuanceOrTrap": "Berbeda dengan ば yang ketat terhadap ajakan/saran, なら sangat luwes dipasangkan dengan saran (～たほうがいいですよ), perintah sopan (～てください), maupun ajakan (～ましょう).",
+      "examples": [
+        {
+          "jp": "安[やす]くておいしいラーメン屋[や]{{なら}}、駅[えき]の北口[きたぐち]にありますよ。",
+          "romaji": "Yasukute oishii raamen-ya nara, eki no kitaguchi ni arimasu yo.",
+          "meaning": "Kalau soal kedai ramen yang murah dan enak, ada di pintu utara stasiun, lho."
+        },
+        {
+          "jp": "京都[きょうと]へ{{行[い]くなら}}、秋[あき]がいちばんおすすめです。",
+          "romaji": "Kyouto e iku nara, aki ga ichiban osusume desu.",
+          "meaning": "Kalau mau pergi ke Kyoto, musim gugur yang paling direkomendasikan."
+        }
+      ]
+    },
+    {
+      "id": "bab-35-g4",
+      "title": "どうしたらいいですか (Apa yang Sebaiknya Dilakukan?)",
+      "formula": "Situasi + んですが、どうしたらいいですか",
+      "explanation": "Kalimat tanya praktis untuk meminta solusi atau arahan saat menghadapi kebingungan atau masalah. Bisa juga dijawab dengan pola ～ばいいです (cukup lakukan...) atau ～たらいいですよ.",
+      "nuanceOrTrap": "Perhatikan bahwa jawaban untuk どうしたらいいですか sangat sering memakai ～ばいいですよ atau ～たらいいですよ (mis. ここに書けばいいですよ = tinggal tulis di sini saja).",
+      "examples": [
+        {
+          "jp": "切符[きっぷ]をなくしてしまいました。{{どうしたらいいですか}}。",
+          "romaji": "Kippu o nakushite shimaimashita. Dou shitara ii desu ka.",
+          "meaning": "Tiket saya hilang. Apa yang sebaiknya saya lakukan?"
+        },
+        {
+          "jp": "駅員[えきいん]さんに相談[そうだん]{{すればいいですよ}}。",
+          "romaji": "Ekiin-san ni soudan sureba ii desu yo.",
+          "meaning": "Cukup konsultasikan kepada petugas stasiun saja."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Tips Belajar & Jalan-Jalan di Kyoto",
+    "context": "Rina sedang berdiskusi dengan Kobayashi-san tentang cara melancarkan bahasa Jepang dan rencana melihat daun musim gugur.",
+    "lines": [
+      {
+        "speaker": "リナ",
+        "jp": "小林[こばやし]さん、漢字[かんじ]をなかなか覚[おぼ]えられないんですが、どうしたらいいですか。",
+        "romaji": "Kobayashi-san, kanji o nakanaka oboerarenai n desu ga, dou shitara ii desu ka.",
+        "meaning": "Kak Kobayashi, saya susah sekali menghafal kanji, sebaiknya bagaimana ya?"
+      },
+      {
+        "speaker": "小林[こばやし]",
+        "jp": "毎日[まいにち]少[すこ]しずつ書[か]くようにすれば、必[かなら]ず覚[おぼ]えられますよ。",
+        "romaji": "Mainichi sukoshizutsu kaku you ni sureba, kanarazu oboeraremasu yo.",
+        "meaning": "Kalau dibiasakan menulis sedikit demi sedikit setiap hari, pasti bisa hafal kok."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "やっぱり続[つづ]けることが大切[たいせつ]ですね。",
+        "romaji": "Yappari tsuzukeru koto ga taisetsu desu ne.",
+        "meaning": "Memang konsisten melanjutkan itu penting ya."
+      },
+      {
+        "speaker": "小林[こばやし]",
+        "jp": "そうですよ。使[つか]えば使[つか]うほど、自然[しぜん]に増[ふ]えていきますから。",
+        "romaji": "Sou desu yo. Tsukaeba tsukau hodo, shizen ni fuete ikimasu kara.",
+        "meaning": "Benar sekali. Karena semakin sering dipakai, jumlahnya akan bertambah secara alami."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "頑張[がんば]ります！あ、それと、紅葉[こうよう]を見[み]に行[い]くなら、どこがいいですか。",
+        "romaji": "Ganbarimasu! A, sore to, kouyou o mi ni iku nara, doko ga ii desu ka.",
+        "meaning": "Saya akan berusaha! Oh iya, kalau mau pergi melihat daun musim gugur, enaknya ke mana ya?"
+      },
+      {
+        "speaker": "小林[こばやし]",
+        "jp": "紅葉[こうよう]なら、京都[きょうと]の静[しず]かなお寺[てら]がいちばんですよ。朝[あさ]早[はや]く行[い]けば、ゆっくり見[み]られます。",
+        "romaji": "Kouyou nara, Kyouto no shizuka na otera ga ichiban desu yo. Asa hayaku ikeba, yukkuri miraremasu.",
+        "meaning": "Kalau soal daun musim gugur, kuil yang tenang di Kyoto paling juara. Kalau pergi pagi-pagi, bisa menikmatinya dengan santai."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-35-mc1",
+      "question": "Bentuk ば (ば形) yang benar dari 「書きます」 dan 「いい」 adalah...",
+      "options": [
+        "書けば・よければ",
+        "書きれば・いければ",
+        "書かば・よかれば",
+        "書けるば・いいなら"
+      ],
+      "answerIndex": 0,
+      "explanation": "Golongan I 書く → 書けば (-u → -eba), sedangkan kata sifat-i いい berubah menjadi よければ."
+    },
+    {
+      "id": "bab-35-mc2",
+      "question": "Lengkapi pola 「semakin murah semakin senang」: 「安ければ＿＿、うれしいです。」",
+      "options": [
+        "安くてほど",
+        "安いほど",
+        "安ければほど",
+        "安いのほど"
+      ],
+      "answerIndex": 1,
+      "explanation": "Polanya mengulang kata sifat dalam bentuk ば diikuti bentuk dasar + ほど → 安ければ安いほど."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-35-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「増えます」?",
+      "promptJp": "毎日[まいにち]話[はな]せば、分[わ]かる言葉[ことば]が{{増[ふ]えます}}。",
+      "promptRomaji": "Mainichi hanaseba, wakaru kotoba ga fuemasu.",
+      "options": [
+        "Bertambah / meningkat",
+        "Berkurang",
+        "Berubah arah",
+        "Hilang"
+      ],
+      "answerIndex": 0,
+      "explanation": "増えます (ふえます) artinya bertambah atau meningkat. Lawannya adalah 減ります (へります)."
+    },
+    {
+      "id": "bab-35-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "kanji",
+      "prompt": "Bagaimana cara baca kata berkanji 「紅葉」?",
+      "promptJp": "秋は京都の紅葉がとてもきれいです。",
+      "promptRomaji": "Aki wa Kyouto no ____ ga totemo kirei desu.",
+      "options": [
+        "あかは",
+        "こうは",
+        "こうよう",
+        "くれよう"
+      ],
+      "answerIndex": 2,
+      "explanation": "紅葉 dibaca こうよう (kouyou) yang merujuk pada dedaunan musim gugur yang memerah atau menguning."
+    },
+    {
+      "id": "bab-35-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「辞書を＿＿、この漢字の意味がわかりますよ。」",
+      "options": [
+        "見たば",
+        "見れば",
+        "見るば",
+        "見なけば"
+      ],
+      "answerIndex": 1,
+      "explanation": "見る adalah kata kerja Golongan II, sehingga bentuk ば-nya adalah 見れば (ru → reba)."
+    },
+    {
+      "id": "bab-35-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk merespons topik: 「温泉＿＿、箱根がおすすめです。」",
+      "options": [
+        "ほど",
+        "れば",
+        "ければ",
+        "なら"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk kata benda (温泉) yang diangkat sebagai topik bersyarat ('kalau soal pemandian air panas'), gunakan なら."
+    },
+    {
+      "id": "bab-35-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk mengatakan \"Semakin sering dibaca, semakin menarik\".",
+      "options": [
+        "読めば読むほど、おもしろいです。",
+        "読むば読めほど、おもしろいです。",
+        "読めば読めばほど、おもしろいです。",
+        "読めば読むなら、おもしろいです。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola 'semakin... semakin...' adalah KKば + KK辞書形 + ほど → 読めば読むほど."
+    },
+    {
+      "id": "bab-35-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "tata-bahasa",
+      "prompt": "Susun kalimat dengan pola ～ば～ほど!",
+      "meaningHint": "Semakin banyak berlatih, semakin mahir.",
+      "tokens": [
+        "練習[れんしゅう]",
+        "すれば",
+        "するほど、",
+        "上手[じょうず]に",
+        "なります。"
+      ],
+      "answerJp": "練習[れんしゅう]すればするほど、上手[じょうず]になります。",
+      "answerRomaji": "Renshuu sureba suru hodo, jouzu ni narimasu.",
+      "explanation": "Bentuk ば (すれば) diikuti bentuk kamus + ほど (するほど), lalu hasilnya (上手になります)."
+    },
+    {
+      "id": "bab-35-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-35",
+      "category": "tata-bahasa",
+      "prompt": "Susun pertanyaan meminta solusi berikut!",
+      "meaningHint": "Kalau bingung, sebaiknya saya bagaimana?",
+      "tokens": [
+        "困[こま]った",
+        "ときは、",
+        "どう",
+        "したら",
+        "いいですか。"
+      ],
+      "answerJp": "困[こま]ったときは、どうしたらいいですか。",
+      "answerRomaji": "Komatta toki wa, dou shitara ii desu ka.",
+      "explanation": "Situasi (困ったときは) diikuti pola meminta solusi どうしたらいいですか."
+    }
+  ]
+}

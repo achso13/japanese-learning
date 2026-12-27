@@ -1,0 +1,535 @@
+{
+  "id": "bab-17",
+  "number": 17,
+  "level": "N5",
+  "title": "Bentuk ない",
+  "titleJp": "ない形",
+  "summary": "Menguasai perubahan bentuk negatif kasual (ない形) untuk ketiga golongan kata kerja, membuat larangan halus (～ないでください), menyatakan kewajiban (～なければなりません), serta ketiadaan kewajiban (～なくてもいいです).",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-17-v01",
+      "jp": "覚[おぼ]えます",
+      "reading": "おぼえます",
+      "romaji": "oboemasu",
+      "meaning": "mengingat / menghafal",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "毎日[まいにち] 漢字[かんじ]を 五[いつ]つ 覚[おぼ]えなければ なりません。",
+        "romaji": "Mainichi kanji o itsutsu oboenakereba narimasen.",
+        "meaning": "Setiap hari saya harus menghafal lima kanji."
+      }
+    },
+    {
+      "id": "bab-17-v02",
+      "jp": "忘[わす]れます",
+      "reading": "わすれます",
+      "romaji": "wasuremasu",
+      "meaning": "lupa / melupakan",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "傘[かさ]を 忘[わす]れないで ください。",
+        "romaji": "Kasa o wasurenaide kudasai.",
+        "meaning": "Tolong jangan lupa membawa payung."
+      }
+    },
+    {
+      "id": "bab-17-v03",
+      "jp": "なくします",
+      "reading": "なくします",
+      "romaji": "nakushimasu",
+      "meaning": "menghilangkan",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "パスポートを なくさないで ください。",
+        "romaji": "Pasupooto o nakusanaide kudasai.",
+        "meaning": "Tolong jangan menghilangkan paspor."
+      }
+    },
+    {
+      "id": "bab-17-v04",
+      "jp": "払[はら]います",
+      "reading": "はらいます",
+      "romaji": "haraimasu",
+      "meaning": "membayar",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "今日[きょう] 払[はら]わなくても いいです。",
+        "romaji": "Kyou harawanakute mo ii desu.",
+        "meaning": "Hari ini tidak perlu membayar juga tidak apa-apa."
+      }
+    },
+    {
+      "id": "bab-17-v05",
+      "jp": "返[かえ]します",
+      "reading": "かえします",
+      "romaji": "kaeshimasu",
+      "meaning": "mengembalikan",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "金曜[きんよう]までに 本[ほん]を 返[かえ]さなければ なりません。",
+        "romaji": "Kinyou made ni hon o kaesanakereba narimasen.",
+        "meaning": "Saya harus mengembalikan buku paling lambat hari Jumat."
+      }
+    },
+    {
+      "id": "bab-17-v06",
+      "jp": "出[で]かけます",
+      "reading": "でかけます",
+      "romaji": "dekakemasu",
+      "meaning": "pergi keluar",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "熱[ねつ]が ありますから、出[で]かけないで ください。",
+        "romaji": "Netsu ga arimasu kara, dekakenaide kudasai.",
+        "meaning": "Karena demam, tolong jangan keluar rumah."
+      }
+    },
+    {
+      "id": "bab-17-v07",
+      "jp": "脱[ぬ]ぎます",
+      "reading": "ぬぎます",
+      "romaji": "nugimasu",
+      "meaning": "melepas (pakaian/sepatu)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "ここで 靴[くつ]を 脱[ぬ]がなければ なりません。",
+        "romaji": "Koko de kutsu o nuganakereba narimasen.",
+        "meaning": "Di sini harus melepas sepatu."
+      }
+    },
+    {
+      "id": "bab-17-v08",
+      "jp": "持[も]って 行[い]きます",
+      "reading": "もって いきます",
+      "romaji": "motte ikimasu",
+      "meaning": "membawa pergi",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "あした 辞書[じしょ]は 持[も]って 行[い]かなくても いいです。",
+        "romaji": "Ashita jisho wa motte ikanakute mo ii desu.",
+        "meaning": "Besok kamu tidak perlu membawa kamus."
+      }
+    },
+    {
+      "id": "bab-17-v09",
+      "jp": "心配[しんぱい]します",
+      "reading": "しんぱいします",
+      "romaji": "shinpai shimasu",
+      "meaning": "khawatir / cemas",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "大丈夫[だいじょうぶ]ですから、心配[しんぱい]しないで ください。",
+        "romaji": "Daijoubu desu kara, shinpai shinaide kudasai.",
+        "meaning": "Karena tidak apa-apa, tolong jangan khawatir."
+      }
+    },
+    {
+      "id": "bab-17-v10",
+      "jp": "残業[ざんぎょう]します",
+      "reading": "ざんぎょうします",
+      "romaji": "zangyou shimasu",
+      "meaning": "lembur",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "今日[きょう]は 残業[ざんぎょう]しなくても いいです。",
+        "romaji": "Kyou wa zangyou shinakute mo ii desu.",
+        "meaning": "Hari ini tidak perlu lembur."
+      }
+    },
+    {
+      "id": "bab-17-v11",
+      "jp": "大切[たいせつ]",
+      "reading": "たいせつ",
+      "romaji": "taisetsu",
+      "meaning": "penting / berharga",
+      "pos": "Kata sifat -な",
+      "example": {
+        "jp": "健康[けんこう]は とても 大切[たいせつ]です。",
+        "romaji": "Kenkou wa totemo taisetsu desu.",
+        "meaning": "Kesehatan itu sangat penting."
+      }
+    },
+    {
+      "id": "bab-17-v12",
+      "jp": "大丈夫[だいじょうぶ]",
+      "reading": "だいじょうぶ",
+      "romaji": "daijoubu",
+      "meaning": "tidak apa-apa / baik-baik saja",
+      "pos": "Kata sifat -な",
+      "example": {
+        "jp": "もう 大丈夫[だいじょうぶ]ですか。",
+        "romaji": "Mou daijoubu desu ka.",
+        "meaning": "Apakah sudah tidak apa-apa?"
+      }
+    },
+    {
+      "id": "bab-17-v13",
+      "jp": "薬[くすり]",
+      "reading": "くすり",
+      "romaji": "kusuri",
+      "meaning": "obat",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "食[た]べてから 薬[くすり]を 飲[の]んで ください。",
+        "romaji": "Tabete kara kusuri o nonde kudasai.",
+        "meaning": "Setelah makan, tolong minum obat."
+      }
+    },
+    {
+      "id": "bab-17-v14",
+      "jp": "熱[ねつ]",
+      "reading": "ねつ",
+      "romaji": "netsu",
+      "meaning": "demam",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "昨日[きのう]の 夜[よる]から 熱[ねつ]が あります。",
+        "romaji": "Kinou no yoru kara netsu ga arimasu.",
+        "meaning": "Sejak tadi malam saya demam."
+      }
+    },
+    {
+      "id": "bab-17-v15",
+      "jp": "喉[のど]",
+      "reading": "のど",
+      "romaji": "nodo",
+      "meaning": "tenggorokan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "喉[のど]が 痛[いた]いですから、冷[つめ]たい ものを 飲[の]まないで ください。",
+        "romaji": "Nodo ga itai desu kara, tsumetai mono o nomanaide kudasai.",
+        "meaning": "Karena tenggorokan sakit, tolong jangan minum yang dingin."
+      }
+    },
+    {
+      "id": "bab-17-v16",
+      "jp": "パスポート",
+      "reading": "ぱすぽーと",
+      "romaji": "pasupooto",
+      "meaning": "paspor",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "大切[たいせつ]な パスポートを 持[も]って 行[い]きます。",
+        "romaji": "Taisetsu na pasupooto o motte ikimasu.",
+        "meaning": "Saya membawa paspor yang penting."
+      }
+    },
+    {
+      "id": "bab-17-v17",
+      "jp": "保険証[ほけんしょう]",
+      "reading": "ほけんしょう",
+      "romaji": "hokenshou",
+      "meaning": "kartu asuransi kesehatan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "病院[びょういん]へ 保険証[ほけんしょう]を 持[も]って 行[い]かなければ なりません。",
+        "romaji": "Byouin e hokenshou o motte ikanakereba narimasen.",
+        "meaning": "Harus membawa kartu asuransi ke rumah sakit."
+      }
+    },
+    {
+      "id": "bab-17-v18",
+      "jp": "お風呂[ふろ]",
+      "reading": "おふろ",
+      "romaji": "ofuro",
+      "meaning": "bak mandi / berendam air panas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今晩[こんばん]は お風呂[ふろ]に 入[はい]らないで ください。",
+        "romaji": "Konban wa ofuro ni hairanaide kudasai.",
+        "meaning": "Malam ini tolong jangan berendam air panas."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-17-g1",
+      "title": "Aturan Perubahan Bentuk ない (ない形)",
+      "formula": "Gol.1: bunyi-i→bunyi-a + ない (い→わない) | Gol.2: ～ます→～ない | Gol.3: します→しない / 来ます→来ない",
+      "explanation": "Pada Golongan 1, ubah vokal baris -i tepat sebelum ます ke baris -a lalu tambahkan ない (contoh: き→か+ない, み→ま+ない, り→ら+ない). Pada Golongan 2, cukup ganti ます dengan ない. Pada Golongan 3: します → しない, dan 来ます → 来ない (こない).",
+      "nuanceOrTrap": "Dua jebakan wajib diingat di Golongan 1: (1) akhiran い berubah menjadi わ (bukan あ!), contoh: 払います → 払わない, 買います → 買わない. (2) あります berubah langsung menjadi ない (bukan あらない!).",
+      "examples": [
+        {
+          "jp": "払[はら]います → {{払[はら]わない}}、脱[ぬ]ぎます → {{脱[ぬ]がない}}",
+          "romaji": "Haraimasu -> harawanai, nugimasu -> nuganai",
+          "meaning": "Membayar -> tidak membayar, melepas -> tidak melepas."
+        },
+        {
+          "jp": "覚[おぼ]えます → {{覚[おぼ]えない}}、忘[わす]れます → {{忘[わす]れない}}",
+          "romaji": "Oboemasu -> oboenai, wasuremasu -> wasurenai",
+          "meaning": "Mengingat -> tidak mengingat, lupa -> tidak lupa."
+        },
+        {
+          "jp": "あります → {{ない}}、来[き]ます → {{来[こ]ない}} （例外[れいがい]）",
+          "romaji": "Arimasu -> nai, kimasu -> konai (reigai)",
+          "meaning": "Ada -> tidak ada, datang -> tidak datang (pengecualian)."
+        }
+      ]
+    },
+    {
+      "id": "bab-17-g2",
+      "title": "Permintaan Jangan Melakukan: Vない + でください",
+      "formula": "Kata Kerja (bentuk ない) + で ください",
+      "explanation": "Pola ～ないでください dipakai untuk meminta atau menasihati seseorang dengan sopan agar tidak melakukan suatu tindakan ('tolong jangan ...').",
+      "nuanceOrTrap": "Nuansanya lebih lembut dan bersifat permohonan/saran dibanding ～てはいけません yang merupakan larangan aturan tegas.",
+      "examples": [
+        {
+          "jp": "大切[たいせつ]な 紙[かみ]ですから、{{なくさないで ください}}。",
+          "romaji": "Taisetsu na kami desu kara, nakusanaide kudasai.",
+          "meaning": "Karena ini kertas penting, tolong jangan sampai hilang."
+        },
+        {
+          "jp": "ここで 写真[しゃしん]を {{撮[と]らないで ください}}。",
+          "romaji": "Koko de shashin o toranaide kudasai.",
+          "meaning": "Tolong jangan mengambil foto di sini."
+        },
+        {
+          "jp": "もう すぐ 始[はじ]まりますから、{{心配[しんぱい]しないで ください}}。",
+          "romaji": "Mou sugu hajimarimasu kara, shinpai shinaide kudasai.",
+          "meaning": "Karena sebentar lagi mulai, tolong jangan khawatir."
+        }
+      ]
+    },
+    {
+      "id": "bab-17-g3",
+      "title": "Kewajiban: Vなければ なりません",
+      "formula": "Kata Kerja (bentuk ない, hapus い) + ければ なりません",
+      "explanation": "Untuk menyatakan keharusan atau kewajiban ('harus ...'), hilangkan huruf い di akhir bentuk ない lalu tambahkan ければなりません. Bila ada batas waktu, tandai dengan までに ('paling lambat ...').",
+      "nuanceOrTrap": "Hati-hati dengan partikel batas waktu: まで = sampai (aksi berlangsung terus), までに = paling lambat (tenggat satu kali aksi). Contoh: 金曜日までに返さなければなりません.",
+      "examples": [
+        {
+          "jp": "毎日[まいにち] 薬[くすり]を {{飲[の]まなければ なりません}}。",
+          "romaji": "Mainichi kusuri o nomanakereba narimasen.",
+          "meaning": "Setiap hari saya harus minum obat."
+        },
+        {
+          "jp": "月曜日[げつようび]までに レポートを {{出[だ]さなければ なりません}}。",
+          "romaji": "Getsuyoubi made ni repooto o dasanakereba narimasen.",
+          "meaning": "Saya harus mengumpulkan laporan paling lambat hari Senin."
+        },
+        {
+          "jp": "部屋[へや]に 入[はい]る 前[まえ]に 靴[くつ]を {{脱[ぬ]がなければ なりません}}。",
+          "romaji": "Heya ni hairu mae ni kutsu o nuganakereba narimasen.",
+          "meaning": "Sebelum masuk kamar harus melepas sepatu."
+        }
+      ]
+    },
+    {
+      "id": "bab-17-g4",
+      "title": "Tidak Perlu / Tidak Wajib: Vなくても いいです",
+      "formula": "Kata Kerja (bentuk ない, hapus い) + くても いいです",
+      "explanation": "Hilangkan い dari bentuk ない lalu tambahkan くてもいいです untuk menyatakan 'tidak harus / tidak perlu ...' (melakukan maupun tidak melakukan sama-sama boleh).",
+      "nuanceOrTrap": "Jangan tertukar dengan ～てはいけません (dilarang keras). ～なくてもいいです berarti bebas tidak melakukan tanpa melanggar aturan.",
+      "examples": [
+        {
+          "jp": "あしたは 日曜日[にちようび]ですから、早[はや]く {{起[お]きなくても いいです}}。",
+          "romaji": "Ashita wa nichiyoubi desu kara, hayaku okinakute mo ii desu.",
+          "meaning": "Karena besok hari Minggu, tidak perlu bangun pagi."
+        },
+        {
+          "jp": "全部[ぜんぶ] {{覚[おぼ]えなくても いいです}}よ。",
+          "romaji": "Zenbu oboenakute mo ii desu yo.",
+          "meaning": "Tidak perlu menghafal semuanya lho."
+        },
+        {
+          "jp": "熱[ねつ]が 下[さ]がったら、来[こ]{{なくても いいです}}。",
+          "romaji": "Netsu ga sagattara, konakute mo ii desu.",
+          "meaning": "Kalau demamnya sudah turun, tidak perlu datang."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Berobat ke Klinik",
+    "context": "Adi merasa demam dan sakit tenggorokan sehingga pergi memeriksakan diri kepada Dokter Tanaka.",
+    "lines": [
+      {
+        "speaker": "田中[たなか]先生[せんせい]",
+        "jp": "アディさん、どう しましたか。保険証[ほけんしょう]は 持[も]って 来[き]ましたか。",
+        "romaji": "Adi-san, dou shimashita ka. Hokenshou wa motte kimashita ka.",
+        "meaning": "Adi, ada keluhan apa? Apakah kamu membawa kartu asuransi?"
+      },
+      {
+        "speaker": "アディ",
+        "jp": "はい、持[も]って 来[き]ました。昨日[きのう]から 熱[ねつ]が あって、喉[のど]が 痛[いた]いです。",
+        "romaji": "Hai, motte kimashita. Kinou kara netsu ga atte, nodo ga itai desu.",
+        "meaning": "Ya, saya bawa. Sejak kemarin saya demam dan tenggorokan saya sakit."
+      },
+      {
+        "speaker": "田中[たなか]先生[せんせい]",
+        "jp": "風邪[かぜ]ですね。三日間[みっかかん] この 薬[くすり]を 飲[の]まなければ なりません。",
+        "romaji": "Kaze desu ne. Mikkakan kono kusuri o nomanakereba narimasen.",
+        "meaning": "Ini masuk angin ya. Selama tiga hari kamu harus minum obat ini."
+      },
+      {
+        "speaker": "アディ",
+        "jp": "わかりました。今晩[こんばん] お風呂[ふろ]に 入[はい]っても いいですか。",
+        "romaji": "Wakarimashita. Konban ofuro ni haitte mo ii desu ka.",
+        "meaning": "Baik. Malam ini bolehkah saya berendam air panas?"
+      },
+      {
+        "speaker": "田中[たなか]先生[せんせい]",
+        "jp": "いいえ、今日[きょう]は お風呂[ふろ]に 入[はい]らないで ください。残業[ざんぎょう]も しないで くださいね。",
+        "romaji": "Iie, kyou wa ofuro ni hairanaide kudasai. Zangyou mo shinaide kudasai ne.",
+        "meaning": "Tidak, hari ini tolong jangan berendam dulu. Jangan lembur juga ya."
+      },
+      {
+        "speaker": "アディ",
+        "jp": "はい、わかりました。あした 大丈夫[だいじょうぶ]なら、来[こ]なくても いいですか。",
+        "romaji": "Hai, wakarimashita. Ashita daijoubu nara, konakute mo ii desu ka.",
+        "meaning": "Baik, mengerti. Besok kalau sudah baik-baik saja, apakah tidak perlu datang lagi?"
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-17-mc1",
+      "question": "Bentuk ない yang BENAR untuk kata kerja 払います (membayar) adalah...",
+      "options": [
+        "払あない",
+        "払わない",
+        "払いない",
+        "払らない"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk kata kerja Golongan 1 berakhiran い sebelum ます, bunyi い berubah menjadi わ + ない: 払います → 払わない."
+    },
+    {
+      "id": "bab-17-mc2",
+      "question": "Kalimat mana yang artinya 'Tidak perlu menulis kanji'?",
+      "options": [
+        "漢字を書かないでください。",
+        "漢字を書かなくてもいいです。",
+        "漢字を書かなければなりません。",
+        "漢字を書いてはいけません。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Arti 'tidak perlu / tidak wajib' dinyatakan dengan pola Vない(drop い) + くてもいいです: 書かなくてもいいです."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-17-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk ない yang tepat dari kata kerja 来[き]ます.",
+      "options": [
+        "来[き]ない",
+        "来[か]ない",
+        "来[く]ない",
+        "来[こ]ない"
+      ],
+      "answerIndex": 3,
+      "explanation": "来ます adalah kata kerja Golongan 3 tidak beraturan. Bentuk ない-nya dibaca こない (来ない)."
+    },
+    {
+      "id": "bab-17-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat yang menyatakan kewajiban mengembalikan buku paling lambat besok.",
+      "promptJp": "あしたまでに この 本[ほん]を （　）。",
+      "promptRomaji": "Ashita made ni kono hon o ( ).",
+      "options": [
+        "返[かえ]さなければ なりません",
+        "返[かえ]さないで ください",
+        "返[かえ]さなくても いいです",
+        "返[かえ]しても いいです"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk menyatakan keharusan ('harus mengembalikan'), gunakan Vなければなりません: 返さなければなりません."
+    },
+    {
+      "id": "bab-17-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada pada kalimat berikut?",
+      "promptJp": "今日[きょう]は 残業 しなくても いいです。",
+      "promptRomaji": "Kyou wa ___ shinakute mo ii desu.",
+      "options": [
+        "さんぽ",
+        "ざんぎょう",
+        "けんきゅう",
+        "しんぱい"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kanji 残業 dibaca ざんぎょう dan berarti 'lembur'."
+    },
+    {
+      "id": "bab-17-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "kosakata",
+      "prompt": "Apa arti kata kerja 脱[ぬ]ぎます?",
+      "options": [
+        "Memakai baju",
+        "Menghilangkan",
+        "Melepas (pakaian/sepatu)",
+        "Mengembalikan"
+      ],
+      "answerIndex": 2,
+      "explanation": "脱ぎます (ぬぎます) berarti melepas sepatu, jaket, atau pakaian."
+    },
+    {
+      "id": "bab-17-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "kosakata",
+      "prompt": "Pilih kata benda yang tepat untuk melengkapi kalimat berikut.",
+      "promptJp": "病気[びょうき]の 時[とき]、病院[びょういん]へ （　）を 持[も]って 行[い]きます。",
+      "promptRomaji": "Byouki no toki, byouin e ( ) o motte ikimasu.",
+      "options": [
+        "禁煙[きんえん]",
+        "封筒[ふうとう]",
+        "地図[ちず]",
+        "保険証[ほけんしょう]"
+      ],
+      "answerIndex": 3,
+      "explanation": "Saat sakit dan pergi ke rumah sakit, yang dibawa adalah 保険証 (kartu asuransi kesehatan)."
+    },
+    {
+      "id": "bab-17-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Tolong jangan lupa membawa paspor yang penting.",
+      "tokens": [
+        "大切[たいせつ]な",
+        "パスポートを",
+        "忘[わす]れないで",
+        "ください"
+      ],
+      "answerJp": "大切[たいせつ]なパスポートを忘[わす]れないでください。",
+      "answerRomaji": "Taisetsu na pasupooto o wasurenaide kudasai.",
+      "explanation": "Kata sifat -な (大切な) + objek (パスポートを) + Vない + でください."
+    },
+    {
+      "id": "bab-17-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-17",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Besok saya tidak perlu bangun pagi.",
+      "tokens": [
+        "あしたは",
+        "早[はや]く",
+        "起[お]きなくても",
+        "いいです"
+      ],
+      "answerJp": "あしたは早[はや]く起[お]きなくてもいいです。",
+      "answerRomaji": "Ashita wa hayaku okinakute mo ii desu.",
+      "explanation": "Pola 'tidak perlu melakukan': topik は + keterangan (早く) + Vなくても + いいです."
+    }
+  ]
+}

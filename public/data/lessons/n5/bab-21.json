@@ -1,0 +1,523 @@
+{
+  "id": "bab-21",
+  "number": 21,
+  "level": "N5",
+  "title": "Pendapat & Kutipan",
+  "titleJp": "意見[いけん]・引用[いんよう]",
+  "summary": "Belajar menyampaikan pendapat atau dugaan dengan 普通形と思います, mengutip ucapan orang lain dengan と言います, meminta konfirmasi dengan でしょう？, serta menyebut topik pembicaraan menggunakan について.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-21-v01",
+      "jp": "思[おも]います",
+      "reading": "おもいます",
+      "romaji": "omoimasu",
+      "meaning": "berpikir, berpendapat, mengira",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "明日[あした]は晴[は]れると{{思[おも]います}}。",
+        "romaji": "Ashita wa hareru to omoimasu.",
+        "meaning": "Saya rasa besok akan cerah."
+      }
+    },
+    {
+      "id": "bab-21-v02",
+      "jp": "言[い]います",
+      "reading": "いいます",
+      "romaji": "iimasu",
+      "meaning": "berkata, mengatakan",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "先生[せんせい]は来週[らいしゅう]テストがあると{{言[い]いました}}。",
+        "romaji": "Sensei wa raishuu tesuto ga aru to iimashita.",
+        "meaning": "Guru berkata bahwa minggu depan ada ujian."
+      }
+    },
+    {
+      "id": "bab-21-v03",
+      "jp": "勝[か]ちます",
+      "reading": "かちます",
+      "romaji": "kachimasu",
+      "meaning": "menang",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "私[わたし]たちのチームが{{勝[か]つ}}と思[おも]います。",
+        "romaji": "Watashitachi no chiimu ga katsu to omoimasu.",
+        "meaning": "Saya pikir tim kami akan menang."
+      }
+    },
+    {
+      "id": "bab-21-v04",
+      "jp": "負[ま]けます",
+      "reading": "まけます",
+      "romaji": "makemasu",
+      "meaning": "kalah",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "昨日[きのう]の試合[しあい]は残念[ざんねん]ながら{{負[ま]けました}}。",
+        "romaji": "Kinou no shiai wa zannennagara makemashita.",
+        "meaning": "Sayangnya kami kalah dalam pertandingan kemarin."
+      }
+    },
+    {
+      "id": "bab-21-v05",
+      "jp": "役[やく]に立[た]ちます",
+      "reading": "やくにたちます",
+      "romaji": "yaku ni tachimasu",
+      "meaning": "berguna, bermanfaat",
+      "pos": "Frasa kata kerja",
+      "example": {
+        "jp": "このアプリは勉強[べんきょう]にとても{{役[やく]に立[た]ちます}}。",
+        "romaji": "Kono apuri wa benkyou ni totemo yaku ni tachimasu.",
+        "meaning": "Aplikasi ini sangat bermanfaat untuk belajar."
+      }
+    },
+    {
+      "id": "bab-21-v06",
+      "jp": "動[うご]きます",
+      "reading": "うごきます",
+      "romaji": "ugokimasu",
+      "meaning": "bergerak, beroperasi (mesin/jam)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "電池[でんち]を入[い]れたら、この時計[とけい]は{{動[うご]きます}}。",
+        "romaji": "Denchi o iretara, kono tokei wa ugokimasu.",
+        "meaning": "Kalau diberi baterai, jam ini bergerak."
+      }
+    },
+    {
+      "id": "bab-21-v07",
+      "jp": "やめます",
+      "reading": "やめます",
+      "romaji": "yamemasu",
+      "meaning": "berhenti (kerja/kebiasaan), mengundurkan diri",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "兄[あに]は来月[らいげつ]会社[かいしゃ]を{{やめる}}と言[い]っています。",
+        "romaji": "Ani wa raigetsu kaisha o yameru to itte imasu.",
+        "meaning": "Kakak laki-laki saya bilang bulan depan akan berhenti dari perusahaannya."
+      }
+    },
+    {
+      "id": "bab-21-v08",
+      "jp": "気[き]をつけます",
+      "reading": "きをつけます",
+      "romaji": "ki o tsukemasu",
+      "meaning": "berhati-hati, memperhatikan",
+      "pos": "Frasa kata kerja",
+      "example": {
+        "jp": "夜[よる]は暗[くら]いですから、車[くるま]に{{気[き]をつけて}}ください。",
+        "romaji": "Yoru wa kurai desu kara, kuruma ni ki o tsukete kudasai.",
+        "meaning": "Karena malam gelap, harap berhati-hati terhadap mobil."
+      }
+    },
+    {
+      "id": "bab-21-v09",
+      "jp": "意見[いけん]",
+      "reading": "いけん",
+      "romaji": "iken",
+      "meaning": "pendapat, opini",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "みなさんの{{意見[いけん]}}を聞[き]かせてください。",
+        "romaji": "Minasan no iken o kikasete kudasai.",
+        "meaning": "Tolong beri tahu pendapat kalian semua."
+      }
+    },
+    {
+      "id": "bab-21-v10",
+      "jp": "会議[かいぎ]",
+      "reading": "かいぎ",
+      "romaji": "kaigi",
+      "meaning": "rapat, pertemuan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{会議[かいぎ]}}は午後[ごご]三時[さんじ]に始[はじ]まるでしょう？",
+        "romaji": "Kaigi wa gogo sanji ni hajimaru deshou?",
+        "meaning": "Rapatnya mulai jam 3 sore, kan?"
+      }
+    },
+    {
+      "id": "bab-21-v11",
+      "jp": "ニュース",
+      "reading": "ニュース",
+      "romaji": "nyuusu",
+      "meaning": "berita",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今朝[けさ]の{{ニュース}}で交通[こうつう]のことを聞[き]きました。",
+        "romaji": "Kesa no nyuusu de koutsuu no koto o kikimashita.",
+        "meaning": "Saya mendengar tentang kondisi lalu lintas di berita pagi ini."
+      }
+    },
+    {
+      "id": "bab-21-v12",
+      "jp": "試合[しあい]",
+      "reading": "しあい",
+      "romaji": "shiai",
+      "meaning": "pertandingan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "土曜日[どようび]にサッカーの{{試合[しあい]}}があります。",
+        "romaji": "Doyoubi ni sakkaa no shiai ga arimasu.",
+        "meaning": "Ada pertandingan sepak bola pada hari Sabtu."
+      }
+    },
+    {
+      "id": "bab-21-v13",
+      "jp": "交通[こうつう]",
+      "reading": "こうつう",
+      "romaji": "koutsuu",
+      "meaning": "lalu lintas, transportasi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この町[まち]の{{交通[こうつう]}}はとても便利[べんり]だと思[おも]います。",
+        "romaji": "Kono machi no koutsuu wa totemo benri da to omoimasu.",
+        "meaning": "Saya rasa transportasi kota ini sangat praktis."
+      }
+    },
+    {
+      "id": "bab-21-v14",
+      "jp": "デザイン",
+      "reading": "デザイン",
+      "romaji": "dezain",
+      "meaning": "desain, rancangan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "新[あたら]しいポスターの{{デザイン}}について話[はな]しましょう。",
+        "romaji": "Atarashii posutaa no dezain ni tsuite hanashimashou.",
+        "meaning": "Mari kita bicarakan tentang desain poster yang baru."
+      }
+    },
+    {
+      "id": "bab-21-v15",
+      "jp": "話[はなし]",
+      "reading": "はなし",
+      "romaji": "hanashi",
+      "meaning": "cerita, pembicaraan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "佐藤[さとう]さんの{{話[はなし]}}はいつも面白[おもしろ]いです。",
+        "romaji": "Satou-san no hanashi wa itsumo omoshiroi desu.",
+        "meaning": "Cerita dari Sato-san selalu menarik."
+      }
+    },
+    {
+      "id": "bab-21-v16",
+      "jp": "たぶん",
+      "reading": "たぶん",
+      "romaji": "tabun",
+      "meaning": "mungkin, barangkali",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "{{たぶん}}今日[きょう]は雨[あめ]が降[ふ]らないと思[おも]います。",
+        "romaji": "Tabun kyou wa ame ga furanai to omoimasu.",
+        "meaning": "Saya kira mungkin hari ini tidak akan turun hujan."
+      }
+    },
+    {
+      "id": "bab-21-v17",
+      "jp": "きっと",
+      "reading": "きっと",
+      "romaji": "kitto",
+      "meaning": "pasti, tentu saja (keyakinan kuat)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "この映画[えいが]は{{きっと}}人気[にんき]が出[で]ると思[おも]います。",
+        "romaji": "Kono eiga wa kitto ninki ga deru to omoimasu.",
+        "meaning": "Saya yakin film ini pasti akan populer."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-21-g1",
+      "title": "普通形 + と思います (Menyatakan Pendapat)",
+      "formula": "[Kalimat Bentuk Biasa] + と思[おも]います",
+      "explanation": "Pola ini digunakan untuk menyampaikan pendapat, penilaian, atau dugaan pribadi pembicara. Kata sebelum と harus berupa bentuk biasa (普通形): kata kerja dan kata sifat-い langsung disambung, sedangkan kata benda dan kata sifat-な pada bentuk kini positif wajib memakai だ sebelum と.",
+      "nuanceOrTrap": "Saat menyatakan pendapat negatif seperti 'Saya rasa tidak enak', jauh lebih alami menyangkal bagian dalam kalimat (おいしくないと思います) daripada menyangkal kata kerja akhirnya (と思います → 思いません). Selain itu, jangan menulis です sebelum と!",
+      "examples": [
+        {
+          "jp": "私[わたし]は東京[とうきょう]の交通[こうつう]は便利[べんり]{{だと思[おも]います}}。",
+          "romaji": "Watashi wa Toukyou no koutsuu wa benri da to omoimasu.",
+          "meaning": "Menurut saya transportasi Tokyo itu praktis."
+        },
+        {
+          "jp": "たぶん午後[ごご]から雨[あめ]が降[ふ]らない{{と思[おも]います}}。",
+          "romaji": "Tabun gogo kara ame ga furanai to omoimasu.",
+          "meaning": "Saya rasa mungkin sejak sore hujan tidak akan turun."
+        },
+        {
+          "jp": "あのレストランの料理[りょうり]はおいしい{{と思[おも]います}}か。",
+          "romaji": "Ano resutoran no ryouri wa oishii to omoimasu ka.",
+          "meaning": "Apakah menurut Anda masakan restoran itu enak?"
+        }
+      ]
+    },
+    {
+      "id": "bab-21-g2",
+      "title": "「～」と言います / 普通形 + と言います (Kutipan)",
+      "formula": "「[Kalimat Langsung]」と言[い]います  /  [Bentuk Biasa] + と言[い]います",
+      "explanation": "Untuk mengutip ucapan seseorang secara langsung persis seperti aslinya, bungkus kalimat dengan tanda kutip Jepang 「…」 lalu tambah と言います. Untuk kutipan tidak langsung (menceritakan kembali isi ucapan), ubah isi kutipan ke bentuk biasa terlebih dahulu; kata benda dan kata sifat-な positif kini wajib diberi だ sebelum と.",
+      "nuanceOrTrap": "Bentuk と言っていました digunakan untuk menyampaikan ucapan orang lain yang sudah kita dengar sebelumnya dan masih relevan untuk diketahui sekarang, seperti pesan guru atau pengumuman.",
+      "examples": [
+        {
+          "jp": "田中[たなか]さんは「お先[さき]に失礼[しつれい]します」{{と言[い]いました}}。",
+          "romaji": "Tanaka-san wa \"Osaki ni shitsurei shimasu\" to iimashita.",
+          "meaning": "Tanaka-san berkata, \"Permisi duluan.\""
+        },
+        {
+          "jp": "先生[せんせい]は明日[あした]の会議[かいぎ]は大切[たいせつ]だ{{と言[い]いました}}。",
+          "romaji": "Sensei wa ashita no kaigi wa taisetsu da to iimashita.",
+          "meaning": "Guru mengatakan bahwa rapat besok itu penting."
+        },
+        {
+          "jp": "友達[ともだち]はもうすぐ駅[えき]に着[つ]く{{と言[い]っていました}}。",
+          "romaji": "Tomodachi wa mou sugu eki ni tsuku to itte imashita.",
+          "meaning": "Teman saya tadi bilang sebentar lagi sampai di stasiun."
+        }
+      ]
+    },
+    {
+      "id": "bab-21-g3",
+      "title": "普通形 + でしょう？ (Meminta Konfirmasi)",
+      "formula": "[V / い-Adj / な-Adj / N (tanpa だ)] + でしょう？",
+      "explanation": "Pola でしょう？ dengan intonasi naik dipakai ketika pembicara sudah cukup yakin terhadap sesuatu dan ingin memastikan atau meminta persetujuan dari lawan bicara (padanan bahasa Indonesia: '..., kan?' atau 'benar kan?'). Biasanya digunakan antar teman atau rekan sejajar dengan nada ramah.",
+      "nuanceOrTrap": "Berbeda dengan と思います dan と言います, sebelum でしょう？ kata benda dan kata sifat-な TIDAK memakai だ (contoh benar: 雨でしょう？, 静かでしょう？ — bukan 雨だでしょう？).",
+      "examples": [
+        {
+          "jp": "今日[きょう]のテストは難[むずか]しかった{{でしょう}}？",
+          "romaji": "Kyou no tesuto wa muzukashikatta deshou?",
+          "meaning": "Ujian hari ini sulit, kan?"
+        },
+        {
+          "jp": "あしたは日曜日[にちようび]{{でしょう}}？一緒[いっしょ]に行[い]きませんか。",
+          "romaji": "Ashita wa nichiyoubi deshou? Issho ni ikimasen ka.",
+          "meaning": "Besok hari Minggu, kan? Mau pergi bersama?"
+        },
+        {
+          "jp": "このデザイン、きれい{{でしょう}}？",
+          "romaji": "Kono dezain, kirei deshou?",
+          "meaning": "Desain ini bagus, kan?"
+        }
+      ]
+    },
+    {
+      "id": "bab-21-g4",
+      "title": "N + について (Membahas Topik)",
+      "formula": "[Kata Benda] + について + [Kata Kerja / Pendapat]",
+      "explanation": "Ungkapan について berarti 'tentang' atau 'mengenai' suatu topik yang akan dibicarakan, dituliskan, dipelajari, atau dimintai pendapatnya. Sering berpasangan dengan kata kerja seperti 話します (berbicara), 考[かんが]えます (berpikir), 調べます (mencari tahu), dan 書きます (menulis).",
+      "nuanceOrTrap": "Jika frasa Nについて langsung menerangkan kata benda di belakangnya (misalnya 'buku tentang Jepang'), gunakan bentuk についての, yaitu 日本についての本.",
+      "examples": [
+        {
+          "jp": "新[あたら]しいプロジェクト{{について}}意見[いけん]を聞[き]きたいです。",
+          "romaji": "Atarashii purojekuto ni tsuite iken o kikitai desu.",
+          "meaning": "Saya ingin mendengar pendapat tentang proyek baru."
+        },
+        {
+          "jp": "昨日[きのう]のニュース{{について}}友達[ともだち]と話[はな]しました。",
+          "romaji": "Kinou no nyuusu ni tsuite tomodachi to hanashimashita.",
+          "meaning": "Saya mengobrol dengan teman tentang berita kemarin."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Berdiskusi Setelah Rapat",
+    "context": "Dina dan Kenji mengobrol santai di koridor kantor mengenai desain poster baru dan pertandingan sore.",
+    "lines": [
+      {
+        "speaker": "ディナ",
+        "jp": "ケンジさん、さっきの会議[かいぎ]で出[で]たデザインについてどう思[おも]いますか。",
+        "romaji": "Kenji-san, sakki no kaigi de deta dezain ni tsuite dou omoimasu ka.",
+        "meaning": "Kenji-san, bagaimana pendapatmu tentang desain yang muncul di rapat tadi?"
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "色[いろ]が明[あか]るくてとてもいいと思[おも]いますよ。わかりやすかったでしょう？",
+        "romaji": "Iro ga akarukute totemo ii to omoimasu yo. Wakariyasukatta deshou?",
+        "meaning": "Menurutku warnanya cerah dan sangat bagus lho. Mudah dipahami, kan?"
+      },
+      {
+        "speaker": "ディナ",
+        "jp": "ええ、そうですね。でも部長[ぶちょう]は「文字[もじ]をもう少し大[おお]きくしたほうがいい」と言[い]いました。",
+        "romaji": "Ee, sou desu ne. Demo buchou wa \"Moji o mou sukoshi ookiku shita hou ga ii\" to iimashita.",
+        "meaning": "Iya, betul. Tapi kepala bagian berkata, \"Sebaiknya hurufnya diperbesar sedikit lagi.\""
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "なるほど、その意見[いけん]は役[やく]に立[た]ちますね。今日[きょう]の夕方[ゆうがた]、サッカーの試合[しあい]がありますよね。",
+        "romaji": "Naruhodo, sono iken wa yaku ni tachimasu ne. Kyou no yuugata, sakkaa no shiai ga arimasu yo ne.",
+        "meaning": "Oh begitu, pendapat itu bermanfaat sekali. Sore ini ada pertandingan sepak bola ya."
+      },
+      {
+        "speaker": "ディナ",
+        "jp": "はい！私[わたし]たちのチームはきっと勝[か]つと思[おも]います。ケンジさんは見[み]に行[い]きますか。",
+        "romaji": "Hai! Watashitachi no chiimu wa kitto katsu to omoimasu. Kenji-san wa mi ni ikimasu ka.",
+        "meaning": "Ya! Saya yakin tim kita pasti menang. Kenji-san pergi menonton?"
+      },
+      {
+        "speaker": "ケンジ",
+        "jp": "たぶん仕事[しごと]が終[お]わったら行[い]きます。駅[えき]の近[ちか]くは交通[こうつう]が危[あぶ]ないですから、気[き]をつけて行[い]きましょう。",
+        "romaji": "Tabun shigoto ga owattara ikimasu. Eki no chikaku wa koutsuu ga abunai desu kara, ki o tsukete ikimashou.",
+        "meaning": "Mungkin saya pergi setelah pekerjaan selesai. Lalu lintas di dekat stasiun berbahaya, jadi ayo berangkat dengan hati-hati."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-21-mc1",
+      "question": "Pilih kalimat yang benar untuk mengatakan 'Saya rasa tempat ini tenang.'",
+      "options": [
+        "この場所は静かだと思います。",
+        "この場所は静かですと思います。",
+        "この場所は静かと思います。",
+        "この場所は静かと思うます。"
+      ],
+      "answerIndex": 0,
+      "explanation": "静か adalah kata sifat-な. Sebelum と思います pada kalimat positif kini, wajib menambahkan だ → 静かだと思います."
+    },
+    {
+      "id": "bab-21-mc2",
+      "question": "Manakah penggunaan でしょう？ yang tepat untuk mengonfirmasi 'Besok hujan, kan?'",
+      "options": [
+        "あしたは雨だでしょう？",
+        "あしたは雨でしょう？",
+        "あしたは雨なでしょう？",
+        "あしたは雨とでしょう？"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sebelum でしょう？, kata benda dan kata sifat-な langsung disambung tanpa だ maupun な, sehingga yang benar adalah 雨でしょう？."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-21-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat berikut untuk menyatakan pendapat dengan benar.",
+      "promptJp": "日本[にほん]の電車[でんしゃ]は時間[じかん]に正確[せいかく]（　）と思[おも]います。",
+      "promptRomaji": "Nihon no densha wa jikan ni seikaku (  ) to omoimasu.",
+      "options": [
+        "な",
+        "だ",
+        "です",
+        "に"
+      ],
+      "answerIndex": 1,
+      "explanation": "正確 (tepat waktu) adalah kata sifat-な. Dalam pola pendapat bentuk biasa, wajib menggunakan だ sebelum と思います."
+    },
+    {
+      "id": "bab-21-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「役[やく]に立[た]ちます」 dalam kalimat berikut?",
+      "promptJp": "この辞書[じしょ]は毎日[まいにち]の勉強[べんきょう]にとても役[やく]に立[た]ちます。",
+      "promptRomaji": "Kono jisho wa mainichi no benkyou ni totemo yaku ni tachimasu.",
+      "options": [
+        "sering rusak",
+        "sangat bermanfaat",
+        "agak mahal",
+        "sulit dibawa"
+      ],
+      "answerIndex": 1,
+      "explanation": "役に立ちます (yaku ni tachimasu) berarti 'berguna / bermanfaat'."
+    },
+    {
+      "id": "bab-21-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk kutipan tidak langsung yang tepat dari ucapan dokter: 「毎日運動してください → 毎日運動したほうがいい」.",
+      "promptJp": "医者[いしゃ]は毎日[まいにち]運動[うんどう]したほうがいい（　）言[い]いました。",
+      "promptRomaji": "Isha wa mainichi undou shita hou ga ii (  ) iimashita.",
+      "options": [
+        "を",
+        "に",
+        "と",
+        "が"
+      ],
+      "answerIndex": 2,
+      "explanation": "Partikel kutipan sebelum 言います selalu と."
+    },
+    {
+      "id": "bab-21-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji di dalam tanda 「」?",
+      "promptJp": "今日[きょう]の午後[ごご]、大切[たいせつ]な「会議」があります。",
+      "promptRomaji": "Kyou no gogo, taisetsu na (___) ga arimasu.",
+      "options": [
+        "かいしゃ",
+        "かいぎ",
+        "けんきゅう",
+        "しあい"
+      ],
+      "answerIndex": 1,
+      "explanation": "会議 dibaca かいぎ (kaigi) yang berarti 'rapat'."
+    },
+    {
+      "id": "bab-21-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel/ungkapan yang paling tepat untuk menyatakan topik 'tentang'.",
+      "promptJp": "インドネシアの文化[ぶんか]（　）レポートを書[か]きます。",
+      "promptRomaji": "Indoneshia no bunka (  ) repooto o kakimasu.",
+      "options": [
+        "について",
+        "によると",
+        "にとって",
+        "のおかげで"
+      ],
+      "answerIndex": 0,
+      "explanation": "N + について berarti 'tentang/mengenai N', tepat dipasangkan dengan 書きます (menulis laporan tentang budaya Indonesia)."
+    },
+    {
+      "id": "bab-21-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat Jepang yang benar.",
+      "meaningHint": "Saya rasa film itu sangat menarik.",
+      "tokens": [
+        "あの映画[えいが]は",
+        "とても",
+        "面白[おもしろ]い",
+        "と",
+        "思[おも]います。"
+      ],
+      "answerJp": "あの映画[えいが]はとても面白[おもしろ]いと思[おも]います。",
+      "answerRomaji": "Ano eiga wa totemo omoshiroi to omoimasu.",
+      "explanation": "Pola pendapat: [Topik は] + [普通形 とても面白い] + と + 思います。"
+    },
+    {
+      "id": "bab-21-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-21",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat kutipan yang tepat.",
+      "meaningHint": "Kakak berkata bahwa dia akan berhenti bekerja bulan depan.",
+      "tokens": [
+        "兄[あに]は",
+        "来月[らいげつ]",
+        "会社[かいしゃ]をやめる",
+        "と",
+        "言[い]いました。"
+      ],
+      "answerJp": "兄[あに]は来月[らいげつ]会社[かいしゃ]をやめると言[い]いました。",
+      "answerRomaji": "Ani wa raigetsu kaisha o yameru to iimashita.",
+      "explanation": "Isi ucapan diubah ke bentuk kamus (会社をやめる), diikuti partikel と dan 言いました."
+    }
+  ]
+}

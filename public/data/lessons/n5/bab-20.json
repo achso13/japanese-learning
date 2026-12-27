@@ -1,0 +1,531 @@
+{
+  "id": "bab-20",
+  "number": 20,
+  "level": "N5",
+  "title": "Bentuk Biasa / Kasual",
+  "titleJp": "普通形とカジュアル会話",
+  "summary": "Menguasai perubahan bentuk biasa (普通形) untuk kata kerja, kata sifat -い, kata sifat -な, dan kata benda, serta memakainya secara alami dalam percakapan akrab sehari-hari.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-20-v01",
+      "jp": "要[い]ります",
+      "reading": "いります",
+      "romaji": "irimasu",
+      "meaning": "perlu / membutuhkan",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "日本[にほん]へ 行[い]くのに ビザが 要[い]る？",
+        "romaji": "Nihon e iku no ni biza ga iru?",
+        "meaning": "Apakah perlu visa untuk pergi ke Jepang?"
+      }
+    },
+    {
+      "id": "bab-20-v02",
+      "jp": "調[しら]べます",
+      "reading": "しらべます",
+      "romaji": "shirabemasu",
+      "meaning": "memeriksa / mencari tahu",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "電車[でんしゃ]の 時間[じかん]を 調[しら]べたよ。",
+        "romaji": "Densha no jikan o shirabeta yo.",
+        "meaning": "Aku sudah mengecek jadwal keretanya lho."
+      }
+    },
+    {
+      "id": "bab-20-v03",
+      "jp": "直[なお]します",
+      "reading": "なおします",
+      "romaji": "naoshimasu",
+      "meaning": "memperbaiki / mengoreksi",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "先生[せんせい]が 作文[さくぶん]の 間違[まちが]いを 直[なお]した。",
+        "romaji": "Sensei ga sakubun no machigai o naoshita.",
+        "meaning": "Guru mengoreksi kesalahan karangan."
+      }
+    },
+    {
+      "id": "bab-20-v04",
+      "jp": "修理[しゅうり]します",
+      "reading": "しゅうりします",
+      "romaji": "shuuri shimasu",
+      "meaning": "memperbaiki (mesin/barang)",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "あした 自転車[じてんしゃ]を 修理[しゅうり]するよ。",
+        "romaji": "Ashita jitensha o shuuri suru yo.",
+        "meaning": "Besok aku akan memperbaiki sepeda lho."
+      }
+    },
+    {
+      "id": "bab-20-v05",
+      "jp": "電話[でんわ]します",
+      "reading": "でんわします",
+      "romaji": "denwa shimasu",
+      "meaning": "menelepon",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "夜[よる] また 電話[でんわ]するね。",
+        "romaji": "Yoru mata denwa suru ne.",
+        "meaning": "Nanti malam aku telepon lagi ya."
+      }
+    },
+    {
+      "id": "bab-20-v06",
+      "jp": "僕[ぼく]",
+      "reading": "ぼく",
+      "romaji": "boku",
+      "meaning": "aku (laki-laki, kasual)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "僕[ぼく]も その 祭[まつ]りに 行[い]きたい。",
+        "romaji": "Boku mo sono matsuri ni ikitai.",
+        "meaning": "Aku juga ingin pergi ke festival itu."
+      }
+    },
+    {
+      "id": "bab-20-v07",
+      "jp": "君[きみ]",
+      "reading": "きみ",
+      "romaji": "kimi",
+      "meaning": "kamu (akrab / sebaya)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "君[きみ]の 町[まち]の 物価[ぶっか]は 高[たか]い？",
+        "romaji": "Kimi no machi no bukka wa takai?",
+        "meaning": "Apakah harga barang di kotamu mahal?"
+      }
+    },
+    {
+      "id": "bab-20-v08",
+      "jp": "みんな",
+      "reading": "みんな",
+      "romaji": "minna",
+      "meaning": "semua orang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あした みんなと 食事[しょくじ]するんだ。",
+        "romaji": "Ashita minna to shokuji suru n da.",
+        "meaning": "Besok aku mau makan bersama semuanya."
+      }
+    },
+    {
+      "id": "bab-20-v09",
+      "jp": "もちろん",
+      "reading": "もちろん",
+      "romaji": "mochiron",
+      "meaning": "tentu saja",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "一緒[いっしょ]に 行[い]く？ — うん、もちろん！",
+        "romaji": "Issho ni iku? - Un, mochiron!",
+        "meaning": "Mau pergi bareng? — Iya, tentu saja!"
+      }
+    },
+    {
+      "id": "bab-20-v10",
+      "jp": "うん",
+      "reading": "うん",
+      "romaji": "un",
+      "meaning": "iya / he-eh (kasual)",
+      "pos": "Seruan",
+      "example": {
+        "jp": "もう 昼[ひる]ごはん 食[た]べた？ — うん、食[た]べたよ。",
+        "romaji": "Mou hirugohan tabeta? - Un, tabeta yo.",
+        "meaning": "Sudah makan siang? — Iya, sudah makan kok."
+      }
+    },
+    {
+      "id": "bab-20-v11",
+      "jp": "ううん",
+      "reading": "ううん",
+      "romaji": "uun",
+      "meaning": "enggak / tidak (kasual)",
+      "pos": "Seruan",
+      "example": {
+        "jp": "昨日[きのう] 忙[いそが]しかった？ — ううん、暇[ひま]だった。",
+        "romaji": "Kinou isogashikatta? - Uun, hima datta.",
+        "meaning": "Kemarin sibuk nggak? — Enggak, senggang kok."
+      }
+    },
+    {
+      "id": "bab-20-v12",
+      "jp": "言葉[ことば]",
+      "reading": "ことば",
+      "romaji": "kotoba",
+      "meaning": "kata / bahasa",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この 言葉[ことば]の 意味[いみ]、知[し]ってる？",
+        "romaji": "Kono kotoba no imi, shitteru?",
+        "meaning": "Kamu tahu arti kata ini?"
+      }
+    },
+    {
+      "id": "bab-20-v13",
+      "jp": "文化[ぶんか]",
+      "reading": "ぶんか",
+      "romaji": "bunka",
+      "meaning": "budaya",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "日本[にほん]の 文化[ぶんか]は とても おもしろい。",
+        "romaji": "Nihon no bunka wa totemo omoshiroi.",
+        "meaning": "Budaya Jepang sangat menarik."
+      }
+    },
+    {
+      "id": "bab-20-v14",
+      "jp": "祭[まつ]り",
+      "reading": "まつり",
+      "romaji": "matsuri",
+      "meaning": "festival",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "土曜日[どようび]の 夏祭[なつまつ]り、すごく 楽[たの]しみだね。",
+        "romaji": "Doyoubi no natsumatsuri, sugoku tanoshimi da ne.",
+        "meaning": "Festival musim panas hari Sabtu nanti bikin nggak sabar ya."
+      }
+    },
+    {
+      "id": "bab-20-v15",
+      "jp": "物価[ぶっか]",
+      "reading": "ぶっか",
+      "romaji": "bukka",
+      "meaning": "biaya hidup / harga barang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "東京[とうきょう]は 物価[ぶっか]が 高[たか]い。",
+        "romaji": "Toukyou wa bukka ga takai.",
+        "meaning": "Biaya hidup di Tokyo tinggi."
+      }
+    },
+    {
+      "id": "bab-20-v16",
+      "jp": "着物[きもの]",
+      "reading": "きもの",
+      "romaji": "kimono",
+      "meaning": "kimono (pakaian tradisional Jepang)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あの子[こ]の 着物[きもの]、すごく きれいだね。",
+        "romaji": "Ano ko no kimono, sugoku kirei da ne.",
+        "meaning": "Kimono anak itu cantik banget ya."
+      }
+    },
+    {
+      "id": "bab-20-v17",
+      "jp": "ビザ",
+      "reading": "びざ",
+      "romaji": "biza",
+      "meaning": "visa",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ビザは もう 準備[じゅんび]した？",
+        "romaji": "Biza wa mou junbi shita?",
+        "meaning": "Visanya sudah kamu siapkan?"
+      }
+    },
+    {
+      "id": "bab-20-v18",
+      "jp": "いつか",
+      "reading": "いつか",
+      "romaji": "itsuka",
+      "meaning": "suatu hari nanti / kapan-kapan",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "いつか 僕[ぼく]の 国[くに]にも 来[き]てね。",
+        "romaji": "Itsuka boku no kuni ni mo kite ne.",
+        "meaning": "Kapan-kapan datang juga ke negaraku ya."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-20-g1",
+      "title": "Bentuk Biasa (普通形) Kata Kerja",
+      "formula": "Kamus (positif kini) | ない (negatif kini) | た (positif lampau) | なかった (negatif lampau)",
+      "explanation": "Bentuk biasa kata kerja terdiri dari empat pasangan yang sebagian besar sudah Anda pelajari: 行きます→行く (positif kini), 行きません→行かない (negatif kini), 行きました→行った (positif lampau), dan 行きませんでした→行かなかった (negatif lampau). Untuk mendapat なかった, cukup ganti い pada bentuk ない menjadi かった.",
+      "nuanceOrTrap": "Bentuk biasa tidak dipakai kepada atasan, guru, atau orang yang baru dikenal. Gunakan hanya dengan teman dekat, keluarga, atau anak-anak.",
+      "examples": [
+        {
+          "jp": "あした 映画[えいが]を {{見[み]る}}？ — うん、{{見[み]る}}よ。",
+          "romaji": "Ashita eiga o miru? - Un, miru yo.",
+          "meaning": "Besok nonton film nggak? — Iya, nonton kok."
+        },
+        {
+          "jp": "昨日[きのう] 宿題[しゅくだい]した？ — ううん、{{しなかった}}。",
+          "romaji": "Kinou shukudai shita? - Uun, shinakatta.",
+          "meaning": "Kemarin ngerjain PR nggak? — Enggak, nggak ngerjain."
+        },
+        {
+          "jp": "今日[きょう] 残業[ざんぎょう]{{しない}}から、早[はや]く {{帰[かえ]る}}。",
+          "romaji": "Kyou zangyou shinai kara, hayaku kaeru.",
+          "meaning": "Hari ini aku nggak lembur, jadi pulang cepat."
+        }
+      ]
+    },
+    {
+      "id": "bab-20-g2",
+      "title": "Bentuk Biasa Kata Sifat -い",
+      "formula": "高い / 高くない / 高かった / 高くなかった (cukup hapus です)",
+      "explanation": "Mengubah kata sifat -い dari sopan ke biasa sangat mudah: Anda cukup menghapus kata です di akhir kalimat pada keempat bentuknya (positif kini, negatif kini, positif lampau, dan negatif lampau).",
+      "nuanceOrTrap": "Pengecualian いい tetap berlaku di semua bentuk: いい (positif kini), よくない (negatif kini), よかった (positif lampau), dan よくなかった (negatif lampau).",
+      "examples": [
+        {
+          "jp": "その ラーメン、{{辛[から]い}}？ — ううん、{{辛[から]くない}}よ。",
+          "romaji": "Sono raamen, karai? - Uun, karakunai yo.",
+          "meaning": "Ramen itu pedas nggak? — Enggak, nggak pedas kok."
+        },
+        {
+          "jp": "昨日[きのう]の 天気[てんき]、{{よかった}}ね。",
+          "romaji": "Kinou no tenki, yokatta ne.",
+          "meaning": "Cuaca kemarin bagus ya."
+        },
+        {
+          "jp": "去年[きょねん]の 冬[ふゆ]は あまり {{寒[さむ]くなかった}}。",
+          "romaji": "Kyonen no fuyu wa amari samukunakatta.",
+          "meaning": "Musim dingin tahun lalu tidak terlalu dingin."
+        }
+      ]
+    },
+    {
+      "id": "bab-20-g3",
+      "title": "Bentuk Biasa Kata Sifat -な & Kata Benda",
+      "formula": "だ (positif kini) | じゃない (negatif kini) | だった (positif lampau) | じゃなかった (negatif lampau)",
+      "explanation": "Kata sifat -な dan kata benda memiliki perubahan yang sama persis: です menjadi だ, じゃありません menjadi じゃない, でした menjadi だった, dan じゃありませんでした menjadi じゃなかった.",
+      "nuanceOrTrap": "Dalam kalimat tanya kasual kata sifat -な atau kata benda, だ WAJIB dihilangkan! Ucapkan あした暇？ (bukan あした暇だ？). Akhiran だ? terdengar sangat kasar atau menantang.",
+      "examples": [
+        {
+          "jp": "あした {{暇[ひま]}}？ — ううん、バイト{{だ}}よ。",
+          "romaji": "Ashita hima? - Uun, baito da yo.",
+          "meaning": "Besok senggang nggak? — Enggak, aku kerja paruh waktu."
+        },
+        {
+          "jp": "先週[せんしゅう]の テスト、{{簡単[かんたん]だった}}？ — ううん、{{簡単[かんたん]じゃなかった}}。",
+          "romaji": "Senshuu no tesuto, kantan datta? - Uun, kantan ja nakatta.",
+          "meaning": "Ujian minggu lalu mudah nggak? — Enggak, nggak mudah."
+        },
+        {
+          "jp": "今日[きょう]は 祭[まつ]り{{じゃない}}よ。",
+          "romaji": "Kyou wa matsuri ja nai yo.",
+          "meaning": "Hari ini bukan hari festival lho."
+        }
+      ]
+    },
+    {
+      "id": "bab-20-g4",
+      "title": "Ciri Percakapan Kasual Sehari-hari",
+      "formula": "Intonasi naik (tanpa か) | はい→うん / いいえ→ううん | Partikel sering dihilangkan",
+      "explanation": "Saat berbicara akrab, akhiran か dihilangkan dan diganti intonasi naik pada akhir kalimat. Kata 'iya' dan 'tidak' berubah menjadi うん dan ううん. Selain itu, partikel dasar seperti は, を, dan が sering tidak diucapkan saat konteksnya sudah jelas.",
+      "nuanceOrTrap": "Hati-hati pada ている: dalam obrolan akrab sehari-hari orang Jepang sering menyingkatnya menjadi てる (contoh: 何してる？ = 何している？). Tetap gunakan bentuk lengkap saat menulis formal.",
+      "examples": [
+        {
+          "jp": "コーヒー、{{飲[の]む？}} — {{うん}}、もらうよ。",
+          "romaji": "Koohii, nomu? - Un, morau yo.",
+          "meaning": "Mau minum kopi? — Iya, boleh deh."
+        },
+        {
+          "jp": "自転車[じてんしゃ]、もう {{直[なお]した？}}",
+          "romaji": "Jitensha, mou naoshita?",
+          "meaning": "Sepedanya sudah kamu perbaiki?"
+        },
+        {
+          "jp": "今[いま]、何[なに] {{してる}}？",
+          "romaji": "Ima, nani shiteru?",
+          "meaning": "Sekarang lagi ngapain? (bentuk lengkap: 何している？)"
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Obrolan Santai Setelah Kelas",
+    "context": "Budi dan teman akrabnya Yuto berbincang dengan gaya kasual sepulang kuliah mengenai sepeda yang rusak dan festival akhir pekan.",
+    "lines": [
+      {
+        "speaker": "ユウト",
+        "jp": "ブディ、自転車[じてんしゃ]の 修理[しゅうり]、もう 終[お]わった？",
+        "romaji": "Budi, jitensha no shuuri, mou owatta?",
+        "meaning": "Budi, perbaikan sepedamu sudah selesai?"
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "うん、昨日[きのう] 直[なお]したよ。高[たか]くなかったし、すぐ 終[お]わった。",
+        "romaji": "Un, kinou naoshita yo. Takakunakatta shi, sugu owatta.",
+        "meaning": "Iya, kemarin sudah kuperbaiki. Nggak mahal dan cepat selesai kok."
+      },
+      {
+        "speaker": "ユウト",
+        "jp": "よかったね。土曜日[どようび]、みんなと 夏祭[なつまつ]りに 行[い]くんだけど、一緒[いっしょ]に 行[い]く？",
+        "romaji": "Yokatta ne. Doyoubi, minna to natsumatsuri ni iku n da kedo, issho ni iku?",
+        "meaning": "Syukurlah. Hari Sabtu aku mau ke festival musim panas bareng semuanya, mau ikut?"
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "もちろん！ 電車[でんしゃ]の 時間[じかん]、もう 調[しら]べた？",
+        "romaji": "Mochiron! Densha no jikan, mou shirabeta?",
+        "meaning": "Tentu saja! Jadwal keretanya sudah kamu cek?"
+      },
+      {
+        "speaker": "ユウト",
+        "jp": "ううん、まだ 調[しら]べてない。夜[よる] 調[しら]べて 電話[でんわ]するね。",
+        "romaji": "Uun, mada shirabetenai. Yoru shirabete denwa suru ne.",
+        "meaning": "Belum nih, belum kucek. Nanti malam kucek terus kutelepon ya."
+      },
+      {
+        "speaker": "ブディ",
+        "jp": "ありがとう！ 僕[ぼく]、着物[きもの]を 見[み]るのが 楽[たの]しみだな。",
+        "romaji": "Arigatou! Boku, kimono o miru no ga tanoshimi da na.",
+        "meaning": "Makasih! Aku nggak sabar nih lihat orang pakai kimono."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-20-mc1",
+      "question": "Bentuk biasa (普通形) yang tepat untuk 行きませんでした adalah...",
+      "options": [
+        "行かなかった",
+        "行かないだった",
+        "行きたくない",
+        "行っていなかった"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bentuk negatif lampau kata kerja dibuat dengan mengganti い pada bentuk ない (行かない) menjadi かった: 行かなかった."
+    },
+    {
+      "id": "bab-20-mc2",
+      "question": "Pertanyaan kasual yang PALING alami untuk menanyakan 'Apakah besok kamu senggang?' adalah...",
+      "options": [
+        "あした、暇だ？",
+        "あした、暇？",
+        "あした、暇じゃ？",
+        "あした、暇だったか？"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pada kalimat tanya kasual kata sifat -な atau kata benda, copula だ wajib dihilangkan: あした、暇？"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-20-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk biasa lampau positif dari kata benda 雨[あめ]でした.",
+      "options": [
+        "雨[あめ]だ",
+        "雨[あめ]だった",
+        "雨[あめ]じゃない",
+        "雨[あめ]じゃなかった"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bentuk lampau positif untuk kata benda dan kata sifat -な pada gaya biasa adalah だった: 雨だった."
+    },
+    {
+      "id": "bab-20-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk biasa negatif lampau dari kata sifat いい (bagus).",
+      "options": [
+        "いくなかった",
+        "いいじゃなかった",
+        "よくなかった",
+        "よかったです"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata sifat いい selalu dikonjugasikan dari bentuk よ-: bentuk negatif lampau biasanya adalah よくなかった."
+    },
+    {
+      "id": "bab-20-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang terdapat pada kalimat berikut?",
+      "promptJp": "東京[とうきょう]は 物価 が 高[たか]い。",
+      "promptRomaji": "Toukyou wa ___ ga takai.",
+      "options": [
+        "ぶんか",
+        "しゅうり",
+        "ことば",
+        "ぶっか"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kanji 物価 dibaca ぶっか dan artinya adalah harga barang / biaya hidup."
+    },
+    {
+      "id": "bab-20-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "kosakata",
+      "prompt": "Jawaban kasual mana yang artinya 'enggak / tidak' dalam percakapan antar teman akrab?",
+      "options": [
+        "ううん",
+        "うん",
+        "もちろん",
+        "いつか"
+      ],
+      "answerIndex": 0,
+      "explanation": "ううん adalah bentuk kasual dari いいえ ('enggak / tidak'), sedangkan うん artinya 'iya'."
+    },
+    {
+      "id": "bab-20-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "kosakata",
+      "prompt": "Apa arti kata kerja 調[しら]べます?",
+      "options": [
+        "Membutuhkan",
+        "Memeriksa / mencari tahu",
+        "Memperbaiki sepeda",
+        "Menelepon"
+      ],
+      "answerIndex": 1,
+      "explanation": "調べます (しらべます) berarti memeriksa, meneliti, atau mencari tahu informasi (misalnya jadwal kereta atau arti kata)."
+    },
+    {
+      "id": "bab-20-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang kasual yang benar.",
+      "meaningHint": "Kemarin aku tidak pergi ke sekolah.",
+      "tokens": [
+        "昨日[きのう]",
+        "僕[ぼく]は",
+        "学校[がっこう]に",
+        "行[い]かなかった"
+      ],
+      "answerJp": "昨日[きのう]僕[ぼく]は学校[がっこう]に行[い]かなかった。",
+      "answerRomaji": "Kinou boku wa gakkou ni ikanakatta.",
+      "explanation": "Subjek kasual (僕は) + tujuan (学校に) + Vなかった (行かなかった) tanpa akhiran sopan."
+    },
+    {
+      "id": "bab-20-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-20",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang kasual yang benar.",
+      "meaningHint": "Aku juga ingin pergi ke festival musim panas itu.",
+      "tokens": [
+        "僕[ぼく]も",
+        "その",
+        "夏祭[なつまつ]りに",
+        "行[い]きたい"
+      ],
+      "answerJp": "僕[ぼく]もその夏祭[なつまつ]りに行[い]きたい。",
+      "answerRomaji": "Boku mo sono natsumatsuri ni ikitai.",
+      "explanation": "Subjek kasual (僕) + partikel も + tujuan (その夏祭りに) + bentuk ～たい tanpa です."
+    }
+  ]
+}

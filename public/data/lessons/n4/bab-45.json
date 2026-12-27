@@ -1,0 +1,514 @@
+{
+  "id": "bab-45",
+  "number": 45,
+  "level": "N4",
+  "title": "Kasus 「場合は」 & Kontras 「のに」",
+  "titleJp": "「場合は」と逆接「のに」",
+  "summary": "Mempelajari cara menyatakan situasi atau kondisi khusus dengan 場合は, menyatakan kontras dengan rasa heran/kecewa menggunakan のに (padahal/meskipun), ungkapan せっかく (susah payah / kesempatan langka), serta perbandingan のに dengan ても dan から.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-45-v01",
+      "jp": "謝る",
+      "reading": "あやまる",
+      "romaji": "ayamaru",
+      "meaning": "meminta maaf",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "間違[まちが]えた 場合[ばあい]は、すぐ 相手[あいて]に 謝[あやま]ってください。",
+        "romaji": "Machigaeta baai wa, sugu aite ni ayamatte kudasai.",
+        "meaning": "Jika melakukan kesalahan, segera minta maaf kepada lawan bicara."
+      }
+    },
+    {
+      "id": "bab-45-v02",
+      "jp": "頼む",
+      "reading": "たのむ",
+      "romaji": "tanomu",
+      "meaning": "meminta tolong; memesan",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "困[こま]った 場合[ばあい]は 係員[かかりいん]に 頼[たの]んでください。",
+        "romaji": "Komatta baai wa kakariin ni tanonde kudasai.",
+        "meaning": "Dalam keadaan bingung/kesulitan, silakan minta tolong kepada petugas."
+      }
+    },
+    {
+      "id": "bab-45-v03",
+      "jp": "確認する",
+      "reading": "かくにんする",
+      "romaji": "kakunin suru",
+      "meaning": "mengonfirmasi; memastikan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "メールを 送[おく]る 前[まえ]に、宛先[あてさき]を もう一度[いちど] 確認[かくにん]します。",
+        "romaji": "Meeru o okuru mae ni, atesaki o mou ichido kakunin shimasu.",
+        "meaning": "Sebelum mengirim email, saya memastikan alamat tujuan sekali lagi."
+      }
+    },
+    {
+      "id": "bab-45-v04",
+      "jp": "延期する",
+      "reading": "えんきする",
+      "romaji": "enki suru",
+      "meaning": "menunda jadwal",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "大雨[おおあめ]の 場合[ばあい]は、運動会[うんどうかい]を 延期[えんき]します。",
+        "romaji": "Ooame no baai wa, undoukai o enki shimasu.",
+        "meaning": "Jika hujan deras, acara olahraga akan ditunda."
+      }
+    },
+    {
+      "id": "bab-45-v05",
+      "jp": "故障する",
+      "reading": "こしょうする",
+      "romaji": "koshou suru",
+      "meaning": "rusak; mogok (mesin/alat)",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "買[か]ったばかりなのに、もう パソコンが 故障[こしょう]しました。",
+        "romaji": "Katta bakari na noni, mou pasokon ga koshou shimashita.",
+        "meaning": "Padahal baru saja dibeli, komputernya sudah rusak."
+      }
+    },
+    {
+      "id": "bab-45-v06",
+      "jp": "キャンセルする",
+      "reading": "きゃんせるする",
+      "romaji": "kyanseru suru",
+      "meaning": "membatalkan",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "予定[よてい]が 変[か]わった 場合[ばあい]は 電話[でんわ]で キャンセルしてください。",
+        "romaji": "Yotei ga kawatta baai wa denwa de kyanseru shite kudasai.",
+        "meaning": "Jika jadwal berubah, silakan batalkan melalui telepon."
+      }
+    },
+    {
+      "id": "bab-45-v07",
+      "jp": "避難する",
+      "reading": "ひなんする",
+      "romaji": "hinan suru",
+      "meaning": "mengungsi; evakuasi",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "緊急[きんきゅう]の 場合[ばあい]は 近[ちか]くの 学校[がっこう]へ 避難[ひなん]します。",
+        "romaji": "Kinkyuu no baai wa chikaku no gakkou e hinan shimasu.",
+        "meaning": "Dalam keadaan darurat, evakuasi ke sekolah terdekat."
+      }
+    },
+    {
+      "id": "bab-45-v08",
+      "jp": "手続き",
+      "reading": "てつづき",
+      "romaji": "tetsuzuki",
+      "meaning": "prosedur; pengurusan administrasi",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "変更[へんこう]の 手続[てつづ]きは 一階[いっかい]の 窓口[まどぐち]で 行[おこな]います。",
+        "romaji": "Henkou no tetsuzuki wa ikkai no madoguchi de okonaimasu.",
+        "meaning": "Prosedur perubahan dilakukan di loket lantai satu."
+      }
+    },
+    {
+      "id": "bab-45-v09",
+      "jp": "緊急",
+      "reading": "きんきゅう",
+      "romaji": "kinkyuu",
+      "meaning": "darurat; mendesak",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "緊急[きんきゅう]の ときだけ この ボタンを 押[お]してください。",
+        "romaji": "Kinkyuu no toki dake kono botan o oshite kudasai.",
+        "meaning": "Tekan tombol ini hanya saat keadaan darurat."
+      }
+    },
+    {
+      "id": "bab-45-v10",
+      "jp": "停電",
+      "reading": "ていでん",
+      "romaji": "teiden",
+      "meaning": "pemadaman listrik",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "停電[ていでん]の 場合[ばあい]は エレベーターを 使[つか]わないでください。",
+        "romaji": "Teiden no baai wa erebeetaa o tsukawanaide kudasai.",
+        "meaning": "Dalam kasus listrik padam, jangan menggunakan lift."
+      }
+    },
+    {
+      "id": "bab-45-v11",
+      "jp": "証明書",
+      "reading": "しょうめいしょ",
+      "romaji": "shoumeisho",
+      "meaning": "surat keterangan; sertifikat",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "在学[ざいがく] 証明書[しょうめいしょ]を もらうのに 二日[ふつか] かかります。",
+        "romaji": "Zaigaku shoumeisho o morau no ni futsuka kakarimasu.",
+        "meaning": "Dibutuhkan 2 hari untuk mendapatkan surat keterangan mahasiswa aktif."
+      }
+    },
+    {
+      "id": "bab-45-v12",
+      "jp": "領収書",
+      "reading": "りょうしゅうしょ",
+      "romaji": "ryoushuusho",
+      "meaning": "kuitansi; bukti pembayaran",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "領収書[りょうしゅうしょ]が 必要[ひつよう]な 場合[ばあい]は スタッフに 言[い]ってください。",
+        "romaji": "Ryoushuusho ga hitsuyou na baai wa sutaffu ni itte kudasai.",
+        "meaning": "Jika memerlukan kuitansi, silakan beri tahu staf."
+      }
+    },
+    {
+      "id": "bab-45-v13",
+      "jp": "窓口",
+      "reading": "まどぐち",
+      "romaji": "madoguchi",
+      "meaning": "loket pelayanan",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "まだ 午前[ごぜん]九時[くじ]なのに、窓口[まどぐち]が とても 混[こ]んでいます。",
+        "romaji": "Mada gozen kuji na noni, madoguchi ga totemo konde imasu.",
+        "meaning": "Padahal masih jam 9 pagi, loketnya sudah sangat ramai."
+      }
+    },
+    {
+      "id": "bab-45-v14",
+      "jp": "約束",
+      "reading": "やくそく",
+      "romaji": "yakusoku",
+      "meaning": "janji",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "約束[やくそく]を したのに、彼[かれ]は 来[き]ませんでした。",
+        "romaji": "Yakusoku o shita noni, kare wa kimasen deshita.",
+        "meaning": "Padahal sudah berjanji, dia tidak datang."
+      }
+    },
+    {
+      "id": "bab-45-v15",
+      "jp": "不安",
+      "reading": "ふあん",
+      "romaji": "fuan",
+      "meaning": "cemas; gelisah",
+      "pos": "Kata Sifat-na",
+      "example": {
+        "jp": "テストの 結果[けっか]が まだ 出[で]なくて 不安[ふあん]です。",
+        "romaji": "Tesuto no kekka ga mada denakute fuan desu.",
+        "meaning": "Saya cemas karena hasil tes belum keluar."
+      }
+    },
+    {
+      "id": "bab-45-v16",
+      "jp": "せっかく",
+      "reading": "せっかく",
+      "romaji": "sekkaku",
+      "meaning": "dengan susah payah; mumpung kesempatan langka",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "せっかく 準備[じゅんび]したのに、雨[あめ]で 中止[ちゅうし]に なりました。",
+        "romaji": "Sekkaku junbi shita noni, ame de chuushi ni narimashita.",
+        "meaning": "Padahal sudah susah payah menyiapkan, malah dibatalkan karena hujan."
+      }
+    },
+    {
+      "id": "bab-45-v17",
+      "jp": "やはり",
+      "reading": "やはり",
+      "romaji": "yahari",
+      "meaning": "benar seperti dugaan; memang",
+      "pos": "Kata Keterangan",
+      "example": {
+        "jp": "何度[なんど]も 練習[れんしゅう]したのに、本番[ほんばん]は やはり 緊張[きんちょう]しました。",
+        "romaji": "Nando mo renshuu shita noni, honban wa yahari kinchou shimashita.",
+        "meaning": "Padahal sudah berlatih berkali-kali, saat tampil sungguhan tetap saja gugup."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-45-g1",
+      "title": "普通形 / なAdjな / Nの 場合は (Dalam kasus / jika terjadi)",
+      "formula": "V辞書形・Vた・Vない / いAdj / なAdjな / Nの + 場合は",
+      "explanation": "Digunakan dalam pengumuman, peraturan, atau instruksi resmi untuk mengandaikan suatu kejadian khusus atau darurat lalu menjelaskan tindakan yang harus diambil. Diartikan 'dalam kasus ... / apabila ...'.",
+      "nuanceOrTrap": "Perhatikan bentuk sambungannya: kata sifat-na memakai な (必要な場合は), kata benda memakai の (雨の場合は, 停電の場合は). Bentuk lampau Vた 場合 digunakan saat kondisi itu sudah terwujud ketika tindakan kedua dilakukan (例: 遅れた 場合).",
+      "examples": [
+        {
+          "jp": "コピー機[き]が 故障[こしょう]した{{場合[ばあい]は}}、総務[そうむ]に 連絡[れんらく]してください。",
+          "romaji": "Kopiiki ga koshou shita baai wa, soumu ni renraku shite kudasai.",
+          "meaning": "Jika mesin fotokopi rusak, silakan hubungi bagian umum."
+        },
+        {
+          "jp": "雨[あめ]{{の場合[ばあい]は}}、場所[ばしょ]を 体育館[たいいくかん]に 変更[へんこう]します。",
+          "romaji": "Ame no baai wa, basho o taiikukan ni henkou shimasu.",
+          "meaning": "Dalam kasus turun hujan, lokasi akan dipindahkan ke aula olahraga."
+        },
+        {
+          "jp": "急[いそ]ぎ{{ではない 場合[ばあい]は}}、明日[あした]の 朝[あさ]でも 構[かま]いません。",
+          "romaji": "Isogi de wa nai baai wa, ashita no asa demo kamaimasen.",
+          "meaning": "Jika tidak mendesak, besok pagi pun tidak apa-apa."
+        }
+      ]
+    },
+    {
+      "id": "bab-45-g2",
+      "title": "普通形 / なAdjな / Nな のに (Padahal / meskipun)",
+      "formula": "V普通形 / いAdj普通形 / なAdjな / Nな + のに",
+      "explanation": "Menyatakan pertentangan antara kenyataan yang terjadi dan harapan pembicara, biasanya disertai nuansa kecewa, terkejut, tidak puas, atau heran. Diartikan 'padahal ...' atau 'meskipun ...'.",
+      "nuanceOrTrap": "Kata sifat-na dan kata benda wajib memakai な sebelum のに (例: 休みなのに, 便利なのに — bukan だのに!). Hati-hati jangan tertukar dengan ～のに dari Bab 42 yang berarti 'untuk (kegunaan/memakan waktu)'.",
+      "examples": [
+        {
+          "jp": "毎日[まいにち] 練習[れんしゅう]した{{のに}}、試合[しあい]に 負[ま]けてしまいました。",
+          "romaji": "Mainichi renshuu shita noni, shiai ni makete shimaimashita.",
+          "meaning": "Padahal sudah berlatih setiap hari, kami kalah dalam pertandingan."
+        },
+        {
+          "jp": "今日[きょう]は 日曜日[にちようび]{{なのに}}、仕事[しごと]へ 行[い]かなければなりません。",
+          "romaji": "Kyou wa nichiyoubi na noni, shigoto e ikanakereba narimasen.",
+          "meaning": "Padahal hari ini hari Minggu, saya harus pergi bekerja."
+        },
+        {
+          "jp": "この 部屋[へや]は 狭[せま]い{{のに}}、家賃[やちん]が とても 高[たか]いです。",
+          "romaji": "Kono heya wa semai noni, yachin ga totemo takai desu.",
+          "meaning": "Padahal kamar ini sempit, uang sewanya sangat mahal."
+        }
+      ]
+    },
+    {
+      "id": "bab-45-g3",
+      "title": "せっかく (Dengan susah payah / kesempatan berharga)",
+      "formula": "せっかく + Klausa + のに (kecewa)  /  せっかく + Klausa + から・ので (manfaatkan kesempatan)",
+      "explanation": "Menekankan bahwa pembicara menghargai suatu usaha besar atau kesempatan langka. Ketika diikuti ～のに, menunjukkan rasa sangat disayangkan karena hasilnya sia-sia. Ketika diikuti ～ですから / ～ので, mengajak untuk memanfaatkan kesempatan itu sebaik mungkin.",
+      "nuanceOrTrap": "Selalu sesuaikan pasangan akhirnya: penyesalan → せっかく ～ のに. Apresiasi/ajakan → せっかく ～ ので / ですから (contoh: せっかく 京都へ 来たので).",
+      "examples": [
+        {
+          "jp": "{{せっかく}} 早起[はやお]きした{{のに}}、バスが 行[い]ってしまいました。",
+          "romaji": "Sekkaku hayaoki shita noni, basu ga itte shimaimashita.",
+          "meaning": "Sayang sekali padahal sudah susah payah bangun pagi, busnya sudah berangkat."
+        },
+        {
+          "jp": "{{せっかく}} 遠[とお]くから 来[き]た{{ので}}、ゆっくり 観光[かんこう]してください。",
+          "romaji": "Sekkaku tooku kara kita node, yukkuri kankou shite kudasai.",
+          "meaning": "Mumpung sudah datang dari jauh, silakan berwisata dengan santai."
+        }
+      ]
+    },
+    {
+      "id": "bab-45-g4",
+      "title": "Perbandingan 「のに」 vs 「ても」 vs 「が・けれど」",
+      "formula": "Fakta kecewa: ～のに | Kondisi hipotesis/perintah: ～ても | Kontras netral: ～が",
+      "explanation": "Ketiganya menyatakan pertentangan, tetapi penggunaannya berbeda: のに menyatakan fakta yang menimbulkan rasa heran/kecewa; ても digunakan untuk pengandaian atau saat diikuti permintaan/perintah; が/けれど bersifat netral dan sopan.",
+      "nuanceOrTrap": "Setelah ～のに TIDAK BOLEH ada perintah, permintaan, atau ajakan (seperti ～てください, ～ましょう, ～ませんか). Salah: 雨なのに 行きましょう. Benar: 雨でも 行きましょう!",
+      "examples": [
+        {
+          "jp": "高[たか]い 店[みせ]な{{のに}}、味[あじ]が あまり よくありませんでした。",
+          "romaji": "Takai mise na noni, aji ga amari yoku arimasen deshita.",
+          "meaning": "Padahal tokonya mahal, rasanya tidak terlalu enak."
+        },
+        {
+          "jp": "少[すこ]し 寒[さむ]く{{ても}}、散歩[さんぽ]に 行[い]きましょう。",
+          "romaji": "Sukoshi samukutemo, sanpo ni ikimashou.",
+          "meaning": "Walaupun agak dingin, ayo pergi jalan-jalan."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Prosedur Darurat dan Rencana Akhir Pekan",
+    "context": "Dimas bertanya kepada Kobayashi tentang aturan kantor saat listrik padam, lalu mengeluhkan hujan di hari piknik.",
+    "lines": [
+      {
+        "speaker": "Dimas",
+        "jp": "小林[こばやし]さん、もし 仕事中[しごとちゅう]に 停電[ていでん]した 場合[ばあい]は、どうすればいいですか。",
+        "romaji": "Kobayashi-san, moshi shigotochuu ni teiden shita baai wa, dou sureba ii desu ka.",
+        "meaning": "Kobayashi, kalau listrik padam saat sedang bekerja, sebaiknya bagaimana?"
+      },
+      {
+        "speaker": "Kobayashi",
+        "jp": "その 場合[ばあい]は、まず 階段[かいだん]の 非常口[ひじょうぐち]を 確認[かくにん]して、館内[かんない]の 放送[ほうそう]を 待[ま]ってください。",
+        "romaji": "Sono baai wa, mazu kaidan no hijouguchi o kakunin shite, kannai no housou o matte kudasai.",
+        "meaning": "Kalau begitu, pertama-tama pastikan pintu darurat tangga lalu tunggu pengumuman di dalam gedung."
+      },
+      {
+        "speaker": "Dimas",
+        "jp": "分かりました。あと、出張[しゅっちょう]の 領収書[りょうしゅうしょ]を もらい忘[わす]れた 場合[ばあい]の 手続[てつづ]きも 教[おし]えていただけますか。",
+        "romaji": "Wakarimashita. Ato, shucchou no ryoushuusho o moraiwasureta baai no tetsuzuki mo oshiete itadakemasu ka.",
+        "meaning": "Mengerti. Selain itu, bisakah Anda memberi tahu prosedur kalau lupa meminta kuitansi perjalanan dinas?"
+      },
+      {
+        "speaker": "Kobayashi",
+        "jp": "はい、二階[にかい]の 窓口[まどぐち]で 担当者[たんとうしゃ]に 相談[そうだん]してくださいね。あ、ところであしたの ピクニック、行[い]きますか。",
+        "romaji": "Hai, nikai no madoguchi de tantousha ni soudan shite kudasai ne. A, tokoro de ashita no pikunikku, ikimasu ka.",
+        "meaning": "Ya, silakan berkonsultasi dengan petugas di loket lantai dua. Oh ya, ngomong-ngomong, apakah besok jadi pergi piknik?"
+      },
+      {
+        "speaker": "Dimas",
+        "jp": "それが、予報[よほう]が 雨[あめ]なんです。せっかく みんなと 約束[やくそく]して お弁当[べんとう]も 準備[じゅんび]する 予定[よてい]だったのに、残念[ざんねん]です。",
+        "romaji": "Sore ga, yohou ga ame nan desu. Sekkaku minna to yakusoku shite obentou mo junbi suru yotei datta noni, zannen desu.",
+        "meaning": "Itulah masalahnya, ramalannya hujan. Sayang sekali, padahal sudah janjian dengan semua orang dan berencana menyiapkan bento."
+      },
+      {
+        "speaker": "Kobayashi",
+        "jp": "本当[ほんとう]ですね。でも 延期[えんき]しても、来週[らいしゅう]は 晴[は]れるそうですよ！不安[ふあん]にならずに 楽[たの]しみにしましょう。",
+        "romaji": "Hontou desu ne. Demo enki shitemo, raishuu wa hareru sou desu yo! Fuan ni narazu ni tanoshimi ni shimashou.",
+        "meaning": "Benar juga ya. Tapi walaupun ditunda, katanya minggu depan cerah lho! Jangan cemas, mari kita nantikan saja."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-45-mc1",
+      "question": "Pilih bentuk penghubung yang benar sebelum のに: 「今日は 平日 (　　) のに、道が とても 混んでいます。」",
+      "options": [
+        "だ",
+        "で",
+        "の",
+        "な"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kata benda dan kata sifat-na wajib menggunakan な sebelum のに → 平日なのに."
+    },
+    {
+      "id": "bab-45-mc2",
+      "question": "Pilih kalimat yang benar menurut aturan のに vs ても.",
+      "options": [
+        "雨でも、試合を しましょう。",
+        "雨なのに、試合を しましょう。",
+        "雨のなのに、試合を しましょう。",
+        "雨なのに、傘を 持って行ってください。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Setelah のに tidak boleh diikuti ajakan/perintah (～ましょう/～てください). Gunakan ても / でも!"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-45-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「領収書」?",
+      "options": [
+        "しょうめいしょ",
+        "りょうしゅうしょ",
+        "あんないしょ",
+        "てつづきしょ"
+      ],
+      "answerIndex": 1,
+      "explanation": "領収書 dibaca りょうしゅうしょ (ryoushuusho), artinya 'kuitansi / bukti pembayaran'."
+    },
+    {
+      "id": "bab-45-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 「延期する」 dalam bahasa Indonesia?",
+      "promptJp": "延期[えんき]する",
+      "promptRomaji": "enki suru",
+      "options": [
+        "Menyelenggarakan acara",
+        "Mengonfirmasi jadwal",
+        "Menunda jadwal",
+        "Mengungsi"
+      ],
+      "answerIndex": 2,
+      "explanation": "延期する (えんきする) berarti 'menunda jadwal ke waktu berikutnya'."
+    },
+    {
+      "id": "bab-45-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「緊急 (　　) 場合は、この 電話を 使ってください。」",
+      "promptJp": "緊急[きんきゅう] (　　) 場合[ばあい]は、この 電話[でんわ]を 使[つか]ってください。",
+      "promptRomaji": "Kinkyuu (  ) baai wa, kono denwa o tsukatte kudasai.",
+      "options": [
+        "な",
+        "で",
+        "だ",
+        "の"
+      ],
+      "answerIndex": 3,
+      "explanation": "緊急 (keadaan darurat) adalah kata benda, sehingga memakai の sebelum 場合は → 緊急の場合は."
+    },
+    {
+      "id": "bab-45-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 「(　　) 料理を 作ったのに、だれも 食べませんでした。」",
+      "promptJp": "(　　) 料理[りょうり]を 作[つく]ったのに、だれも 食[た]べませんでした。",
+      "promptRomaji": "(  ) ryouri o tsukutta noni, daremo tabemasen deshita.",
+      "options": [
+        "せっかく",
+        "なるべく",
+        "やっと",
+        "ちゃんと"
+      ],
+      "answerIndex": 0,
+      "explanation": "せっかく ～ のに menyatakan rasa sayang/kecewa karena usaha yang sudah dilakukan tidak terpakai."
+    },
+    {
+      "id": "bab-45-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang tepat untuk 'Padahal dia sudah berjanji, dia tidak datang'.",
+      "options": [
+        "約束を したため、彼は 来ませんでした。",
+        "約束を したのに、彼は 来ませんでした。",
+        "約束を する場合は、彼は 来ませんでした。",
+        "約束を するように、彼は 来ませんでした。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk kontras antara fakta dan harapan disertai rasa kecewa, gunakan Vた形 + のに."
+    },
+    {
+      "id": "bab-45-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Jika terlambat, tolong hubungi kantor.",
+      "tokens": [
+        "遅[おく]れる",
+        "場合[ばあい]は、",
+        "会社[かいしゃ]へ",
+        "連絡[れんらく]して",
+        "ください。"
+      ],
+      "answerJp": "遅[おく]れる 場合[ばあい]は、 会社[かいしゃ]へ 連絡[れんらく]して ください。",
+      "answerRomaji": "Okureru baai wa, kaisha e renraku shite kudasai.",
+      "explanation": "Pengandaian kasus: V辞書形 (遅れる) + 場合は + tindakan (会社へ連絡してください)."
+    },
+    {
+      "id": "bab-45-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-45",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Padahal saya sudah belajar keras, saya gagal ujian.",
+      "tokens": [
+        "一生懸命[いっしょうけんめい]",
+        "勉強[べんきょう]した",
+        "のに、",
+        "試験[しけん]に",
+        "落[お]ちました。"
+      ],
+      "answerJp": "一生懸命[いっしょうけんめい] 勉強[べんきょう]した のに、 試験[しけん]に 落[お]ちました。",
+      "answerRomaji": "Isshoukenmei benkyou shita noni, shiken ni ochimashita.",
+      "explanation": "Kontras kecewa: Vた形 (勉強した) + のに + hasil mengecewakan (試験に落ちました)."
+    }
+  ]
+}

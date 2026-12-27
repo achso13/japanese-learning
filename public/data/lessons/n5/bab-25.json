@@ -1,0 +1,517 @@
+{
+  "id": "bab-25",
+  "number": 25,
+  "level": "N5",
+  "title": "Pengandaian たら & ても",
+  "titleJp": "仮定[かてい]・逆接[ぎゃくせつ]",
+  "summary": "Belajar menyatakan syarat pengandaian 'jika/setelah' dengan たら (Vたら / Adjたら / Nだったら), konsesi 'meskipun/walaupun' dengan ても / でも, serta penekanan もし〜たら dan いくら〜ても.",
+  "estimatedMinutes": 25,
+  "vocab": [
+    {
+      "id": "bab-25-v01",
+      "jp": "考[かんが]えます",
+      "reading": "かんがえます",
+      "romaji": "kangaemasu",
+      "meaning": "berpikir, mempertimbangkan",
+      "pos": "Kata kerja (Gol. 2)",
+      "example": {
+        "jp": "いくら{{考[かんが]えて}}も、いいアイデアが出[で]ません。",
+        "romaji": "Ikura kangaete mo, ii aidea ga demasen.",
+        "meaning": "Seberapa pun dipikirkan, ide bagusnya tidak muncul."
+      }
+    },
+    {
+      "id": "bab-25-v02",
+      "jp": "着[つ]きます",
+      "reading": "つきます",
+      "romaji": "tsukimasu",
+      "meaning": "tiba, sampai (di stasiun/tujuan)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "駅[えき]に{{着[つ]いたら}}、電話[でんわ]してください。",
+        "romaji": "Eki ni tsuitara, denwa shite kudasai.",
+        "meaning": "Kalau sudah sampai di stasiun, tolong telepon ya."
+      }
+    },
+    {
+      "id": "bab-25-v03",
+      "jp": "留学[りゅうがく]します",
+      "reading": "りゅうがくします",
+      "romaji": "ryuugaku shimasu",
+      "meaning": "belajar di luar negeri",
+      "pos": "Kata kerja (Gol. 3)",
+      "example": {
+        "jp": "もしお金[かね]があったら、日本[にほん]へ{{留学[りゅうがく]したい}}です。",
+        "romaji": "Moshi okane ga attara, Nihon e ryuugaku shitai desu.",
+        "meaning": "Seandainya punya uang, saya ingin kuliah di Jepang."
+      }
+    },
+    {
+      "id": "bab-25-v04",
+      "jp": "年[とし]をとります",
+      "reading": "としをとります",
+      "romaji": "toshi o torimasu",
+      "meaning": "bertambah tua, lanjut usia",
+      "pos": "Frasa kata kerja",
+      "example": {
+        "jp": "{{年[とし]をとったら}}、静[しず]かな田舎[いなか]に住[す]みたいです。",
+        "romaji": "Toshi o tottara, shizuka na inaka ni sumitai desu.",
+        "meaning": "Kalau nanti sudah tua, saya ingin tinggal di desa yang tenang."
+      }
+    },
+    {
+      "id": "bab-25-v05",
+      "jp": "もし",
+      "reading": "もし",
+      "romaji": "moshi",
+      "meaning": "kalau, seandainya (dipakai bersama たら)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "{{もし}}一億[いちおく]円[えん]あったら、家[いえ]を建[た]てます。",
+        "romaji": "Moshi ichioku-en attara, ie o tatemasu.",
+        "meaning": "Seandainya saya punya seratus juta yen, saya akan membangun rumah."
+      }
+    },
+    {
+      "id": "bab-25-v06",
+      "jp": "いくら",
+      "reading": "いくら",
+      "romaji": "ikura",
+      "meaning": "seberapa pun (dipakai bersama ても)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "{{いくら}}安[やす]くても、いらないものは買[か]いません。",
+        "romaji": "Ikura yasukute mo, iranai mono wa kaimasen.",
+        "meaning": "Seberapa pun murahnya, saya tidak akan membeli barang yang tidak dibutuhkan."
+      }
+    },
+    {
+      "id": "bab-25-v07",
+      "jp": "田舎[いなか]",
+      "reading": "いなか",
+      "romaji": "inaka",
+      "meaning": "pedesaan, kampung halaman",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{田舎[いなか]}}は不便[ふべん]でも、空気[くうき]がきれいです。",
+        "romaji": "Inaka wa fuben demo, kuuki ga kirei desu.",
+        "meaning": "Walaupun pedesaan kurang praktis, udaranya bersih."
+      }
+    },
+    {
+      "id": "bab-25-v08",
+      "jp": "大使館[たいしかん]",
+      "reading": "たいしかん",
+      "romaji": "taishikan",
+      "meaning": "kedutaan besar",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ビザが分[わ]からなかったら、{{大使館[たいしかん]}}へ電話[でんわ]してください。",
+        "romaji": "Biza ga wakaranakattara, taishikan e denwa shite kudasai.",
+        "meaning": "Kalau tidak mengerti soal visa, silakan telepon kedutaan besar."
+      }
+    },
+    {
+      "id": "bab-25-v09",
+      "jp": "グループ",
+      "reading": "グループ",
+      "romaji": "guruupu",
+      "meaning": "kelompok, grup",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "新[あたら]しい{{グループ}}ができたら、みんなに連絡[れんらく]します。",
+        "romaji": "Atarashii guruupu ga dekitara, minna ni renraku shimasu.",
+        "meaning": "Kalau grup barunya sudah jadi, saya akan menghubungi semua orang."
+      }
+    },
+    {
+      "id": "bab-25-v10",
+      "jp": "チャンス",
+      "reading": "チャンス",
+      "romaji": "chansu",
+      "meaning": "kesempatan, peluang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{チャンス}}があったら、また日本[にほん]で働[はたら]きたいです。",
+        "romaji": "Chansu ga attara, mata Nihon de hatarakitai desu.",
+        "meaning": "Kalau ada kesempatan, saya ingin bekerja di Jepang lagi."
+      }
+    },
+    {
+      "id": "bab-25-v11",
+      "jp": "意味[いみ]",
+      "reading": "いみ",
+      "romaji": "imi",
+      "meaning": "arti, makna",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "辞書[じしょ]を見[み]ても、この言葉[ことば]の{{意味[いみ]}}が分[わ]かりませんでした。",
+        "romaji": "Jisho o mite mo, kono kotoba no imi ga wakarimasen deshita.",
+        "meaning": "Walaupun sudah melihat kamus, saya tidak mengerti arti kata ini."
+      }
+    },
+    {
+      "id": "bab-25-v12",
+      "jp": "億[おく]",
+      "reading": "おく",
+      "romaji": "oku",
+      "meaning": "seratus juta (100.000.000)",
+      "pos": "Bilangan",
+      "example": {
+        "jp": "一{{億[おく]}}円[えん]あったら、世界中[せかいじゅう]を旅行[りょこう]します。",
+        "romaji": "Ichioku-en attara, sekaijuu o ryokou shimasu.",
+        "meaning": "Kalau punya seratus juta yen, saya akan keliling dunia."
+      }
+    },
+    {
+      "id": "bab-25-v13",
+      "jp": "転勤[てんきん]",
+      "reading": "てんきん",
+      "romaji": "tenkin",
+      "meaning": "mutasi / pindah tugas kerja",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "大阪[おおさか]へ{{転勤[てんきん]}}しても、連絡[れんらく]してくださいね。",
+        "romaji": "Oosaka e tenkin shite mo, renraku shite kudasai ne.",
+        "meaning": "Walaupun pindah tugas ke Osaka, tetap hubungi saya ya."
+      }
+    },
+    {
+      "id": "bab-25-v14",
+      "jp": "都合[つごう]",
+      "reading": "つごう",
+      "romaji": "tsugou",
+      "meaning": "kelonggaran waktu, kondisi/kesempatan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "{{都合[つごう]}}が悪[わる]かったら、来週[らいしゅう]にしましょう。",
+        "romaji": "Tsugou ga warukattara, raishuu ni shimashou.",
+        "meaning": "Kalau waktunya tidak cocok, mari kita jadwalkan minggu depan."
+      }
+    },
+    {
+      "id": "bab-25-v15",
+      "jp": "おかげさまで",
+      "reading": "おかげさまで",
+      "romaji": "okagesama de",
+      "meaning": "berkat Anda / syukurlah",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "{{おかげさまで}}、試験[しけん]に合格[ごうかく]しました。",
+        "romaji": "Okagesama de, shiken ni goukaku shimashita.",
+        "meaning": "Berkat dukungan Anda semua, saya lulus ujian."
+      }
+    },
+    {
+      "id": "bab-25-v16",
+      "jp": "がんばります",
+      "reading": "がんばります",
+      "romaji": "ganbarimasu",
+      "meaning": "berusaha keras, semangat",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "試験[しけん]が難[むずか]しくても、{{がんばります}}。",
+        "romaji": "Shiken ga muzukashikute mo, ganbarimasu.",
+        "meaning": "Meskipun ujiannya sulit, saya akan berusaha keras."
+      }
+    },
+    {
+      "id": "bab-25-v17",
+      "jp": "お元気[げんき]で",
+      "reading": "おげんきで",
+      "romaji": "ogenki de",
+      "meaning": "jaga kesehatan / semoga sehat selalu (salam perpisahan)",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "国[くに]へ帰[かえ]っても、どうぞ{{お元気[げんき]で}}。",
+        "romaji": "Kuni e kaette mo, douzo ogenki de.",
+        "meaning": "Meskipun kembali ke negara asal, semoga sehat selalu."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-25-g1",
+      "title": "Vたら / Adjたら / Nだったら (Pengandaian & 'Setelah')",
+      "formula": "[Bentuk lampau biasa (た / かった / だった)] + ら",
+      "explanation": "Bentuk ～たら sangat fleksibel! Dibentuk dari bentuk lampau biasa + ら: Vた → Vたら (行った→行ったら), Vない → Vなかったら (来ない→来なかったら), い-Adj → かったら (安い→安かったら), な-Adj/N → だったら (雨→雨だったら). Selain berarti 'jika/kalau', untuk kejadian masa depan yang pasti terjadi pola ini juga berarti 'setelah ~ nanti'.",
+      "nuanceOrTrap": "Berbeda dengan と (Bab 23), bagian setelah たら BEBAS diikuti perintah (ください), ajakan (ましょう), keinginan (たい), atau permohonan izin (てもいいですか)!",
+      "examples": [
+        {
+          "jp": "駅[えき]に{{着[つ]いたら}}、メッセージを送[おく]ってください。",
+          "romaji": "Eki ni tsuitara, messeeji o okutte kudasai.",
+          "meaning": "Kalau sudah sampai di stasiun nanti, tolong kirim pesan ya."
+        },
+        {
+          "jp": "あした雨[あめ]{{だったら}}、試合[しあい]は休[やす]みです。",
+          "romaji": "Ashita ame dattara, shiai wa yasumi desu.",
+          "meaning": "Kalau besok hujan, pertandingannya diliburkan."
+        },
+        {
+          "jp": "時間[じかん]が{{あったら}}、京都[きょうと]へ旅行[りょこう]したいです。",
+          "romaji": "Jikan ga attara, Kyouto e ryokou shitai desu.",
+          "meaning": "Kalau ada waktu, saya ingin berwisata ke Kyoto."
+        }
+      ]
+    },
+    {
+      "id": "bab-25-g2",
+      "title": "Vても / い-Adjくても / な-Adj・Nでも (Meskipun/Walaupun)",
+      "formula": "Vて + も  |  い-Adj(い→くても)  |  な-Adj/N + でも  |  Vなくても",
+      "explanation": "Pola konsesif ini menyatakan bahwa sekalipun kondisi pertama terpenuhi, hasilnya tetap berlawanan atau tidak berubah ('meskipun/walaupun ~, tetap ~'). Untuk kata kerja negatif, ubah ～ない menjadi ～なくても.",
+      "nuanceOrTrap": "Perhatikan beda sambungannya: kata sifat-い berubah menjadi ～くても (高くても, bukan 高いでも!), sedangkan kata sifat-な dan kata benda memakai でも (静かでも, 日曜日でも).",
+      "examples": [
+        {
+          "jp": "雨[あめ]が{{降[ふ]っても}}、ジョギングをします。",
+          "romaji": "Ame ga futte mo, jogingu o shimasu.",
+          "meaning": "Meskipun hujan turun, saya tetap joging."
+        },
+        {
+          "jp": "このかばんは{{高[たか]くても}}、買[か]いたいです。",
+          "romaji": "Kono kaban wa takakute mo, kaitai desu.",
+          "meaning": "Walaupun tas ini mahal, saya tetap ingin membelinya."
+        },
+        {
+          "jp": "{{日曜日[にちようび]でも}}、仕事[しごと]に行[い]きます。",
+          "romaji": "Nichiyoubi demo, shigoto ni ikimasu.",
+          "meaning": "Meskipun hari Minggu, saya tetap pergi bekerja."
+        }
+      ]
+    },
+    {
+      "id": "bab-25-g3",
+      "title": "もし〜たら (Menekankan Pengandaian)",
+      "formula": "もし + [Vたら / Adjたら / Nだったら] + [Kalimat Akibat]",
+      "explanation": "Kata keterangan もし diletakkan di awal klausa syarat untuk memberi tanda bahwa pembicara sedang berandai-andai ('seandainya / andaikata'). Secara arti, もし tidak wajib, tetapi sangat membantu pendengar langsung mengenali bahwa kalimat berikutnya adalah pengandaian.",
+      "nuanceOrTrap": "Untuk kalimat pengandaian yang agak jauh dari kenyataan sekarang (seperti menang lotre atau punya seratus juta yen), gunakan もし berpasangan dengan たら.",
+      "examples": [
+        {
+          "jp": "{{もし}}チャンスが{{あったら}}、日本[にほん]へ留学[りゅうがく]したいです。",
+          "romaji": "Moshi chansu ga attara, Nihon e ryuugaku shitai desu.",
+          "meaning": "Seandainya ada kesempatan, saya ingin belajar di Jepang."
+        },
+        {
+          "jp": "{{もし}}都合[つごう]が{{悪[わる]かったら}}、早[はや]く教[おし]えてください。",
+          "romaji": "Moshi tsugou ga warukattara, hayaku oshiete kudasai.",
+          "meaning": "Kalau misalnya waktunya tidak cocok, tolong beri tahu lebih awal."
+        }
+      ]
+    },
+    {
+      "id": "bab-25-g4",
+      "title": "いくら〜ても (Seberapa Pun ~)",
+      "formula": "いくら + [Vても / い-Adjくても / な-Adj・Nでも] + [Kalimat Akibat]",
+      "explanation": "Kata keterangan いくら berpasangan dengan bentuk ても/でも untuk menegaskan bahwa bahkan pada tingkat paling ekstrem sekalipun, hasilnya tetap sama ('seberapa pun ~, tetap ~').",
+      "nuanceOrTrap": "Jangan tertukar dengan arti dasar いくら = 'berapa harganya?'. Ketika diikuti klausa ても/でも, いくら berarti 'seberapa pun / bagaimanapun juga'.",
+      "examples": [
+        {
+          "jp": "{{いくら}}練習[れんしゅう]{{しても}}、漢字[かんじ]をすぐ忘[わす]れてしまいます。",
+          "romaji": "Ikura renshuu shite mo, kanji o sugu wasurete shimaimasu.",
+          "meaning": "Seberapa pun berlatih, saya cepat melupakan kanji."
+        },
+        {
+          "jp": "{{いくら}}安[やす]く{{ても}}、使[つか]わないものは買[か]いません。",
+          "romaji": "Ikura yasukute mo, tsukawanai mono wa kaimasen.",
+          "meaning": "Seberapa pun murahnya, saya tidak membeli barang yang tidak dipakai."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Perpisahan Sebelum Studi ke Jepang",
+    "context": "Arief akan berangkat kuliah ke Tokyo bulan depan. Teman sekantornya, Rika, mengucapkan salam perpisahan.",
+    "lines": [
+      {
+        "speaker": "リカ",
+        "jp": "アリフさん、来月[らいげつ]いよいよ日本[にほん]へ留学[りゅうがく]しますね。",
+        "romaji": "Arifu-san, raigetsu iyoiyo Nihon e ryuugaku shimasu ne.",
+        "meaning": "Arief-san, bulan depan akhirnya berangkat kuliah ke Jepang ya."
+      },
+      {
+        "speaker": "アリフ",
+        "jp": "ええ、おかげさまでチャンスをもらいました。東京[とうきょう]に着[つ]いたら、すぐ連絡[れんらく]します。",
+        "romaji": "Ee, okagesama de chansu o moraimashita. Toukyou ni tsuitara, sugu renraku shimasu.",
+        "meaning": "Ya, berkat dukungan semuanya saya mendapat kesempatan ini. Begitu sampai di Tokyo, saya langsung menghubungi."
+      },
+      {
+        "speaker": "リカ",
+        "jp": "ありがとう。あっちは冬[ふゆ]が寒[さむ]いですけど、大丈夫[だいじょうぶ]ですか。",
+        "romaji": "Arigatou. Acchi wa fuyu ga samui desu kedo, daijoubu desu ka.",
+        "meaning": "Terima kasih. Di sana musim dinginnya dingin lho, apakah tidak apa-apa?"
+      },
+      {
+        "speaker": "アリフ",
+        "jp": "いくら寒[さむ]くても、がんばります！もし東京[とうきょう]へ出張[しゅっちょう]があったら、ぜひ会[あ]いましょう。",
+        "romaji": "Ikura samukute mo, ganbarimasu! Moshi Toukyou e shucchou ga attara, zehi aimashou.",
+        "meaning": "Seberapa pun dinginnya, saya akan semangat! Kalau misalnya ada dinas ke Tokyo, mari kita bertemu ya."
+      },
+      {
+        "speaker": "リカ",
+        "jp": "ええ、もし困[こま]ったことがあったら、いつでもグループに書[か]いてくださいね。",
+        "romaji": "Ee, moshi komatta koto ga attara, itsudemo guruupu ni kaite kudasai ne.",
+        "meaning": "Iya, seandainya ada kesulitan, kapan saja tulis saja di grup ya."
+      },
+      {
+        "speaker": "アリフ",
+        "jp": "本当[ほんとう]にありがとうございました。みなさんもどうぞお元気[げんき]で！",
+        "romaji": "Hontou ni arigatou gozaimashita. Minasan mo douzo ogenki de!",
+        "meaning": "Terima kasih banyak semuanya. Semoga kalian semua juga sehat selalu!"
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-25-mc1",
+      "question": "Bentuk たら yang tepat dari kata benda 「ひま (senggang)」 dan kata sifat-い 「安い (murah)」 adalah…",
+      "options": [
+        "ひまだったら ・ 安かったら",
+        "ひまなら ・ 安いたら",
+        "ひまったら ・ 安くたら",
+        "ひまだら ・ 安かったら"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kata sifat-な dan kata benda memakai だったら (ひまだったら), sedangkan kata sifat-い memakai ～かったら (安かったら)."
+    },
+    {
+      "id": "bab-25-mc2",
+      "question": "Pilih kalimat yang benar untuk arti 'Walaupun mahal, saya tetap membelinya.'",
+      "options": [
+        "高いでも、買います。",
+        "高くても、買います。",
+        "高くてら、買います。",
+        "高かったも、買います。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bentuk konsesif untuk kata sifat-い dibentuk dengan mengganti い menjadi くても → 高くても."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-25-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk たら yang benar untuk kata kerja 「着きます (sampai)」.",
+      "promptJp": "ホテルに（　）、すぐシャワーを浴[あ]びたいです。",
+      "promptRomaji": "Hoteru ni (  ), sugu shawaa o abitai desu.",
+      "options": [
+        "着[つ]くたら",
+        "着[つ]いたら",
+        "着[つ]いたと",
+        "着[つ]いてら"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bentuk lampau (た) dari 着きます adalah 着いた, ditambah ら menjadi 着いたら ('setelah sampai')."
+    },
+    {
+      "id": "bab-25-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk konsesif yang tepat untuk kata benda 「雨 (hujan)」.",
+      "promptJp": "あした雨[あめ]（　）、ピクニックに行[い]きます。",
+      "promptRomaji": "Ashita ame (  ), pikunikku ni ikimasu.",
+      "options": [
+        "ても",
+        "くても",
+        "でも",
+        "だったら"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata benda 雨 diikuti でも menjadi 雨でも ('meskipun hujan')."
+    },
+    {
+      "id": "bab-25-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "kosakata",
+      "prompt": "Pilih kata keterangan yang tepat untuk berpasangan dengan 「〜ても」.",
+      "promptJp": "（　）高[たか]くても、おいしいですから買[か]います。",
+      "promptRomaji": "(  ) takakute mo, oishii desu kara kaimasu.",
+      "options": [
+        "もし",
+        "いくら",
+        "きっと",
+        "たぶん"
+      ],
+      "answerIndex": 1,
+      "explanation": "いくら berpasangan dengan ～ても untuk menyatakan 'seberapa pun ~, tetap ~'. もし berpasangan dengan ～たら."
+    },
+    {
+      "id": "bab-25-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kata berkanji dalam tanda 「」?",
+      "promptJp": "パスポートをなくしたら、「大使館」へ行[い]ってください。",
+      "promptRomaji": "Pasupooto o nakushitara, (___) e itte kudasai.",
+      "options": [
+        "たいしかん",
+        "としょかん",
+        "えいがかん",
+        "びじゅつかん"
+      ],
+      "answerIndex": 0,
+      "explanation": "大使館 dibaca たいしかん (taishikan) yang berarti 'kedutaan besar'."
+    },
+    {
+      "id": "bab-25-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "tata-bahasa",
+      "prompt": "Pilih bentuk yang tepat untuk menyatakan 'seandainya waktunya tidak cocok'.",
+      "promptJp": "もし都合[つごう]が（　）、メールで知[し]らせてください。",
+      "promptRomaji": "Moshi tsugou ga (  ), meeru de shirasete kudasai.",
+      "options": [
+        "悪[わる]くても",
+        "悪[わる]かったら",
+        "悪[わる]いでも",
+        "悪[わる]かったと"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena diawali もし dan diikuti permintaan (知らせてください), gunakan bentuk たら dari 悪い yaitu 悪かったら."
+    },
+    {
+      "id": "bab-25-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat pengandaian yang benar.",
+      "meaningHint": "Kalau ada kesempatan, saya ingin kuliah di Jepang.",
+      "tokens": [
+        "もし",
+        "チャンスがあったら、",
+        "日本[にほん]へ",
+        "留学[りゅうがく]したいです。"
+      ],
+      "answerJp": "もしチャンスがあったら、日本[にほん]へ留学[りゅうがく]したいです。",
+      "answerRomaji": "Moshi chansu ga attara, Nihon e ryuugaku shitai desu.",
+      "explanation": "Pola もし + [Syarat たら] + [Keinginan たいです]."
+    },
+    {
+      "id": "bab-25-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-25",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata-kata berikut menjadi kalimat konsesif yang tepat.",
+      "meaningHint": "Seberapa pun sibuknya, saya tetap membaca buku setiap hari.",
+      "tokens": [
+        "いくら",
+        "忙[いそが]しくても、",
+        "毎日[まいにち]",
+        "本[ほん]を",
+        "読[よ]みます。"
+      ],
+      "answerJp": "いくら忙[いそが]しくても、毎日[まいにち]本[ほん]を読[よ]みます。",
+      "answerRomaji": "Ikura isogashikute mo, mainichi hon o yomimasu.",
+      "explanation": "いくら berpasangan dengan kata sifat-い bentuk くても (忙しくても), lalu diikuti kegiatan yang tetap dilakukan."
+    }
+  ]
+}

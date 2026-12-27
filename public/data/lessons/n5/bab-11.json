@@ -1,0 +1,537 @@
+{
+  "id": "bab-11",
+  "number": 11,
+  "level": "N5",
+  "title": "Kata Bilangan & Durasi",
+  "titleJp": "数詞と期間",
+  "summary": "Belajar menyebutkan jumlah benda dan orang dengan kata bantu bilangan dasar (つ, 人, 台, 枚, 冊), menyatakan durasi dan biaya dengan かかります, menanyakan lama waktu, serta memakai pembatas だけ.",
+  "estimatedMinutes": 30,
+  "vocab": [
+    {
+      "id": "bab-11-v01",
+      "jp": "一[ひと]つ",
+      "reading": "ひとつ",
+      "romaji": "hitotsu",
+      "meaning": "satu buah (benda umum)",
+      "pos": "Kata bilangan",
+      "example": {
+        "jp": "ケーキを 一[ひと]つ ください。",
+        "romaji": "Keeki o hitotsu kudasai.",
+        "meaning": "Tolong beri saya satu buah kue."
+      }
+    },
+    {
+      "id": "bab-11-v02",
+      "jp": "二[ふた]つ",
+      "reading": "ふたつ",
+      "romaji": "futatsu",
+      "meaning": "dua buah (benda umum)",
+      "pos": "Kata bilangan",
+      "example": {
+        "jp": "みかんを 二[ふた]つ 買[か]いました。",
+        "romaji": "Mikan o futatsu kaimashita.",
+        "meaning": "Saya membeli dua buah jeruk."
+      }
+    },
+    {
+      "id": "bab-11-v03",
+      "jp": "三[みっ]つ",
+      "reading": "みっつ",
+      "romaji": "mittsu",
+      "meaning": "tiga buah (benda umum)",
+      "pos": "Kata bilangan",
+      "example": {
+        "jp": "机[つくえ]の 上[うえ]に 箱[はこ]が 三[みっ]つ あります。",
+        "romaji": "Tsukue no ue ni hako ga mittsu arimasu.",
+        "meaning": "Di atas meja ada tiga buah kotak."
+      }
+    },
+    {
+      "id": "bab-11-v04",
+      "jp": "一人[ひとり]",
+      "reading": "ひとり",
+      "romaji": "hitori",
+      "meaning": "satu orang / sendirian",
+      "pos": "Kata bilangan",
+      "example": {
+        "jp": "京都[きょうと]へ 一人[ひとり]で 行[い]きました。",
+        "romaji": "Kyouto e hitori de ikimashita.",
+        "meaning": "Saya pergi ke Kyoto sendirian."
+      }
+    },
+    {
+      "id": "bab-11-v05",
+      "jp": "二人[ふたり]",
+      "reading": "ふたり",
+      "romaji": "futari",
+      "meaning": "dua orang",
+      "pos": "Kata bilangan",
+      "example": {
+        "jp": "兄[あに]が 二人[ふたり] います。",
+        "romaji": "Ani ga futari imasu.",
+        "meaning": "Saya punya dua kakak laki-laki."
+      }
+    },
+    {
+      "id": "bab-11-v06",
+      "jp": "台[だい]",
+      "reading": "だい",
+      "romaji": "dai",
+      "meaning": "buah/unit (mesin & kendaraan)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "会社[かいしゃ]に パソコンが 五台[ごだい] あります。",
+        "romaji": "Kaisha ni pasokon ga godai arimasu.",
+        "meaning": "Di kantor ada lima unit komputer."
+      }
+    },
+    {
+      "id": "bab-11-v07",
+      "jp": "枚[まい]",
+      "reading": "まい",
+      "romaji": "mai",
+      "meaning": "lembar/helai (benda tipis)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "シャツを 三枚[さんまい] 買[か]いました。",
+        "romaji": "Shatsu o sanmai kaimashita.",
+        "meaning": "Saya membeli tiga helai kemeja."
+      }
+    },
+    {
+      "id": "bab-11-v08",
+      "jp": "冊[さつ]",
+      "reading": "さつ",
+      "romaji": "satsu",
+      "meaning": "jilid/buah (buku & majalah)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "毎週[まいしゅう] 本[ほん]を 二冊[にさつ] 読[よ]みます。",
+        "romaji": "Maishuu hon o nisatsu yomimasu.",
+        "meaning": "Setiap minggu saya membaca dua buah buku."
+      }
+    },
+    {
+      "id": "bab-11-v09",
+      "jp": "切手[きって]",
+      "reading": "きって",
+      "romaji": "kitte",
+      "meaning": "perangko",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "八十円[はちじゅうえん]の 切手[きって]を 四枚[よんまい] ください。",
+        "romaji": "Hachijuu-en no kitte o yonmai kudasai.",
+        "meaning": "Tolong beri saya empat lembar perangko seharga 80 yen."
+      }
+    },
+    {
+      "id": "bab-11-v10",
+      "jp": "はがき",
+      "reading": "はがき",
+      "romaji": "hagaki",
+      "meaning": "kartu pos",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "家族[かぞく]に はがきを 出[だ]しました。",
+        "romaji": "Kazoku ni hagaki o dashimashita.",
+        "meaning": "Saya mengirim kartu pos kepada keluarga."
+      }
+    },
+    {
+      "id": "bab-11-v11",
+      "jp": "封筒[ふうとう]",
+      "reading": "ふうとう",
+      "romaji": "fuutou",
+      "meaning": "amplop",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "白[しろ]い 封筒[ふうとう]を 二枚[にまい] 買[か]いました。",
+        "romaji": "Shiroi fuutou o nimai kaimashita.",
+        "meaning": "Saya membeli dua lembar amplop putih."
+      }
+    },
+    {
+      "id": "bab-11-v12",
+      "jp": "荷物[にもつ]",
+      "reading": "にもつ",
+      "romaji": "nimotsu",
+      "meaning": "barang bawaan / paket",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "重[おも]い 荷物[にもつ]が 一[ひと]つ あります。",
+        "romaji": "Omoi nimotsu ga hitotsu arimasu.",
+        "meaning": "Ada satu paket barang yang berat."
+      }
+    },
+    {
+      "id": "bab-11-v13",
+      "jp": "りんご",
+      "reading": "りんご",
+      "romaji": "ringo",
+      "meaning": "apel",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "スーパーで りんごを 四[よっ]つ 買[か]いました。",
+        "romaji": "Suupaa de ringo o yottsu kaimashita.",
+        "meaning": "Saya membeli empat buah apel di supermarket."
+      }
+    },
+    {
+      "id": "bab-11-v14",
+      "jp": "かかります",
+      "reading": "かかります",
+      "romaji": "kakarimasu",
+      "meaning": "memakan (waktu / biaya)",
+      "pos": "Kata kerja (Gol. 1)",
+      "example": {
+        "jp": "駅[えき]まで バスで 二十分[にじゅっぷん] かかります。",
+        "romaji": "Eki made basu de nijuppun kakarimasu.",
+        "meaning": "Sampai stasiun naik bus memakan waktu 20 menit."
+      }
+    },
+    {
+      "id": "bab-11-v15",
+      "jp": "週間[しゅうかん]",
+      "reading": "しゅうかん",
+      "romaji": "shuukan",
+      "meaning": "minggu (durasi)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "二週間[にしゅうかん] 日本[にほん]に いました。",
+        "romaji": "Nishuukan Nihon ni imashita.",
+        "meaning": "Saya berada di Jepang selama dua minggu."
+      }
+    },
+    {
+      "id": "bab-11-v16",
+      "jp": "回[かい]",
+      "reading": "かい",
+      "romaji": "kai",
+      "meaning": "kali (frekuensi)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "一日[いちにち]に 三回[さんかい] 歯[は]を みがきます。",
+        "romaji": "Ichinichi ni sankai ha o migakimasu.",
+        "meaning": "Saya menyikat gigi tiga kali dalam sehari."
+      }
+    },
+    {
+      "id": "bab-11-v17",
+      "jp": "どのくらい",
+      "reading": "どのくらい",
+      "romaji": "donokurai",
+      "meaning": "berapa lama / kira-kira berapa",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "ジャカルタまで 飛行機[ひこうき]で どのくらい かかりますか。",
+        "romaji": "Jakaruta made hikouki de donokurai kakarimasu ka.",
+        "meaning": "Sampai Jakarta naik pesawat kira-kira memakan waktu berapa lama?"
+      }
+    },
+    {
+      "id": "bab-11-v18",
+      "jp": "だけ",
+      "reading": "だけ",
+      "romaji": "dake",
+      "meaning": "hanya / saja",
+      "pos": "Partikel",
+      "example": {
+        "jp": "今日[きょう]は パンだけ 食[た]べました。",
+        "romaji": "Kyou wa pan dake tabemashita.",
+        "meaning": "Hari ini saya hanya makan roti saja."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-11-g1",
+      "title": "Kata Bantu Bilangan (つ・人・台・枚・冊)",
+      "formula": "Kata Benda + が/を + Bilangan+Counter + Kata Kerja",
+      "explanation": "Bahasa Jepang memakai kata bantu bilangan (counter) sesuai bentuk benda. Letakkan jumlah langsung sebelum kata kerja tanpa partikel tambahan. Gunakan ～つ (ひとつ～とお, tanya: いくつ) untuk benda umum sampai sepuluh; ～人 untuk orang (khusus: 一人ひとり, 二人ふたり, 四人よにん); ～台 untuk mesin/kendaraan; ～枚 untuk benda tipis seperti kertas, perangko, baju; dan ～冊 untuk buku atau majalah.",
+      "nuanceOrTrap": "Hati-hati dengan pelafalan tidak beraturan: 1 orang = ひとり (bukan いちにん), 2 orang = ふたり (bukan ににん), 4 orang = よにん (bukan しにん). Juga jangan selipkan の antara bilangan dan kata benda saat membentuk kalimat kerja (gunakan 本を二冊買います, bukan 二冊の本を hanya untuk pola dasar ini).",
+      "examples": [
+        {
+          "jp": "パンを {{二[ふた]つ}} 買[か]いました。",
+          "romaji": "Pan o futatsu kaimashita.",
+          "meaning": "Saya membeli dua buah roti."
+        },
+        {
+          "jp": "部屋[へや]に 学生[がくせい]が {{四人[よにん]}} います。",
+          "romaji": "Heya ni gakusei ga yonin imasu.",
+          "meaning": "Di ruangan ada empat orang siswa."
+        },
+        {
+          "jp": "図書館[としょかん]で 辞書[じしょ]を {{一冊[いっさつ]}} 借[か]りました。",
+          "romaji": "Toshokan de jisho o issatsu karimashita.",
+          "meaning": "Saya meminjam satu jilid kamus di perpustakaan."
+        }
+      ]
+    },
+    {
+      "id": "bab-11-g2",
+      "title": "Durasi Waktu & Biaya dengan かかります",
+      "formula": "Durasi / Nominal Uang + かかります",
+      "explanation": "Kata kerja かかります dipakai untuk menyatakan berapa lama waktu atau berapa banyak biaya yang dibutuhkan. Saat menyebutkan angka durasi atau nominal spesifik, tidak perlu menambahkan partikel に atau が sebelum かかります. Untuk kata benda umum seperti waktu (時間) atau uang (お金), gunakan partikel が.",
+      "nuanceOrTrap": "Jangan memakai に setelah durasi (salah: 二時間にかかります). Langsung ucapkan 二時間かかります atau 三千円かかります.",
+      "examples": [
+        {
+          "jp": "家[いえ]から 大学[だいがく]まで 三十分[さんじゅっぷん] {{かかります}}。",
+          "romaji": "Ie kara daigaku made sanjuppun kakarimasu.",
+          "meaning": "Dari rumah sampai kampus memakan waktu 30 menit."
+        },
+        {
+          "jp": "修理[しゅうり]に 五千円[ごせんえん] {{かかりました}}。",
+          "romaji": "Shuuri ni gosen-en kakarimashita.",
+          "meaning": "Perbaikannya memakan biaya 5.000 yen."
+        },
+        {
+          "jp": "大阪[おおさか]まで 新幹線[しんかんせん]で 二時間半[にじかんはん] {{かかります}}。",
+          "romaji": "Oosaka made shinkansen de nijikan-han kakarimasu.",
+          "meaning": "Sampai Osaka naik Shinkansen memakan waktu dua setengah jam."
+        }
+      ]
+    },
+    {
+      "id": "bab-11-g3",
+      "title": "Menanyakan Lama Waktu & Frekuensi (どのくらい・～回)",
+      "formula": "どのくらい + Vか / Periode + に + ～回 + V",
+      "explanation": "Gunakan どのくらい (atau どのぐらい) untuk menanyakan perkiraan durasi waktu, biaya, atau jumlah. Untuk menyatakan frekuensi suatu kegiatan dalam satu periode, gunakan pola 'periode + に + jumlah + 回 + kata kerja'.",
+      "nuanceOrTrap": "Partikel に pada 一週間に二回 menunjukkan rentang acuan waktu ('dalam satu minggu'), bukan waktu kejadian tertentu.",
+      "examples": [
+        {
+          "jp": "バリまで 船[ふね]で {{どのくらい}} かかりますか。",
+          "romaji": "Bari made fune de donokurai kakarimasu ka.",
+          "meaning": "Sampai Bali naik kapal kira-kira memakan waktu berapa lama?"
+        },
+        {
+          "jp": "一週間[いっしゅうかん]{{に}}{{二回[にかい]}} テニスを します。",
+          "romaji": "Isshuukan ni nikai tenisu o shimasu.",
+          "meaning": "Dalam seminggu saya bermain tenis dua kali."
+        },
+        {
+          "jp": "一ヶ月[いっかげつ]{{に}}{{一回[いっかい]}} 両親[りょうしん]へ 電話[でんわ]します。",
+          "romaji": "Ikkagetsu ni ikkai ryoushin e denwa shimasu.",
+          "meaning": "Dalam sebulan saya menelepon orang tua satu kali."
+        }
+      ]
+    },
+    {
+      "id": "bab-11-g4",
+      "title": "Pembatas だけ (Hanya / Saja)",
+      "formula": "Kata Benda / Bilangan + だけ",
+      "explanation": "Partikel だけ ditempelkan tepat setelah kata benda atau bilangan untuk membatasi jumlah atau pilihan ('hanya ~'). Berbeda dengan しか yang memerlukan kata kerja negatif, だけ selalu dipakai dengan kalimat positif.",
+      "nuanceOrTrap": "Bila bergabung dengan は, を, atau が, partikel だけ biasanya menggantikan を atau が (contoh: 水だけ飲みます).",
+      "examples": [
+        {
+          "jp": "夏休[なつやす]みは {{一週間[いっしゅうかん]だけ}} あります。",
+          "romaji": "Natsuyasumi wa isshuukan dake arimasu.",
+          "meaning": "Liburan musim panas hanya ada satu minggu saja."
+        },
+        {
+          "jp": "財布[さいふ]の 中[なか]に 五百円[ごひゃくえん]{{だけ}} 入[はい]っています。",
+          "romaji": "Saifu no naka ni gohyaku-en dake haitte imasu.",
+          "meaning": "Di dalam dompet hanya ada uang 500 yen."
+        },
+        {
+          "jp": "弟[おとうと]は 野菜[やさい]の 中[なか]で にんじん{{だけ}} 食[た]べません。",
+          "romaji": "Otouto wa yasai no naka de ninjin dake tabemasen.",
+          "meaning": "Di antara sayuran, adik laki-laki saya hanya tidak makan wortel saja."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Mengirim Paket & Membeli Alat Tulis",
+    "context": "Rina sedang berada di toko alat tulis sekaligus layanan pengiriman paket, dilayani oleh pegawai bernama Nakamura.",
+    "lines": [
+      {
+        "speaker": "リナ",
+        "jp": "すみません、この ノートを 三冊[さんさつ]と 白[しろ]い 封筒[ふうとう]を 五枚[ごまい] ください。",
+        "romaji": "Sumimasen, kono nooto o sansatsu to shiroi fuutou o gomai kudasai.",
+        "meaning": "Permisi, tolong beri saya tiga buah buku catatan ini dan lima lembar amplop putih."
+      },
+      {
+        "speaker": "中村[なかむら]",
+        "jp": "はい、ノートが 三冊[さんさつ]と 封筒[ふうとう]が 五枚[ごまい]ですね。全部[ぜんぶ]で 千二百円[せんにひゃくえん]です。",
+        "romaji": "Hai, nooto ga sansatsu to fuutou ga gomai desu ne. Zenbu de sen-nihyaku-en desu.",
+        "meaning": "Baik, tiga buku catatan dan lima amplop ya. Semuanya 1.200 yen."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "あと、この 荷物[にもつ]を インドネシアへ 送[おく]りたいです。どのくらい かかりますか。",
+        "romaji": "Ato, kono nimotsu o Indoneshia e okuritai desu. Donokurai kakarimasu ka.",
+        "meaning": "Selain itu, saya ingin mengirim paket ini ke Indonesia. Kira-kira memakan waktu berapa lama?"
+      },
+      {
+        "speaker": "中村[なかむら]",
+        "jp": "航空便[こうくうびん]で 一週間[いっしゅうかん]ぐらい かかります。船便[ふなびん]は 一ヶ月[いっかげつ]半[はん]です。",
+        "romaji": "Koukuubin de isshuukan gurai kakarimasu. Funabin wa ikkagetsu-han desu.",
+        "meaning": "Dengan pos udara memakan waktu sekitar satu minggu. Pos laut satu setengah bulan."
+      },
+      {
+        "speaker": "リナ",
+        "jp": "そうですか。急[いそ]ぎますから、航空便[こうくうびん]だけ お願[ねが]いします。",
+        "romaji": "Sou desu ka. Isogimasu kara, koukuubin dake onegai shimasu.",
+        "meaning": "Begitu ya. Karena terburu-buru, saya pakai pos udara saja ya."
+      },
+      {
+        "speaker": "中村[なかむら]",
+        "jp": "かしこまりました。送料[そうりょう]は 三千五百円[さんぜんごひゃくえん]です。",
+        "romaji": "Kashikomarimashita. Souryou wa sanzen-gohyaku-en desu.",
+        "meaning": "Baik, mengerti. Ongkos kirimnya 3.500 yen."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-11-mc1",
+      "question": "Kata bantu bilangan mana yang tepat untuk menghitung tiga lembar kartu pos (はがき)?",
+      "options": [
+        "三台 (さんだい)",
+        "三冊 (さんさつ)",
+        "三枚 (さんまい)",
+        "三人 (さんにん)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kartu pos termasuk benda tipis dan datar, jadi memakai kata bantu bilangan 枚 (まい): 三枚 (さんまい)."
+    },
+    {
+      "id": "bab-11-mc2",
+      "question": "Bagaimana kalimat 'Dalam seminggu saya berolahraga tiga kali' yang benar?",
+      "options": [
+        "一週間に三回スポーツをします。",
+        "一週間で三回スポーツをかかります。",
+        "一週間を三回スポーツします。",
+        "一週間三枚スポーツをします。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pola frekuensi menggunakan 'periode + に + jumlah + 回 + kata kerja', yaitu 一週間に三回スポーツをします。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-11-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 封筒[ふうとう] dalam bahasa Indonesia?",
+      "promptJp": "白[しろ]い 封筒[ふうとう]を 二枚[にまい] 買[か]いました。",
+      "promptRomaji": "Shiroi fuutou o nimai kaimashita.",
+      "options": [
+        "Perangko",
+        "Kertas catatan",
+        "Kartu pos",
+        "Amplop"
+      ],
+      "answerIndex": 3,
+      "explanation": "封筒 (ふうとう) berarti amplop. Perangko adalah 切手, dan kartu pos adalah はがき."
+    },
+    {
+      "id": "bab-11-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang disorot pada kalimat berikut?",
+      "promptJp": "へやに {{二人}} います。",
+      "promptRomaji": "Heya ni ___ imasu.",
+      "options": [
+        "ふたり",
+        "ひとり",
+        "ににん",
+        "ふたつ"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kanji 二人 memiliki bacaan tidak beraturan ふたり (dua orang), bukan ににん."
+    },
+    {
+      "id": "bab-11-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kata bantu bilangan yang tepat untuk melengkapi kalimat berikut.",
+      "promptJp": "家[うち]に 自転車[じてんしゃ]が （　） あります。",
+      "promptRomaji": "Uchi ni jitensha ga ( ) arimasu.",
+      "options": [
+        "二枚",
+        "二台",
+        "二冊",
+        "二人"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sepeda (自転車) termasuk kendaraan/mesin sehingga dihitung dengan 台 (だい): 二台."
+    },
+    {
+      "id": "bab-11-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "tata-bahasa",
+      "prompt": "Pilih partikel atau kata yang tepat untuk menyatakan 'hanya istirahat 10 menit'.",
+      "promptJp": "十分[じゅっぷん]（　） 休[やす]みました。",
+      "promptRomaji": "Juppun ( ) yasumimashita.",
+      "options": [
+        "ほど",
+        "より",
+        "だけ",
+        "ごろ"
+      ],
+      "answerIndex": 2,
+      "explanation": "Partikel だけ dipakai bersama kata kerja positif untuk menyatakan pembatasan ('hanya 10 menit')."
+    },
+    {
+      "id": "bab-11-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "kosakata",
+      "prompt": "Ungkapan mana yang tepat untuk menanyakan lama waktu perjalanan dari stasiun ke bandara?",
+      "options": [
+        "駅[えき]から 空港[くうこう]まで いくつですか。",
+        "駅[えき]から 空港[くうこう]まで 何冊[なんさつ] かかりますか。",
+        "駅[えき]から 空港[くうこう]まで だれですか。",
+        "駅[えき]から 空港[くうこう]まで どのくらい かかりますか。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Untuk menanyakan durasi atau biaya perjalanan, gunakan どのくらい かかりますか."
+    },
+    {
+      "id": "bab-11-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Saya membeli empat buah apel di toko.",
+      "tokens": [
+        "店[みせ]で",
+        "りんごを",
+        "四[よっ]つ",
+        "買[か]いました"
+      ],
+      "answerJp": "店[みせ]でりんごを四[よっ]つ買[か]いました。",
+      "answerRomaji": "Mise de ringo o yottsu kaimashita.",
+      "explanation": "Letakkan lokasi (店で), lalu objek (りんごを), jumlah (四つ) langsung sebelum kata kerja (買いました)."
+    },
+    {
+      "id": "bab-11-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-11",
+      "category": "tata-bahasa",
+      "prompt": "Susun kata berikut menjadi kalimat bahasa Jepang yang benar.",
+      "meaningHint": "Dari rumah sampai stasiun memakan waktu lima belas menit.",
+      "tokens": [
+        "家[いえ]から",
+        "駅[えき]まで",
+        "十五分[じゅうごふん]",
+        "かかります"
+      ],
+      "answerJp": "家[いえ]から駅[えき]まで十五分[じゅうごふん]かかります。",
+      "answerRomaji": "Ie kara eki made juugofun kakarimasu.",
+      "explanation": "Struktur durasi: titik awal から titik akhir まで durasi かかります tanpa partikel に setelah durasi."
+    }
+  ]
+}

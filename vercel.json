@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!data/|assets/|icons/|sw\\.js|workbox-|manifest\\.webmanifest|favicon\\.svg|apple-touch-icon\\.png).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}

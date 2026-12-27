@@ -1,0 +1,528 @@
+{
+  "id": "bab-37",
+  "number": 37,
+  "level": "N4",
+  "title": "Kalimat Pasif (Ukemi)",
+  "titleJp": "受身表現",
+  "summary": "Mempelajari pembentukan kata kerja pasif (受身形) golongan I, II, dan III, kalimat pasif langsung dengan に, pasif merugikan (迷惑の受身), penggunaan によって untuk pencipta, serta perbedaan ～から dan ～で pada kata 作られます.",
+  "estimatedMinutes": 35,
+  "vocab": [
+    {
+      "id": "bab-37-v01",
+      "jp": "褒める",
+      "reading": "ほめる",
+      "romaji": "homeru",
+      "meaning": "memuji",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "先生[せんせい]に 発表[はっぴょう]を 褒[ほ]められました。",
+        "romaji": "Sensei ni happyou o homeraremashita.",
+        "meaning": "Presentasi saya dipuji oleh guru."
+      }
+    },
+    {
+      "id": "bab-37-v02",
+      "jp": "叱る",
+      "reading": "しかる",
+      "romaji": "shikaru",
+      "meaning": "memarahi",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "宿題[しゅくだい]を 忘[わす]れて、母[はは]に 叱[しか]られました。",
+        "romaji": "Shukudai o wasurete, haha ni shikararemashita.",
+        "meaning": "Karena lupa PR, saya dimarahi ibu."
+      }
+    },
+    {
+      "id": "bab-37-v03",
+      "jp": "誘う",
+      "reading": "さそう",
+      "romaji": "sasou",
+      "meaning": "mengajak",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "同僚[どうりょう]に コンサートへ 誘[さそ]われました。",
+        "romaji": "Douryou ni konsaato e sasowaremashita.",
+        "meaning": "Saya diajak pergi ke konser oleh rekan kerja."
+      }
+    },
+    {
+      "id": "bab-37-v04",
+      "jp": "招待する",
+      "reading": "しょうたいする",
+      "romaji": "shoutai suru",
+      "meaning": "mengundang",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "友達[ともだち]の 結婚式[けっこんしき]に 招待[しょうたい]されました。",
+        "romaji": "Tomodachi no kekkonshiki ni shoutai saremashita.",
+        "meaning": "Saya diundang ke pesta pernikahan teman."
+      }
+    },
+    {
+      "id": "bab-37-v05",
+      "jp": "踏む",
+      "reading": "ふむ",
+      "romaji": "fumu",
+      "meaning": "menginjak",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "満員電車[まんいんでんしゃ]で 足[あし]を 踏[ふ]まれました。",
+        "romaji": "Man'in densha de ashi o fumaremashita.",
+        "meaning": "Kaki saya terinjak di kereta yang penuh sesak."
+      }
+    },
+    {
+      "id": "bab-37-v06",
+      "jp": "盗む",
+      "reading": "ぬすむ",
+      "romaji": "nusumu",
+      "meaning": "mencuri",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "駅[えき]の 前[まえ]で 自転車[じてんしゃ]を 盗[ぬす]まれました。",
+        "romaji": "Eki no mae de jitensha o nusumaremashita.",
+        "meaning": "Sepeda saya dicuri di depan stasiun."
+      }
+    },
+    {
+      "id": "bab-37-v07",
+      "jp": "壊す",
+      "reading": "こわす",
+      "romaji": "kowasu",
+      "meaning": "merusak",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "弟[おとうと]に おもちゃを 壊[こわ]されて 悲[かな]しかったです。",
+        "romaji": "Otouto ni omocha o kowasarete kanashikatta desu.",
+        "meaning": "Saya sedih karena mainan saya dirusak adik laki-laki."
+      }
+    },
+    {
+      "id": "bab-37-v08",
+      "jp": "汚す",
+      "reading": "よごす",
+      "romaji": "yogosu",
+      "meaning": "mengotori",
+      "pos": "Kata Kerja I",
+      "example": {
+        "jp": "走[はし]ってきた 犬[いぬ]に ズボンを 汚[よご]されました。",
+        "romaji": "Hashitte kita inu ni zubon o yogosaremashita.",
+        "meaning": "Celana saya dikotori oleh anjing yang berlari menghampiri."
+      }
+    },
+    {
+      "id": "bab-37-v09",
+      "jp": "建てる",
+      "reading": "たてる",
+      "romaji": "tateru",
+      "meaning": "membangun",
+      "pos": "Kata Kerja II",
+      "example": {
+        "jp": "この お寺[てら]は 400年[ねん]前[まえ]に 建[た]てられました。",
+        "romaji": "Kono otera wa yonhyaku-nen mae ni tateraremashita.",
+        "meaning": "Kuil ini dibangun 400 tahun yang lalu."
+      }
+    },
+    {
+      "id": "bab-37-v10",
+      "jp": "輸出する",
+      "reading": "ゆしゅつする",
+      "romaji": "yushutsu suru",
+      "meaning": "mengekspor",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "この 機械[きかい]は アジアの 国々[くにぐに]へ 輸出[ゆしゅつ]されています。",
+        "romaji": "Kono kikai wa Ajia no kuniguni e yushutsu sarete imasu.",
+        "meaning": "Mesin ini diekspor ke negara-negara Asia."
+      }
+    },
+    {
+      "id": "bab-37-v11",
+      "jp": "輸入する",
+      "reading": "ゆにゅうする",
+      "romaji": "yunyuu suru",
+      "meaning": "mengimpor",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "日本[にほん]は インドネシアから コーヒー豆[まめ]を 輸入[ゆにゅう]しています。",
+        "romaji": "Nihon wa Indoneshia kara koohii mame o yunyuu shite imasu.",
+        "meaning": "Jepang mengimpor biji kopi dari Indonesia."
+      }
+    },
+    {
+      "id": "bab-37-v12",
+      "jp": "発見する",
+      "reading": "はっけんする",
+      "romaji": "hakken suru",
+      "meaning": "menemukan (sesuatu yang sudah ada)",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "新[あたら]しい 星[ほし]が 若[わか]い 研究者[けんきゅうしゃ]によって 発見[はっけん]されました。",
+        "romaji": "Atarashii hoshi ga wakai kenkyuusha ni yotte hakken saremashita.",
+        "meaning": "Bintang baru ditemukan oleh seorang peneliti muda."
+      }
+    },
+    {
+      "id": "bab-37-v13",
+      "jp": "発明する",
+      "reading": "はつめいする",
+      "romaji": "hatsumei suru",
+      "meaning": "menciptakan penemuan baru",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "電話[でんわ]は 19世紀[せいき]に 発明[はつめい]されました。",
+        "romaji": "Denwa wa juukyuu-seiki ni hatsumei saremashita.",
+        "meaning": "Telepon diciptakan pada abad ke-19."
+      }
+    },
+    {
+      "id": "bab-37-v14",
+      "jp": "翻訳する",
+      "reading": "ほんやくする",
+      "romaji": "honyaku suru",
+      "meaning": "menerjemahkan (teks tertulis)",
+      "pos": "Kata Kerja III",
+      "example": {
+        "jp": "この 小説[しょうせつ]は 10の 言語[げんご]に 翻訳[ほんやく]されています。",
+        "romaji": "Kono shousetsu wa juu no gengo ni honyaku sarete imasu.",
+        "meaning": "Novel ini telah diterjemahkan ke dalam 10 bahasa."
+      }
+    },
+    {
+      "id": "bab-37-v15",
+      "jp": "会議",
+      "reading": "かいぎ",
+      "romaji": "kaigi",
+      "meaning": "rapat",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "会議[かいぎ]は 来週[らいしゅう]の 月曜日[げつようび]に 開[ひら]かれます。",
+        "romaji": "Kaigi wa raishuu no getsuyoubi ni hirakaremasu.",
+        "meaning": "Rapat akan diselenggarakan hari Senin depan."
+      }
+    },
+    {
+      "id": "bab-37-v16",
+      "jp": "泥棒",
+      "reading": "どろぼう",
+      "romaji": "dorobou",
+      "meaning": "pencuri",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "泥棒[どろぼう]に カメラを 盗[ぬす]まれてしまいました。",
+        "romaji": "Dorobou ni kamera o nusumarete shimaimashita.",
+        "meaning": "Kamera saya dicuri oleh pencuri."
+      }
+    },
+    {
+      "id": "bab-37-v17",
+      "jp": "材料",
+      "reading": "ざいりょう",
+      "romaji": "zairyou",
+      "meaning": "bahan; material",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "この 紙[かみ]の 材料[ざいりょう]は 木[き]です。",
+        "romaji": "Kono kami no zairyou wa ki desu.",
+        "meaning": "Bahan kertas ini adalah kayu."
+      }
+    },
+    {
+      "id": "bab-37-v18",
+      "jp": "世界中",
+      "reading": "せかいじゅう",
+      "romaji": "sekaijuu",
+      "meaning": "seluruh dunia",
+      "pos": "Kata Benda",
+      "example": {
+        "jp": "この アニメは 世界中[せかいじゅう]で 愛[あい]されています。",
+        "romaji": "Kono anime wa sekaijuu de aisarete imasu.",
+        "meaning": "Anime ini dicintai di seluruh dunia."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-37-g1",
+      "title": "Bentuk Pasif (受身形) & Pasif Langsung",
+      "formula": "Gol I: vokal-u → vokal-a + れる (う → われる) | Gol II: る → られる | Gol III: する → される, 来る → 来られる | Pola: A は B に V受身",
+      "explanation": "Menyatakan bahwa subjek A menerima tindakan langsung dari pelaku B (yang ditandai partikel に). Kata kerja pasif mengikuti perubahan golongan II setelah terbentuk (contoh: 褒められる → 褒められます / 褒められました).",
+      "nuanceOrTrap": "Perhatikan perubahan akhiran う di Golongan I: menjadi われる, bukan あれる! Contoh: 誘う → 誘われる (bukan さそあれる), 使う → 使われる. Juga untuk kata kerja Gol II dan 来る, bentuk pasif sama persis dengan bentuk potensial sehingga artinya ditentukan oleh konteks dan partikel に.",
+      "examples": [
+        {
+          "jp": "私[わたし]は 部長[ぶちょう]{{に}} 新[あたら]しい プロジェクトを 褒[ほ]め{{られました}}。",
+          "romaji": "Watashi wa buchou ni atarashii purojekuto o homeraremashita.",
+          "meaning": "Proyek baru saya dipuji oleh kepala departemen."
+        },
+        {
+          "jp": "妹[いもうと]は 友達[ともだち]{{に}} 誕生日[たんじょうび]パーティーへ 招待[しょうたい]{{されました}}。",
+          "romaji": "Imouto wa tomodachi ni tanjoubi paatii e shoutai saremashita.",
+          "meaning": "Adik perempuan saya diundang ke pesta ulang tahun oleh temannya."
+        },
+        {
+          "jp": "私[わたし]は 課長[かちょう]{{に}} 遅刻[ちこく]の ことで 叱[しか]{{られました}}。",
+          "romaji": "Watashi wa kachou ni chikoku no koto de shikararemashita.",
+          "meaning": "Saya dimarahi oleh kepala seksi soal keterlambatan."
+        }
+      ]
+    },
+    {
+      "id": "bab-37-g2",
+      "title": "Pasif Merugikan (迷惑の受身)",
+      "formula": "A は B に O を V受身  /  A は B に V(intransitif)受身",
+      "explanation": "Digunakan ketika seseorang (A) merasa dirugikan, terganggu, atau tidak nyaman akibat tindakan orang lain (B) terhadap barang milik/bagian tubuh A (objek O tetap memakai を), atau bahkan akibat peristiwa intransitif seperti hujan turun (雨に 降られる) atau orang sebelah merokok.",
+      "nuanceOrTrap": "Pada pola kepemilikan ini, barang milik tetap ditandai を, bukan は: 「私は 足を 踏まれました」(benar), jangan tercampur dengan kalimat pasif bahasa Indonesia yang memindahkan objek ke awal menjadi subjek saat memakai pelaku に + barang milik.",
+      "examples": [
+        {
+          "jp": "今朝[けさ]、混[こ]んだ 電車[でんしゃ]で 知[し]らない 人[ひと]{{に}} 靴[くつ]{{を}} 踏[ふ]まれ{{ました}}。",
+          "romaji": "Kesa, konda densha de shiranai hito ni kutsu o fumaremashita.",
+          "meaning": "Tadi pagi sepatu saya terinjak orang tidak dikenal di kereta yang padat."
+        },
+        {
+          "jp": "帰り道[かえりみち]で 急[きゅう]に 雨[あめ]{{に}} 降[ふ]られて、服[ふく]が 濡[ぬ]れました。",
+          "romaji": "Kaerimichi de kyuu ni ame ni furarete, fuku ga nuremashita.",
+          "meaning": "Di jalan pulang saya mendadak kehujanan sehingga baju basah."
+        },
+        {
+          "jp": "カフェで 泥棒[どろぼう]{{に}} かばん{{を}} 盗[ぬす]まれ{{ました}}。",
+          "romaji": "Kafe de dorobou ni kaban o nusumaremashita.",
+          "meaning": "Tas saya dicuri pencuri di kafe."
+        }
+      ]
+    },
+    {
+      "id": "bab-37-g3",
+      "title": "N によって (Oleh pencipta/penemu)",
+      "formula": "Karya/Penemuan は Pencipta + によって + V受身",
+      "explanation": "Digunakan dalam kalimat pasif yang bernuansa objektif atau faktual untuk menyebutkan pencipta buku, arsitek bangunan, penemu ilmiah, atau penulis karya. Berbeda dari に yang fokus pada pengalaman pribadi.",
+      "nuanceOrTrap": "Gunakan によって untuk fakta sejarah/karya kreatif (書かれた, 発見された, 発明された, 建てられた). Untuk interaksi sehari-hari seperti dipuji atau dimarahi guru, gunakan に (bukan によって).",
+      "examples": [
+        {
+          "jp": "この 橋[はし]は 有名[ゆうめい]な 建築家[けんちくか]{{によって}} 設計[せっけい]されました。",
+          "romaji": "Kono hashi wa yuumei na kenchikuka ni yotte sekkei saremashita.",
+          "meaning": "Jembatan ini dirancang oleh seorang arsitek terkenal."
+        },
+        {
+          "jp": "この 薬[くすり]は 日本[にほん]の 科学者[かがくしゃ]{{によって}} 発見[はっけん]されました。",
+          "romaji": "Kono kusuri wa Nihon no kagakusha ni yotte hakken saremashita.",
+          "meaning": "Obat ini ditemukan oleh ilmuwan Jepang."
+        }
+      ]
+    },
+    {
+      "id": "bab-37-g4",
+      "title": "N から / N で 作られます (Asal bahan pembuatan)",
+      "formula": "Produk は Bahan + から / で + 作られます",
+      "explanation": "Menyatakan bahan baku suatu produk. Gunakan から jika bahan asli telah berubah wujud atau melalui proses kimia/pengolahan sehingga tidak tampak jelas lagi (seperti kertas dari kayu, sake dari beras, tahu dari kedelai). Gunakan で jika wujud asli bahan masih terlihat jelas (seperti meja dari kayu, tas dari kulit).",
+      "nuanceOrTrap": "Aturan praktisnya: lihat bentuk akhir benda. Jika masih langsung terlihat 'terbuat dari apa' → で. Jika sudah berubah bentuk total/difermentasi → から.",
+      "examples": [
+        {
+          "jp": "日本酒[にほんしゅ]は 米[こめ]{{から}} 作[つく]られます。",
+          "romaji": "Nihonshu wa kome kara tsukuraremasu.",
+          "meaning": "Sake Jepang dibuat dari beras."
+        },
+        {
+          "jp": "この いすは 竹[たけ]{{で}} 作[つく]られています。",
+          "romaji": "Kono isu wa take de tsukurarete imasu.",
+          "meaning": "Kursi ini terbuat dari bambu."
+        },
+        {
+          "jp": "紙[かみ]は 木[き]{{から}} 作[つく]られますが、この 箱[はこ]は 紙[かみ]{{で}} 作[つく]られています。",
+          "romaji": "Kami wa ki kara tsukuraremasu ga, kono hako wa kami de tsukurarete imasu.",
+          "meaning": "Kertas dibuat dari kayu, sedangkan kotak ini terbuat dari kertas."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Mengunjungi Museum Kerajinan",
+    "context": "Sari bersama teman Jepang, Takahashi, melihat pameran kerajinan tradisional dan lukisan bersejarah di Kyoto.",
+    "lines": [
+      {
+        "speaker": "Sari",
+        "jp": "高橋[たかはし]さん、この 木[き]の 建物[たてもの]、とても 立派[りっぱ]ですね。いつ 建[た]てられたんですか。",
+        "romaji": "Takahashi-san, kono ki no tatemono, totemo rippa desu ne. Itsu taterareta n desu ka.",
+        "meaning": "Takahashi, bangunan kayu ini megah sekali ya. Kapan dibangunnya?"
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "150年[ねん]前[まえ]に 有名[ゆうめい]な 大工[だいく]によって 建[た]てられたそうですよ。",
+        "romaji": "Hyakugojuu-nen mae ni yuumei na daiku ni yotte taterareta sou desu yo.",
+        "meaning": "Katanya dibangun 150 tahun lalu oleh seorang tukang kayu terkenal."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "すごいですね。あそこに 飾[かざ]ってある 白[しろ]い 紙[かみ]は 何[なに]から 作[つく]られていますか。",
+        "romaji": "Sugoi desu ne. Asoko ni kazatte aru shiroi kami wa nani kara tsukurarete imasu ka.",
+        "meaning": "Hebat ya. Kertas putih yang dipajang di sana dibuat dari apa?"
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "あれは 和紙[わし]といって、特別[とくべつ]な 木[き]の 皮[かわ]から 作[つく]られるんです。世界中[せかいじゅう]で 人気[にんき]があります。",
+        "romaji": "Are wa washi to itte, tokubetsu na ki no kawa kara tsukurareru n desu. Sekaijuu de ninki ga arimasu.",
+        "meaning": "Itu disebut washi, dibuat dari kulit pohon khusus. Populer di seluruh dunia."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "わあ、写真[しゃしん]を 撮[と]ってもいいですか。あ、でも 係員[かかりいん]に 叱[しか]られるかな。",
+        "romaji": "Waa, shashin o tottemo ii desu ka. A, demo kakariin ni shikarareru kana.",
+        "meaning": "Wah, bolehkah saya memotret? Eh, tapi jangan-jangan nanti dimarahi petugas."
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "フラッシュを 使[つか]わなければ 大丈夫[だいじょうぶ]ですよ。入口[いりぐち]の 案内[あんない]に そう 書[か]かれていました。",
+        "romaji": "Furasshu o tsukawanakereba daijoubu desu yo. Iriguchi no annai ni sou kakarete imashita.",
+        "meaning": "Asal tidak memakai flash tidak apa-apa kok. Di petunjuk pintu masuk tertulis begitu."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-37-mc1",
+      "question": "Manakah bentuk pasif (受身形) yang benar untuk kata kerja Golongan I 「誘う」?",
+      "options": [
+        "誘あれる",
+        "誘される",
+        "誘られる",
+        "誘われる"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kata kerja Golongan I berakhiran う selalu berubah menjadi われる dalam bentuk pasif: 誘う → 誘われる."
+    },
+    {
+      "id": "bab-37-mc2",
+      "question": "Pilih partikel yang tepat: 「ワインは ぶどう (　　) 作られます。」",
+      "options": [
+        "から",
+        "に",
+        "で",
+        "を"
+      ],
+      "answerIndex": 0,
+      "explanation": "Karena anggur berubah wujud melalui fermentasi menjadi wine, gunakan から (bukan で)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-37-q1",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "kanji",
+      "prompt": "Apa cara baca yang tepat untuk kata 「輸出する」?",
+      "options": [
+        "ゆにゅうする",
+        "ゆしゅつする",
+        "ゆうしゅつする",
+        "しゅつゆする"
+      ],
+      "answerIndex": 1,
+      "explanation": "輸出する dibaca ゆしゅつする (mengekspor). Sebaliknya, 輸入する dibaca ゆにゅうする (mengimpor)."
+    },
+    {
+      "id": "bab-37-q2",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "kosakata",
+      "prompt": "Apa perbedaan makna antara 「発見する」 dan 「発明する」?",
+      "options": [
+        "発見する = menerjemahkan; 発明する = menulis",
+        "発見する = memperbaiki; 発明する = merusak",
+        "発見する = menemukan hal yang sudah ada; 発明する = menciptakan hal baru",
+        "Keduanya sama-sama berarti mengundang tamu"
+      ],
+      "answerIndex": 2,
+      "explanation": "発見 (はっけん) berarti menemukan sesuatu yang sebenarnya sudah ada (mis. bintang/obat alami), sedangkan 発明 (はつめい) berarti menciptakan penemuan baru (mis. telepon)."
+    },
+    {
+      "id": "bab-37-q3",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat pasif merugikan (迷惑の受身) yang tepat untuk: 'Kaki saya terinjak oleh orang di belakang'.",
+      "options": [
+        "後ろの 人を 足に 踏まれました。",
+        "後ろの 人に 足が 踏みました。",
+        "後ろの 人が 足を 踏まれました。",
+        "後ろの 人に 足を 踏まれました。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pola pasif merugikan: (私は) Pelaku に Bagian tubuh/milik を V受身 → 後ろの人に足を踏まれました."
+    },
+    {
+      "id": "bab-37-q4",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat faktual berikut: 「この 映画は 若い 監督 (　　) 作られました。」",
+      "promptJp": "この 映画[えいが]は 若[わか]い 監督[かんとく] (　　) 作[つく]られました。",
+      "promptRomaji": "Kono eiga wa wakai kantoku (  ) tsukuraremashita.",
+      "options": [
+        "によって",
+        "を",
+        "にとって",
+        "から"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untuk menyatakan pencipta/sutradara suatu karya secara objektif dalam kalimat pasif, gunakan によって."
+    },
+    {
+      "id": "bab-37-q5",
+      "type": "mcq",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "tata-bahasa",
+      "prompt": "Partikel mana yang paling tepat untuk: 「この 小さい 机は 軽い 木 (　　) 作られています。」",
+      "promptJp": "この 小[ちい]さい 机[つくえ]は 軽[かる]い 木[き] (　　) 作[つく]られています。",
+      "promptRomaji": "Kono chiisai tsukue wa karui ki (  ) tsukurarete imasu.",
+      "options": [
+        "から",
+        "で",
+        "によって",
+        "に"
+      ],
+      "answerIndex": 1,
+      "explanation": "Meja kayu masih menampakkan wujud asli kayunya sehingga gunakan で."
+    },
+    {
+      "id": "bab-37-q6",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Saya diajak pergi ke pesta oleh teman sekelas.",
+      "tokens": [
+        "私[わたし]は",
+        "クラスメートに",
+        "パーティーへ",
+        "誘[さそ]われました。"
+      ],
+      "answerJp": "私[わたし]は クラスメートに パーティーへ 誘[さそ]われました。",
+      "answerRomaji": "Watashi wa kurasumeeto ni paatii e sasowaremashita.",
+      "explanation": "Pola pasif langsung: Subjek は + Pelaku に + Tujuan へ + V受身."
+    },
+    {
+      "id": "bab-37-q7",
+      "type": "order",
+      "level": "N4",
+      "lessonId": "bab-37",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kalimat menjadi bahasa Jepang yang benar.",
+      "meaningHint": "Novel ini diterjemahkan ke berbagai bahasa di seluruh dunia.",
+      "tokens": [
+        "この 小説[しょうせつ]は",
+        "世界中[せかいじゅう]で",
+        "いろいろな 言語[げんご]に",
+        "翻訳[ほんやく]されています。"
+      ],
+      "answerJp": "この 小説[しょうせつ]は 世界中[せかいじゅう]で いろいろな 言語[げんご]に 翻訳[ほんやく]されています。",
+      "answerRomaji": "Kono shousetsu wa sekaijuu de iroiro na gengo ni honyaku sarete imasu.",
+      "explanation": "Urutan alami: Topik は + tempat で + bahasa tujuan に + kata kerja pasif berkelanjutan (翻訳されています)."
+    }
+  ]
+}

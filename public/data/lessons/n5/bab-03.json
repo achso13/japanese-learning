@@ -1,0 +1,518 @@
+{
+  "id": "bab-03",
+  "number": 3,
+  "level": "N5",
+  "title": "Tempat & Harga",
+  "titleJp": "ここ・そこ・あそこ",
+  "summary": "Belajar menyebutkan lokasi ruangan atau bangunan, bentuk sopan こちら/そちら/あちら, menanyakan asal produk, dan menanyakan harga dengan いくら.",
+  "estimatedMinutes": 22,
+  "vocab": [
+    {
+      "id": "bab-03-v01",
+      "jp": "ここ",
+      "reading": "ここ",
+      "romaji": "koko",
+      "meaning": "di sini",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "ここは受付[うけつけ]です。",
+        "romaji": "Koko wa uketsuke desu.",
+        "meaning": "Di sini adalah meja resepsionis."
+      }
+    },
+    {
+      "id": "bab-03-v02",
+      "jp": "そこ",
+      "reading": "そこ",
+      "romaji": "soko",
+      "meaning": "di situ (dekat lawan bicara)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "そこは会議室[かいぎしつ]ですか。",
+        "romaji": "Soko wa kaigishitsu desu ka.",
+        "meaning": "Apakah di situ ruang rapat?"
+      }
+    },
+    {
+      "id": "bab-03-v03",
+      "jp": "あそこ",
+      "reading": "あそこ",
+      "romaji": "asoko",
+      "meaning": "di sana (jauh dari keduanya)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "エレベーターはあそこです。",
+        "romaji": "Erebeetaa wa asoko desu.",
+        "meaning": "Lift ada di sana."
+      }
+    },
+    {
+      "id": "bab-03-v04",
+      "jp": "どこ",
+      "reading": "どこ",
+      "romaji": "doko",
+      "meaning": "di mana",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "お手洗[てあら]いはどこですか。",
+        "romaji": "O-tearai wa doko desu ka.",
+        "meaning": "Toiletnya ada di mana?"
+      }
+    },
+    {
+      "id": "bab-03-v05",
+      "jp": "こちら",
+      "reading": "こちら",
+      "romaji": "kochira",
+      "meaning": "sebelah sini (sopan)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "事務所[じむしょ]はこちらです。",
+        "romaji": "Jimusho wa kochira desu.",
+        "meaning": "Kantornya ada di sebelah sini."
+      }
+    },
+    {
+      "id": "bab-03-v06",
+      "jp": "どちら",
+      "reading": "どちら",
+      "romaji": "dochira",
+      "meaning": "sebelah mana / dari mana (sopan)",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "お国[くに]はどちらですか。",
+        "romaji": "O-kuni wa dochira desu ka.",
+        "meaning": "Negara asal Anda dari mana?"
+      }
+    },
+    {
+      "id": "bab-03-v07",
+      "jp": "教室",
+      "reading": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "meaning": "ruang kelas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "教室[きょうしつ]は2階[かい]です。",
+        "romaji": "Kyoushitsu wa ni-kai desu.",
+        "meaning": "Ruang kelas ada di lantai 2."
+      }
+    },
+    {
+      "id": "bab-03-v08",
+      "jp": "食堂",
+      "reading": "しょくどう",
+      "romaji": "shokudou",
+      "meaning": "kantin / ruang makan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "食堂[しょくどう]は地下[ちか]1階[かい]です。",
+        "romaji": "Shokudou wa chika ik-kai desu.",
+        "meaning": "Kantin berada di lantai basement 1."
+      }
+    },
+    {
+      "id": "bab-03-v09",
+      "jp": "事務所",
+      "reading": "じむしょ",
+      "romaji": "jimusho",
+      "meaning": "kantor",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "社長[しゃちょう]は事務所[じむしょ]です。",
+        "romaji": "Shachou wa jimusho desu.",
+        "meaning": "Direktur ada di kantor."
+      }
+    },
+    {
+      "id": "bab-03-v10",
+      "jp": "会議室",
+      "reading": "かいぎしつ",
+      "romaji": "kaigishitsu",
+      "meaning": "ruang rapat",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ここは3階[がい]の会議室[かいぎしつ]です。",
+        "romaji": "Koko wa san-gai no kaigishitsu desu.",
+        "meaning": "Di sini adalah ruang rapat lantai 3."
+      }
+    },
+    {
+      "id": "bab-03-v11",
+      "jp": "受付",
+      "reading": "うけつけ",
+      "romaji": "uketsuke",
+      "meaning": "resepsionis",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "受付[うけつけ]は1階[かい]にあります。",
+        "romaji": "Uketsuke wa ik-kai ni arimasu.",
+        "meaning": "Resepsionis ada di lantai 1."
+      }
+    },
+    {
+      "id": "bab-03-v12",
+      "jp": "階段",
+      "reading": "かいだん",
+      "romaji": "kaidan",
+      "meaning": "tangga",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "階段[かいだん]はあちらです。",
+        "romaji": "Kaidan wa achira desu.",
+        "meaning": "Tangganya ada di sebelah sana."
+      }
+    },
+    {
+      "id": "bab-03-v13",
+      "jp": "売り場",
+      "reading": "うりば",
+      "romaji": "uriba",
+      "meaning": "bagian penjualan / konter",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "靴[くつ]の売[う]り場[ば]はどこですか。",
+        "romaji": "Kutsu no uriba wa doko desu ka.",
+        "meaning": "Bagian penjualan sepatu ada di mana?"
+      }
+    },
+    {
+      "id": "bab-03-v14",
+      "jp": "靴",
+      "reading": "くつ",
+      "romaji": "kutsu",
+      "meaning": "sepatu",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この靴[くつ]は3,500円[えん]です。",
+        "romaji": "Kono kutsu wa sanzen-gohyaku-en desu.",
+        "meaning": "Sepatu ini harganya 3.500 yen."
+      }
+    },
+    {
+      "id": "bab-03-v15",
+      "jp": "階",
+      "reading": "かい",
+      "romaji": "kai",
+      "meaning": "lantai (gedung)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "本[ほん]の売[う]り場[ば]は何階[なんがい]ですか。",
+        "romaji": "Hon no uriba wa nan-gai desu ka.",
+        "meaning": "Bagian buku ada di lantai berapa?"
+      }
+    },
+    {
+      "id": "bab-03-v16",
+      "jp": "いくら",
+      "reading": "いくら",
+      "romaji": "ikura",
+      "meaning": "berapa (harga)",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "そのネクタイはいくらですか。",
+        "romaji": "Sono nekutai wa ikura desu ka.",
+        "meaning": "Dasi itu harganya berapa?"
+      }
+    },
+    {
+      "id": "bab-03-v17",
+      "jp": "円",
+      "reading": "えん",
+      "romaji": "en",
+      "meaning": "yen (mata uang Jepang)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "このカメラは15,000円[えん]です。",
+        "romaji": "Kono kamera wa ichiman-gosen-en desu.",
+        "meaning": "Kamera ini harganya 15.000 yen."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-03-g1",
+      "title": "Kata Tunjuk Tempat: ここ / そこ / あそこ",
+      "formula": "ここ・そこ・あそこ は [Tempat] です ／ [Tempat] は ここ・そこ・あそこ です",
+      "explanation": "Gunakan ここ (di sini, tempat pembicara), そこ (di situ, dekat lawan bicara), dan あそこ (di sana, jauh dari keduanya) untuk menunjuk ruangan, lantai, atau gedung. Lokasi juga bisa diletakkan sebagai predikat setelah topik.",
+      "nuanceOrTrap": "Perhatikan perubahan bunyi pada hitungan lantai: 1階 (ikkai), 3階 (sangai), 何階 (nangai).",
+      "examples": [
+        {
+          "jp": "{{ここ}}は事務所[じむしょ]です。",
+          "romaji": "Koko wa jimusho desu.",
+          "meaning": "Di sini adalah kantor."
+        },
+        {
+          "jp": "会議室[かいぎしつ]は{{そこ}}です。",
+          "romaji": "Kaigishitsu wa soko desu.",
+          "meaning": "Ruang rapat ada di situ."
+        },
+        {
+          "jp": "食堂[しょくどう]は{{あそこ}}です。",
+          "romaji": "Shokudou wa asoko desu.",
+          "meaning": "Kantin ada di sana."
+        }
+      ]
+    },
+    {
+      "id": "bab-03-g2",
+      "title": "Bentuk Sopan: こちら / そちら / あちら dan どこ / どちら",
+      "formula": "[Tempat/Perusahaan/Negara] は どこ・どちら ですか",
+      "explanation": "こちら, そちら, あちら, dan どちら adalah bentuk lebih sopan dari ここ, そこ, あそこ, dan どこ. Pola どちら juga umum dipakai untuk menanyakan negara asal, sekolah, atau perusahaan seseorang.",
+      "nuanceOrTrap": "Saat berbicara dengan pelanggan, atasan, atau orang baru, utamakan どちら (mis. 会社はどちらですか) agar terdengar lebih halus.",
+      "examples": [
+        {
+          "jp": "エレベーターは{{あちら}}です。",
+          "romaji": "Erebeetaa wa achira desu.",
+          "meaning": "Lift berada di sebelah sana."
+        },
+        {
+          "jp": "お手洗[てあら]いは{{どこ}}ですか。",
+          "romaji": "O-tearai wa doko desu ka.",
+          "meaning": "Toiletnya ada di mana?"
+        },
+        {
+          "jp": "お国[くに]は{{どちら}}ですか。",
+          "romaji": "O-kuni wa dochira desu ka.",
+          "meaning": "Negara asal Anda dari mana?"
+        }
+      ]
+    },
+    {
+      "id": "bab-03-g3",
+      "title": "Menyatakan Asal atau Buatan Produk (の)",
+      "formula": "KB は [Negara/Perusahaan] の KB です",
+      "explanation": "Partikel の tidak hanya menunjukkan pemilik, tetapi juga asal negara atau perusahaan pembuat suatu barang (misalnya: 日本の車 = mobil buatan Jepang).",
+      "nuanceOrTrap": "Untuk menanyakan buatan mana atau merek apa, gunakan どこの + KB (bukan なんの).",
+      "examples": [
+        {
+          "jp": "これは日本[にほん]{{の}}カメラです。",
+          "romaji": "Kore wa Nihon no kamera desu.",
+          "meaning": "Ini adalah kamera buatan Jepang."
+        },
+        {
+          "jp": "その靴[くつ]は{{どこ}}{{の}}靴[くつ]ですか。",
+          "romaji": "Sono kutsu wa doko no kutsu desu ka.",
+          "meaning": "Sepatu itu buatan mana?"
+        },
+        {
+          "jp": "このコーヒーはインドネシア{{の}}コーヒーです。",
+          "romaji": "Kono koohii wa Indoneshia no koohii desu.",
+          "meaning": "Kopi ini adalah kopi asal Indonesia."
+        }
+      ]
+    },
+    {
+      "id": "bab-03-g4",
+      "title": "Menanyakan Harga (いくらですか)",
+      "formula": "KB は いくらですか ／ [Angka] 円 です",
+      "explanation": "Gunakan いくら untuk menanyakan harga sebuah barang. Sebutkan angka diikuti 円 (en) saat menjawab. Ingat bunyi khusus ratusan/ribuan: 300 (sanbyaku), 600 (roppyaku), 800 (happyaku), 3.000 (sanzen), 8.000 (hassen).",
+      "nuanceOrTrap": "Dalam bahasa Jepang, 10.000 disebut 一万 (ichiman), bukan じゅうせん (sepuluh ribu).",
+      "examples": [
+        {
+          "jp": "この鞄[かばん]は{{いくらですか}}。",
+          "romaji": "Kono kaban wa ikura desu ka.",
+          "meaning": "Tas ini harganya berapa?"
+        },
+        {
+          "jp": "4,800{{円[えん]です}}。",
+          "romaji": "Yonsen-happyaku-en desu.",
+          "meaning": "Harganya 4.800 yen."
+        },
+        {
+          "jp": "そのワインは{{いくらですか}}。— 2,300{{円[えん]です}}。",
+          "romaji": "Sono wain wa ikura desu ka. — Nisen-sanbyaku-en desu.",
+          "meaning": "Anggur itu harganya berapa? — 2.300 yen."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Berbelanja di Toserba",
+    "context": "Sari bertanya kepada staf toserba tentang letak bagian sepatu dan harga sepasang sepatu.",
+    "lines": [
+      {
+        "speaker": "Sari",
+        "jp": "すみません、靴[くつ]の売[う]り場[ば]はどこですか。",
+        "romaji": "Sumimasen, kutsu no uriba wa doko desu ka.",
+        "meaning": "Permisi, bagian penjualan sepatu ada di mana?"
+      },
+      {
+        "speaker": "Staf",
+        "jp": "靴[くつ]の売[う]り場[ば]は3階[がい]です。エレベーターはあちらです。",
+        "romaji": "Kutsu no uriba wa san-gai desu. Erebeetaa wa achira desu.",
+        "meaning": "Bagian sepatu ada di lantai 3. Liftnya ada di sebelah sana."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "ありがとうございます。",
+        "romaji": "Arigatou gozaimasu.",
+        "meaning": "Terima kasih."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "あのう、これはどこの靴[くつ]ですか。",
+        "romaji": "Anou, kore wa doko no kutsu desu ka.",
+        "meaning": "Permisi, ini sepatu buatan mana?"
+      },
+      {
+        "speaker": "Staf",
+        "jp": "それはイタリアの靴[くつ]です。",
+        "romaji": "Sore wa Itaria no kutsu desu.",
+        "meaning": "Itu adalah sepatu buatan Italia."
+      },
+      {
+        "speaker": "Sari",
+        "jp": "いくらですか。— 8,500円[えん]です。",
+        "romaji": "Ikura desu ka. — Hassen-gohyaku-en desu.",
+        "meaning": "Berapa harganya? — 8.500 yen."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-03-mc1",
+      "question": "Bagaimana cara bertanya 'Jam itu buatan mana?' secara alami dalam bahasa Jepang?",
+      "options": [
+        "その時計はなんの時計ですか。",
+        "その時計はどこの時計ですか。",
+        "その時計はいくらですか。",
+        "その時計はだれのですか。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gunakan どこの + kata benda untuk menanyakan asal negara atau merek pembuat barang."
+    },
+    {
+      "id": "bab-03-mc2",
+      "question": "Cara membaca harga 3.800 yen yang benar adalah:",
+      "options": [
+        "さんせんはちひゃくえん",
+        "さんぜんはっぴゃくえん",
+        "さんせんはっぴゃくえん",
+        "さんぜんはちひゃくえん"
+      ],
+      "answerIndex": 1,
+      "explanation": "3.000 mengalami perubahan bunyi menjadi さんぜん, dan 800 menjadi はっぴゃく."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-03-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "kosakata",
+      "prompt": "Kata 食堂 berarti:",
+      "options": [
+        "Kantin / ruang makan",
+        "Ruang kelas",
+        "Ruang rapat",
+        "Tangga"
+      ],
+      "answerIndex": 0,
+      "explanation": "食堂 (shokudou) berarti kantin atau ruang makan."
+    },
+    {
+      "id": "bab-03-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada di kalimat berikut?",
+      "promptJp": "靴[くつ]の売り場[ば]は3階です。",
+      "options": [
+        "さんかい",
+        "さんがい",
+        "さんえい",
+        "さんだん"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk angka 3, counter 階 dibaca がい sehingga 3階 dibaca さんがい."
+    },
+    {
+      "id": "bab-03-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "tata-bahasa",
+      "prompt": "Bentuk yang lebih sopan dari どこですか saat menanyakan negara asal seseorang adalah:",
+      "options": [
+        "ここですか",
+        "いくらですか",
+        "どちらですか",
+        "だれですか"
+      ],
+      "answerIndex": 2,
+      "explanation": "どちら adalah bentuk sopan dari どこ dan lazim dipakai dalam ungkapan お国はどちらですか."
+    },
+    {
+      "id": "bab-03-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "kosakata",
+      "prompt": "Apa kata tanya untuk menanyakan harga?",
+      "options": [
+        "どこ",
+        "なんがい",
+        "どちら",
+        "いくら"
+      ],
+      "answerIndex": 3,
+      "explanation": "いくら (ikura) berarti 'berapa' khusus untuk menanyakan harga."
+    },
+    {
+      "id": "bab-03-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "tata-bahasa",
+      "prompt": "Pilih jawaban yang benar untuk 'このカメラはいくらですか。'",
+      "options": [
+        "2階です。",
+        "12,000円です。",
+        "日本のカメラです。",
+        "あちらです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "いくら menanyakan harga, sehingga jawabannya menyebutkan jumlah diikuti 円 (yen)."
+    },
+    {
+      "id": "bab-03-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi pertanyaan lokasi yang benar.",
+      "meaningHint": "Di mana ruang rapatnya?",
+      "tokens": [
+        "会議室[かいぎしつ]",
+        "は",
+        "どちら",
+        "ですか"
+      ],
+      "answerJp": "会議室[かいぎしつ]はどちらですか。",
+      "answerRomaji": "Kaigishitsu wa dochira desu ka.",
+      "explanation": "Pola (tempat) は どこ／どちら ですか dipakai untuk menanyakan lokasi suatu tempat dengan sopan."
+    },
+    {
+      "id": "bab-03-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-03",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi pertanyaan asal produk.",
+      "meaningHint": "Sepatu ini buatan mana?",
+      "tokens": [
+        "この",
+        "靴[くつ]は",
+        "どこ",
+        "の",
+        "靴[くつ]ですか"
+      ],
+      "answerJp": "この靴[くつ]はどこの靴[くつ]ですか。",
+      "answerRomaji": "Kono kutsu wa doko no kutsu desu ka.",
+      "explanation": "Untuk menanyakan asal atau merek buatan, gunakan どこの + kata benda."
+    }
+  ]
+}

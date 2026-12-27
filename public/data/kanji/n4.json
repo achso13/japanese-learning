@@ -1,0 +1,7776 @@
+[
+  {
+    "id": "kanji-n4-001",
+    "kanji": "春",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "musim semi",
+    "onyomi": [
+      "シュン"
+    ],
+    "kunyomi": [
+      "はる"
+    ],
+    "romaji": "haru / shun",
+    "strokes": 9,
+    "mnemonic": "Tiga orang (三 + 人) duduk di bawah matahari (日) menyambut hangatnya musim semi.",
+    "jukugo": [
+      {
+        "word": "春休み",
+        "reading": "はるやすみ",
+        "romaji": "haruyasumi",
+        "meaning": "liburan musim semi"
+      },
+      {
+        "word": "来春",
+        "reading": "らいしゅん",
+        "romaji": "raishun",
+        "meaning": "musim semi depan"
+      },
+      {
+        "word": "青春",
+        "reading": "せいしゅん",
+        "romaji": "seishun",
+        "meaning": "masa muda"
+      }
+    ],
+    "example": {
+      "jp": "春[はる]になると、桜[さくら]の花[はな]が咲[さ]きます。",
+      "romaji": "Haru ni naru to, sakura no hana ga sakimasu.",
+      "meaning": "Ketika memasuki musim semi, bunga sakura mekar."
+    }
+  },
+  {
+    "id": "kanji-n4-002",
+    "kanji": "夏",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "musim panas",
+    "onyomi": [
+      "カ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "なつ"
+    ],
+    "romaji": "natsu / ka",
+    "strokes": 10,
+    "mnemonic": "Bagian atas seperti kepala (頁) berkeringat dan kaki (夂) melangkah lambat karena teriknya musim panas.",
+    "jukugo": [
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "romaji": "natsuyasumi",
+        "meaning": "liburan musim panas"
+      },
+      {
+        "word": "初夏",
+        "reading": "しょか",
+        "romaji": "shoka",
+        "meaning": "awal musim panas"
+      },
+      {
+        "word": "真夏",
+        "reading": "まなつ",
+        "romaji": "manatsu",
+        "meaning": "puncak musim panas"
+      }
+    ],
+    "example": {
+      "jp": "夏[なつ]に海[うみ]で泳[およ]ぐのが楽[たの]しいです。",
+      "romaji": "Natsu ni umi de oyogu no ga tanoshii desu.",
+      "meaning": "Berenang di laut pada musim panas itu menyenangkan."
+    }
+  },
+  {
+    "id": "kanji-n4-003",
+    "kanji": "秋",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "musim gugur",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "あき"
+    ],
+    "romaji": "aki / shuu",
+    "strokes": 9,
+    "mnemonic": "Padi (禾) di samping api (火) berwarna merah keemasan seperti daun musim gugur.",
+    "jukugo": [
+      {
+        "word": "秋風",
+        "reading": "あきかぜ",
+        "romaji": "akikaze",
+        "meaning": "angin musim gugur"
+      },
+      {
+        "word": "今秋",
+        "reading": "こんしゅう",
+        "romaji": "konshuu",
+        "meaning": "musim gugur ini"
+      },
+      {
+        "word": "秋冬",
+        "reading": "しゅうとう",
+        "romaji": "shuutou",
+        "meaning": "musim gugur dan dingin"
+      }
+    ],
+    "example": {
+      "jp": "秋[あき]は涼[すず]しくて、旅[たび]をしやすい季節[きせつ]です。",
+      "romaji": "Aki wa suzushikute, tabi o shiyasui kisetsu desu.",
+      "meaning": "Musim gugur itu sejuk dan nyaman untuk bepergian."
+    }
+  },
+  {
+    "id": "kanji-n4-004",
+    "kanji": "冬",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "musim dingin",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ふゆ"
+    ],
+    "romaji": "fuyu / tou",
+    "strokes": 5,
+    "mnemonic": "Simbol penutup (夂) dengan dua tetes es (冫) di bawahnya melambangkan musim dingin.",
+    "jukugo": [
+      {
+        "word": "冬休み",
+        "reading": "ふゆやすみ",
+        "romaji": "fuyuyasumi",
+        "meaning": "liburan musim dingin"
+      },
+      {
+        "word": "真冬",
+        "reading": "まふゆ",
+        "romaji": "mafuyu",
+        "meaning": "tengah musim dingin"
+      },
+      {
+        "word": "冬物",
+        "reading": "ふゆもの",
+        "romaji": "fuyumono",
+        "meaning": "pakaian/barang musim dingin"
+      }
+    ],
+    "example": {
+      "jp": "冬[ふゆ]になると、北[きた]の町[まち]は雪[ゆき]が多[おお]いです。",
+      "romaji": "Fuyu ni naru to, kita no machi wa yuki ga ooi desu.",
+      "meaning": "Saat musim dingin tiba, kota di utara banyak turun salju."
+    }
+  },
+  {
+    "id": "kanji-n4-005",
+    "kanji": "朝",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "pagi",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "romaji": "asa / chou",
+    "strokes": 12,
+    "mnemonic": "Matahari (日) terbit di antara rumput (十 + 十) sementara bulan (月) masih terlihat di pagi hari.",
+    "jukugo": [
+      {
+        "word": "毎朝",
+        "reading": "まいあさ",
+        "romaji": "maiasa",
+        "meaning": "setiap pagi"
+      },
+      {
+        "word": "朝ご飯",
+        "reading": "あさごはん",
+        "romaji": "asagohan",
+        "meaning": "sarapan pagi"
+      },
+      {
+        "word": "朝食",
+        "reading": "ちょうしょく",
+        "romaji": "choushoku",
+        "meaning": "sarapan (formal)"
+      }
+    ],
+    "example": {
+      "jp": "毎朝[まいあさ]六時[ろくじ]に起[お]きて、朝[あさ]ご飯[はん]を食[た]べます。",
+      "romaji": "Maiasa rokuji ni okite, asagohan o tabemasu.",
+      "meaning": "Setiap pagi saya bangun jam enam lalu sarapan."
+    }
+  },
+  {
+    "id": "kanji-n4-006",
+    "kanji": "昼",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "siang",
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "ひる"
+    ],
+    "romaji": "hiru / chuu",
+    "strokes": 9,
+    "mnemonic": "Di bawah atap (尺), matahari (日) berdiri tepat di atas garis cakrawala (一) saat siang hari.",
+    "jukugo": [
+      {
+        "word": "昼休み",
+        "reading": "ひるやすみ",
+        "romaji": "hiruyasumi",
+        "meaning": "istirahat siang"
+      },
+      {
+        "word": "昼ご飯",
+        "reading": "ひるごはん",
+        "romaji": "hirugohan",
+        "meaning": "makan siang"
+      },
+      {
+        "word": "昼間",
+        "reading": "ひるま",
+        "romaji": "hiruma",
+        "meaning": "waktu siang hari"
+      }
+    ],
+    "example": {
+      "jp": "昼[ひる]休[やす]みに食堂[しょくどう]で昼[ひる]ご飯[はん]を食[た]べました。",
+      "romaji": "Hiruyasumi ni shokudou de hirugohan o tabemashita.",
+      "meaning": "Saat istirahat siang saya makan siang di kantin."
+    }
+  },
+  {
+    "id": "kanji-n4-007",
+    "kanji": "夕",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "sore; petang",
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [
+      "ゆう"
+    ],
+    "romaji": "yuu / seki",
+    "strokes": 3,
+    "mnemonic": "Bentuk bulan sabit yang mulai tampak samar di langit saat sore hari.",
+    "jukugo": [
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "romaji": "yuugata",
+        "meaning": "sore hari"
+      },
+      {
+        "word": "夕食",
+        "reading": "ゆうしょく",
+        "romaji": "yuushoku",
+        "meaning": "makan malam"
+      },
+      {
+        "word": "七夕",
+        "reading": "たなばた",
+        "romaji": "tanabata",
+        "meaning": "festival Tanabata"
+      }
+    ],
+    "example": {
+      "jp": "夕方[ゆうがた]になると、空[そら]が赤[あか]く見[み]えます。",
+      "romaji": "Yuugata ni naru to, sora ga akaku miemasu.",
+      "meaning": "Ketika sore tiba, langit terlihat berwarna merah."
+    }
+  },
+  {
+    "id": "kanji-n4-008",
+    "kanji": "夜",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 26,
+    "meaning": "malam",
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "よ",
+      "よる"
+    ],
+    "romaji": "yoru / ya",
+    "strokes": 8,
+    "mnemonic": "Seseorang (亻) berbaring di bawah tutup langit (亠) menanti datangnya bulan sabit (夕) di malam hari.",
+    "jukugo": [
+      {
+        "word": "今夜",
+        "reading": "こんや",
+        "romaji": "kon'ya",
+        "meaning": "malam ini"
+      },
+      {
+        "word": "夜中",
+        "reading": "よなか",
+        "romaji": "yonaka",
+        "meaning": "tengah malam"
+      },
+      {
+        "word": "毎夜",
+        "reading": "まいよ",
+        "romaji": "maiyo",
+        "meaning": "setiap malam"
+      }
+    ],
+    "example": {
+      "jp": "夜[よる]は静[しず]かなので、勉強[べんきょう]しやすくなります。",
+      "romaji": "Yoru wa shizuka nanode, benkyou shiyasuku narimasu.",
+      "meaning": "Karena malam itu tenang, belajar menjadi lebih mudah."
+    }
+  },
+  {
+    "id": "kanji-n4-009",
+    "kanji": "晩",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "malam (petang)",
+    "onyomi": [
+      "バン"
+    ],
+    "kunyomi": [],
+    "romaji": "ban",
+    "strokes": 12,
+    "mnemonic": "Matahari (日) menghilang/terlepas (免) dari langit menandakan waktu malam tiba.",
+    "jukugo": [
+      {
+        "word": "今晩",
+        "reading": "こんばん",
+        "romaji": "konban",
+        "meaning": "malam ini"
+      },
+      {
+        "word": "毎晩",
+        "reading": "まいばん",
+        "romaji": "maiban",
+        "meaning": "setiap malam"
+      },
+      {
+        "word": "晩ご飯",
+        "reading": "ばんごはん",
+        "romaji": "bangohan",
+        "meaning": "makan malam"
+      }
+    ],
+    "example": {
+      "jp": "今晩[こんばん]は家[いえ]で家族[かぞく]と晩[ばん]ご飯[はん]を食[た]べます。",
+      "romaji": "Konban wa ie de kazoku to bangohan o tabemasu.",
+      "meaning": "Malam ini saya makan malam bersama keluarga di rumah."
+    }
+  },
+  {
+    "id": "kanji-n4-010",
+    "kanji": "昨",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "kemarin; yang lalu",
+    "onyomi": [
+      "サク"
+    ],
+    "kunyomi": [],
+    "romaji": "saku",
+    "strokes": 9,
+    "mnemonic": "Hari (日) yang baru saja lewat secara singkat (乍) berarti kemarin.",
+    "jukugo": [
+      {
+        "word": "昨日",
+        "reading": "きのう",
+        "romaji": "kinou",
+        "meaning": "kemarin"
+      },
+      {
+        "word": "昨年",
+        "reading": "さくねん",
+        "romaji": "sakunen",
+        "meaning": "tahun lalu"
+      },
+      {
+        "word": "昨夜",
+        "reading": "さくや",
+        "romaji": "sakuya",
+        "meaning": "tadi malam"
+      }
+    ],
+    "example": {
+      "jp": "昨日[きのう]は雨[あめ]が強[つよ]くて、とても寒[さむ]かったです。",
+      "romaji": "Kinou wa ame ga tsuyokute, totemo samukatta desu.",
+      "meaning": "Kemarin hujannya deras dan sangat dingin."
+    }
+  },
+  {
+    "id": "kanji-n4-011",
+    "kanji": "曜",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "hari dalam minggu",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "romaji": "you",
+    "strokes": 18,
+    "mnemonic": "Matahari (日) dan burung bersayap (羽 + 隹) berkilau menandai putaran nama-nama hari.",
+    "jukugo": [
+      {
+        "word": "曜日",
+        "reading": "ようび",
+        "romaji": "youbi",
+        "meaning": "hari (Senin–Minggu)"
+      },
+      {
+        "word": "日曜日",
+        "reading": "にちようび",
+        "romaji": "nichiyoubi",
+        "meaning": "hari Minggu"
+      },
+      {
+        "word": "金曜日",
+        "reading": "きんようび",
+        "romaji": "kin'youbi",
+        "meaning": "hari Jumat"
+      }
+    ],
+    "example": {
+      "jp": "毎週[まいしゅう]水曜日[すいようび]に日本語[にほんご]を習[なら]っています。",
+      "romaji": "Maishuu suiyoubi ni nihongo o naratte imasu.",
+      "meaning": "Setiap hari Rabu saya belajar bahasa Jepang."
+    }
+  },
+  {
+    "id": "kanji-n4-012",
+    "kanji": "終",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "selesai; berakhir",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "お.わる",
+      "お.える"
+    ],
+    "romaji": "owaru / shuu",
+    "strokes": 11,
+    "mnemonic": "Benang (糸) diikat pada musim dingin (冬) yang menjadi akhir tahun.",
+    "jukugo": [
+      {
+        "word": "終電",
+        "reading": "しゅうでん",
+        "romaji": "shuuden",
+        "meaning": "kereta terakhir"
+      },
+      {
+        "word": "終了",
+        "reading": "しゅうりょう",
+        "romaji": "shuuryou",
+        "meaning": "selesai; berakhir"
+      },
+      {
+        "word": "最終",
+        "reading": "さいしゅう",
+        "romaji": "saishuu",
+        "meaning": "terakhir; final"
+      }
+    ],
+    "example": {
+      "jp": "仕事[しごと]は午後[ごご]六時[ろくじ]に終[お]わります。",
+      "romaji": "Shigoto wa gogo rokuji ni owarimasu.",
+      "meaning": "Pekerjaan selesai pada jam enam sore."
+    }
+  },
+  {
+    "id": "kanji-n4-013",
+    "kanji": "始",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "mulai; memulai",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "はじ.める",
+      "はじ.まる"
+    ],
+    "romaji": "hajimeru / shi",
+    "strokes": 8,
+    "mnemonic": "Seorang perempuan (女) di panggung (台) memberi tanda bahwa acara dimulai.",
+    "jukugo": [
+      {
+        "word": "開始",
+        "reading": "かいし",
+        "romaji": "kaishi",
+        "meaning": "permulaan; memulai"
+      },
+      {
+        "word": "始発",
+        "reading": "しはつ",
+        "romaji": "shihatsu",
+        "meaning": "keberangkatan pertama"
+      },
+      {
+        "word": "年始",
+        "reading": "ねんし",
+        "romaji": "nenshi",
+        "meaning": "awal tahun"
+      }
+    ],
+    "example": {
+      "jp": "試験[しけん]は九時[くじ]に始[はじ]まりますから、早[はや]く来[き]てください。",
+      "romaji": "Shiken wa kuji ni hajimarimasu kara, hayaku kite kudasai.",
+      "meaning": "Karena ujian mulai jam sembilan, silakan datang lebih awal."
+    }
+  },
+  {
+    "id": "kanji-n4-014",
+    "kanji": "去",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "lalu; pergi meninggalkan",
+    "onyomi": [
+      "キョ",
+      "コ"
+    ],
+    "kunyomi": [
+      "さ.る"
+    ],
+    "romaji": "saru / kyo",
+    "strokes": 5,
+    "mnemonic": "Orang berlalu melewati tanah (土) meninggalkan jejak berbentuk siku (厶) di masa lalu.",
+    "jukugo": [
+      {
+        "word": "去年",
+        "reading": "きょねん",
+        "romaji": "kyonen",
+        "meaning": "tahun lalu"
+      },
+      {
+        "word": "過去",
+        "reading": "かこ",
+        "romaji": "kako",
+        "meaning": "masa lalu"
+      },
+      {
+        "word": "去る",
+        "reading": "さる",
+        "romaji": "saru",
+        "meaning": "pergi meninggalkan"
+      }
+    ],
+    "example": {
+      "jp": "去年[きょねん]の冬[ふゆ]に初[はじ]めて京都[きょうと]へ行[い]きました。",
+      "romaji": "Kyonen no fuyu ni hajimete Kyouto e ikimashita.",
+      "meaning": "Pada musim dingin tahun lalu saya pertama kali pergi ke Kyoto."
+    }
+  },
+  {
+    "id": "kanji-n4-015",
+    "kanji": "世",
+    "level": "N4",
+    "category": "Waktu & Musim",
+    "lessonNumber": 27,
+    "meaning": "dunia; generasi",
+    "onyomi": [
+      "セイ",
+      "セ"
+    ],
+    "kunyomi": [
+      "よ"
+    ],
+    "romaji": "yo / sei / se",
+    "strokes": 5,
+    "mnemonic": "Tiga kali sepuluh tahun (十 + 十 + 十 disambung) membentuk satu generasi di dunia.",
+    "jukugo": [
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "romaji": "sekai",
+        "meaning": "dunia"
+      },
+      {
+        "word": "お世話",
+        "reading": "おせわ",
+        "romaji": "osewa",
+        "meaning": "bantuan; perhatian"
+      },
+      {
+        "word": "世紀",
+        "reading": "せいき",
+        "romaji": "seiki",
+        "meaning": "abad"
+      }
+    ],
+    "example": {
+      "jp": "世界[せかい]のいろいろな国[くに]の料理[りょうり]を食[た]べてみたいです。",
+      "romaji": "Sekai no iroiro na kuni no ryouri o tabete mitai desu.",
+      "meaning": "Saya ingin mencoba masakan dari berbagai negara di dunia."
+    }
+  },
+  {
+    "id": "kanji-n4-016",
+    "kanji": "花",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "bunga",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "romaji": "hana / ka",
+    "strokes": 7,
+    "mnemonic": "Tumbuhan (艹) yang berubah bentuk (化) indah menjadi bunga.",
+    "jukugo": [
+      {
+        "word": "花見",
+        "reading": "はなみ",
+        "romaji": "hanami",
+        "meaning": "piknik melihat bunga sakura"
+      },
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "romaji": "hanabi",
+        "meaning": "kembang api"
+      },
+      {
+        "word": "花屋",
+        "reading": "はなや",
+        "romaji": "hanaya",
+        "meaning": "toko bunga"
+      }
+    ],
+    "example": {
+      "jp": "庭[にわ]に白[しろ]くて小[ちい]さい花[はな]がたくさん咲[さ]いています。",
+      "romaji": "Niwa ni shirokute chiisai hana ga takusan saite imasu.",
+      "meaning": "Di halaman mekar banyak bunga kecil berwarna putih."
+    }
+  },
+  {
+    "id": "kanji-n4-017",
+    "kanji": "海",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "laut",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "うみ"
+    ],
+    "romaji": "umi / kai",
+    "strokes": 9,
+    "mnemonic": "Air (氵) yang selalu ada setiap (毎) waktu membentuk lautan luas.",
+    "jukugo": [
+      {
+        "word": "海外",
+        "reading": "かいがい",
+        "romaji": "kaigai",
+        "meaning": "luar negeri"
+      },
+      {
+        "word": "北海道",
+        "reading": "ほっかいどう",
+        "romaji": "hokkaidou",
+        "meaning": "Hokkaido"
+      },
+      {
+        "word": "海辺",
+        "reading": "うみべ",
+        "romaji": "umibe",
+        "meaning": "tepi laut"
+      }
+    ],
+    "example": {
+      "jp": "窓[まど]から青[あお]くて広[ひろ]い海[うみ]が見[み]えます。",
+      "romaji": "Mado kara aokute hiroi umi ga miemasu.",
+      "meaning": "Dari jendela terlihat laut yang biru dan luas."
+    }
+  },
+  {
+    "id": "kanji-n4-018",
+    "kanji": "池",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "kolam",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "いけ"
+    ],
+    "romaji": "ike / chi",
+    "strokes": 6,
+    "mnemonic": "Air (氵) yang menggenang di cekungan berbentuk seperti ular (也) menjadi kolam.",
+    "jukugo": [
+      {
+        "word": "電池",
+        "reading": "でんち",
+        "romaji": "denchi",
+        "meaning": "baterai"
+      },
+      {
+        "word": "池",
+        "reading": "いけ",
+        "romaji": "ike",
+        "meaning": "kolam"
+      },
+      {
+        "word": "貯水池",
+        "reading": "ちょすいち",
+        "romaji": "chosuichi",
+        "meaning": "waduk penampungan air"
+      }
+    ],
+    "example": {
+      "jp": "公園[こうえん]の池[いけ]に赤[あか]い魚[さかな]が泳[およ]いでいます。",
+      "romaji": "Kouen no ike ni akai sakana ga oyoide imasu.",
+      "meaning": "Di kolam taman ada ikan merah yang berenang."
+    }
+  },
+  {
+    "id": "kanji-n4-019",
+    "kanji": "林",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "hutan kecil; rumpun pohon",
+    "onyomi": [
+      "リン"
+    ],
+    "kunyomi": [
+      "はやし"
+    ],
+    "romaji": "hayashi / rin",
+    "strokes": 8,
+    "mnemonic": "Dua pohon (木 + 木) yang berdiri berdampingan membentuk hutan kecil.",
+    "jukugo": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "romaji": "shinrin",
+        "meaning": "hutan belantara"
+      },
+      {
+        "word": "竹林",
+        "reading": "ちくりん",
+        "romaji": "chikurin",
+        "meaning": "hutan bambu"
+      },
+      {
+        "word": "林",
+        "reading": "はやし",
+        "romaji": "hayashi",
+        "meaning": "hutan kecil"
+      }
+    ],
+    "example": {
+      "jp": "村[むら]の後[うし]ろに静[しず]かな林[はやし]があります。",
+      "romaji": "Mura no ushiro ni shizuka na hayashi ga arimasu.",
+      "meaning": "Di belakang desa terdapat hutan kecil yang tenang."
+    }
+  },
+  {
+    "id": "kanji-n4-020",
+    "kanji": "森",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "hutan lebat",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "もり"
+    ],
+    "romaji": "mori / shin",
+    "strokes": 12,
+    "mnemonic": "Tiga pohon (木 + 木 + 木) bertumpuk menandakan hutan yang sangat lebat.",
+    "jukugo": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "romaji": "shinrin",
+        "meaning": "hutan"
+      },
+      {
+        "word": "森",
+        "reading": "もり",
+        "romaji": "mori",
+        "meaning": "hutan lebat"
+      },
+      {
+        "word": "青森",
+        "reading": "あおもり",
+        "romaji": "aomori",
+        "meaning": "Aomori (prefektur)"
+      }
+    ],
+    "example": {
+      "jp": "森[もり]の中[なか]は夏[なつ]でも涼[すず]しいです。",
+      "romaji": "Mori no naka wa natsu demo suzushii desu.",
+      "meaning": "Di dalam hutan lebat sejuk meskipun musim panas."
+    }
+  },
+  {
+    "id": "kanji-n4-021",
+    "kanji": "田",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "sawah",
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [
+      "た"
+    ],
+    "romaji": "ta / den",
+    "strokes": 5,
+    "mnemonic": "Gambar petak-petak sawah yang dibagi saluran air dari atas.",
+    "jukugo": [
+      {
+        "word": "田舎",
+        "reading": "いなか",
+        "romaji": "inaka",
+        "meaning": "pedesaan; kampung halaman"
+      },
+      {
+        "word": "水田",
+        "reading": "すいでん",
+        "romaji": "suiden",
+        "meaning": "sawah berair"
+      },
+      {
+        "word": "田中",
+        "reading": "たなか",
+        "romaji": "tanaka",
+        "meaning": "Tanaka (nama marga)"
+      }
+    ],
+    "example": {
+      "jp": "祖父[そふ]の家[いえ]は田舎[いなか]にあって、近[ちか]くに田[た]んぼがあります。",
+      "romaji": "Sofu no ie wa inaka ni atte, chikaku ni tanbo ga arimasu.",
+      "meaning": "Rumah kakek ada di desa dan di dekatnya terdapat sawah."
+    }
+  },
+  {
+    "id": "kanji-n4-022",
+    "kanji": "野",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "ladang; padang",
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "の"
+    ],
+    "romaji": "no / ya",
+    "strokes": 11,
+    "mnemonic": "Kampung/lahan (里) terbuka di luar kota (予) disebut padang atau ladang.",
+    "jukugo": [
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "romaji": "yasai",
+        "meaning": "sayuran"
+      },
+      {
+        "word": "野球",
+        "reading": "やきゅう",
+        "romaji": "yakyuu",
+        "meaning": "bisbol"
+      },
+      {
+        "word": "長野",
+        "reading": "ながの",
+        "romaji": "nagano",
+        "meaning": "Nagano (prefektur)"
+      }
+    ],
+    "example": {
+      "jp": "健康[けんこう]のために毎日[まいにち]野菜[やさい]を食[た]べるようにしています。",
+      "romaji": "Kenkou no tame ni mainichi yasai o taberu you ni shite imasu.",
+      "meaning": "Demi kesehatan, saya berusaha makan sayuran setiap hari."
+    }
+  },
+  {
+    "id": "kanji-n4-023",
+    "kanji": "光",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 28,
+    "meaning": "cahaya; bersinar",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひか.る",
+      "ひかり"
+    ],
+    "romaji": "hikari / kou",
+    "strokes": 6,
+    "mnemonic": "Api kecil berkilau di atas kepala seseorang (儿) memancarkan cahaya terang.",
+    "jukugo": [
+      {
+        "word": "日光",
+        "reading": "にっこう",
+        "romaji": "nikkou",
+        "meaning": "sinar matahari; kota Nikko"
+      },
+      {
+        "word": "観光",
+        "reading": "かんこう",
+        "romaji": "kankou",
+        "meaning": "pariwisata"
+      },
+      {
+        "word": "光る",
+        "reading": "ひかる",
+        "romaji": "hikaru",
+        "meaning": "bersinar; berkilau"
+      }
+    ],
+    "example": {
+      "jp": "朝[あさ]の光[ひかり]が窓[まど]から部屋[へや]に入[はい]ってきます。",
+      "romaji": "Asa no hikari ga mado kara heya ni haitte kimasu.",
+      "meaning": "Cahaya pagi masuk ke dalam kamar melalui jendela."
+    }
+  },
+  {
+    "id": "kanji-n4-024",
+    "kanji": "風",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "angin; gaya",
+    "onyomi": [
+      "フウ",
+      "フ"
+    ],
+    "kunyomi": [
+      "かぜ",
+      "かざ"
+    ],
+    "romaji": "kaze / fuu",
+    "strokes": 9,
+    "mnemonic": "Di dalam bingkai layar (几), serangga kecil (虫) terbawa tiupan angin.",
+    "jukugo": [
+      {
+        "word": "台風",
+        "reading": "たいふう",
+        "romaji": "taifuu",
+        "meaning": "angin topan"
+      },
+      {
+        "word": "風邪",
+        "reading": "かぜ",
+        "romaji": "kaze",
+        "meaning": "masuk angin; pilek"
+      },
+      {
+        "word": "お風呂",
+        "reading": "おふろ",
+        "romaji": "ofuro",
+        "meaning": "bak mandi air panas"
+      }
+    ],
+    "example": {
+      "jp": "今日[きょう]は風[かぜ]が強[つよ]いから、窓[まど]を閉[し]めてください。",
+      "romaji": "Kyou wa kaze ga tsuyoi kara, mado o shimete kudasai.",
+      "meaning": "Karena hari ini anginnya kencang, tolong tutup jendela."
+    }
+  },
+  {
+    "id": "kanji-n4-025",
+    "kanji": "雲",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "awan",
+    "onyomi": [
+      "ウン"
+    ],
+    "kunyomi": [
+      "くも"
+    ],
+    "romaji": "kumo / un",
+    "strokes": 12,
+    "mnemonic": "Di bawah hujan (雨), uap melayang naik membentuk gulungan (云) awan.",
+    "jukugo": [
+      {
+        "word": "雨雲",
+        "reading": "あまぐも",
+        "romaji": "amagumo",
+        "meaning": "awan hujan"
+      },
+      {
+        "word": "青雲",
+        "reading": "せいうん",
+        "romaji": "seiun",
+        "meaning": "awan biru; cita-cita tinggi"
+      },
+      {
+        "word": "黒雲",
+        "reading": "くろくも",
+        "romaji": "kurokumo",
+        "meaning": "awan hitam"
+      }
+    ],
+    "example": {
+      "jp": "空[そら]に黒[くろ]い雲[くも]が出[で]てきました。",
+      "romaji": "Sora ni kuroi kumo ga dete kimashita.",
+      "meaning": "Awan hitam mulai muncul di langit."
+    }
+  },
+  {
+    "id": "kanji-n4-026",
+    "kanji": "雪",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "salju",
+    "onyomi": [
+      "セツ"
+    ],
+    "kunyomi": [
+      "ゆき"
+    ],
+    "romaji": "yuki / setsu",
+    "strokes": 11,
+    "mnemonic": "Hujan (雨) dingin yang bisa disapu bersih dengan sapu/tangan (ヨ) itulah salju.",
+    "jukugo": [
+      {
+        "word": "大雪",
+        "reading": "おおゆき",
+        "romaji": "ooyuki",
+        "meaning": "salju lebat"
+      },
+      {
+        "word": "雪国",
+        "reading": "ゆきぐに",
+        "romaji": "yukiguni",
+        "meaning": "daerah bersalju"
+      },
+      {
+        "word": "新雪",
+        "reading": "しんせつ",
+        "romaji": "shinsetsu",
+        "meaning": "salju baru turun"
+      }
+    ],
+    "example": {
+      "jp": "昨夜[さくや]から雪[ゆき]が降[ふ]って、町[まち]が白[しろ]くなりました。",
+      "romaji": "Sakuya kara yuki ga futte, machi ga shiroku narimashita.",
+      "meaning": "Salju turun sejak semalam sehingga kota menjadi putih."
+    }
+  },
+  {
+    "id": "kanji-n4-027",
+    "kanji": "晴",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "cerah",
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "は.れる",
+      "は.らす"
+    ],
+    "romaji": "hareru / sei",
+    "strokes": 12,
+    "mnemonic": "Matahari (日) muncul di langit biru (青) membuat cuaca menjadi cerah.",
+    "jukugo": [
+      {
+        "word": "晴れ",
+        "reading": "はれ",
+        "romaji": "hare",
+        "meaning": "cerah"
+      },
+      {
+        "word": "晴天",
+        "reading": "せいてん",
+        "romaji": "seiten",
+        "meaning": "langit cerah"
+      },
+      {
+        "word": "晴れる",
+        "reading": "はれる",
+        "romaji": "hareru",
+        "meaning": "menjadi cerah"
+      }
+    ],
+    "example": {
+      "jp": "天気予報[てんきよほう]によると、明日[あした]は晴[は]れるそうです。",
+      "romaji": "Tenki yohou ni yoru to, ashita wa hareru sou desu.",
+      "meaning": "Menurut prakiraan cuaca, katanya besok akan cerah."
+    }
+  },
+  {
+    "id": "kanji-n4-028",
+    "kanji": "曇",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "mendung; berawan",
+    "onyomi": [
+      "ドン"
+    ],
+    "kunyomi": [
+      "くも.る"
+    ],
+    "romaji": "kumoru / don",
+    "strokes": 16,
+    "mnemonic": "Matahari (日) tertutup oleh awan (雲) membuat langit menjadi mendung.",
+    "jukugo": [
+      {
+        "word": "曇り",
+        "reading": "くもり",
+        "romaji": "kumori",
+        "meaning": "mendung; berawan"
+      },
+      {
+        "word": "曇天",
+        "reading": "どんてん",
+        "romaji": "donten",
+        "meaning": "langit mendung"
+      },
+      {
+        "word": "曇る",
+        "reading": "くもる",
+        "romaji": "kumoru",
+        "meaning": "menjadi mendung/berembun"
+      }
+    ],
+    "example": {
+      "jp": "午後[ごご]から空[そら]が曇[くも]って、暗[くら]くなりました。",
+      "romaji": "Gogo kara sora ga kumotte, kuraku narimashita.",
+      "meaning": "Sejak siang langit mendung dan menjadi gelap."
+    }
+  },
+  {
+    "id": "kanji-n4-029",
+    "kanji": "暑",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "panas (cuaca)",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "あつ.い"
+    ],
+    "romaji": "atsui / sho",
+    "strokes": 12,
+    "mnemonic": "Matahari (日) menyinari orang (者) terus-menerus hingga terasa sangat panas.",
+    "jukugo": [
+      {
+        "word": "暑い",
+        "reading": "あつい",
+        "romaji": "atsui",
+        "meaning": "panas (cuaca)"
+      },
+      {
+        "word": "猛暑",
+        "reading": "もうしょ",
+        "romaji": "mousho",
+        "meaning": "panas menyengat"
+      },
+      {
+        "word": "暑さ",
+        "reading": "あつさ",
+        "romaji": "atsusa",
+        "meaning": "rasa panas"
+      }
+    ],
+    "example": {
+      "jp": "部屋[へや]の中[なか]が暑[あつ]いので、エアコンをつけましょう。",
+      "romaji": "Heya no naka ga atsui node, eakon o tsukemashou.",
+      "meaning": "Karena di dalam kamar panas, mari nyalakan AC."
+    }
+  },
+  {
+    "id": "kanji-n4-030",
+    "kanji": "寒",
+    "level": "N4",
+    "category": "Alam & Cuaca",
+    "lessonNumber": 29,
+    "meaning": "dingin (cuaca)",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "さむ.い"
+    ],
+    "romaji": "samui / kan",
+    "strokes": 12,
+    "mnemonic": "Di dalam atap rumah (宀) penuh jerami penahan angin dan es (冫) di bawahnya saat cuaca dingin.",
+    "jukugo": [
+      {
+        "word": "寒い",
+        "reading": "さむい",
+        "romaji": "samui",
+        "meaning": "dingin (cuaca)"
+      },
+      {
+        "word": "寒気",
+        "reading": "さむけ",
+        "romaji": "samuke",
+        "meaning": "rasa menggigil"
+      },
+      {
+        "word": "防寒",
+        "reading": "ぼうかん",
+        "romaji": "boukan",
+        "meaning": "perlindungan dari dingin"
+      }
+    ],
+    "example": {
+      "jp": "外[そと]は寒[さむ]いですから、厚[あつ]い服[ふく]を着[き]てください。",
+      "romaji": "Soto wa samui desu kara, atsui fuku o kite kudasai.",
+      "meaning": "Karena di luar dingin, silakan pakai baju tebal."
+    }
+  },
+  {
+    "id": "kanji-n4-031",
+    "kanji": "家",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "rumah; keluarga",
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "いえ",
+      "や"
+    ],
+    "romaji": "ie / ka",
+    "strokes": 10,
+    "mnemonic": "Dahulu babi peliharaan (豕) dipelihara di bawah atap (宀) sebagai tanda sebuah rumah tangga.",
+    "jukugo": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "romaji": "kazoku",
+        "meaning": "keluarga"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "romaji": "yachin",
+        "meaning": "uang sewa rumah"
+      },
+      {
+        "word": "作家",
+        "reading": "さっか",
+        "romaji": "sakka",
+        "meaning": "penulis; pengarang"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]の家[いえ]は駅[えき]から歩[ある]いて十分[じゅっぷん]です。",
+      "romaji": "Watashi no ie wa eki kara aruite juppun desu.",
+      "meaning": "Rumah saya berjarak sepuluh menit jalan kaki dari stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-032",
+    "kanji": "室",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "ruangan",
+    "onyomi": [
+      "シツ"
+    ],
+    "kunyomi": [
+      "むろ"
+    ],
+    "romaji": "shitsu / muro",
+    "strokes": 9,
+    "mnemonic": "Tempat di bawah atap (宀) tempat orang sampai (至) dan berdiam adalah ruangan.",
+    "jukugo": [
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "romaji": "kyoushitsu",
+        "meaning": "ruang kelas"
+      },
+      {
+        "word": "会議室",
+        "reading": "かいぎしつ",
+        "romaji": "kaigishitsu",
+        "meaning": "ruang rapat"
+      },
+      {
+        "word": "研究室",
+        "reading": "けんきゅうしつ",
+        "romaji": "kenkyuushitsu",
+        "meaning": "ruang riset"
+      }
+    ],
+    "example": {
+      "jp": "会議室[かいぎしつ]はあの建物[たてもの]の三階[さんがい]にあります。",
+      "romaji": "Kaigishitsu wa ano tatemono no sangai ni arimasu.",
+      "meaning": "Ruang rapat berada di lantai tiga gedung itu."
+    }
+  },
+  {
+    "id": "kanji-n4-033",
+    "kanji": "屋",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "toko; atap; kamar",
+    "onyomi": [
+      "オク"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "romaji": "ya / oku",
+    "strokes": 9,
+    "mnemonic": "Di bawah penutup/bangunan (尸), barang-barang datang (至) untuk dijual di toko.",
+    "jukugo": [
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "romaji": "heya",
+        "meaning": "kamar"
+      },
+      {
+        "word": "本屋",
+        "reading": "ほんや",
+        "romaji": "hon'ya",
+        "meaning": "toko buku"
+      },
+      {
+        "word": "屋上",
+        "reading": "おくじょう",
+        "romaji": "okujou",
+        "meaning": "atap gedung"
+      }
+    ],
+    "example": {
+      "jp": "駅[えき]の前[まえ]の本屋[ほんや]で日本語[にほんご]の辞書[じしょ]を買[か]いました。",
+      "romaji": "Eki no mae no hon'ya de nihongo no jisho o kaimashita.",
+      "meaning": "Saya membeli kamus bahasa Jepang di toko buku depan stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-034",
+    "kanji": "堂",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "aula; ruang besar",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [],
+    "romaji": "dou",
+    "strokes": 11,
+    "mnemonic": "Bangunan tinggi dan terang (尚 + 冖 + 口) berdiri di atas tanah (土) disebut aula.",
+    "jukugo": [
+      {
+        "word": "食堂",
+        "reading": "しょくどう",
+        "romaji": "shokudou",
+        "meaning": "kantin; ruang makan"
+      },
+      {
+        "word": "講堂",
+        "reading": "こうどう",
+        "romaji": "koudou",
+        "meaning": "auditorium"
+      },
+      {
+        "word": "教会堂",
+        "reading": "きょうかいどう",
+        "romaji": "kyoukaidou",
+        "meaning": "gedung gereja"
+      }
+    ],
+    "example": {
+      "jp": "大学[だいがく]の食堂[しょくどう]は安[やす]くておいしくて人気[にんき]があります。",
+      "romaji": "Daigaku no shokudou wa yasukute oishikute ninki ga arimasu.",
+      "meaning": "Kantin universitas murah, enak, dan populer."
+    }
+  },
+  {
+    "id": "kanji-n4-035",
+    "kanji": "庭",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "halaman; taman rumah",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "にわ"
+    ],
+    "romaji": "niwa / tei",
+    "strokes": 10,
+    "mnemonic": "Lahan di samping rumah (广) yang terbentang rapi seperti istana (廷) menjadi taman rumah.",
+    "jukugo": [
+      {
+        "word": "庭",
+        "reading": "にわ",
+        "romaji": "niwa",
+        "meaning": "halaman; taman"
+      },
+      {
+        "word": "家庭",
+        "reading": "かてい",
+        "romaji": "katei",
+        "meaning": "rumah tangga; keluarga"
+      },
+      {
+        "word": "校庭",
+        "reading": "こうてい",
+        "romaji": "koutei",
+        "meaning": "halaman sekolah"
+      }
+    ],
+    "example": {
+      "jp": "父[ちち]は日曜日[にちようび]に庭[にわ]で花[はな]に水[みず]をやります。",
+      "romaji": "Chichi wa nichiyoubi ni niwa de hana ni mizu o yarimasu.",
+      "meaning": "Ayah menyiram bunga di halaman pada hari Minggu."
+    }
+  },
+  {
+    "id": "kanji-n4-036",
+    "kanji": "館",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "gedung publik",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "やかた"
+    ],
+    "romaji": "kan",
+    "strokes": 16,
+    "mnemonic": "Tempat makan/singgah (飠) resmi milik pemerintah (官) menjadi gedung umum.",
+    "jukugo": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "romaji": "toshokan",
+        "meaning": "perpustakaan"
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "romaji": "eigakan",
+        "meaning": "bioskop"
+      },
+      {
+        "word": "旅館",
+        "reading": "りょかん",
+        "romaji": "ryokan",
+        "meaning": "penginapan tradisional Jepang"
+      }
+    ],
+    "example": {
+      "jp": "週末[しゅうまつ]は図書館[としょかん]で本[ほん]を借[か]りて読[よ]みます。",
+      "romaji": "Shuumatsu wa toshokan de hon o karite yomimasu.",
+      "meaning": "Akhir pekan saya meminjam dan membaca buku di perpustakaan."
+    }
+  },
+  {
+    "id": "kanji-n4-037",
+    "kanji": "場",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "tempat; lokasi",
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "ば"
+    ],
+    "romaji": "ba / jou",
+    "strokes": 12,
+    "mnemonic": "Tanah (土) datar tempat sinar matahari (昜) jatuh terbuka menjadi sebuah tempat.",
+    "jukugo": [
+      {
+        "word": "場所",
+        "reading": "ばしょ",
+        "romaji": "basho",
+        "meaning": "tempat; lokasi"
+      },
+      {
+        "word": "工場",
+        "reading": "こうじょう",
+        "romaji": "koujou",
+        "meaning": "pabrik"
+      },
+      {
+        "word": "駐車場",
+        "reading": "ちゅうしゃじょう",
+        "romaji": "chuushajou",
+        "meaning": "tempat parkir"
+      }
+    ],
+    "example": {
+      "jp": "約束[やくそく]の場所[ばしょ]を地図[ちず]で確認[かくにん]しました。",
+      "romaji": "Yakusoku no basho o chizu de kakunin shimashita.",
+      "meaning": "Saya memeriksa tempat janjian di peta."
+    }
+  },
+  {
+    "id": "kanji-n4-038",
+    "kanji": "所",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 30,
+    "meaning": "tempat; bagian",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "ところ"
+    ],
+    "romaji": "tokoro / sho",
+    "strokes": 8,
+    "mnemonic": "Di depan pintu (戸) dengan kapak (斤) menebang kayu menandai sebuah lokasi kerja.",
+    "jukugo": [
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "romaji": "juusho",
+        "meaning": "alamat"
+      },
+      {
+        "word": "台所",
+        "reading": "だいどころ",
+        "romaji": "daidokoro",
+        "meaning": "dapur"
+      },
+      {
+        "word": "近所",
+        "reading": "きんじょ",
+        "romaji": "kinjo",
+        "meaning": "lingkungan sekitar"
+      }
+    ],
+    "example": {
+      "jp": "この紙[かみ]にお名前[なまえ]と住所[じゅうしょ]を書[か]いてください。",
+      "romaji": "Kono kami ni onamae to juusho o kaite kudasai.",
+      "meaning": "Tolong tulis nama dan alamat Anda di kertas ini."
+    }
+  },
+  {
+    "id": "kanji-n4-039",
+    "kanji": "寺",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "kuil Buddha",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "てら"
+    ],
+    "romaji": "tera / ji",
+    "strokes": 6,
+    "mnemonic": "Tangan terukur (寸) menjaga tanah suci (土) tempat berdirinya kuil Buddha.",
+    "jukugo": [
+      {
+        "word": "お寺",
+        "reading": "おてら",
+        "romaji": "otera",
+        "meaning": "kuil Buddha"
+      },
+      {
+        "word": "寺院",
+        "reading": "じいん",
+        "romaji": "jiin",
+        "meaning": "bangunan kuil"
+      },
+      {
+        "word": "寺社",
+        "reading": "じしゃ",
+        "romaji": "jisha",
+        "meaning": "kuil Buddha dan Shinto"
+      }
+    ],
+    "example": {
+      "jp": "京都[きょうと]には古[ふる]くて有名[ゆうめい]なお寺[てら]がたくさんあります。",
+      "romaji": "Kyouto ni wa furukute yuumei na otera ga takusan arimasu.",
+      "meaning": "Di Kyoto terdapat banyak kuil Buddha tua yang terkenal."
+    }
+  },
+  {
+    "id": "kanji-n4-040",
+    "kanji": "町",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "kota kecil; distrik",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "まち"
+    ],
+    "romaji": "machi / chou",
+    "strokes": 7,
+    "mnemonic": "Di dekat sawah (田) terdapat petak jalan teratur (丁) yang berkembang menjadi kota.",
+    "jukugo": [
+      {
+        "word": "町",
+        "reading": "まち",
+        "romaji": "machi",
+        "meaning": "kota kecil"
+      },
+      {
+        "word": "下町",
+        "reading": "したまち",
+        "romaji": "shitamachi",
+        "meaning": "kawasan kota tua"
+      },
+      {
+        "word": "市町村",
+        "reading": "しちょうそん",
+        "romaji": "shichouson",
+        "meaning": "kota, kota kecil, dan desa"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]が生[う]まれた町[まち]は静[しず]かで住[す]みやすいです。",
+      "romaji": "Watashi ga umareta machi wa shizuka de sumiyasui desu.",
+      "meaning": "Kota tempat saya lahir tenang dan nyaman untuk ditinggali."
+    }
+  },
+  {
+    "id": "kanji-n4-041",
+    "kanji": "村",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "desa",
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "むら"
+    ],
+    "romaji": "mura / son",
+    "strokes": 7,
+    "mnemonic": "Sekumpulan pohon (木) yang diukur rapi (寸) menjadi wilayah sebuah desa.",
+    "jukugo": [
+      {
+        "word": "村",
+        "reading": "むら",
+        "romaji": "mura",
+        "meaning": "desa"
+      },
+      {
+        "word": "村長",
+        "reading": "そんちょう",
+        "romaji": "sonchou",
+        "meaning": "kepala desa"
+      },
+      {
+        "word": "農村",
+        "reading": "のうそん",
+        "romaji": "nouson",
+        "meaning": "desa pertanian"
+      }
+    ],
+    "example": {
+      "jp": "山[やま]の中[なか]の村[むら]で空気[くうき]のきれいな朝[あさ]を迎[むか]えました。",
+      "romaji": "Yama no naka no mura de kuuki no kirei na asa o mukaemashita.",
+      "meaning": "Di desa pegunungan kami menyambut pagi dengan udara bersih."
+    }
+  },
+  {
+    "id": "kanji-n4-042",
+    "kanji": "国",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "negara",
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くに"
+    ],
+    "romaji": "kuni / koku",
+    "strokes": 8,
+    "mnemonic": "Permata berharga (玉) yang dijaga di dalam batas wilayah (囗) adalah sebuah negara.",
+    "jukugo": [
+      {
+        "word": "外国",
+        "reading": "がいこく",
+        "romaji": "gaikoku",
+        "meaning": "luar negeri"
+      },
+      {
+        "word": "中国",
+        "reading": "ちゅうごく",
+        "romaji": "chuugoku",
+        "meaning": "Tiongkok"
+      },
+      {
+        "word": "国際",
+        "reading": "こくさい",
+        "romaji": "kokusai",
+        "meaning": "internasional"
+      }
+    ],
+    "example": {
+      "jp": "日本[にほん]へ来[く]る前[まえ]に、私[わたし]の国[くに]で英語[えいご]を勉強[べんきょう]しました。",
+      "romaji": "Nihon e kuru mae ni, watashi no kuni de eigo o benkyou shimashita.",
+      "meaning": "Sebelum datang ke Jepang, saya belajar bahasa Inggris di negara saya."
+    }
+  },
+  {
+    "id": "kanji-n4-043",
+    "kanji": "都",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "ibu kota; metropolitan",
+    "onyomi": [
+      "ト",
+      "ツ"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "romaji": "miyako / to",
+    "strokes": 11,
+    "mnemonic": "Orang-orang (者) berkumpul di bukit/wilayah kota (阝) membentuk ibu kota.",
+    "jukugo": [
+      {
+        "word": "東京都",
+        "reading": "とうきょうと",
+        "romaji": "toukyouto",
+        "meaning": "Tokyo (metropolitan)"
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "romaji": "tsugou",
+        "meaning": "kondisi; kecocokan jadwal"
+      },
+      {
+        "word": "都会",
+        "reading": "とかい",
+        "romaji": "tokai",
+        "meaning": "kota besar"
+      }
+    ],
+    "example": {
+      "jp": "明日[あした]の都合[つごう]が悪[わる]ければ、来週[らいしゅう]にしましょう。",
+      "romaji": "Ashita no tsugou ga warukereba, raishuu ni shimashou.",
+      "meaning": "Jika besok jadwalnya tidak cocok, mari kita jadwalkan minggu depan."
+    }
+  },
+  {
+    "id": "kanji-n4-044",
+    "kanji": "県",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "prefektur; provinsi",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [],
+    "romaji": "ken",
+    "strokes": 9,
+    "mnemonic": "Mata (目) mengawasi wilayah kecil (小) yang dibatasi garis untuk mengelola prefektur.",
+    "jukugo": [
+      {
+        "word": "県庁",
+        "reading": "けんちょう",
+        "romaji": "kenchou",
+        "meaning": "kantor prefektur"
+      },
+      {
+        "word": "神奈川県",
+        "reading": "かながわけん",
+        "romaji": "kanagawaken",
+        "meaning": "Prefektur Kanagawa"
+      },
+      {
+        "word": "他県",
+        "reading": "たけん",
+        "romaji": "taken",
+        "meaning": "prefektur lain"
+      }
+    ],
+    "example": {
+      "jp": "友達[ともだち]は大阪[おおさか]の近[ちか]くの県[けん]に住[す]んでいます。",
+      "romaji": "Tomodachi wa Oosaka no chikaku no ken ni sunde imasu.",
+      "meaning": "Teman saya tinggal di prefektur dekat Osaka."
+    }
+  },
+  {
+    "id": "kanji-n4-045",
+    "kanji": "市",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "kota; pasar",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "いち"
+    ],
+    "romaji": "ichi / shi",
+    "strokes": 5,
+    "mnemonic": "Kain tenda (巾) di bawah atap pasar (亠) tempat berjualan dan tumbuhnya sebuah kota.",
+    "jukugo": [
+      {
+        "word": "市役所",
+        "reading": "しやくしょ",
+        "romaji": "shiyakusho",
+        "meaning": "balai kota"
+      },
+      {
+        "word": "市場",
+        "reading": "いちば",
+        "romaji": "ichiba",
+        "meaning": "pasar"
+      },
+      {
+        "word": "市民",
+        "reading": "しみん",
+        "romaji": "shimin",
+        "meaning": "warga kota"
+      }
+    ],
+    "example": {
+      "jp": "市役所[しやくしょ]は駅[えき]から東[ひがし]へ五分[ごふん]歩[ある]いた所[ところ]です。",
+      "romaji": "Shiyakusho wa eki kara higashi e gofun aruita tokoro desu.",
+      "meaning": "Balai kota ada di tempat berjarak lima menit jalan kaki ke timur dari stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-046",
+    "kanji": "京",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 31,
+    "meaning": "ibu kota",
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "romaji": "kyou / kei",
+    "strokes": 8,
+    "mnemonic": "Menara gerbang tinggi dengan atap (亠), jendela (口), dan pilar (小) ciri khas ibu kota.",
+    "jukugo": [
+      {
+        "word": "東京",
+        "reading": "とうきょう",
+        "romaji": "toukyou",
+        "meaning": "Tokyo"
+      },
+      {
+        "word": "京都",
+        "reading": "きょうと",
+        "romaji": "kyouto",
+        "meaning": "Kyoto"
+      },
+      {
+        "word": "上京",
+        "reading": "じょうきょう",
+        "romaji": "joukyou",
+        "meaning": "pergi merantau ke ibu kota"
+      }
+    ],
+    "example": {
+      "jp": "東京[とうきょう]から京都[きょうと]まで新幹線[しんかんせん]で二時間[にじかん]ほどです。",
+      "romaji": "Toukyou kara Kyouto made shinkansen de nijikan hodo desu.",
+      "meaning": "Dari Tokyo ke Kyoto sekitar dua jam naik shinkansen."
+    }
+  },
+  {
+    "id": "kanji-n4-047",
+    "kanji": "番",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "nomor; giliran",
+    "onyomi": [
+      "バン"
+    ],
+    "kunyomi": [],
+    "romaji": "ban",
+    "strokes": 12,
+    "mnemonic": "Jejak telapak binatang (釆) di sawah (田) dihitung berurutan sebagai nomor giliran.",
+    "jukugo": [
+      {
+        "word": "番号",
+        "reading": "ばんごう",
+        "romaji": "bangou",
+        "meaning": "nomor"
+      },
+      {
+        "word": "一番",
+        "reading": "いちばん",
+        "romaji": "ichiban",
+        "meaning": "nomor satu; paling"
+      },
+      {
+        "word": "番組",
+        "reading": "ばんぐみ",
+        "romaji": "bangumi",
+        "meaning": "acara TV/radio"
+      }
+    ],
+    "example": {
+      "jp": "電話番号[でんわばんごう]を忘[わす]れないようにメモしてください。",
+      "romaji": "Denwa bangou o wasurenai you ni memo shite kudasai.",
+      "meaning": "Tolong catat nomor teleponnya agar tidak lupa."
+    }
+  },
+  {
+    "id": "kanji-n4-048",
+    "kanji": "階",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "lantai (gedung)",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [],
+    "romaji": "kai",
+    "strokes": 12,
+    "mnemonic": "Bukit berundak (阝) yang semua tingkatannya (皆) tersusun rapi menjadi lantai gedung.",
+    "jukugo": [
+      {
+        "word": "階段",
+        "reading": "かいだん",
+        "romaji": "kaidan",
+        "meaning": "tangga"
+      },
+      {
+        "word": "二階",
+        "reading": "にかい",
+        "romaji": "nikai",
+        "meaning": "lantai dua"
+      },
+      {
+        "word": "地下一階",
+        "reading": "ちかいっかい",
+        "romaji": "chika ikkai",
+        "meaning": "lantai bawah tanah satu"
+      }
+    ],
+    "example": {
+      "jp": "エレベーターが故障中[こしょうちゅう]なので、階段[かいだん]で上[あ]がりましょう。",
+      "romaji": "Erebeetaa ga koshouchuu nanode, kaidan de agarimashou.",
+      "meaning": "Karena lift sedang rusak, mari naik menggunakan tangga."
+    }
+  },
+  {
+    "id": "kanji-n4-049",
+    "kanji": "図",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "peta; gambar; rencana",
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "はか.る"
+    ],
+    "romaji": "zu / to",
+    "strokes": 7,
+    "mnemonic": "Rencana titik dan garis silang di dalam bingkai kotak (囗) membentuk sebuah peta.",
+    "jukugo": [
+      {
+        "word": "地図",
+        "reading": "ちず",
+        "romaji": "chizu",
+        "meaning": "peta"
+      },
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "romaji": "toshokan",
+        "meaning": "perpustakaan"
+      },
+      {
+        "word": "図書室",
+        "reading": "としょしつ",
+        "romaji": "toshoshitsu",
+        "meaning": "ruang baca/perpustakaan kecil"
+      }
+    ],
+    "example": {
+      "jp": "道[みち]に迷[まよ]わないように、地図[ちず]を見[み]ながら歩[ある]きました。",
+      "romaji": "Michi ni mayowanai you ni, chizu o minagara arukimashita.",
+      "meaning": "Agar tidak tersesat, saya berjalan sambil melihat peta."
+    }
+  },
+  {
+    "id": "kanji-n4-050",
+    "kanji": "旅",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "perjalanan; wisata",
+    "onyomi": [
+      "リョ"
+    ],
+    "kunyomi": [
+      "たび"
+    ],
+    "romaji": "tabi / ryo",
+    "strokes": 10,
+    "mnemonic": "Arah bendera (方) berkibar di atas sekelompok orang yang berjalan pergi melakukan perjalanan.",
+    "jukugo": [
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "romaji": "ryokou",
+        "meaning": "wisata; perjalanan"
+      },
+      {
+        "word": "旅館",
+        "reading": "りょかん",
+        "romaji": "ryokan",
+        "meaning": "penginapan Jepang"
+      },
+      {
+        "word": "一人旅",
+        "reading": "ひとりたび",
+        "romaji": "hitoritabi",
+        "meaning": "perjalanan solo"
+      }
+    ],
+    "example": {
+      "jp": "来月[らいげつ]の休[やす]みに北海道[ほっかいどう]へ旅行[りょこう]に行[い]きます。",
+      "romaji": "Raigetsu no yasumi ni Hokkaidou e ryokou ni ikimasu.",
+      "meaning": "Pada liburan bulan depan saya akan berwisata ke Hokkaido."
+    }
+  },
+  {
+    "id": "kanji-n4-051",
+    "kanji": "乗",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "naik (kendaraan)",
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "の.る",
+      "の.せる"
+    ],
+    "romaji": "noru / jou",
+    "strokes": 9,
+    "mnemonic": "Seseorang memanjat tinggi di atas cabang pohon (木) seperti sedang naik kendaraan.",
+    "jukugo": [
+      {
+        "word": "乗る",
+        "reading": "のる",
+        "romaji": "noru",
+        "meaning": "naik kendaraan"
+      },
+      {
+        "word": "乗り場",
+        "reading": "のりば",
+        "romaji": "noriba",
+        "meaning": "tempat naik (halte/peron)"
+      },
+      {
+        "word": "乗車券",
+        "reading": "じょうしゃけん",
+        "romaji": "joushaken",
+        "meaning": "tiket naik kereta/bus"
+      }
+    ],
+    "example": {
+      "jp": "空港[くうこう]行[ゆ]きのバス乗[の]り場[ば]は南口[みなみぐち]にあります。",
+      "romaji": "Kuukou yuki no basu noriba wa minamiguchi ni arimasu.",
+      "meaning": "Halte bus menuju bandara ada di pintu selatan."
+    }
+  },
+  {
+    "id": "kanji-n4-052",
+    "kanji": "発",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "berangkat; memancarkan",
+    "onyomi": [
+      "ハツ",
+      "ホツ"
+    ],
+    "kunyomi": [],
+    "romaji": "hatsu / hotsu",
+    "strokes": 9,
+    "mnemonic": "Dua kaki melangkah ke depan (癶) siap meluncur berangkat tepat waktu.",
+    "jukugo": [
+      {
+        "word": "出発",
+        "reading": "しゅっぱつ",
+        "romaji": "shuppatsu",
+        "meaning": "keberangkatan"
+      },
+      {
+        "word": "発音",
+        "reading": "はつおん",
+        "romaji": "hatsuon",
+        "meaning": "pelafalan"
+      },
+      {
+        "word": "発車",
+        "reading": "はっしゃ",
+        "romaji": "hassha",
+        "meaning": "berangkatnya kendaraan"
+      }
+    ],
+    "example": {
+      "jp": "電車[でんしゃ]は十分[じゅっぷん]後[ご]に出発[しゅっぱつ]します。",
+      "romaji": "Densha wa juppun go ni shuppatsu shimasu.",
+      "meaning": "Kereta akan berangkat sepuluh menit lagi."
+    }
+  },
+  {
+    "id": "kanji-n4-053",
+    "kanji": "着",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "tiba; mengenakan",
+    "onyomi": [
+      "チャク"
+    ],
+    "kunyomi": [
+      "き.る",
+      "つ.く"
+    ],
+    "romaji": "tsuku / kiru / chaku",
+    "strokes": 12,
+    "mnemonic": "Lembut seperti bulu domba (羊) yang tampak di mata (目) dipakai di badan atau tiba di tujuan.",
+    "jukugo": [
+      {
+        "word": "到着",
+        "reading": "とうちゃく",
+        "romaji": "touchaku",
+        "meaning": "kedatangan"
+      },
+      {
+        "word": "着物",
+        "reading": "きもの",
+        "romaji": "kimono",
+        "meaning": "kimono"
+      },
+      {
+        "word": "上着",
+        "reading": "うわぎ",
+        "romaji": "uwagi",
+        "meaning": "jaket; atasan luar"
+      }
+    ],
+    "example": {
+      "jp": "ホテルに着[つ]いたら、すぐ電話[でんわ]してくださいね。",
+      "romaji": "Hoteru ni tsuitara, sugu denwa shite kudasai ne.",
+      "meaning": "Kalau sudah tiba di hotel, segera telepon ya."
+    }
+  },
+  {
+    "id": "kanji-n4-054",
+    "kanji": "帰",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 32,
+    "meaning": "pulang; kembali",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "かえ.る",
+      "かえ.す"
+    ],
+    "romaji": "kaeru / ki",
+    "strokes": 10,
+    "mnemonic": "Membawa sapu pembersih (彐) dan kain (巾) pulang merapikan rumah.",
+    "jukugo": [
+      {
+        "word": "帰国",
+        "reading": "きこく",
+        "romaji": "kikoku",
+        "meaning": "pulang ke negara asal"
+      },
+      {
+        "word": "日帰り",
+        "reading": "ひがえり",
+        "romaji": "higaeri",
+        "meaning": "perjalanan pulang hari"
+      },
+      {
+        "word": "帰り道",
+        "reading": "かえりみち",
+        "romaji": "kaerimichi",
+        "meaning": "jalan pulang"
+      }
+    ],
+    "example": {
+      "jp": "今日[きょう]は早[はや]く家[いえ]に帰[かえ]って休[やす]みたいです。",
+      "romaji": "Kyou wa hayaku ie ni kaette yasumitai desu.",
+      "meaning": "Hari ini saya ingin pulang cepat ke rumah dan beristirahat."
+    }
+  },
+  {
+    "id": "kanji-n4-055",
+    "kanji": "通",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 33,
+    "meaning": "melewati; pulang-pergi",
+    "onyomi": [
+      "ツウ",
+      "ツ"
+    ],
+    "kunyomi": [
+      "とお.る",
+      "かよ.う"
+    ],
+    "romaji": "tooru / kayou / tsuu",
+    "strokes": 10,
+    "mnemonic": "Jalan (辶) yang bisa digunakan (用) setiap hari untuk berlalu-lalang dan pulang-pergi.",
+    "jukugo": [
+      {
+        "word": "交通",
+        "reading": "こうつう",
+        "romaji": "koutsuu",
+        "meaning": "lalu lintas"
+      },
+      {
+        "word": "普通",
+        "reading": "ふつう",
+        "romaji": "futsuu",
+        "meaning": "biasa; lokal (kereta)"
+      },
+      {
+        "word": "通う",
+        "reading": "かよう",
+        "romaji": "kayou",
+        "meaning": "pulang-pergi rutin"
+      }
+    ],
+    "example": {
+      "jp": "毎日[まいにち]自転車[じてんしゃ]で学校[がっこう]に通[かよ]っています。",
+      "romaji": "Mainichi jitensha de gakkou ni kayotte imasu.",
+      "meaning": "Setiap hari saya pergi-pulang ke sekolah naik sepeda."
+    }
+  },
+  {
+    "id": "kanji-n4-056",
+    "kanji": "歩",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 33,
+    "meaning": "berjalan kaki",
+    "onyomi": [
+      "ホ",
+      "ブ"
+    ],
+    "kunyomi": [
+      "ある.く",
+      "あゆ.む"
+    ],
+    "romaji": "aruku / ho",
+    "strokes": 8,
+    "mnemonic": "Melangkah sedikit (少) lalu berhenti (止) berulang-ulang adalah berjalan kaki.",
+    "jukugo": [
+      {
+        "word": "散歩",
+        "reading": "さんぽ",
+        "romaji": "sanpo",
+        "meaning": "jalan-jalan santai"
+      },
+      {
+        "word": "歩道",
+        "reading": "ほどう",
+        "romaji": "hodou",
+        "meaning": "trotoar"
+      },
+      {
+        "word": "徒歩",
+        "reading": "とほ",
+        "romaji": "toho",
+        "meaning": "berjalan kaki"
+      }
+    ],
+    "example": {
+      "jp": "天気[てんき]がいいので、公園[こうえん]を散歩[さんぽ]しましょう。",
+      "romaji": "Tenki ga ii node, kouen o sanpo shimashou.",
+      "meaning": "Karena cuacanya bagus, mari jalan-jalan santai di taman."
+    }
+  },
+  {
+    "id": "kanji-n4-057",
+    "kanji": "走",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 33,
+    "meaning": "berlari",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はし.る"
+    ],
+    "romaji": "hashiru / sou",
+    "strokes": 7,
+    "mnemonic": "Orang mengayunkan lengan di atas tanah (土) sambil menjejakkan kaki cepat-cepat untuk berlari.",
+    "jukugo": [
+      {
+        "word": "走る",
+        "reading": "はしる",
+        "romaji": "hashiru",
+        "meaning": "berlari"
+      },
+      {
+        "word": "競走",
+        "reading": "きょうそう",
+        "romaji": "kyousou",
+        "meaning": "lomba lari"
+      },
+      {
+        "word": "走行",
+        "reading": "そうこう",
+        "romaji": "soukou",
+        "meaning": "melaju (kendaraan)"
+      }
+    ],
+    "example": {
+      "jp": "バスに遅[おく]れそうだったので、駅[えき]まで走[はし]りました。",
+      "romaji": "Basu ni okuresou datta node, eki made hashirimashita.",
+      "meaning": "Karena hampir ketinggalan bus, saya berlari sampai stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-058",
+    "kanji": "止",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 33,
+    "meaning": "berhenti; menghentikan",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "と.まる",
+      "と.める",
+      "や.める"
+    ],
+    "romaji": "tomaru / yameru / shi",
+    "strokes": 4,
+    "mnemonic": "Bentuk telapak kaki yang menancap mantap di tanah tanda berhenti.",
+    "jukugo": [
+      {
+        "word": "中止",
+        "reading": "ちゅうし",
+        "romaji": "chuushi",
+        "meaning": "pembatalan; penghentian"
+      },
+      {
+        "word": "禁止",
+        "reading": "きんし",
+        "romaji": "kinshi",
+        "meaning": "larangan"
+      },
+      {
+        "word": "止まる",
+        "reading": "とまる",
+        "romaji": "tomaru",
+        "meaning": "berhenti"
+      }
+    ],
+    "example": {
+      "jp": "雨[あめ]が強[つよ]くなったので、試合[しあい]は中止[ちゅうし]になりました。",
+      "romaji": "Ame ga tsuyoku natta node, shiai wa chuushi ni narimashita.",
+      "meaning": "Karena hujan semakin deras, pertandingan dibatalkan."
+    }
+  },
+  {
+    "id": "kanji-n4-059",
+    "kanji": "運",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 33,
+    "meaning": "mengangkut; nasib",
+    "onyomi": [
+      "ウン"
+    ],
+    "kunyomi": [
+      "はこ.ぶ"
+    ],
+    "romaji": "hakobu / un",
+    "strokes": 12,
+    "mnemonic": "Kendaraan militer (軍) bergerak di atas jalan (辶) untuk mengangkut barang.",
+    "jukugo": [
+      {
+        "word": "運転",
+        "reading": "うんてん",
+        "romaji": "unten",
+        "meaning": "menyetir"
+      },
+      {
+        "word": "運動",
+        "reading": "うんどう",
+        "romaji": "undou",
+        "meaning": "olahraga; gerak badan"
+      },
+      {
+        "word": "運ぶ",
+        "reading": "はこぶ",
+        "romaji": "hakobu",
+        "meaning": "membawa; mengangkut"
+      }
+    ],
+    "example": {
+      "jp": "重[おも]い荷物[にもつ]を二階[にかい]へ運[はこ]ぶのを手伝[てつだ]ってください。",
+      "romaji": "Omoi nimotsu o nikai e hakobu no o tetsudatte kudasai.",
+      "meaning": "Tolong bantu saya mengangkut barang berat ke lantai dua."
+    }
+  },
+  {
+    "id": "kanji-n4-060",
+    "kanji": "転",
+    "level": "N4",
+    "category": "Tempat & Transportasi",
+    "lessonNumber": 33,
+    "meaning": "berputar; berguling",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "ころ.がる",
+      "ころ.ぶ"
+    ],
+    "romaji": "korobu / ten",
+    "strokes": 11,
+    "mnemonic": "Roda kereta (車) berputar mengikuti pusaran awan (云).",
+    "jukugo": [
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "romaji": "jitensha",
+        "meaning": "sepeda"
+      },
+      {
+        "word": "運転手",
+        "reading": "うんてんしゅ",
+        "romaji": "untenshu",
+        "meaning": "sopir"
+      },
+      {
+        "word": "回転",
+        "reading": "かいてん",
+        "romaji": "kaiten",
+        "meaning": "putaran; berputar"
+      }
+    ],
+    "example": {
+      "jp": "道[みち]がすべりやすいから、自転車[じてんしゃ]で転[ころ]ばないように気[き]をつけてください。",
+      "romaji": "Michi ga suberiyasui kara, jitensha de korobanai you ni ki o tsukete kudasai.",
+      "meaning": "Karena jalanan licin, hati-hati jangan sampai jatuh dari sepeda."
+    }
+  },
+  {
+    "id": "kanji-n4-061",
+    "kanji": "親",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "orang tua; akrab",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "おや",
+      "した.しい"
+    ],
+    "romaji": "oya / shin",
+    "strokes": 16,
+    "mnemonic": "Orang tua berdiri (立) di samping pohon (木) sambil terus mengawasi/melihat (見) anaknya.",
+    "jukugo": [
+      {
+        "word": "両親",
+        "reading": "りょうしん",
+        "romaji": "ryoushin",
+        "meaning": "kedua orang tua"
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "romaji": "shinsetsu",
+        "meaning": "ramah; baik hati"
+      },
+      {
+        "word": "親友",
+        "reading": "しんゆう",
+        "romaji": "shin'yuu",
+        "meaning": "sahabat karib"
+      }
+    ],
+    "example": {
+      "jp": "日本[にほん]の人[ひと]はみんな親切[しんせつ]で、とても助[たす]かりました。",
+      "romaji": "Nihon no hito wa minna shinsetsu de, totemo tasukarimashita.",
+      "meaning": "Orang Jepang semuanya ramah sehingga saya sangat terbantu."
+    }
+  },
+  {
+    "id": "kanji-n4-062",
+    "kanji": "兄",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "kakak laki-laki",
+    "onyomi": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "あに"
+    ],
+    "romaji": "ani / kyou",
+    "strokes": 5,
+    "mnemonic": "Seseorang dengan kaki panjang (儿) dan mulut (口) besar suka menasihati sebagai kakak laki-laki.",
+    "jukugo": [
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "romaji": "kyoudai",
+        "meaning": "saudara kandung"
+      },
+      {
+        "word": "お兄さん",
+        "reading": "おにいさん",
+        "romaji": "oniisan",
+        "meaning": "kakak laki-laki (orang lain)"
+      },
+      {
+        "word": "長兄",
+        "reading": "ちょうけい",
+        "romaji": "choukei",
+        "meaning": "kakak sulung laki-laki"
+      }
+    ],
+    "example": {
+      "jp": "兄[あに]は東京[とうきょう]の会社[かいしゃ]で働[はたら]いています。",
+      "romaji": "Ani wa Toukyou no kaisha de hataraite imasu.",
+      "meaning": "Kakak laki-laki saya bekerja di perusahaan di Tokyo."
+    }
+  },
+  {
+    "id": "kanji-n4-063",
+    "kanji": "弟",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "adik laki-laki",
+    "onyomi": [
+      "テイ",
+      "ダイ",
+      "デ"
+    ],
+    "kunyomi": [
+      "おとうと"
+    ],
+    "romaji": "otouto / tei",
+    "strokes": 7,
+    "mnemonic": "Tali terikat melingkar bertingkat seperti adik laki-laki yang menyusul urutan di belakang kakak.",
+    "jukugo": [
+      {
+        "word": "弟",
+        "reading": "おとうと",
+        "romaji": "otouto",
+        "meaning": "adik laki-laki"
+      },
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "romaji": "kyoudai",
+        "meaning": "saudara kandung"
+      },
+      {
+        "word": "弟子",
+        "reading": "でし",
+        "romaji": "deshi",
+        "meaning": "murid; magang"
+      }
+    ],
+    "example": {
+      "jp": "弟[おとうと]は高校生[こうこうせい]で、野球[やきゅう]が好[す]きです。",
+      "romaji": "Otouto wa koukousei de, yakyuu ga suki desu.",
+      "meaning": "Adik laki-laki saya siswa SMA dan suka bisbol."
+    }
+  },
+  {
+    "id": "kanji-n4-064",
+    "kanji": "姉",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "kakak perempuan",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "あね"
+    ],
+    "romaji": "ane / shi",
+    "strokes": 8,
+    "mnemonic": "Seorang perempuan (女) yang sudah boleh pergi ke kota/pasar (市) sendiri adalah kakak perempuan.",
+    "jukugo": [
+      {
+        "word": "姉妹",
+        "reading": "しまい",
+        "romaji": "shimai",
+        "meaning": "saudari perempuan"
+      },
+      {
+        "word": "お姉さん",
+        "reading": "おねえさん",
+        "romaji": "oneesan",
+        "meaning": "kakak perempuan (orang lain)"
+      },
+      {
+        "word": "姉",
+        "reading": "あね",
+        "romaji": "ane",
+        "meaning": "kakak perempuan saya"
+      }
+    ],
+    "example": {
+      "jp": "姉[あね]は大学[だいがく]で外国語[がいこくご]を教[おし]えています。",
+      "romaji": "Ane wa daigaku de gaikokugo o oshiete imasu.",
+      "meaning": "Kakak perempuan saya mengajar bahasa asing di universitas."
+    }
+  },
+  {
+    "id": "kanji-n4-065",
+    "kanji": "妹",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "adik perempuan",
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "いもうと"
+    ],
+    "romaji": "imouto / mai",
+    "strokes": 8,
+    "mnemonic": "Perempuan (女) yang belum (未) tumbuh dewasa penuh adalah adik perempuan.",
+    "jukugo": [
+      {
+        "word": "妹",
+        "reading": "いもうと",
+        "romaji": "imouto",
+        "meaning": "adik perempuan"
+      },
+      {
+        "word": "姉妹",
+        "reading": "しまい",
+        "romaji": "shimai",
+        "meaning": "saudari perempuan"
+      },
+      {
+        "word": "姉妹校",
+        "reading": "しまいこう",
+        "romaji": "shimaikou",
+        "meaning": "sekolah kembar/mitra"
+      }
+    ],
+    "example": {
+      "jp": "妹[いもうと]の誕生日[たんじょうび]に小[ちい]さい時計[とけい]を買[か]ってあげました。",
+      "romaji": "Imouto no tanjoubi ni chiisai tokei o katte agemashita.",
+      "meaning": "Saya membelikan jam tangan kecil untuk ulang tahun adik perempuan."
+    }
+  },
+  {
+    "id": "kanji-n4-066",
+    "kanji": "族",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "keluarga; suku",
+    "onyomi": [
+      "ゾク"
+    ],
+    "kunyomi": [],
+    "romaji": "zoku",
+    "strokes": 11,
+    "mnemonic": "Sekelompok orang berkumpul di bawah panji (方) sambil membawa anak panah (矢) membentuk klan keluarga.",
+    "jukugo": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "romaji": "kazoku",
+        "meaning": "keluarga"
+      },
+      {
+        "word": "水族館",
+        "reading": "すいぞくかん",
+        "romaji": "suizokukan",
+        "meaning": "akuarium besar"
+      },
+      {
+        "word": "民族",
+        "reading": "みんぞく",
+        "romaji": "minzoku",
+        "meaning": "etnis; suku bangsa"
+      }
+    ],
+    "example": {
+      "jp": "日曜日[にちようび]に家族[かぞく]と水族館[すいぞくかん]へ行[い]きます。",
+      "romaji": "Nichiyoubi ni kazoku to suizokukan e ikimasu.",
+      "meaning": "Pada hari Minggu saya pergi ke akuarium bersama keluarga."
+    }
+  },
+  {
+    "id": "kanji-n4-067",
+    "kanji": "夫",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "suami",
+    "onyomi": [
+      "フ",
+      "フウ"
+    ],
+    "kunyomi": [
+      "おっと"
+    ],
+    "romaji": "otto / fuu",
+    "strokes": 4,
+    "mnemonic": "Orang dewasa/besar (大) dengan pin rambut di atas kepala (一) menandakan seorang suami.",
+    "jukugo": [
+      {
+        "word": "夫婦",
+        "reading": "ふうふ",
+        "romaji": "fuufu",
+        "meaning": "suami istri"
+      },
+      {
+        "word": "夫",
+        "reading": "おっと",
+        "romaji": "otto",
+        "meaning": "suami saya"
+      },
+      {
+        "word": "工夫",
+        "reading": "くふう",
+        "romaji": "kufuu",
+        "meaning": "akal; cara kreatif"
+      }
+    ],
+    "example": {
+      "jp": "夫[おっと]は毎日[まいにち]朝[あさ]早[はや]く会社[かいしゃ]へ出[で]かけます。",
+      "romaji": "Otto wa mainichi asa hayaku kaisha e dekakemasu.",
+      "meaning": "Suami saya setiap hari berangkat pagi-pagi ke kantor."
+    }
+  },
+  {
+    "id": "kanji-n4-068",
+    "kanji": "妻",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 34,
+    "meaning": "istri",
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "つま"
+    ],
+    "romaji": "tsuma / sai",
+    "strokes": 8,
+    "mnemonic": "Perempuan (女) yang terampil memegang sapu/mengurus rumah tangga dilambangkan sebagai istri.",
+    "jukugo": [
+      {
+        "word": "妻",
+        "reading": "つま",
+        "romaji": "tsuma",
+        "meaning": "istri saya"
+      },
+      {
+        "word": "夫妻",
+        "reading": "ふさい",
+        "romaji": "fusai",
+        "meaning": "pasangan suami istri"
+      },
+      {
+        "word": "愛妻",
+        "reading": "あいさい",
+        "romaji": "aisai",
+        "meaning": "istri tercinta"
+      }
+    ],
+    "example": {
+      "jp": "妻[つま]が作[つく]った料理[りょうり]はいつもおいしいです。",
+      "romaji": "Tsuma ga tsukutta ryouri wa itsumo oishii desu.",
+      "meaning": "Masakan yang dibuat istri saya selalu enak."
+    }
+  },
+  {
+    "id": "kanji-n4-069",
+    "kanji": "死",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "mati; meninggal",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "し.ぬ"
+    ],
+    "romaji": "shinu / shi",
+    "strokes": 6,
+    "mnemonic": "Tulang tua (歹) dan seseorang yang terdiam membungkuk (ヒ) melambangkan kematian.",
+    "jukugo": [
+      {
+        "word": "死ぬ",
+        "reading": "しぬ",
+        "romaji": "shinu",
+        "meaning": "meninggal; mati"
+      },
+      {
+        "word": "死亡",
+        "reading": "しぼう",
+        "romaji": "shibou",
+        "meaning": "kematian"
+      },
+      {
+        "word": "必死",
+        "reading": "ひっし",
+        "romaji": "hisshi",
+        "meaning": "mati-matian; sungguh-sungguh"
+      }
+    ],
+    "example": {
+      "jp": "水[みず]をやるのを忘[わす]れたので、花[はな]が死[し]んでしまいました。",
+      "romaji": "Mizu o yaru no o wasureta node, hana ga shinde shimaimashita.",
+      "meaning": "Karena lupa menyiram air, bunganya jadi layu dan mati."
+    }
+  },
+  {
+    "id": "kanji-n4-070",
+    "kanji": "病",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "penyakit; sakit",
+    "onyomi": [
+      "ビョウ",
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "やまい",
+      "や.む"
+    ],
+    "romaji": "byou / yamai",
+    "strokes": 10,
+    "mnemonic": "Orang terbaring di tempat tidur sakit (疒) menghadapi kondisi darurat/api (丙) saat sakit.",
+    "jukugo": [
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "romaji": "byouin",
+        "meaning": "rumah sakit"
+      },
+      {
+        "word": "病気",
+        "reading": "びょうき",
+        "romaji": "byouki",
+        "meaning": "sakit; penyakit"
+      },
+      {
+        "word": "病人",
+        "reading": "びょうにん",
+        "romaji": "byounin",
+        "meaning": "orang sakit; pasien"
+      }
+    ],
+    "example": {
+      "jp": "熱[ねつ]が高[たか]かったので、すぐ病院[びょういん]へ行[い]きました。",
+      "romaji": "Netsu ga takakatta node, sugu byouin e ikimashita.",
+      "meaning": "Karena demamnya tinggi, saya segera pergi ke rumah sakit."
+    }
+  },
+  {
+    "id": "kanji-n4-071",
+    "kanji": "薬",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "obat",
+    "onyomi": [
+      "ヤク"
+    ],
+    "kunyomi": [
+      "くすり"
+    ],
+    "romaji": "kusuri / yaku",
+    "strokes": 16,
+    "mnemonic": "Tanaman herbal (艹) yang membuat badan kembali senang/nyaman (楽) disebut obat.",
+    "jukugo": [
+      {
+        "word": "薬局",
+        "reading": "やっきょく",
+        "romaji": "yakkyoku",
+        "meaning": "apotek"
+      },
+      {
+        "word": "目薬",
+        "reading": "めぐすり",
+        "romaji": "megusuri",
+        "meaning": "obat tetes mata"
+      },
+      {
+        "word": "薬",
+        "reading": "くすり",
+        "romaji": "kusuri",
+        "meaning": "obat"
+      }
+    ],
+    "example": {
+      "jp": "この薬[くすり]は食後[しょくご]に水[みず]で飲[の]んでください。",
+      "romaji": "Kono kusuri wa shokugo ni mizu de nonde kudasai.",
+      "meaning": "Silakan minum obat ini dengan air setelah makan."
+    }
+  },
+  {
+    "id": "kanji-n4-072",
+    "kanji": "医",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "medis; dokter",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "romaji": "i",
+    "strokes": 7,
+    "mnemonic": "Anak panah (矢) disimpan di dalam kotak (匚) menggambarkan alat pengobatan kuno seorang tabib.",
+    "jukugo": [
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "romaji": "isha",
+        "meaning": "dokter"
+      },
+      {
+        "word": "歯医者",
+        "reading": "はいしゃ",
+        "romaji": "haisha",
+        "meaning": "dokter gigi"
+      },
+      {
+        "word": "医学",
+        "reading": "いがく",
+        "romaji": "igaku",
+        "meaning": "ilmu kedokteran"
+      }
+    ],
+    "example": {
+      "jp": "歯[は]が痛[いた]いので、明日[あした]歯医者[はいしゃ]へ予約[よやく]します。",
+      "romaji": "Ha ga itai node, ashita haisha e yoyaku shimasu.",
+      "meaning": "Karena sakit gigi, besok saya membuat janji ke dokter gigi."
+    }
+  },
+  {
+    "id": "kanji-n4-073",
+    "kanji": "者",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "orang (profesi/sifat)",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "romaji": "sha / mono",
+    "strokes": 8,
+    "mnemonic": "Orang tua berpengetahuan (耂) yang bersinar setiap hari (日) merujuk pada seorang pelaku profesi.",
+    "jukugo": [
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "romaji": "isha",
+        "meaning": "dokter"
+      },
+      {
+        "word": "学者",
+        "reading": "がくしゃ",
+        "romaji": "gakusha",
+        "meaning": "ilmuwan; cendekiawan"
+      },
+      {
+        "word": "若者",
+        "reading": "わかもの",
+        "romaji": "wakamono",
+        "meaning": "anak muda"
+      }
+    ],
+    "example": {
+      "jp": "兄[あに]は将来[しょうらい]医者[いしゃ]になりたいと言[い]っています。",
+      "romaji": "Ani wa shourai isha ni naritai to itte imasu.",
+      "meaning": "Kakak laki-laki saya berkata ingin menjadi dokter di masa depan."
+    }
+  },
+  {
+    "id": "kanji-n4-074",
+    "kanji": "員",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "anggota; staf",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [],
+    "romaji": "in",
+    "strokes": 10,
+    "mnemonic": "Orang dengan mulut (口) yang mengurus keuangan/kerang (貝) menjadi pegawai/anggota.",
+    "jukugo": [
+      {
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "romaji": "kaishain",
+        "meaning": "karyawan perusahaan"
+      },
+      {
+        "word": "店員",
+        "reading": "てんいん",
+        "romaji": "ten'in",
+        "meaning": "pelayan toko"
+      },
+      {
+        "word": "銀行員",
+        "reading": "ぎんこういん",
+        "romaji": "ginkouin",
+        "meaning": "pegawai bank"
+      }
+    ],
+    "example": {
+      "jp": "店員[てんいん]さんにこの服[ふく]のサイズを聞[き]きました。",
+      "romaji": "Ten'in-san ni kono fuku no saizu o kikimashita.",
+      "meaning": "Saya bertanya kepada pelayan toko mengenai ukuran baju ini."
+    }
+  },
+  {
+    "id": "kanji-n4-075",
+    "kanji": "客",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "tamu; pelanggan",
+    "onyomi": [
+      "キャク",
+      "カク"
+    ],
+    "kunyomi": [],
+    "romaji": "kyaku",
+    "strokes": 9,
+    "mnemonic": "Setiap orang (各) yang masuk ke bawah atap (宀) toko atau rumah disambut sebagai tamu.",
+    "jukugo": [
+      {
+        "word": "お客様",
+        "reading": "おきゃくさま",
+        "romaji": "okyakusama",
+        "meaning": "pelanggan terhormat"
+      },
+      {
+        "word": "乗客",
+        "reading": "じょうきゃく",
+        "romaji": "joukyaku",
+        "meaning": "penumpang"
+      },
+      {
+        "word": "観光客",
+        "reading": "かんこうきゃく",
+        "romaji": "kankoukyaku",
+        "meaning": "wisatawan"
+      }
+    ],
+    "example": {
+      "jp": "あの人気[にんき]の食堂[しょくどう]はいつもお客[きゃく]さんでいっぱいです。",
+      "romaji": "Ano ninki no shokudou wa itsumo okyakusan de ippai desu.",
+      "meaning": "Kantin populer itu selalu penuh oleh pelanggan."
+    }
+  },
+  {
+    "id": "kanji-n4-076",
+    "kanji": "主",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "utama; pemilik; tuan",
+    "onyomi": [
+      "シュ",
+      "ス"
+    ],
+    "kunyomi": [
+      "ぬし",
+      "おも"
+    ],
+    "romaji": "shu / omo / nushi",
+    "strokes": 5,
+    "mnemonic": "Nyala api kecil (丶) di atas kaki lampu (王) menjadi pusat utama penerangan di rumah.",
+    "jukugo": [
+      {
+        "word": "主人",
+        "reading": "しゅじん",
+        "romaji": "shujin",
+        "meaning": "suami; pemilik"
+      },
+      {
+        "word": "主に",
+        "reading": "おもに",
+        "romaji": "omoni",
+        "meaning": "terutama"
+      },
+      {
+        "word": "主婦",
+        "reading": "しゅふ",
+        "romaji": "shufu",
+        "meaning": "ibu rumah tangga"
+      }
+    ],
+    "example": {
+      "jp": "休[やす]みの日[ひ]は主[おも]に家[いえ]で本[ほん]を読[よ]みます。",
+      "romaji": "Yasumi no hi wa omoni ie de hon o yomimasu.",
+      "meaning": "Pada hari libur saya terutama membaca buku di rumah."
+    }
+  },
+  {
+    "id": "kanji-n4-077",
+    "kanji": "自",
+    "level": "N4",
+    "category": "Orang & Keluarga",
+    "lessonNumber": 35,
+    "meaning": "diri sendiri",
+    "onyomi": [
+      "ジ",
+      "シ"
+    ],
+    "kunyomi": [
+      "みずか.ら"
+    ],
+    "romaji": "ji / mizukara",
+    "strokes": 6,
+    "mnemonic": "Gambar hidung sendiri; di Jepang orang menunjuk hidung saat menyebut diri sendiri.",
+    "jukugo": [
+      {
+        "word": "自分",
+        "reading": "じぶん",
+        "romaji": "jibun",
+        "meaning": "diri sendiri"
+      },
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "romaji": "jitensha",
+        "meaning": "sepeda"
+      },
+      {
+        "word": "自由",
+        "reading": "じゆう",
+        "romaji": "jiyuu",
+        "meaning": "bebas; kebebasan"
+      }
+    ],
+    "example": {
+      "jp": "自分[じぶん]のことは自分[じぶん]でするようにしています。",
+      "romaji": "Jibun no koto wa jibun de suru you ni shite imasu.",
+      "meaning": "Saya berusaha mengurus urusan diri sendiri secara mandiri."
+    }
+  },
+  {
+    "id": "kanji-n4-078",
+    "kanji": "心",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "hati; perasaan",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "こころ"
+    ],
+    "romaji": "kokoro / shin",
+    "strokes": 4,
+    "mnemonic": "Bentuk jantung yang berdetak dengan tiga percikan perasaan di sekelilingnya.",
+    "jukugo": [
+      {
+        "word": "安心",
+        "reading": "あんしん",
+        "romaji": "anshin",
+        "meaning": "lega; tenang"
+      },
+      {
+        "word": "心配",
+        "reading": "しんぱい",
+        "romaji": "shinpai",
+        "meaning": "khawatir"
+      },
+      {
+        "word": "中心",
+        "reading": "ちゅうしん",
+        "romaji": "chuushin",
+        "meaning": "pusat"
+      }
+    ],
+    "example": {
+      "jp": "テストの結果[けっか]を聞[き]いて安心[あんしん]しました。",
+      "romaji": "Tesuto no kekka o kiite anshin shimashita.",
+      "meaning": "Saya merasa lega setelah mendengar hasil tes."
+    }
+  },
+  {
+    "id": "kanji-n4-079",
+    "kanji": "思",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "berpikir; merasa",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "おも.う"
+    ],
+    "romaji": "omou / shi",
+    "strokes": 9,
+    "mnemonic": "Kepala/otak (田) bekerja bersama hati (心) saat seseorang berpikir dan merasa.",
+    "jukugo": [
+      {
+        "word": "思い出す",
+        "reading": "おもいだす",
+        "romaji": "omoidasu",
+        "meaning": "teringat kembali"
+      },
+      {
+        "word": "思い出",
+        "reading": "おもいで",
+        "romaji": "omoide",
+        "meaning": "kenangan"
+      },
+      {
+        "word": "不思議",
+        "reading": "ふしぎ",
+        "romaji": "fushigi",
+        "meaning": "aneh; ajaib"
+      }
+    ],
+    "example": {
+      "jp": "その映画[えいが]はとてもおもしろいと思[おも]います。",
+      "romaji": "Sono eiga wa totemo omoshiroi to omoimasu.",
+      "meaning": "Menurut saya film itu sangat menarik."
+    }
+  },
+  {
+    "id": "kanji-n4-080",
+    "kanji": "考",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "memikirkan; menimbang",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "かんが.える"
+    ],
+    "romaji": "kangaeru / kou",
+    "strokes": 6,
+    "mnemonic": "Orang tua bijaksana (耂) merenung tajam menimbang keputusan.",
+    "jukugo": [
+      {
+        "word": "考える",
+        "reading": "かんがえる",
+        "romaji": "kangaeru",
+        "meaning": "berpikir; mempertimbangkan"
+      },
+      {
+        "word": "考え",
+        "reading": "かんがえ",
+        "romaji": "kangae",
+        "meaning": "pemikiran; ide"
+      },
+      {
+        "word": "参考",
+        "reading": "さんこう",
+        "romaji": "sankou",
+        "meaning": "referensi"
+      }
+    ],
+    "example": {
+      "jp": "もう少[すこ]しよく考[かんが]えてから決[き]めたいです。",
+      "romaji": "Mou sukoshi yoku kangaete kara kimetai desu.",
+      "meaning": "Saya ingin berpikir sedikit lebih matang sebelum memutuskan."
+    }
+  },
+  {
+    "id": "kanji-n4-081",
+    "kanji": "知",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "tahu; mengenal",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "し.る"
+    ],
+    "romaji": "shiru / chi",
+    "strokes": 8,
+    "mnemonic": "Menjawab secepat anak panah (矢) dari mulut (口) menandakan kita benar-benar tahu.",
+    "jukugo": [
+      {
+        "word": "知らせる",
+        "reading": "しらせる",
+        "romaji": "shiraseru",
+        "meaning": "memberi tahu"
+      },
+      {
+        "word": "知り合い",
+        "reading": "しりあい",
+        "romaji": "shiriai",
+        "meaning": "kenalan"
+      },
+      {
+        "word": "知識",
+        "reading": "ちしき",
+        "romaji": "chishiki",
+        "meaning": "pengetahuan"
+      }
+    ],
+    "example": {
+      "jp": "すみませんが、この漢字[かんじ]の読[よ]み方[かた]を知[し]っていますか。",
+      "romaji": "Sumimasen ga, kono kanji no yomikata o shitte imasu ka.",
+      "meaning": "Maaf, apakah Anda tahu cara membaca kanji ini?"
+    }
+  },
+  {
+    "id": "kanji-n4-082",
+    "kanji": "忘",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "lupa",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "わす.れる"
+    ],
+    "romaji": "wasureru / bou",
+    "strokes": 7,
+    "mnemonic": "Sesuatu yang hilang/lenyap (亡) dari hati dan pikiran (心) artinya lupa.",
+    "jukugo": [
+      {
+        "word": "忘れる",
+        "reading": "わすれる",
+        "romaji": "wasureru",
+        "meaning": "lupa"
+      },
+      {
+        "word": "忘れ物",
+        "reading": "わすれもの",
+        "romaji": "wasuremono",
+        "meaning": "barang tertinggal"
+      },
+      {
+        "word": "忘年会",
+        "reading": "ぼうねんかい",
+        "romaji": "bounenkai",
+        "meaning": "pesta akhir tahun"
+      }
+    ],
+    "example": {
+      "jp": "傘[かさ]を電車[でんしゃ]の中[なか]に忘[わす]れてしまいました。",
+      "romaji": "Kasa o densha no naka ni wasurete shimaimashita.",
+      "meaning": "Payung saya tidak sengaja tertinggal di dalam kereta."
+    }
+  },
+  {
+    "id": "kanji-n4-083",
+    "kanji": "意",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "maksud; makna; pikiran",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "romaji": "i",
+    "strokes": 13,
+    "mnemonic": "Mendengarkan suara (音) yang keluar dari dalam hati (心) mengungkap maksud seseorang.",
+    "jukugo": [
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "romaji": "imi",
+        "meaning": "arti; makna"
+      },
+      {
+        "word": "注意",
+        "reading": "ちゅうい",
+        "romaji": "chuui",
+        "meaning": "perhatian; hati-hati"
+      },
+      {
+        "word": "意見",
+        "reading": "いけん",
+        "romaji": "iken",
+        "meaning": "pendapat"
+      }
+    ],
+    "example": {
+      "jp": "この言葉[ことば]の意味[いみ]を先生[せんせい]に聞[き]いてみます。",
+      "romaji": "Kono kotoba no imi o sensei ni kiite mimasu.",
+      "meaning": "Saya akan mencoba menanyakan arti kata ini kepada guru."
+    }
+  },
+  {
+    "id": "kanji-n4-084",
+    "kanji": "味",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "rasa",
+    "onyomi": [
+      "ミ"
+    ],
+    "kunyomi": [
+      "あじ",
+      "あじ.わう"
+    ],
+    "romaji": "aji / mi",
+    "strokes": 8,
+    "mnemonic": "Mulut (口) mencicipi buah pohon yang belum (未) matang untuk mengetahui rasanya.",
+    "jukugo": [
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "romaji": "imi",
+        "meaning": "arti; makna"
+      },
+      {
+        "word": "趣味",
+        "reading": "しゅみ",
+        "romaji": "shumi",
+        "meaning": "hobi"
+      },
+      {
+        "word": "味",
+        "reading": "あじ",
+        "romaji": "aji",
+        "meaning": "rasa"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]の趣味[しゅみ]は写真[しゃしん]を撮[と]ることと料理[りょうり]です。",
+      "romaji": "Watashi no shumi wa shashin o toru koto to ryouri desu.",
+      "meaning": "Hobi saya adalah memotret dan memasak."
+    }
+  },
+  {
+    "id": "kanji-n4-085",
+    "kanji": "理",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "alasan; logika",
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [],
+    "romaji": "ri",
+    "strokes": 11,
+    "mnemonic": "Batu permata (王) dipoles sesuai pola kampung/tanah (里) menjadi keteraturan dan logika.",
+    "jukugo": [
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "romaji": "ryouri",
+        "meaning": "masakan"
+      },
+      {
+        "word": "理由",
+        "reading": "りゆう",
+        "romaji": "riyuu",
+        "meaning": "alasan"
+      },
+      {
+        "word": "無理",
+        "reading": "むり",
+        "romaji": "muri",
+        "meaning": "mustahil; memaksakan diri"
+      }
+    ],
+    "example": {
+      "jp": "遅[おく]れた理由[りゆう]をきちんと説明[せつめい]しました。",
+      "romaji": "Okureta riyuu o kichinto setsumei shimashita.",
+      "meaning": "Saya menjelaskan alasan keterlambatan dengan jelas."
+    }
+  },
+  {
+    "id": "kanji-n4-086",
+    "kanji": "解",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 36,
+    "meaning": "memahami; memecahkan",
+    "onyomi": [
+      "カイ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "と.く",
+      "と.ける"
+    ],
+    "romaji": "toku / kai",
+    "strokes": 13,
+    "mnemonic": "Memotong tanduk (角) sapi (牛) dengan pisau (刀) memisahkannya bagian demi bagian agar mudah dipahami.",
+    "jukugo": [
+      {
+        "word": "理解",
+        "reading": "りかい",
+        "romaji": "rikai",
+        "meaning": "pemahaman"
+      },
+      {
+        "word": "解決",
+        "reading": "かいけつ",
+        "romaji": "kaiketsu",
+        "meaning": "penyelesaian"
+      },
+      {
+        "word": "正解",
+        "reading": "せいかい",
+        "romaji": "seikai",
+        "meaning": "jawaban benar"
+      }
+    ],
+    "example": {
+      "jp": "難[むずか]しい問題[もんだい]でしたが、よく読[よ]んで解[と]きました。",
+      "romaji": "Muzukashii mondai deshita ga, yoku yonde tokimashita.",
+      "meaning": "Soalnya sulit, tetapi saya baca baik-baik lalu berhasil menyelesaikannya."
+    }
+  },
+  {
+    "id": "kanji-n4-087",
+    "kanji": "悪",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "buruk; jahat",
+    "onyomi": [
+      "アク",
+      "オ"
+    ],
+    "kunyomi": [
+      "わる.い"
+    ],
+    "romaji": "warui / aku",
+    "strokes": 11,
+    "mnemonic": "Bentuk bengkok/menyimpang (亜) di atas hati (心) menandakan sifat yang buruk.",
+    "jukugo": [
+      {
+        "word": "悪い",
+        "reading": "わるい",
+        "romaji": "warui",
+        "meaning": "buruk; jahat"
+      },
+      {
+        "word": "最悪",
+        "reading": "さいあく",
+        "romaji": "saiaku",
+        "meaning": "paling buruk"
+      },
+      {
+        "word": "悪天候",
+        "reading": "あくてんこう",
+        "romaji": "akutenkou",
+        "meaning": "cuaca buruk"
+      }
+    ],
+    "example": {
+      "jp": "気分[きぶん]が悪[わる]いので、今日[きょう]は早[はや]く帰[かえ]ってもいいですか。",
+      "romaji": "Kibun ga warui node, kyou wa hayaku kaette mo ii desu ka.",
+      "meaning": "Karena merasa tidak enak badan, bolehkah hari ini saya pulang lebih awal?"
+    }
+  },
+  {
+    "id": "kanji-n4-088",
+    "kanji": "良",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "baik; bagus",
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [
+      "よ.い",
+      "い.い"
+    ],
+    "romaji": "yoi / ii / ryou",
+    "strokes": 7,
+    "mnemonic": "Wadah biji-bijian pilihan terbaik melambangkan sesuatu yang baik dan berkualitas.",
+    "jukugo": [
+      {
+        "word": "良い",
+        "reading": "よい",
+        "romaji": "yoi",
+        "meaning": "baik; bagus"
+      },
+      {
+        "word": "不良",
+        "reading": "ふりょう",
+        "romaji": "furyou",
+        "meaning": "rusak; nakal"
+      },
+      {
+        "word": "良好",
+        "reading": "りょうこう",
+        "romaji": "ryoukou",
+        "meaning": "dalam kondisi baik"
+      }
+    ],
+    "example": {
+      "jp": "この時計[とけい]は軽[かる]くてデザインも良[よ]いです。",
+      "romaji": "Kono tokei wa karukute dezain mo yoi desu.",
+      "meaning": "Jam tangan ini ringan dan desainnya juga bagus."
+    }
+  },
+  {
+    "id": "kanji-n4-089",
+    "kanji": "急",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "terburu-buru; mendesak",
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "いそ.ぐ"
+    ],
+    "romaji": "isogu / kyuu",
+    "strokes": 9,
+    "mnemonic": "Tangan (ヨ) menangkap hati (心) yang berdetak kencang karena terburu-buru.",
+    "jukugo": [
+      {
+        "word": "急行",
+        "reading": "きゅうこう",
+        "romaji": "kyuukou",
+        "meaning": "kereta ekspres"
+      },
+      {
+        "word": "特急",
+        "reading": "とっきゅう",
+        "romaji": "tokkyuu",
+        "meaning": "ekspres terbatas"
+      },
+      {
+        "word": "急に",
+        "reading": "きゅうに",
+        "romaji": "kyuuni",
+        "meaning": "tiba-tiba"
+      }
+    ],
+    "example": {
+      "jp": "急[きゅう]に雨[あめ]が降[ふ]り出[だ]したので、駅[えき]まで急[いそ]ぎました。",
+      "romaji": "Kyuuni ame ga furidashita node, eki made isogimashita.",
+      "meaning": "Karena tiba-tiba hujan turun, saya bergegas ke stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-090",
+    "kanji": "忙",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "sibuk",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "いそが.しい"
+    ],
+    "romaji": "isogashii / bou",
+    "strokes": 6,
+    "mnemonic": "Hati (忄) seolah hilang/habis (亡) karena terlalu sibuk mengurus banyak hal.",
+    "jukugo": [
+      {
+        "word": "忙しい",
+        "reading": "いそがしい",
+        "romaji": "isogashii",
+        "meaning": "sibuk"
+      },
+      {
+        "word": "多忙",
+        "reading": "たぼう",
+        "romaji": "tabou",
+        "meaning": "sangat sibuk"
+      },
+      {
+        "word": "忙しさ",
+        "reading": "いそがしさ",
+        "romaji": "isogashisa",
+        "meaning": "kesibukan"
+      }
+    ],
+    "example": {
+      "jp": "今週[こんしゅう]は仕事[しごと]が忙[いそが]しくて、ほとんど休[やす]めませんでした。",
+      "romaji": "Konshuu wa shigoto ga isogashikute, hotondo yasumemasen deshita.",
+      "meaning": "Minggu ini pekerjaan sibuk sehingga saya hampir tidak bisa beristirahat."
+    }
+  },
+  {
+    "id": "kanji-n4-091",
+    "kanji": "静",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "tenang; sunyi",
+    "onyomi": [
+      "セイ",
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "しず.か",
+      "しず.まる"
+    ],
+    "romaji": "shizuka / sei",
+    "strokes": 14,
+    "mnemonic": "Warna biru sejuk (青) menghentikan pertengkaran (争) menciptakan suasana yang tenang.",
+    "jukugo": [
+      {
+        "word": "静か",
+        "reading": "しずか",
+        "romaji": "shizuka",
+        "meaning": "tenang; sepi"
+      },
+      {
+        "word": "静止",
+        "reading": "せいし",
+        "romaji": "seishi",
+        "meaning": "diam tak bergerak"
+      },
+      {
+        "word": "安静",
+        "reading": "あんせい",
+        "romaji": "ansei",
+        "meaning": "istirahat tenang"
+      }
+    ],
+    "example": {
+      "jp": "図書館[としょかん]の中[なか]では静[しず]かにしてください。",
+      "romaji": "Toshokan no naka de wa shizuka ni shite kudasai.",
+      "meaning": "Tolong tetap tenang di dalam perpustakaan."
+    }
+  },
+  {
+    "id": "kanji-n4-092",
+    "kanji": "暗",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "gelap",
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "くら.い"
+    ],
+    "romaji": "kurai / an",
+    "strokes": 13,
+    "mnemonic": "Saat matahari (日) turun, hanya terdengar suara (音) karena sekeliling sudah gelap.",
+    "jukugo": [
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "romaji": "kurai",
+        "meaning": "gelap"
+      },
+      {
+        "word": "暗記",
+        "reading": "あんき",
+        "romaji": "anki",
+        "meaning": "menghafal"
+      },
+      {
+        "word": "暗証番号",
+        "reading": "あんしょうばんごう",
+        "romaji": "anshoubangou",
+        "meaning": "kode PIN"
+      }
+    ],
+    "example": {
+      "jp": "部屋[へや]が暗[くら]いので、電気[でんき]をつけてもよろしいですか。",
+      "romaji": "Heya ga kurai node, denki o tsukete mo yoroshii desu ka.",
+      "meaning": "Karena kamar gelap, bolehkah saya menyalakan lampu?"
+    }
+  },
+  {
+    "id": "kanji-n4-093",
+    "kanji": "明",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 37,
+    "meaning": "terang; jelas",
+    "onyomi": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kunyomi": [
+      "あか.るい",
+      "あ.ける"
+    ],
+    "romaji": "akarui / mei",
+    "strokes": 8,
+    "mnemonic": "Matahari (日) dan bulan (月) bersinar bersama membuat segala sesuatu terang dan jelas.",
+    "jukugo": [
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "romaji": "akarui",
+        "meaning": "terang; ceria"
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "romaji": "ashita",
+        "meaning": "besok"
+      },
+      {
+        "word": "説明",
+        "reading": "せつめい",
+        "romaji": "setsumei",
+        "meaning": "penjelasan"
+      }
+    ],
+    "example": {
+      "jp": "佐藤[さとう]さんはいつも明[あか]るくて話[はな]しやすい人[ひと]です。",
+      "romaji": "Satou-san wa itsumo akarukute hanashiyasui hito desu.",
+      "meaning": "Sato-san adalah orang yang selalu ceria dan enak diajak bicara."
+    }
+  },
+  {
+    "id": "kanji-n4-094",
+    "kanji": "強",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "kuat; belajar keras",
+    "onyomi": [
+      "キョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "つよ.い",
+      "し.いる"
+    ],
+    "romaji": "tsuyoi / kyou",
+    "strokes": 11,
+    "mnemonic": "Busur (弓) yang lentur bersama serangga kokoh (虫) melambangkan kekuatan.",
+    "jukugo": [
+      {
+        "word": "勉強",
+        "reading": "べんきょう",
+        "romaji": "benkyou",
+        "meaning": "belajar"
+      },
+      {
+        "word": "強い",
+        "reading": "つよい",
+        "romaji": "tsuyoi",
+        "meaning": "kuat"
+      },
+      {
+        "word": "強調",
+        "reading": "きょうちょう",
+        "romaji": "kyouchou",
+        "meaning": "penekanan"
+      }
+    ],
+    "example": {
+      "jp": "毎日[まいにち]三十分[さんじゅっぷん]ずつ漢字[かんじ]を勉強[べんきょう]しています。",
+      "romaji": "Mainichi sanjuppun zutsu kanji o benkyou shite imasu.",
+      "meaning": "Setiap hari saya belajar kanji masing-masing tiga puluh menit."
+    }
+  },
+  {
+    "id": "kanji-n4-095",
+    "kanji": "弱",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "lemah",
+    "onyomi": [
+      "ジャク"
+    ],
+    "kunyomi": [
+      "よわ.い"
+    ],
+    "romaji": "yowai / jaku",
+    "strokes": 10,
+    "mnemonic": "Dua busur lunak (弓 + 弓) yang bergetar tipis menggambarkan sifat lemah.",
+    "jukugo": [
+      {
+        "word": "弱い",
+        "reading": "よわい",
+        "romaji": "yowai",
+        "meaning": "lemah"
+      },
+      {
+        "word": "弱点",
+        "reading": "じゃくてん",
+        "romaji": "jakuten",
+        "meaning": "kelemahan"
+      },
+      {
+        "word": "強弱",
+        "reading": "きょうじゃく",
+        "romaji": "kyoujaku",
+        "meaning": "kuat dan lemah"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]は寒[さむ]さに弱[よわ]いので、冬[ふゆ]はあまり外[そと]へ出[で]ません。",
+      "romaji": "Watashi wa samusa ni yowai node, fuyu wa amari soto e demasen.",
+      "meaning": "Karena saya tidak tahan dingin, saat musim dingin saya jarang keluar."
+    }
+  },
+  {
+    "id": "kanji-n4-096",
+    "kanji": "重",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "berat; penting; bertumpuk",
+    "onyomi": [
+      "ジュウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "おも.い",
+      "かさ.ねる"
+    ],
+    "romaji": "omoi / juu",
+    "strokes": 9,
+    "mnemonic": "Orang membawa beban bertumpuk di atas desa/tanah (里) terasa berat.",
+    "jukugo": [
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "romaji": "omoi",
+        "meaning": "berat"
+      },
+      {
+        "word": "重要",
+        "reading": "じゅうよう",
+        "romaji": "juuyou",
+        "meaning": "penting"
+      },
+      {
+        "word": "体重",
+        "reading": "たいじゅう",
+        "romaji": "taijuu",
+        "meaning": "berat badan"
+      }
+    ],
+    "example": {
+      "jp": "このかばんはとても重[おも]いですから、持[も]ちましょうか。",
+      "romaji": "Kono kaban wa totemo omoi desu kara, mochimashou ka.",
+      "meaning": "Tas ini sangat berat, mau saya bantu bawakan?"
+    }
+  },
+  {
+    "id": "kanji-n4-097",
+    "kanji": "軽",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "ringan",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かる.い",
+      "かろ.やか"
+    ],
+    "romaji": "karui / kei",
+    "strokes": 12,
+    "mnemonic": "Kereta kecil (車) yang melaju cepat di atas tanah terasa ringan.",
+    "jukugo": [
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "romaji": "karui",
+        "meaning": "ringan"
+      },
+      {
+        "word": "軽食",
+        "reading": "けいしょく",
+        "romaji": "keishoku",
+        "meaning": "makanan ringan"
+      },
+      {
+        "word": "気軽",
+        "reading": "きがる",
+        "romaji": "kigaru",
+        "meaning": "santai; ringan hati"
+      }
+    ],
+    "example": {
+      "jp": "新[あたら]しいパソコンは軽[かる]くて、持[も]ち運[はこ]びに便利[べんり]です。",
+      "romaji": "Atarashii pasokon wa karukute, mochihakobi ni benri desu.",
+      "meaning": "Laptop baru ini ringan dan praktis untuk dibawa-bawa."
+    }
+  },
+  {
+    "id": "kanji-n4-098",
+    "kanji": "遠",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "jauh",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "とお.い"
+    ],
+    "romaji": "tooi / en",
+    "strokes": 13,
+    "mnemonic": "Menempuh jalan (辶) panjang memakai jubah (袁) menandakan perjalanan yang jauh.",
+    "jukugo": [
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "romaji": "tooi",
+        "meaning": "jauh"
+      },
+      {
+        "word": "遠足",
+        "reading": "えんそく",
+        "romaji": "ensoku",
+        "meaning": "karya wisata jalan kaki"
+      },
+      {
+        "word": "永遠",
+        "reading": "えいえん",
+        "romaji": "eien",
+        "meaning": "abadian; selamanya"
+      }
+    ],
+    "example": {
+      "jp": "空港[くうこう]は家[いえ]から遠[とお]いので、電車[でんしゃ]で行[い]きます。",
+      "romaji": "Kuukou wa ie kara tooi node, densha de ikimasu.",
+      "meaning": "Karena bandara jauh dari rumah, saya pergi naik kereta."
+    }
+  },
+  {
+    "id": "kanji-n4-099",
+    "kanji": "近",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "dekat",
+    "onyomi": [
+      "キン"
+    ],
+    "kunyomi": [
+      "ちか.い"
+    ],
+    "romaji": "chikai / kin",
+    "strokes": 7,
+    "mnemonic": "Jalan (辶) sepanjang kapak (斤) saja berarti jaraknya sangat dekat.",
+    "jukugo": [
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "romaji": "chikai",
+        "meaning": "dekat"
+      },
+      {
+        "word": "近所",
+        "reading": "きんじょ",
+        "romaji": "kinjo",
+        "meaning": "tetangga; lingkungan sekitar"
+      },
+      {
+        "word": "最近",
+        "reading": "さいきん",
+        "romaji": "saikin",
+        "meaning": "akhir-akhir ini"
+      }
+    ],
+    "example": {
+      "jp": "最近[さいきん]、近所[きんじょ]に新[あたら]しいパン屋[や]ができました。",
+      "romaji": "Saikin, kinjo ni atarashii pan'ya ga dekimashita.",
+      "meaning": "Akhir-akhir ini dibuka toko roti baru di dekat rumah."
+    }
+  },
+  {
+    "id": "kanji-n4-100",
+    "kanji": "広",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 38,
+    "meaning": "luas; lebar",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろ.い",
+      "ひろ.がる",
+      "ひろ.げる"
+    ],
+    "romaji": "hiroi / kou",
+    "strokes": 5,
+    "mnemonic": "Atap besar (广) dengan ruang kosong terbuka (厶) di bawahnya terasa luas.",
+    "jukugo": [
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "romaji": "hiroi",
+        "meaning": "luas"
+      },
+      {
+        "word": "広場",
+        "reading": "ひろば",
+        "romaji": "hiroba",
+        "meaning": "alun-alun; lapangan"
+      },
+      {
+        "word": "広告",
+        "reading": "こうこく",
+        "romaji": "koukoku",
+        "meaning": "iklan"
+      }
+    ],
+    "example": {
+      "jp": "この公園[こうえん]は広[ひろ]くて、子[こ]どもがたくさん遊[あそ]んでいます。",
+      "romaji": "Kono kouen wa hirokute, kodomo ga takusan asonde imasu.",
+      "meaning": "Taman ini luas dan banyak anak-anak bermain di sana."
+    }
+  },
+  {
+    "id": "kanji-n4-101",
+    "kanji": "早",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 39,
+    "meaning": "awal; cepat",
+    "onyomi": [
+      "ソウ",
+      "サッ"
+    ],
+    "kunyomi": [
+      "はや.い"
+    ],
+    "romaji": "hayai / sou",
+    "strokes": 6,
+    "mnemonic": "Matahari (日) baru muncul setinggi rumput/palang (十) di pagi hari — masih sangat awal.",
+    "jukugo": [
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "romaji": "hayai",
+        "meaning": "awal; cepat (waktu)"
+      },
+      {
+        "word": "早朝",
+        "reading": "そうちょう",
+        "romaji": "souchou",
+        "meaning": "pagi-pagi sekali"
+      },
+      {
+        "word": "早速",
+        "reading": "さっそく",
+        "romaji": "sassoku",
+        "meaning": "segera"
+      }
+    ],
+    "example": {
+      "jp": "明日[あした]は早[はや]く起[お]きなければならないので、もう寝[ね]ます。",
+      "romaji": "Ashita wa hayaku okinakereba naranai node, mou nemasu.",
+      "meaning": "Karena besok harus bangun pagi-pagi, saya tidur sekarang."
+    }
+  },
+  {
+    "id": "kanji-n4-102",
+    "kanji": "遅",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 39,
+    "meaning": "lambat; terlambat",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おく.れる",
+      "おそ.い"
+    ],
+    "romaji": "osoi / okureru / chi",
+    "strokes": 12,
+    "mnemonic": "Badak (犀) berjalan pelan di jalan (辶) sehingga datang terlambat.",
+    "jukugo": [
+      {
+        "word": "遅い",
+        "reading": "おそい",
+        "romaji": "osoi",
+        "meaning": "lambat; larut"
+      },
+      {
+        "word": "遅刻",
+        "reading": "ちこく",
+        "romaji": "chikoku",
+        "meaning": "terlambat hadir"
+      },
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "romaji": "okureru",
+        "meaning": "terlambat"
+      }
+    ],
+    "example": {
+      "jp": "電車[でんしゃ]が遅[おく]れて、会議[かいぎ]に五分[ごふん]遅刻[ちこく]しました。",
+      "romaji": "Densha ga okurete, kaigi ni gofun chikoku shimashita.",
+      "meaning": "Karena kereta terlambat, saya terlambat lima menit ke rapat."
+    }
+  },
+  {
+    "id": "kanji-n4-103",
+    "kanji": "痛",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 39,
+    "meaning": "sakit; nyeri",
+    "onyomi": [
+      "ツウ"
+    ],
+    "kunyomi": [
+      "いた.い",
+      "いた.む"
+    ],
+    "romaji": "itai / tsuu",
+    "strokes": 12,
+    "mnemonic": "Rasa sakit (疒) yang menembus terus-menerus (甬) menimbulkan nyeri.",
+    "jukugo": [
+      {
+        "word": "痛い",
+        "reading": "いたい",
+        "romaji": "itai",
+        "meaning": "sakit; nyeri"
+      },
+      {
+        "word": "頭痛",
+        "reading": "ずつう",
+        "romaji": "zutsuu",
+        "meaning": "sakit kepala"
+      },
+      {
+        "word": "腹痛",
+        "reading": "ふくつう",
+        "romaji": "fukutsuu",
+        "meaning": "sakit perut"
+      }
+    ],
+    "example": {
+      "jp": "昨日[きのう]から頭[あたま]が痛[いた]くて、よく眠[ねむ]れませんでした。",
+      "romaji": "Kinou kara atama ga itakute, yoku nemuremasen deshita.",
+      "meaning": "Sejak kemarin kepala saya sakit sehingga tidak bisa tidur nyenyak."
+    }
+  },
+  {
+    "id": "kanji-n4-104",
+    "kanji": "楽",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 39,
+    "meaning": "menyenangkan; musik; mudah",
+    "onyomi": [
+      "ガク",
+      "ラク"
+    ],
+    "kunyomi": [
+      "たの.しい",
+      "たの.しむ"
+    ],
+    "romaji": "tanoshii / raku / gaku",
+    "strokes": 13,
+    "mnemonic": "Lonceng kayu dan gendang dipasang di atas kayu (木) menghasilkan musik yang menyenangkan.",
+    "jukugo": [
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "romaji": "ongaku",
+        "meaning": "musik"
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "romaji": "tanoshii",
+        "meaning": "menyenangkan"
+      },
+      {
+        "word": "楽",
+        "reading": "らく",
+        "romaji": "raku",
+        "meaning": "nyaman; mudah"
+      }
+    ],
+    "example": {
+      "jp": "友達[ともだち]と音楽[おんがく]を聞[き]く時間[じかん]がとても楽[たの]しいです。",
+      "romaji": "Tomodachi to ongaku o kiku jikan ga totemo tanoshii desu.",
+      "meaning": "Waktu mendengarkan musik bersama teman sangat menyenangkan."
+    }
+  },
+  {
+    "id": "kanji-n4-105",
+    "kanji": "正",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 39,
+    "meaning": "benar; tepat",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ただ.しい",
+      "まさ"
+    ],
+    "romaji": "tadashii / sei / shou",
+    "strokes": 5,
+    "mnemonic": "Kaki berhenti (止) tepat di satu garis batas (一) menunjukkan sikap yang benar dan lurus.",
+    "jukugo": [
+      {
+        "word": "正しい",
+        "reading": "ただしい",
+        "romaji": "tadashii",
+        "meaning": "benar"
+      },
+      {
+        "word": "お正月",
+        "reading": "おしょうがつ",
+        "romaji": "oshougatsu",
+        "meaning": "Tahun Baru"
+      },
+      {
+        "word": "正解",
+        "reading": "せいかい",
+        "romaji": "seikai",
+        "meaning": "jawaban benar"
+      }
+    ],
+    "example": {
+      "jp": "正[ただ]しい答[こた]えを四[よっ]つの中[なか]から一[ひと]つ選[えら]んでください。",
+      "romaji": "Tadashii kotae o yottsu no naka kara hitotsu erande kudasai.",
+      "meaning": "Silakan pilih satu jawaban yang benar dari empat pilihan."
+    }
+  },
+  {
+    "id": "kanji-n4-106",
+    "kanji": "特",
+    "level": "N4",
+    "category": "Sifat & Perasaan",
+    "lessonNumber": 39,
+    "meaning": "khusus; istimewa",
+    "onyomi": [
+      "トク"
+    ],
+    "kunyomi": [],
+    "romaji": "toku",
+    "strokes": 10,
+    "mnemonic": "Sapi (牛) pilihan istimewa yang dibawa ke kuil (寺) menjadi barang khusus.",
+    "jukugo": [
+      {
+        "word": "特別",
+        "reading": "とくべつ",
+        "romaji": "tokubetsu",
+        "meaning": "istimewa; khusus"
+      },
+      {
+        "word": "特に",
+        "reading": "とくに",
+        "romaji": "tokuni",
+        "meaning": "terutama; khususnya"
+      },
+      {
+        "word": "特急",
+        "reading": "とっきゅう",
+        "romaji": "tokkyuu",
+        "meaning": "kereta ekspres terbatas"
+      }
+    ],
+    "example": {
+      "jp": "日本[にほん]の食[た]べ物[もの]の中[なか]で、特[とく]にラーメンが好[す]きです。",
+      "romaji": "Nihon no tabemono no naka de, tokuni raamen ga suki desu.",
+      "meaning": "Di antara makanan Jepang, saya terutama suka ramen."
+    }
+  },
+  {
+    "id": "kanji-n4-107",
+    "kanji": "作",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "membuat; menghasilkan",
+    "onyomi": [
+      "サク",
+      "サ"
+    ],
+    "kunyomi": [
+      "つく.る"
+    ],
+    "romaji": "tsukuru / saku",
+    "strokes": 7,
+    "mnemonic": "Orang (亻) bekerja cekatan dan singkat (乍) untuk membuat sebuah karya.",
+    "jukugo": [
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "romaji": "sakubun",
+        "meaning": "karangan; esai"
+      },
+      {
+        "word": "作る",
+        "reading": "つくる",
+        "romaji": "tsukuru",
+        "meaning": "membuat"
+      },
+      {
+        "word": "作品",
+        "reading": "さくひん",
+        "romaji": "sakuhin",
+        "meaning": "karya"
+      }
+    ],
+    "example": {
+      "jp": "週末[しゅうまつ]に母[はは]と一緒[いっしょ]にカレーを作[つく]りました。",
+      "romaji": "Shuumatsu ni haha to issho ni karee o tsukurimashita.",
+      "meaning": "Pada akhir pekan saya membuat kari bersama ibu."
+    }
+  },
+  {
+    "id": "kanji-n4-108",
+    "kanji": "使",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "menggunakan; memakai",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つか.う"
+    ],
+    "romaji": "tsukau / shi",
+    "strokes": 8,
+    "mnemonic": "Orang (亻) yang ditugaskan pejabat (吏) untuk menggunakan alat atau menyampaikan pesan.",
+    "jukugo": [
+      {
+        "word": "使う",
+        "reading": "つかう",
+        "romaji": "tsukau",
+        "meaning": "menggunakan"
+      },
+      {
+        "word": "大使館",
+        "reading": "たいしかん",
+        "romaji": "taishikan",
+        "meaning": "kedutaan besar"
+      },
+      {
+        "word": "使用",
+        "reading": "しよう",
+        "romaji": "shiyou",
+        "meaning": "penggunaan"
+      }
+    ],
+    "example": {
+      "jp": "このパソコンは自由[じゆう]に使[つか]ってもいいですよ。",
+      "romaji": "Kono pasokon wa jiyuu ni tsukatte mo ii desu yo.",
+      "meaning": "Komputer ini boleh digunakan dengan bebas ya."
+    }
+  },
+  {
+    "id": "kanji-n4-109",
+    "kanji": "借",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "meminjam",
+    "onyomi": [
+      "シャク"
+    ],
+    "kunyomi": [
+      "か.りる"
+    ],
+    "romaji": "kariru / shaku",
+    "strokes": 10,
+    "mnemonic": "Orang (亻) mengembalikan barang yang dipinjamnya dari waktu lalu (昔).",
+    "jukugo": [
+      {
+        "word": "借りる",
+        "reading": "かりる",
+        "romaji": "kariru",
+        "meaning": "meminjam"
+      },
+      {
+        "word": "借金",
+        "reading": "しゃっきん",
+        "romaji": "shakkin",
+        "meaning": "utang uang"
+      },
+      {
+        "word": "貸し借り",
+        "reading": "かしかり",
+        "romaji": "kashikari",
+        "meaning": "pinjam-meminjam"
+      }
+    ],
+    "example": {
+      "jp": "傘[かさ]を忘[わす]れたので、友達[ともだち]に借[か]りました。",
+      "romaji": "Kasa o wasureta node, tomodachi ni karimashita.",
+      "meaning": "Karena lupa membawa payung, saya meminjam dari teman."
+    }
+  },
+  {
+    "id": "kanji-n4-110",
+    "kanji": "貸",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "meminjamkan",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "か.す"
+    ],
+    "romaji": "kasu / tai",
+    "strokes": 12,
+    "mnemonic": "Menyerahkan uang/barang berharga (貝) sebagai pengganti sementara (代) untuk dipinjamkan.",
+    "jukugo": [
+      {
+        "word": "貸す",
+        "reading": "かす",
+        "romaji": "kasu",
+        "meaning": "meminjamkan"
+      },
+      {
+        "word": "貸し出し",
+        "reading": "かしだし",
+        "romaji": "kashidashi",
+        "meaning": "peminjaman (perpustakaan)"
+      },
+      {
+        "word": "賃貸",
+        "reading": "ちんたい",
+        "romaji": "chintai",
+        "meaning": "sewa-menyewa"
+      }
+    ],
+    "example": {
+      "jp": "すみませんが、ペンを一本[いっぽん]貸[か]していただけませんか。",
+      "romaji": "Sumimasen ga, pen o ippon kashite itadakemasen ka.",
+      "meaning": "Maaf, bisakah Anda meminjamkan satu buah pena?"
+    }
+  },
+  {
+    "id": "kanji-n4-111",
+    "kanji": "売",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "menjual",
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "う.る",
+      "う.れる"
+    ],
+    "romaji": "uru / bai",
+    "strokes": 7,
+    "mnemonic": "Seorang pedagang (士) membuka penutup barang di hadapan kaki pembeli (儿) untuk menjual.",
+    "jukugo": [
+      {
+        "word": "売る",
+        "reading": "うる",
+        "romaji": "uru",
+        "meaning": "menjual"
+      },
+      {
+        "word": "売り場",
+        "reading": "うりば",
+        "romaji": "uriba",
+        "meaning": "bagian penjualan/konter"
+      },
+      {
+        "word": "自動販売機",
+        "reading": "じどうはんばいき",
+        "romaji": "jidou hanbaiki",
+        "meaning": "mesin penjual otomatis"
+      }
+    ],
+    "example": {
+      "jp": "切符[きっぷ]売[う]り場[ば]は改札口[かいさつぐち]のすぐ横[よこ]にあります。",
+      "romaji": "Kippu uriba wa kaisatsuguchi no sugu yoko ni arimasu.",
+      "meaning": "Loket tiket ada tepat di sebelah pintu tiket."
+    }
+  },
+  {
+    "id": "kanji-n4-112",
+    "kanji": "持",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "membawa; memiliki",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "も.つ"
+    ],
+    "romaji": "motsu / ji",
+    "strokes": 9,
+    "mnemonic": "Tangan (扌) memegang persembahan rapi di kuil (寺) melambangkan membawa dan memiliki.",
+    "jukugo": [
+      {
+        "word": "持つ",
+        "reading": "もつ",
+        "romaji": "motsu",
+        "meaning": "membawa; memegang"
+      },
+      {
+        "word": "気持ち",
+        "reading": "きもち",
+        "romaji": "kimochi",
+        "meaning": "perasaan"
+      },
+      {
+        "word": "お金持ち",
+        "reading": "おかねもち",
+        "romaji": "okanemochi",
+        "meaning": "orang kaya"
+      }
+    ],
+    "example": {
+      "jp": "今日[きょう]は雨[あめ]が降[ふ]るかもしれないので、傘[かさ]を持[も]って行[い]きます。",
+      "romaji": "Kyou wa ame ga furu kamo shirenai node, kasa o motte ikimasu.",
+      "meaning": "Karena hari ini mungkin turun hujan, saya pergi membawa payung."
+    }
+  },
+  {
+    "id": "kanji-n4-113",
+    "kanji": "待",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 40,
+    "meaning": "menunggu",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "ま.つ"
+    ],
+    "romaji": "matsu / tai",
+    "strokes": 9,
+    "mnemonic": "Melangkah (彳) lalu berhenti diam di depan kuil (寺) untuk menunggu seseorang.",
+    "jukugo": [
+      {
+        "word": "待つ",
+        "reading": "まつ",
+        "romaji": "matsu",
+        "meaning": "menunggu"
+      },
+      {
+        "word": "招待",
+        "reading": "しょうたい",
+        "romaji": "shoutai",
+        "meaning": "undangan"
+      },
+      {
+        "word": "待合室",
+        "reading": "まちあいしつ",
+        "romaji": "machiaishitsu",
+        "meaning": "ruang tunggu"
+      }
+    ],
+    "example": {
+      "jp": "駅[えき]の北口[きたぐち]の前[まえ]で十分[じゅっぷん]ぐらい待[ま]ってください。",
+      "romaji": "Eki no kitaguchi no mae de juppun gurai matte kudasai.",
+      "meaning": "Tolong tunggu sekitar sepuluh menit di depan pintu utara stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-114",
+    "kanji": "送",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "mengirim; mengantar",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "おく.る"
+    ],
+    "romaji": "okuru / sou",
+    "strokes": 9,
+    "mnemonic": "Berjalan di jalan (辶) sambil mengangkat tangan bersama untuk mengirim atau mengantar pergi.",
+    "jukugo": [
+      {
+        "word": "送る",
+        "reading": "おくる",
+        "romaji": "okuru",
+        "meaning": "mengirim; mengantar"
+      },
+      {
+        "word": "見送り",
+        "reading": "みおくり",
+        "romaji": "miokuri",
+        "meaning": "mengantar keberangkatan"
+      },
+      {
+        "word": "送料",
+        "reading": "そうりょう",
+        "romaji": "souryou",
+        "meaning": "ongkos kirim"
+      }
+    ],
+    "example": {
+      "jp": "先[さき]ほどメールで資料[しりょう]を送[おく]りましたので、確認[かくにん]してください。",
+      "romaji": "Sakihodo meeru de shiryou o okurimashita node, kakunin shite kudasai.",
+      "meaning": "Barusan saya sudah mengirim dokumen melalui email, silakan dicek."
+    }
+  },
+  {
+    "id": "kanji-n4-115",
+    "kanji": "洗",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "mencuci",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "あら.う"
+    ],
+    "romaji": "arau / sen",
+    "strokes": 9,
+    "mnemonic": "Mencuci kaki dulu (先) memakai air bersih (氵) sebelum masuk ke rumah.",
+    "jukugo": [
+      {
+        "word": "洗濯",
+        "reading": "せんたく",
+        "romaji": "sentaku",
+        "meaning": "mencuci pakaian"
+      },
+      {
+        "word": "洗う",
+        "reading": "あらう",
+        "romaji": "arau",
+        "meaning": "mencuci"
+      },
+      {
+        "word": "お手洗い",
+        "reading": "おてあらい",
+        "romaji": "otearai",
+        "meaning": "toilet; kamar kecil"
+      }
+    ],
+    "example": {
+      "jp": "すみませんが、お手洗[てあら]いはどこにありますか。",
+      "romaji": "Sumimasen ga, otearai wa doko ni arimasu ka.",
+      "meaning": "Permisi, di mana letak toilet?"
+    }
+  },
+  {
+    "id": "kanji-n4-116",
+    "kanji": "切",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "memotong; penting",
+    "onyomi": [
+      "セツ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "き.る",
+      "き.れる"
+    ],
+    "romaji": "kiru / setsu",
+    "strokes": 4,
+    "mnemonic": "Pisau tajam (刀) membelah angka tujuh (七) menjadi bagian-bagian terpotong.",
+    "jukugo": [
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "romaji": "taisetsu",
+        "meaning": "penting; berharga"
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "romaji": "shinsetsu",
+        "meaning": "ramah; baik hati"
+      },
+      {
+        "word": "切符",
+        "reading": "きっぷ",
+        "romaji": "kippu",
+        "meaning": "tiket"
+      }
+    ],
+    "example": {
+      "jp": "紙[かみ]をハサミで小[ちい]さく切[き]って使[つか]いました。",
+      "romaji": "Kami o hasami de chiisaku kitte tsukaimashita.",
+      "meaning": "Saya memotong kertas kecil-kecil dengan gunting lalu memakainya."
+    }
+  },
+  {
+    "id": "kanji-n4-117",
+    "kanji": "閉",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "menutup",
+    "onyomi": [
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "し.める",
+      "し.まる",
+      "と.じる"
+    ],
+    "romaji": "shimeru / hei",
+    "strokes": 11,
+    "mnemonic": "Palang kayu (才) dipasang melintang pada pintu gerbang (門) untuk menutup rapat.",
+    "jukugo": [
+      {
+        "word": "閉める",
+        "reading": "しめる",
+        "romaji": "shimeru",
+        "meaning": "menutup"
+      },
+      {
+        "word": "閉まる",
+        "reading": "しまる",
+        "romaji": "shimaru",
+        "meaning": "tertutup"
+      },
+      {
+        "word": "閉店",
+        "reading": "へいてん",
+        "romaji": "heiten",
+        "meaning": "tutup toko"
+      }
+    ],
+    "example": {
+      "jp": "エアコンをつけているので、ドアを閉[し]めてください。",
+      "romaji": "Eakon o tsukete iru node, doa o shimete kudasai.",
+      "meaning": "Karena AC sedang menyala, tolong tutup pintunya."
+    }
+  },
+  {
+    "id": "kanji-n4-118",
+    "kanji": "開",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "membuka",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "あ.ける",
+      "あ.く",
+      "ひら.く"
+    ],
+    "romaji": "akeru / hiraku / kai",
+    "strokes": 12,
+    "mnemonic": "Dua tangan menarik gerendel (开) pada pintu gerbang (門) untuk membukanya lebar-lebar.",
+    "jukugo": [
+      {
+        "word": "開ける",
+        "reading": "あける",
+        "romaji": "akeru",
+        "meaning": "membuka"
+      },
+      {
+        "word": "開店",
+        "reading": "かいてん",
+        "romaji": "kaiten",
+        "meaning": "buka toko"
+      },
+      {
+        "word": "開始",
+        "reading": "かいし",
+        "romaji": "kaishi",
+        "meaning": "mulai; pembukaan"
+      }
+    ],
+    "example": {
+      "jp": "この店[みせ]は毎日[まいにち]朝[あさ]十時[じゅうじ]に開[あ]きます。",
+      "romaji": "Kono mise wa mainichi asa juuji ni akimasu.",
+      "meaning": "Toko ini buka setiap hari jam sepuluh pagi."
+    }
+  },
+  {
+    "id": "kanji-n4-119",
+    "kanji": "動",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "bergerak; menggerakkan",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "うご.く",
+      "うご.かす"
+    ],
+    "romaji": "ugoku / dou",
+    "strokes": 11,
+    "mnemonic": "Memakai tenaga (力) untuk menggeser benda berat (重) sehingga mulai bergerak.",
+    "jukugo": [
+      {
+        "word": "動物",
+        "reading": "どうぶつ",
+        "romaji": "doubutsu",
+        "meaning": "hewan"
+      },
+      {
+        "word": "運動",
+        "reading": "うんどう",
+        "romaji": "undou",
+        "meaning": "olahraga"
+      },
+      {
+        "word": "自動",
+        "reading": "じどう",
+        "romaji": "jidou",
+        "meaning": "otomatis"
+      }
+    ],
+    "example": {
+      "jp": "動物園[どうぶつえん]へ行[い]って、大[おお]きいゾウを見[み]ました。",
+      "romaji": "Doubutsuen e itte, ookii zou o mimashita.",
+      "meaning": "Saya pergi ke kebun binatang dan melihat gajah yang besar."
+    }
+  },
+  {
+    "id": "kanji-n4-120",
+    "kanji": "働",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 41,
+    "meaning": "bekerja",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "はたら.く"
+    ],
+    "romaji": "hataraku / dou",
+    "strokes": 13,
+    "mnemonic": "Orang (亻) yang terus bergerak (動) menggunakan tenaga setiap hari artinya bekerja.",
+    "jukugo": [
+      {
+        "word": "働く",
+        "reading": "はたらく",
+        "romaji": "hataraku",
+        "meaning": "bekerja"
+      },
+      {
+        "word": "労働",
+        "reading": "ろうどう",
+        "romaji": "roudou",
+        "meaning": "tenaga kerja"
+      },
+      {
+        "word": "共働き",
+        "reading": "ともばたらき",
+        "romaji": "tomobataraki",
+        "meaning": "suami istri sama-sama bekerja"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]は東京[とうきょう]にあるホテルで働[はたら]いています。",
+      "romaji": "Watashi wa Toukyou ni aru hoteru de hataraite imasu.",
+      "meaning": "Saya bekerja di sebuah hotel yang berada di Tokyo."
+    }
+  },
+  {
+    "id": "kanji-n4-121",
+    "kanji": "習",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "belajar; berlatih",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "なら.う"
+    ],
+    "romaji": "narau / shuu",
+    "strokes": 11,
+    "mnemonic": "Anak burung berlatih menggerakkan sayap (羽) setiap pagi (白) untuk belajar terbang.",
+    "jukugo": [
+      {
+        "word": "練習",
+        "reading": "れんしゅう",
+        "romaji": "renshuu",
+        "meaning": "latihan"
+      },
+      {
+        "word": "習う",
+        "reading": "ならう",
+        "romaji": "narau",
+        "meaning": "belajar (dari guru)"
+      },
+      {
+        "word": "復習",
+        "reading": "ふくしゅう",
+        "romaji": "fukushuu",
+        "meaning": "mengulang pelajaran"
+      }
+    ],
+    "example": {
+      "jp": "毎日[まいにち]日本語[にほんご]の会話[かいわ]を練習[れんしゅう]しています。",
+      "romaji": "Mainichi nihongo no kaiwa o renshuu shite imasu.",
+      "meaning": "Setiap hari saya berlatih percakapan bahasa Jepang."
+    }
+  },
+  {
+    "id": "kanji-n4-122",
+    "kanji": "勉",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "berusaha keras; belajar",
+    "onyomi": [
+      "ベン"
+    ],
+    "kunyomi": [],
+    "romaji": "ben",
+    "strokes": 10,
+    "mnemonic": "Mengerahkan tenaga (力) menghindari kemalasan (免) dalam menuntut ilmu.",
+    "jukugo": [
+      {
+        "word": "勉強",
+        "reading": "べんきょう",
+        "romaji": "benkyou",
+        "meaning": "belajar"
+      },
+      {
+        "word": "勤勉",
+        "reading": "きんべん",
+        "romaji": "kinben",
+        "meaning": "rajin; tekun"
+      },
+      {
+        "word": "勉強会",
+        "reading": "べんきょうかい",
+        "romaji": "benkyoukai",
+        "meaning": "kelompok belajar"
+      }
+    ],
+    "example": {
+      "jp": "来月[らいげつ]試験[しけん]があるので、毎日[まいにち]一生懸命[いっしょうけんめい]勉強[べんきょう]します。",
+      "romaji": "Raigetsu shiken ga aru node, mainichi isshoukenmei benkyou shimasu.",
+      "meaning": "Karena bulan depan ada ujian, saya belajar sungguh-sungguh setiap hari."
+    }
+  },
+  {
+    "id": "kanji-n4-123",
+    "kanji": "教",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "mengajar; memberi tahu",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おし.える",
+      "おそ.わる"
+    ],
+    "romaji": "oshieru / kyou",
+    "strokes": 11,
+    "mnemonic": "Orang tua/guru (耂) memegang tongkat penunjuk (攵) untuk mengajar anak (子).",
+    "jukugo": [
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "romaji": "kyoushitsu",
+        "meaning": "ruang kelas"
+      },
+      {
+        "word": "教える",
+        "reading": "おしえる",
+        "romaji": "oshieru",
+        "meaning": "mengajar; memberi tahu"
+      },
+      {
+        "word": "教会",
+        "reading": "きょうかい",
+        "romaji": "kyoukai",
+        "meaning": "gereja"
+      }
+    ],
+    "example": {
+      "jp": "先生[せんせい]は文法[ぶんぽう]をわかりやすく教[おし]えてくれます。",
+      "romaji": "Sensei wa bunpou o wakariyasuku oshiete kuremasu.",
+      "meaning": "Guru mengajarkan tata bahasa dengan mudah dipahami."
+    }
+  },
+  {
+    "id": "kanji-n4-124",
+    "kanji": "試",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "mencoba; menguji",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "こころ.みる",
+      "ため.す"
+    ],
+    "romaji": "tamesu / shi",
+    "strokes": 13,
+    "mnemonic": "Mengucapkan kata (言) sesuai aturan/model (式) untuk menguji atau mencoba kemampuan.",
+    "jukugo": [
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "romaji": "shiken",
+        "meaning": "ujian"
+      },
+      {
+        "word": "試合",
+        "reading": "しあい",
+        "romaji": "shiai",
+        "meaning": "pertandingan"
+      },
+      {
+        "word": "試着",
+        "reading": "しちゃく",
+        "romaji": "shichaku",
+        "meaning": "mencoba pakaian"
+      }
+    ],
+    "example": {
+      "jp": "このコートを試着[しちゃく]してみてもいいですか。",
+      "romaji": "Kono kooto o shichaku shite mite mo ii desu ka.",
+      "meaning": "Bolehkah saya mencoba mantel ini?"
+    }
+  },
+  {
+    "id": "kanji-n4-125",
+    "kanji": "験",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "menguji; pengalaman",
+    "onyomi": [
+      "ケン",
+      "ゲン"
+    ],
+    "kunyomi": [],
+    "romaji": "ken",
+    "strokes": 18,
+    "mnemonic": "Kuda tangguh (馬) diperiksa seksama sebelum dipakai — melambangkan ujian dan pengalaman.",
+    "jukugo": [
+      {
+        "word": "試験",
+        "reading": "しけん",
+        "romaji": "shiken",
+        "meaning": "ujian"
+      },
+      {
+        "word": "経験",
+        "reading": "けいけん",
+        "romaji": "keiken",
+        "meaning": "pengalaman"
+      },
+      {
+        "word": "実験",
+        "reading": "じっけん",
+        "romaji": "jikken",
+        "meaning": "eksperimen"
+      }
+    ],
+    "example": {
+      "jp": "日本[にほん]で働[はたら]いた経験[けいけん]は私[わたし]にとって宝物[たからもの]です。",
+      "romaji": "Nihon de hataraita keiken wa watashi ni totte takaramono desu.",
+      "meaning": "Pengalaman bekerja di Jepang adalah harta berharga bagi saya."
+    }
+  },
+  {
+    "id": "kanji-n4-126",
+    "kanji": "問",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "bertanya; pertanyaan",
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "と.う",
+      "と.い"
+    ],
+    "romaji": "tou / mon",
+    "strokes": 11,
+    "mnemonic": "Seseorang melongokkan mulut (口) di pintu gerbang (門) untuk bertanya.",
+    "jukugo": [
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "romaji": "mondai",
+        "meaning": "masalah; soal"
+      },
+      {
+        "word": "質問",
+        "reading": "しつもん",
+        "romaji": "shitsumon",
+        "meaning": "pertanyaan"
+      },
+      {
+        "word": "問う",
+        "reading": "とう",
+        "romaji": "tou",
+        "meaning": "menanyakan"
+      }
+    ],
+    "example": {
+      "jp": "わからないことがあれば、いつでも質問[しつもん]してください。",
+      "romaji": "Wakaranai koto ga areba, itsudemo shitsumon shite kudasai.",
+      "meaning": "Kalau ada hal yang tidak dimengerti, silakan bertanya kapan saja."
+    }
+  },
+  {
+    "id": "kanji-n4-127",
+    "kanji": "答",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 42,
+    "meaning": "menjawab; jawaban",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "こた.える",
+      "こた.え"
+    ],
+    "romaji": "kotaeru / tou",
+    "strokes": 12,
+    "mnemonic": "Mencocokkan bilah bambu (竹) agar pas/sesuai (合) bagaikan jawaban yang tepat.",
+    "jukugo": [
+      {
+        "word": "答える",
+        "reading": "こたえる",
+        "romaji": "kotaeru",
+        "meaning": "menjawab"
+      },
+      {
+        "word": "答え",
+        "reading": "こたえ",
+        "romaji": "kotae",
+        "meaning": "jawaban"
+      },
+      {
+        "word": "回答",
+        "reading": "かいとう",
+        "romaji": "kaitou",
+        "meaning": "tanggapan; balasan"
+      }
+    ],
+    "example": {
+      "jp": "先生[せんせい]の質問[しつもん]に元気[げんき]よく答[こた]えました。",
+      "romaji": "Sensei no shitsumon ni genki yoku kotaemashita.",
+      "meaning": "Saya menjawab pertanyaan guru dengan penuh semangat."
+    }
+  },
+  {
+    "id": "kanji-n4-128",
+    "kanji": "写",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "menyalin; memotret",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "うつ.す",
+      "うつ.る"
+    ],
+    "romaji": "utsusu / sha",
+    "strokes": 5,
+    "mnemonic": "Meniru gambar tepat di bawah penutup datar (冖) untuk menyalin atau memotret.",
+    "jukugo": [
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "romaji": "shashin",
+        "meaning": "foto"
+      },
+      {
+        "word": "写す",
+        "reading": "うつす",
+        "romaji": "utsusu",
+        "meaning": "menyalin"
+      },
+      {
+        "word": "写真家",
+        "reading": "しゃしんか",
+        "romaji": "shashinka",
+        "meaning": "fotografer"
+      }
+    ],
+    "example": {
+      "jp": "ここで家族[かぞく]と一緒[いっしょ]に写真[しゃしん]を撮[と]ってもいいですか。",
+      "romaji": "Koko de kazoku to issho ni shashin o totte mo ii desu ka.",
+      "meaning": "Bolehkah saya berfoto bersama keluarga di sini?"
+    }
+  },
+  {
+    "id": "kanji-n4-129",
+    "kanji": "映",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "terpantul; menayangkan",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "うつ.る",
+      "うつ.す",
+      "は.える"
+    ],
+    "romaji": "utsuru / ei",
+    "strokes": 9,
+    "mnemonic": "Cahaya matahari (日) tepat di tengah layar (央) memantulkan gambar film.",
+    "jukugo": [
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "romaji": "eiga",
+        "meaning": "film"
+      },
+      {
+        "word": "映画館",
+        "reading": "えいがかん",
+        "romaji": "eigakan",
+        "meaning": "bioskop"
+      },
+      {
+        "word": "映る",
+        "reading": "うつる",
+        "romaji": "utsuru",
+        "meaning": "terpantul; tampak di layar"
+      }
+    ],
+    "example": {
+      "jp": "先週[せんしゅう]の土曜日[どようび]に映画館[えいがかん]で新[あたら]しい映画[えいが]を見[み]ました。",
+      "romaji": "Senshuu no doyoubi ni eigakan de atarashii eiga o mimashita.",
+      "meaning": "Sabtu lalu saya menonton film baru di bioskop."
+    }
+  },
+  {
+    "id": "kanji-n4-130",
+    "kanji": "画",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "gambar; goresan; rencana",
+    "onyomi": [
+      "ガ",
+      "カク"
+    ],
+    "kunyomi": [],
+    "romaji": "ga / kaku",
+    "strokes": 8,
+    "mnemonic": "Petak sawah (田) digambar dalam bingkai rapi (一 + 凵) seperti lukisan.",
+    "jukugo": [
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "romaji": "eiga",
+        "meaning": "film"
+      },
+      {
+        "word": "計画",
+        "reading": "けいかく",
+        "romaji": "keikaku",
+        "meaning": "rencana"
+      },
+      {
+        "word": "画家",
+        "reading": "がか",
+        "romaji": "gaka",
+        "meaning": "pelukis"
+      }
+    ],
+    "example": {
+      "jp": "来月[らいげつ]から新[あたら]しい計画[けいかく]がスタートします。",
+      "romaji": "Raigetsu kara atarashii keikaku ga sutaato shimasu.",
+      "meaning": "Mulai bulan depan rencana baru akan dimulai."
+    }
+  },
+  {
+    "id": "kanji-n4-131",
+    "kanji": "歌",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "lagu; bernyanyi",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "うた",
+      "うた.う"
+    ],
+    "romaji": "uta / utau / ka",
+    "strokes": 14,
+    "mnemonic": "Dua mulut membuka lebar berirama (哥) sambil mengembuskan napas (欠) saat bernyanyi.",
+    "jukugo": [
+      {
+        "word": "歌う",
+        "reading": "うたう",
+        "romaji": "utau",
+        "meaning": "bernyanyi"
+      },
+      {
+        "word": "歌手",
+        "reading": "かしゅ",
+        "romaji": "kashu",
+        "meaning": "penyanyi"
+      },
+      {
+        "word": "歌",
+        "reading": "うた",
+        "romaji": "uta",
+        "meaning": "lagu"
+      }
+    ],
+    "example": {
+      "jp": "友達[ともだち]とカラオケへ行[い]って、日本[にほん]の歌[うた]を歌[うた]いました。",
+      "romaji": "Tomodachi to karaoke e itte, Nihon no uta o utaimashita.",
+      "meaning": "Saya pergi karaoke bersama teman dan menyanyikan lagu Jepang."
+    }
+  },
+  {
+    "id": "kanji-n4-132",
+    "kanji": "音",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "suara; bunyi",
+    "onyomi": [
+      "オン",
+      "イン"
+    ],
+    "kunyomi": [
+      "おと",
+      "ね"
+    ],
+    "romaji": "oto / on",
+    "strokes": 9,
+    "mnemonic": "Berdiri (立) mengucapkan bunyi tiap hari (日) menciptakan irama suara.",
+    "jukugo": [
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "romaji": "ongaku",
+        "meaning": "musik"
+      },
+      {
+        "word": "発音",
+        "reading": "はつおん",
+        "romaji": "hatsuon",
+        "meaning": "pelafalan"
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "romaji": "oto",
+        "meaning": "bunyi; suara benda"
+      }
+    ],
+    "example": {
+      "jp": "夜[よる]遅[おそ]くに大[おお]きい音[おと]で音楽[おんがく]を聞[き]かないでください。",
+      "romaji": "Yoru osoku ni ookii oto de ongaku o kikanaide kudasai.",
+      "meaning": "Tolong jangan mendengarkan musik dengan suara keras larut malam."
+    }
+  },
+  {
+    "id": "kanji-n4-133",
+    "kanji": "声",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "suara (manusia/hewan)",
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "こえ"
+    ],
+    "romaji": "koe / sei",
+    "strokes": 7,
+    "mnemonic": "Seseorang yang terampil (士) berbicara mengeluarkan suara merdu ke telinga.",
+    "jukugo": [
+      {
+        "word": "声",
+        "reading": "こえ",
+        "romaji": "koe",
+        "meaning": "suara manusia/hewan"
+      },
+      {
+        "word": "大声",
+        "reading": "おおごえ",
+        "romaji": "oogoe",
+        "meaning": "suara keras/teriakan"
+      },
+      {
+        "word": "声優",
+        "reading": "せいゆう",
+        "romaji": "seiyuu",
+        "meaning": "pengisi suara"
+      }
+    ],
+    "example": {
+      "jp": "少[すこ]し聞[き]こえにくいので、もう少[すこ]し大[おお]きい声[こえ]で話[はな]してください。",
+      "romaji": "Sukoshi kikoenikui node, mou sukoshi ookii koe de hanashite kudasai.",
+      "meaning": "Karena agak sulit terdengar, tolong bicara dengan suara sedikit lebih keras."
+    }
+  },
+  {
+    "id": "kanji-n4-134",
+    "kanji": "泳",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "berenang",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "およ.ぐ"
+    ],
+    "romaji": "oyogu / ei",
+    "strokes": 8,
+    "mnemonic": "Berada di dalam air (氵) dalam waktu lama (永) sambil menggerakkan tangan dan kaki untuk berenang.",
+    "jukugo": [
+      {
+        "word": "泳ぐ",
+        "reading": "およぐ",
+        "romaji": "oyogu",
+        "meaning": "berenang"
+      },
+      {
+        "word": "水泳",
+        "reading": "すいえい",
+        "romaji": "suiei",
+        "meaning": "olahraga renang"
+      },
+      {
+        "word": "平泳ぎ",
+        "reading": "ひらおよぎ",
+        "romaji": "hiraoyogi",
+        "meaning": "gaya dada"
+      }
+    ],
+    "example": {
+      "jp": "夏[なつ]は海[うみ]で泳[およ]ぐより、プールで泳[およ]ぐほうが好[す]きです。",
+      "romaji": "Natsu wa umi de oyogu yori, puuru de oyogu hou ga suki desu.",
+      "meaning": "Pada musim panas saya lebih suka berenang di kolam daripada di laut."
+    }
+  },
+  {
+    "id": "kanji-n4-135",
+    "kanji": "遊",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 43,
+    "meaning": "bermain",
+    "onyomi": [
+      "ユウ",
+      "ユ"
+    ],
+    "kunyomi": [
+      "あそ.ぶ"
+    ],
+    "romaji": "asobu / yuu",
+    "strokes": 12,
+    "mnemonic": "Anak-anak (子) berjalan keluar (辶) di bawah bendera (方) untuk bermain bersama.",
+    "jukugo": [
+      {
+        "word": "遊ぶ",
+        "reading": "あそぶ",
+        "romaji": "asobu",
+        "meaning": "bermain"
+      },
+      {
+        "word": "遊園地",
+        "reading": "ゆうえんち",
+        "romaji": "yuuenchi",
+        "meaning": "taman hiburan"
+      },
+      {
+        "word": "遊び場",
+        "reading": "あそびば",
+        "romaji": "asobiba",
+        "meaning": "taman bermain"
+      }
+    ],
+    "example": {
+      "jp": "明日[あした]、私[わたし]の家[いえ]に遊[あそ]びに来[き]ませんか。",
+      "romaji": "Ashita, watashi no ie ni asobi ni kimasen ka.",
+      "meaning": "Besok maukah datang bermain ke rumah saya?"
+    }
+  },
+  {
+    "id": "kanji-n4-136",
+    "kanji": "住",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 44,
+    "meaning": "tinggal; menghuni",
+    "onyomi": [
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "す.む"
+    ],
+    "romaji": "sumu / juu",
+    "strokes": 7,
+    "mnemonic": "Orang (亻) yang menjadi tuan/pemilik utama (主) menetap dan tinggal di rumah itu.",
+    "jukugo": [
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "romaji": "juusho",
+        "meaning": "alamat"
+      },
+      {
+        "word": "住む",
+        "reading": "すむ",
+        "romaji": "sumu",
+        "meaning": "tinggal"
+      },
+      {
+        "word": "住民",
+        "reading": "じゅうみん",
+        "romaji": "juumin",
+        "meaning": "penduduk"
+      }
+    ],
+    "example": {
+      "jp": "去年[きょねん]からずっとこの静[しず]かな町[まち]に住[す]んでいます。",
+      "romaji": "Kyonen kara zutto kono shizuka na machi ni sunde imasu.",
+      "meaning": "Sejak tahun lalu saya terus tinggal di kota yang tenang ini."
+    }
+  },
+  {
+    "id": "kanji-n4-137",
+    "kanji": "起",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 44,
+    "meaning": "bangun; terjadi",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "お.きる",
+      "お.こす"
+    ],
+    "romaji": "okiru / ki",
+    "strokes": 10,
+    "mnemonic": "Bangkit berdiri dari posisi duduk (己) siap berlari (走) di pagi hari.",
+    "jukugo": [
+      {
+        "word": "起きる",
+        "reading": "おきる",
+        "romaji": "okiru",
+        "meaning": "bangun tidur; terjadi"
+      },
+      {
+        "word": "早起き",
+        "reading": "はやおき",
+        "romaji": "hayaoki",
+        "meaning": "bangun pagi"
+      },
+      {
+        "word": "起こす",
+        "reading": "おこす",
+        "romaji": "okosu",
+        "meaning": "membangunkan"
+      }
+    ],
+    "example": {
+      "jp": "今朝[けさ]は寝坊[ねぼう]して、八時[はちじ]に起[お]きてしまいました。",
+      "romaji": "Kesa wa nebou shite, hachiji ni okite shimaimashita.",
+      "meaning": "Pagi ini saya kesiangan dan baru bangun jam delapan."
+    }
+  },
+  {
+    "id": "kanji-n4-138",
+    "kanji": "寝",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 44,
+    "meaning": "tidur",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ね.る",
+      "ね.かす"
+    ],
+    "romaji": "neru / shin",
+    "strokes": 13,
+    "mnemonic": "Di bawah atap (宀), merebahkan badan di tempat tidur (丬) sambil menyelimuti diri untuk tidur.",
+    "jukugo": [
+      {
+        "word": "寝る",
+        "reading": "ねる",
+        "romaji": "neru",
+        "meaning": "tidur"
+      },
+      {
+        "word": "寝室",
+        "reading": "しんしつ",
+        "romaji": "shinshitsu",
+        "meaning": "kamar tidur"
+      },
+      {
+        "word": "昼寝",
+        "reading": "ひるね",
+        "romaji": "hirune",
+        "meaning": "tidur siang"
+      }
+    ],
+    "example": {
+      "jp": "眠[ねむ]くなったので、十一時[じゅういちじ]ごろ寝[ね]ようと思[おも]います。",
+      "romaji": "Nemuku natta node, juuichiji goro neyou to omoimasu.",
+      "meaning": "Karena sudah mengantuk, saya berencana tidur sekitar jam sebelas."
+    }
+  },
+  {
+    "id": "kanji-n4-139",
+    "kanji": "集",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 44,
+    "meaning": "mengumpulkan; berkumpul",
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "あつ.まる",
+      "あつ.める"
+    ],
+    "romaji": "atsumaru / shuu",
+    "strokes": 12,
+    "mnemonic": "Sekelompok burung (隹) hinggap berkumpul di satu pohon (木).",
+    "jukugo": [
+      {
+        "word": "集める",
+        "reading": "あつめる",
+        "romaji": "atsumeru",
+        "meaning": "mengumpulkan"
+      },
+      {
+        "word": "集まる",
+        "reading": "あつまる",
+        "romaji": "atsumaru",
+        "meaning": "berkumpul"
+      },
+      {
+        "word": "集合",
+        "reading": "しゅうごう",
+        "romaji": "shuugou",
+        "meaning": "berkumpul (titik temu)"
+      }
+    ],
+    "example": {
+      "jp": "明日[あした]は朝[あさ]八時[はちじ]に駅前[えきまえ]に集[あつ]まりましょう。",
+      "romaji": "Ashita wa asa hachiji ni ekimae ni atsumarimashou.",
+      "meaning": "Besok mari berkumpul di depan stasiun jam delapan pagi."
+    }
+  },
+  {
+    "id": "kanji-n4-140",
+    "kanji": "選",
+    "level": "N4",
+    "category": "Aktivitas",
+    "lessonNumber": 44,
+    "meaning": "memilih",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "えら.ぶ"
+    ],
+    "romaji": "erabu / sen",
+    "strokes": 15,
+    "mnemonic": "Menyusuri jalan (辶) membandingkan dua hal kembar bersama (巽) untuk memilih yang terbaik.",
+    "jukugo": [
+      {
+        "word": "選ぶ",
+        "reading": "えらぶ",
+        "romaji": "erabu",
+        "meaning": "memilih"
+      },
+      {
+        "word": "選手",
+        "reading": "せんしゅ",
+        "romaji": "senshu",
+        "meaning": "atlet; pemain"
+      },
+      {
+        "word": "選択",
+        "reading": "せんたく",
+        "romaji": "sentaku",
+        "meaning": "pilihan; seleksi"
+      }
+    ],
+    "example": {
+      "jp": "メニューの中[なか]から好[す]きな飲[の]み物[もの]を選[えら]んでください。",
+      "romaji": "Menyuu no naka kara suki na nomimono o erande kudasai.",
+      "meaning": "Silakan pilih minuman yang Anda sukai dari daftar menu."
+    }
+  },
+  {
+    "id": "kanji-n4-141",
+    "kanji": "物",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "benda; barang",
+    "onyomi": [
+      "ブツ",
+      "モツ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "romaji": "mono / butsu",
+    "strokes": 8,
+    "mnemonic": "Hewan ternak seperti sapi (牛) dengan berbagai jenis (勿) melambangkan benda dan harta.",
+    "jukugo": [
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "romaji": "kaimono",
+        "meaning": "berbelanja"
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "romaji": "tatemono",
+        "meaning": "bangunan"
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "romaji": "nimotsu",
+        "meaning": "barang bawaan; paket"
+      }
+    ],
+    "example": {
+      "jp": "日曜日[にちようび]はデパートへ買[か]い物[もの]に行[い]きました。",
+      "romaji": "Nichiyoubi wa depaato e kaimono ni ikimashita.",
+      "meaning": "Hari Minggu saya pergi berbelanja ke mal."
+    }
+  },
+  {
+    "id": "kanji-n4-142",
+    "kanji": "料",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "bahan; biaya",
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "romaji": "ryou",
+    "strokes": 10,
+    "mnemonic": "Menakar beras (米) dengan takaran (斗) untuk menentukan bahan masakan dan biaya.",
+    "jukugo": [
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "romaji": "ryouri",
+        "meaning": "masakan"
+      },
+      {
+        "word": "無料",
+        "reading": "むりょう",
+        "romaji": "muryou",
+        "meaning": "gratis"
+      },
+      {
+        "word": "材料",
+        "reading": "ざいりょう",
+        "romaji": "zairyou",
+        "meaning": "bahan"
+      }
+    ],
+    "example": {
+      "jp": "スーパーで今晩[こんばん]の料理[りょうり]の材料[ざいりょう]を買[か]いました。",
+      "romaji": "Suupaa de konban no ryouri no zairyou o kaimashita.",
+      "meaning": "Saya membeli bahan masakan malam ini di supermarket."
+    }
+  },
+  {
+    "id": "kanji-n4-143",
+    "kanji": "飯",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "nasi; makanan",
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "めし"
+    ],
+    "romaji": "han / meshi",
+    "strokes": 12,
+    "mnemonic": "Makanan pokok (飠) yang selalu kembali lagi (反) di meja makan setiap hari adalah nasi.",
+    "jukugo": [
+      {
+        "word": "ご飯",
+        "reading": "ごはん",
+        "romaji": "gohan",
+        "meaning": "nasi; makanan"
+      },
+      {
+        "word": "朝ご飯",
+        "reading": "あさごはん",
+        "romaji": "asagohan",
+        "meaning": "sarapan"
+      },
+      {
+        "word": "昼ご飯",
+        "reading": "ひるごはん",
+        "romaji": "hirugohan",
+        "meaning": "makan siang"
+      }
+    ],
+    "example": {
+      "jp": "母[はは]が作[つく]った朝[あさ]ご飯[はん]をおいしく食[た]べました。",
+      "romaji": "Haha ga tsukutta asagohan o oishiku tabemashita.",
+      "meaning": "Saya makan sarapan buatan ibu dengan lahap."
+    }
+  },
+  {
+    "id": "kanji-n4-144",
+    "kanji": "肉",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "daging",
+    "onyomi": [
+      "ニク"
+    ],
+    "kunyomi": [],
+    "romaji": "niku",
+    "strokes": 6,
+    "mnemonic": "Potongan daging segar berlapis serat di dalam bungkus rangka.",
+    "jukugo": [
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく",
+        "romaji": "gyuuniku",
+        "meaning": "daging sapi"
+      },
+      {
+        "word": "鶏肉",
+        "reading": "とりにく",
+        "romaji": "toriniku",
+        "meaning": "daging ayam"
+      },
+      {
+        "word": "肉屋",
+        "reading": "にくや",
+        "romaji": "nikuya",
+        "meaning": "toko daging"
+      }
+    ],
+    "example": {
+      "jp": "今日[きょう]は牛肉[ぎゅうにく]と野菜[やさい]ですき焼[や]きを作[つく]ります。",
+      "romaji": "Kyou wa gyuuniku to yasai de sukiyaki o tsukurimasu.",
+      "meaning": "Hari ini saya membuat sukiyaki dari daging sapi dan sayuran."
+    }
+  },
+  {
+    "id": "kanji-n4-145",
+    "kanji": "魚",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "ikan",
+    "onyomi": [
+      "ギョ"
+    ],
+    "kunyomi": [
+      "さかな",
+      "うお"
+    ],
+    "romaji": "sakana / gyo",
+    "strokes": 11,
+    "mnemonic": "Gambar kepala, sisik badan (田), dan empat titik sirip ekor (灬) seekor ikan.",
+    "jukugo": [
+      {
+        "word": "魚屋",
+        "reading": "さかなや",
+        "romaji": "sakanaya",
+        "meaning": "toko ikan"
+      },
+      {
+        "word": "焼き魚",
+        "reading": "やきざかな",
+        "romaji": "yakizakana",
+        "meaning": "ikan bakar"
+      },
+      {
+        "word": "金魚",
+        "reading": "きんぎょ",
+        "romaji": "kingyo",
+        "meaning": "ikan mas koki"
+      }
+    ],
+    "example": {
+      "jp": "この店[みせ]は新鮮[しんせん]な魚[さかな]料理[りょうり]が有名[ゆうめい]です。",
+      "romaji": "Kono mise wa shinsen na sakana ryouri ga yuumei desu.",
+      "meaning": "Toko ini terkenal dengan masakan ikan segarnya."
+    }
+  },
+  {
+    "id": "kanji-n4-146",
+    "kanji": "菜",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "sayuran; lauk",
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "romaji": "na / sai",
+    "strokes": 11,
+    "mnemonic": "Tangan memetik (爪) tanaman (艹) di pohon (木) menjadi sayuran segar.",
+    "jukugo": [
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "romaji": "yasai",
+        "meaning": "sayuran"
+      },
+      {
+        "word": "白菜",
+        "reading": "はくさい",
+        "romaji": "hakusai",
+        "meaning": "sawi putih"
+      },
+      {
+        "word": "山菜",
+        "reading": "さんさい",
+        "romaji": "sansai",
+        "meaning": "sayuran gunung"
+      }
+    ],
+    "example": {
+      "jp": "市場[いちば]で安[やす]くて新鮮[しんせん]な野菜[やさい]をたくさん買[か]いました。",
+      "romaji": "Ichiba de yasukute shinsen na yasai o takusan kaimashita.",
+      "meaning": "Saya membeli banyak sayuran murah dan segar di pasar."
+    }
+  },
+  {
+    "id": "kanji-n4-147",
+    "kanji": "茶",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "teh",
+    "onyomi": [
+      "チャ",
+      "サ"
+    ],
+    "kunyomi": [],
+    "romaji": "cha / sa",
+    "strokes": 9,
+    "mnemonic": "Daun tanaman (艹) dipetik orang (人) dari pohon kecil (木) diseduh menjadi teh.",
+    "jukugo": [
+      {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "romaji": "ocha",
+        "meaning": "teh (hijau)"
+      },
+      {
+        "word": "紅茶",
+        "reading": "こうちゃ",
+        "romaji": "koucha",
+        "meaning": "teh hitam"
+      },
+      {
+        "word": "喫茶店",
+        "reading": "きっさてん",
+        "romaji": "kissaten",
+        "meaning": "kedai kopi/teh"
+      }
+    ],
+    "example": {
+      "jp": "食後[しょくご]に温[あたた]かいお茶[ちゃ]を一杯[いっぱい]飲[の]みました。",
+      "romaji": "Shokugo ni atatakai ocha o ippai nomimashita.",
+      "meaning": "Setelah makan saya minum secangkir teh hangat."
+    }
+  },
+  {
+    "id": "kanji-n4-148",
+    "kanji": "酒",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 45,
+    "meaning": "minuman keras; sake",
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "さけ"
+    ],
+    "romaji": "sake / shu",
+    "strokes": 10,
+    "mnemonic": "Cairan berair (氵) yang difermentasi di dalam guci besar (酉) menjadi sake.",
+    "jukugo": [
+      {
+        "word": "お酒",
+        "reading": "おさけ",
+        "romaji": "osake",
+        "meaning": "sake; alkohol"
+      },
+      {
+        "word": "日本酒",
+        "reading": "にほんしゅ",
+        "romaji": "nihonshu",
+        "meaning": "sake Jepang"
+      },
+      {
+        "word": "居酒屋",
+        "reading": "いざかや",
+        "romaji": "izakaya",
+        "meaning": "kedai minum Jepang"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]はお酒[さけ]が飲[の]めないので、お茶[ちゃ]をお願[ねが]いします。",
+      "romaji": "Watashi wa osake ga nomenai node, ocha o onegai shimasu.",
+      "meaning": "Karena saya tidak bisa minum alkohol, saya pesan teh saja."
+    }
+  },
+  {
+    "id": "kanji-n4-149",
+    "kanji": "紙",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "kertas",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "romaji": "kami / shi",
+    "strokes": 10,
+    "mnemonic": "Serat benang halus (糸) ditekan rata seperti lembar kulit tipis (氏) menjadi kertas.",
+    "jukugo": [
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "romaji": "tegami",
+        "meaning": "surat"
+      },
+      {
+        "word": "和紙",
+        "reading": "わし",
+        "romaji": "washi",
+        "meaning": "kertas tradisional Jepang"
+      },
+      {
+        "word": "新聞紙",
+        "reading": "しんぶんし",
+        "romaji": "shinbunshi",
+        "meaning": "kertas koran"
+      }
+    ],
+    "example": {
+      "jp": "国[くに]の母[はは]に長[なが]い手紙[てがみ]を書[か]きました。",
+      "romaji": "Kuni no haha ni nagai tegami o kakimashita.",
+      "meaning": "Saya menulis surat panjang untuk ibu di kampung halaman."
+    }
+  },
+  {
+    "id": "kanji-n4-150",
+    "kanji": "字",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "huruf; karakter",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "あざ"
+    ],
+    "romaji": "ji",
+    "strokes": 6,
+    "mnemonic": "Seorang anak (子) belajar menulis huruf di bawah atap sekolah (宀).",
+    "jukugo": [
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "romaji": "kanji",
+        "meaning": "huruf kanji"
+      },
+      {
+        "word": "文字",
+        "reading": "もじ",
+        "romaji": "moji",
+        "meaning": "aksara; huruf"
+      },
+      {
+        "word": "ローマ字",
+        "reading": "ろーまじ",
+        "romaji": "roomaji",
+        "meaning": "huruf latin/romaji"
+      }
+    ],
+    "example": {
+      "jp": "黒板[こくばん]の字[じ]が小[ちい]さくて見[み]えにくいので、前[まえ]に座[すわ]ります。",
+      "romaji": "Kokuban no ji ga chiisakute mienikui node, mae ni suwarimasu.",
+      "meaning": "Karena tulisan di papan tulis kecil dan sulit dilihat, saya duduk di depan."
+    }
+  },
+  {
+    "id": "kanji-n4-151",
+    "kanji": "文",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "kalimat; sastra; budaya",
+    "onyomi": [
+      "ブン",
+      "モン"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "romaji": "bun / mon",
+    "strokes": 4,
+    "mnemonic": "Goresan pola silang tato budaya kuno yang berkembang menjadi kalimat dan sastra.",
+    "jukugo": [
+      {
+        "word": "文化",
+        "reading": "ぶんか",
+        "romaji": "bunka",
+        "meaning": "budaya"
+      },
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "romaji": "sakubun",
+        "meaning": "karangan"
+      },
+      {
+        "word": "文法",
+        "reading": "ぶんぽう",
+        "romaji": "bunpou",
+        "meaning": "tata bahasa"
+      }
+    ],
+    "example": {
+      "jp": "日本[にほん]の伝統的[でんとうてき]な文化[ぶんか]に興味[きょうみ]があります。",
+      "romaji": "Nihon no dentouteki na bunka ni kyoumi ga arimasu.",
+      "meaning": "Saya tertarik pada budaya tradisional Jepang."
+    }
+  },
+  {
+    "id": "kanji-n4-152",
+    "kanji": "英",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "Inggris; unggul",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [],
+    "romaji": "ei",
+    "strokes": 8,
+    "mnemonic": "Bunga (艹) paling indah di tengah taman (央) menjadi lambang negeri Inggris.",
+    "jukugo": [
+      {
+        "word": "英語",
+        "reading": "えいご",
+        "romaji": "eigo",
+        "meaning": "bahasa Inggris"
+      },
+      {
+        "word": "英国",
+        "reading": "えいこく",
+        "romaji": "eikoku",
+        "meaning": "negara Inggris"
+      },
+      {
+        "word": "英会話",
+        "reading": "えいかいわ",
+        "romaji": "eikaiwa",
+        "meaning": "percakapan bahasa Inggris"
+      }
+    ],
+    "example": {
+      "jp": "週[しゅう]に一度[いちど]、先生[せんせい]と英語[えいご]で会話[かいわ]の練習[れんしゅう]をします。",
+      "romaji": "Shuu ni ichido, sensei to eigo de kaiwa no renshuu o shimasu.",
+      "meaning": "Seminggu sekali saya berlatih percakapan bahasa Inggris dengan guru."
+    }
+  },
+  {
+    "id": "kanji-n4-153",
+    "kanji": "漢",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "Han; Tiongkok",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "romaji": "kan",
+    "strokes": 13,
+    "mnemonic": "Berasal dari nama Sungai Han (氵) tempat berkembangnya aksara kanji.",
+    "jukugo": [
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "romaji": "kanji",
+        "meaning": "huruf kanji"
+      },
+      {
+        "word": "漢和辞典",
+        "reading": "かんわじてん",
+        "romaji": "kanwa jiten",
+        "meaning": "kamus kanji-Jepang"
+      },
+      {
+        "word": "漢方薬",
+        "reading": "かんぽうやく",
+        "romaji": "kanpouyaku",
+        "meaning": "obat herbal tradisional"
+      }
+    ],
+    "example": {
+      "jp": "毎日[まいにち]新[あたら]しい漢字[かんじ]を五[いつ]つずつ覚[おぼ]えています。",
+      "romaji": "Mainichi atarashii kanji o itsutsu zutsu oboete imasu.",
+      "meaning": "Setiap hari saya menghafal lima huruf kanji baru."
+    }
+  },
+  {
+    "id": "kanji-n4-154",
+    "kanji": "記",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "mencatat; catatan",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "しる.す"
+    ],
+    "romaji": "ki / shirusu",
+    "strokes": 10,
+    "mnemonic": "Menuliskan kata-kata (言) tentang pengalaman diri sendiri (己) menjadi catatan.",
+    "jukugo": [
+      {
+        "word": "日記",
+        "reading": "にっき",
+        "romaji": "nikki",
+        "meaning": "buku harian"
+      },
+      {
+        "word": "記事",
+        "reading": "きじ",
+        "romaji": "kiji",
+        "meaning": "artikel berita"
+      },
+      {
+        "word": "記入",
+        "reading": "きにゅう",
+        "romaji": "kinyuu",
+        "meaning": "pengisian formulir"
+      }
+    ],
+    "example": {
+      "jp": "日本語[にほんご]の練習[れんしゅう]のために毎晩[まいばん]日記[にっき]を書[か]いています。",
+      "romaji": "Nihongo no renshuu no tame ni maiban nikki o kaite imasu.",
+      "meaning": "Untuk latihan bahasa Jepang, setiap malam saya menulis buku harian."
+    }
+  },
+  {
+    "id": "kanji-n4-155",
+    "kanji": "銀",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "perak",
+    "onyomi": [
+      "ギン"
+    ],
+    "kunyomi": [],
+    "romaji": "gin",
+    "strokes": 14,
+    "mnemonic": "Logam (金) yang bagus dan berkilau lembut (艮) disebut perak.",
+    "jukugo": [
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "romaji": "ginkou",
+        "meaning": "bank"
+      },
+      {
+        "word": "銀色",
+        "reading": "ぎんいろ",
+        "romaji": "gin'iro",
+        "meaning": "warna perak"
+      },
+      {
+        "word": "銀メダル",
+        "reading": "ぎんめだる",
+        "romaji": "gin medaru",
+        "meaning": "medali perak"
+      }
+    ],
+    "example": {
+      "jp": "午後[ごご]三時[さんじ]までに銀行[ぎんこう]へお金[かね]を下[お]ろしに行[い]きます。",
+      "romaji": "Gogo sanji made ni ginkou e okane o oroshi ni ikimasu.",
+      "meaning": "Saya akan pergi ke bank untuk menarik uang sebelum jam tiga sore."
+    }
+  },
+  {
+    "id": "kanji-n4-156",
+    "kanji": "鉄",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "besi",
+    "onyomi": [
+      "テツ"
+    ],
+    "kunyomi": [],
+    "romaji": "tetsu",
+    "strokes": 13,
+    "mnemonic": "Logam (金) keras yang sering dipakai membuat rel dan jembatan — besi.",
+    "jukugo": [
+      {
+        "word": "地下鉄",
+        "reading": "ちかてつ",
+        "romaji": "chikatetsu",
+        "meaning": "kereta bawah tanah"
+      },
+      {
+        "word": "鉄道",
+        "reading": "てつどう",
+        "romaji": "tetsudou",
+        "meaning": "jalur kereta api"
+      },
+      {
+        "word": "鉄橋",
+        "reading": "てっきょう",
+        "romaji": "tekkyou",
+        "meaning": "jembatan besi"
+      }
+    ],
+    "example": {
+      "jp": "東京[とうきょう]では地下鉄[ちかてつ]に乗[の]るととても速[はや]く移動[いどう]できます。",
+      "romaji": "Toukyou de wa chikatetsu ni noru to totemo hayaku idou dekimasu.",
+      "meaning": "Di Tokyo naik kereta bawah tanah membuat kita bisa berpindah sangat cepat."
+    }
+  },
+  {
+    "id": "kanji-n4-157",
+    "kanji": "方",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 46,
+    "meaning": "arah; cara; orang (sopan)",
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "かた"
+    ],
+    "romaji": "kata / hou",
+    "strokes": 4,
+    "mnemonic": "Tiang penunjuk arah dengan bendera berkibar menunjukkan arah dan cara yang benar.",
+    "jukugo": [
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "romaji": "yuugata",
+        "meaning": "sore hari"
+      },
+      {
+        "word": "読み方",
+        "reading": "よみかた",
+        "romaji": "yomikata",
+        "meaning": "cara membaca"
+      },
+      {
+        "word": "あの方",
+        "reading": "あのかた",
+        "romaji": "ano kata",
+        "meaning": "beliau (orang itu)"
+      }
+    ],
+    "example": {
+      "jp": "すみませんが、この切符[きっぷ]の買[か]い方[かた]を教[おし]えてください。",
+      "romaji": "Sumimasen ga, kono kippu no kaikata o oshiete kudasai.",
+      "meaning": "Maaf, tolong ajari saya cara membeli tiket ini."
+    }
+  },
+  {
+    "id": "kanji-n4-158",
+    "kanji": "色",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "warna",
+    "onyomi": [
+      "ショク",
+      "シキ"
+    ],
+    "kunyomi": [
+      "いろ"
+    ],
+    "romaji": "iro / shoku",
+    "strokes": 6,
+    "mnemonic": "Ragam corak cerah yang tampak pada wajah atau pakaian menjadi warna.",
+    "jukugo": [
+      {
+        "word": "色々",
+        "reading": "いろいろ",
+        "romaji": "iroiro",
+        "meaning": "bermacam-macam"
+      },
+      {
+        "word": "水色",
+        "reading": "みずいろ",
+        "romaji": "mizuiro",
+        "meaning": "biru muda"
+      },
+      {
+        "word": "茶色",
+        "reading": "ちゃいろ",
+        "romaji": "chairo",
+        "meaning": "cokelat"
+      }
+    ],
+    "example": {
+      "jp": "どの色[いろ]のかばんが一番[いちばん]お気[き]に入[い]りですか。",
+      "romaji": "Dono iro no kaban ga ichiban okiniiri desu ka.",
+      "meaning": "Tas warna mana yang paling Anda sukai?"
+    }
+  },
+  {
+    "id": "kanji-n4-159",
+    "kanji": "黒",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "hitam",
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くろ",
+      "くろ.い"
+    ],
+    "romaji": "kuro / kuroi / koku",
+    "strokes": 11,
+    "mnemonic": "Asap jelaga mengepul di atas api (灬) meninggalkan warna hitam pekat.",
+    "jukugo": [
+      {
+        "word": "黒い",
+        "reading": "くろい",
+        "romaji": "kuroi",
+        "meaning": "hitam"
+      },
+      {
+        "word": "黒板",
+        "reading": "こくばん",
+        "romaji": "kokuban",
+        "meaning": "papan tulis hitam"
+      },
+      {
+        "word": "白黒",
+        "reading": "しろくろ",
+        "romaji": "shirokuro",
+        "meaning": "hitam putih"
+      }
+    ],
+    "example": {
+      "jp": "先生[せんせい]が黒板[こくばん]に書[か]いた文[ぶん]をノートに写[うつ]しました。",
+      "romaji": "Sensei ga kokuban ni kaita bun o nooto ni utsushimashita.",
+      "meaning": "Saya menyalin kalimat yang ditulis guru di papan tulis ke buku catatan."
+    }
+  },
+  {
+    "id": "kanji-n4-160",
+    "kanji": "緑",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "hijau",
+    "onyomi": [
+      "リョク",
+      "ロク"
+    ],
+    "kunyomi": [
+      "みどり"
+    ],
+    "romaji": "midori / ryoku",
+    "strokes": 14,
+    "mnemonic": "Benang (糸) yang dicelup pewarna alami (录) berubah menjadi warna hijau segar.",
+    "jukugo": [
+      {
+        "word": "緑茶",
+        "reading": "りょくちゃ",
+        "romaji": "ryokucha",
+        "meaning": "teh hijau"
+      },
+      {
+        "word": "緑色",
+        "reading": "みどりいろ",
+        "romaji": "midoriiro",
+        "meaning": "warna hijau"
+      },
+      {
+        "word": "緑",
+        "reading": "みどり",
+        "romaji": "midori",
+        "meaning": "hijau; pepohonan"
+      }
+    ],
+    "example": {
+      "jp": "春[はる]になると、山[やま]の木[き]がきれいな緑[みどり]になります。",
+      "romaji": "Haru ni naru to, yama no ki ga kirei na midori ni narimasu.",
+      "meaning": "Ketika musim semi tiba, pepohonan di gunung menjadi hijau indah."
+    }
+  },
+  {
+    "id": "kanji-n4-161",
+    "kanji": "黄",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "kuning",
+    "onyomi": [
+      "コウ",
+      "オウ"
+    ],
+    "kunyomi": [
+      "き"
+    ],
+    "romaji": "ki / kou",
+    "strokes": 11,
+    "mnemonic": "Warna sinar terang di tengah padang ladang (由) saat panen tiba adalah kuning.",
+    "jukugo": [
+      {
+        "word": "黄色",
+        "reading": "きいろ",
+        "romaji": "kiiro",
+        "meaning": "warna kuning"
+      },
+      {
+        "word": "黄色い",
+        "reading": "きいろい",
+        "romaji": "kiiroi",
+        "meaning": "berwarna kuning"
+      },
+      {
+        "word": "黄金",
+        "reading": "おうごん",
+        "romaji": "ougon",
+        "meaning": "emas"
+      }
+    ],
+    "example": {
+      "jp": "秋[あき]に黄色[きいろ]い葉[は]っぱが道[みち]いっぱいに落[お]ちます。",
+      "romaji": "Aki ni kiiroi happa ga michi ippai ni ochimasu.",
+      "meaning": "Di musim gugur daun-daun kuning berguguran memenuhi jalan."
+    }
+  },
+  {
+    "id": "kanji-n4-162",
+    "kanji": "力",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "tenaga; kekuatan",
+    "onyomi": [
+      "リョク",
+      "リキ"
+    ],
+    "kunyomi": [
+      "ちから"
+    ],
+    "romaji": "chikara / ryoku",
+    "strokes": 2,
+    "mnemonic": "Bentuk otot lengan yang tertekuk atau mata bajak kuat menunjukkan tenaga.",
+    "jukugo": [
+      {
+        "word": "力",
+        "reading": "ちから",
+        "romaji": "chikara",
+        "meaning": "kekuatan; tenaga"
+      },
+      {
+        "word": "努力",
+        "reading": "どりょく",
+        "romaji": "doryoku",
+        "meaning": "usaha keras"
+      },
+      {
+        "word": "体力",
+        "reading": "たいりょく",
+        "romaji": "tairyoku",
+        "meaning": "stamina fisik"
+      }
+    ],
+    "example": {
+      "jp": "力[ちから]を合[あ]わせて、重[おも]い机[つくえ]を運[はこ]びました。",
+      "romaji": "Chikara o awasete, omoi tsukue o hakobimashita.",
+      "meaning": "Kami bekerja sama mengerahkan tenaga untuk mengangkut meja yang berat."
+    }
+  },
+  {
+    "id": "kanji-n4-163",
+    "kanji": "用",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "menggunakan; keperluan",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "もち.いる"
+    ],
+    "romaji": "you / mochiiru",
+    "strokes": 5,
+    "mnemonic": "Pagar terstruktur dengan garis tengah yang rapi selalu siap dipakai untuk keperluan tertentu.",
+    "jukugo": [
+      {
+        "word": "用事",
+        "reading": "ようじ",
+        "romaji": "youji",
+        "meaning": "urusan; keperluan"
+      },
+      {
+        "word": "利用",
+        "reading": "りよう",
+        "romaji": "riyou",
+        "meaning": "pemanfaatan; penggunaan"
+      },
+      {
+        "word": "用意",
+        "reading": "ようい",
+        "romaji": "youi",
+        "meaning": "persiapan"
+      }
+    ],
+    "example": {
+      "jp": "明日[あした]は銀行[ぎんこう]へ行[い]く用事[ようじ]があります。",
+      "romaji": "Ashita wa ginkou e iku youji ga arimasu.",
+      "meaning": "Besok saya ada urusan pergi ke bank."
+    }
+  },
+  {
+    "id": "kanji-n4-164",
+    "kanji": "服",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "pakaian; baju",
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [],
+    "romaji": "fuku",
+    "strokes": 8,
+    "mnemonic": "Kain pas menutupi tubuh (月) sesuai potongan rapi sehingga nyaman sebagai pakaian.",
+    "jukugo": [
+      {
+        "word": "洋服",
+        "reading": "ようふく",
+        "romaji": "youfuku",
+        "meaning": "pakaian ala Barat"
+      },
+      {
+        "word": "制服",
+        "reading": "せいふく",
+        "romaji": "seifuku",
+        "meaning": "seragam"
+      },
+      {
+        "word": "服",
+        "reading": "ふく",
+        "romaji": "fuku",
+        "meaning": "pakaian"
+      }
+    ],
+    "example": {
+      "jp": "面接[めんせつ]の日[ひ]はきれいな服[ふく]を着[き]て行[い]きます。",
+      "romaji": "Mensetsu no hi wa kirei na fuku o kite ikimasu.",
+      "meaning": "Pada hari wawancara saya berangkat mengenakan pakaian rapi."
+    }
+  },
+  {
+    "id": "kanji-n4-165",
+    "kanji": "窓",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "jendela",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "まど"
+    ],
+    "romaji": "mado / sou",
+    "strokes": 11,
+    "mnemonic": "Lubang terbuka (穴) di dinding yang menenangkan hati (心) saat memandang keluar adalah jendela.",
+    "jukugo": [
+      {
+        "word": "窓",
+        "reading": "まど",
+        "romaji": "mado",
+        "meaning": "jendela"
+      },
+      {
+        "word": "窓口",
+        "reading": "まどぐち",
+        "romaji": "madoguchi",
+        "meaning": "loket pelayanan"
+      },
+      {
+        "word": "同窓会",
+        "reading": "どうそうかい",
+        "romaji": "dousoukai",
+        "meaning": "reuni sekolah"
+      }
+    ],
+    "example": {
+      "jp": "駅[えき]の窓口[まどぐち]で新[あたら]しい切符[きっぷ]を買[か]いました。",
+      "romaji": "Eki no madoguchi de atarashii kippu o kaimashita.",
+      "meaning": "Saya membeli tiket baru di loket stasiun."
+    }
+  },
+  {
+    "id": "kanji-n4-166",
+    "kanji": "皿",
+    "level": "N4",
+    "category": "Benda & Budaya",
+    "lessonNumber": 47,
+    "meaning": "piring",
+    "onyomi": [
+      "ベイ"
+    ],
+    "kunyomi": [
+      "さら"
+    ],
+    "romaji": "sara",
+    "strokes": 5,
+    "mnemonic": "Gambar bentuk mangkuk dangkal datar dengan kaki penyangga berupa piring makan.",
+    "jukugo": [
+      {
+        "word": "お皿",
+        "reading": "おさら",
+        "romaji": "osara",
+        "meaning": "piring"
+      },
+      {
+        "word": "小皿",
+        "reading": "こざら",
+        "romaji": "kozara",
+        "meaning": "piring kecil"
+      },
+      {
+        "word": "灰皿",
+        "reading": "はいざら",
+        "romaji": "haizara",
+        "meaning": "asbak"
+      }
+    ],
+    "example": {
+      "jp": "食[た]べ終[お]わったら、お皿[さら]を台所[だいどころ]へ運[はこ]んでください。",
+      "romaji": "Tabeowattara, osara o daidokoro e hakonde kudasai.",
+      "meaning": "Setelah selesai makan, tolong bawa piringnya ke dapur."
+    }
+  },
+  {
+    "id": "kanji-n4-167",
+    "kanji": "事",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 48,
+    "meaning": "hal; urusan; kejadian",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "こと"
+    ],
+    "romaji": "koto / ji",
+    "strokes": 8,
+    "mnemonic": "Tangan memegang kuas menulis urusan dan perkara resmi di atas catatan.",
+    "jukugo": [
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "romaji": "shigoto",
+        "meaning": "pekerjaan"
+      },
+      {
+        "word": "食事",
+        "reading": "しょくじ",
+        "romaji": "shokuji",
+        "meaning": "makan bersama/santapan"
+      },
+      {
+        "word": "大事",
+        "reading": "だいじ",
+        "romaji": "daiji",
+        "meaning": "penting; berharga"
+      }
+    ],
+    "example": {
+      "jp": "食事[しょくじ]の前[まえ]に手[て]を洗[あら]うことはとても大事[だいじ]です。",
+      "romaji": "Shokuji no mae ni te o arau koto wa totemo daiji desu.",
+      "meaning": "Mencuci tangan sebelum makan adalah hal yang sangat penting."
+    }
+  },
+  {
+    "id": "kanji-n4-168",
+    "kanji": "仕",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 48,
+    "meaning": "melayani; mengerjakan",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つか.える"
+    ],
+    "romaji": "shi / tsukaeru",
+    "strokes": 5,
+    "mnemonic": "Orang (亻) terdidik/ksatria (士) yang mengabdi melaksanakan tugasnya.",
+    "jukugo": [
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "romaji": "shigoto",
+        "meaning": "pekerjaan"
+      },
+      {
+        "word": "仕方",
+        "reading": "しかた",
+        "romaji": "shikata",
+        "meaning": "cara melakukan"
+      },
+      {
+        "word": "仕度",
+        "reading": "したく",
+        "romaji": "shitaku",
+        "meaning": "persiapan"
+      }
+    ],
+    "example": {
+      "jp": "この機械[きかい]の使[つか]い方[かた]と仕組[しく]みを教[おし]えてください。",
+      "romaji": "Kono kikai no tsukaikata to shikumi o oshiete kudasai.",
+      "meaning": "Tolong ajari saya cara memakai dan cara kerja mesin ini."
+    }
+  },
+  {
+    "id": "kanji-n4-169",
+    "kanji": "業",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 48,
+    "meaning": "bisnis; pelajaran; industri",
+    "onyomi": [
+      "ギョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "わざ"
+    ],
+    "romaji": "gyou / waza",
+    "strokes": 13,
+    "mnemonic": "Papan berukir tempat menyusun daftar pekerjaan, usaha, dan mata pelajaran.",
+    "jukugo": [
+      {
+        "word": "授業",
+        "reading": "じゅぎょう",
+        "romaji": "jugyou",
+        "meaning": "jam pelajaran; kuliah"
+      },
+      {
+        "word": "産業",
+        "reading": "さんぎょう",
+        "romaji": "sangyou",
+        "meaning": "industri"
+      },
+      {
+        "word": "卒業",
+        "reading": "そつぎょう",
+        "romaji": "sotsugyou",
+        "meaning": "kelulusan"
+      }
+    ],
+    "example": {
+      "jp": "来年[らいねん]の三月[さんがつ]に大学[だいがく]を卒業[そつぎょう]します。",
+      "romaji": "Rainen no sangatsu ni daigaku o sotsugyou shimasu.",
+      "meaning": "Bulan Maret tahun depan saya akan lulus dari universitas."
+    }
+  },
+  {
+    "id": "kanji-n4-170",
+    "kanji": "研",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 48,
+    "meaning": "mengasah; meneliti",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "と.ぐ"
+    ],
+    "romaji": "togu / ken",
+    "strokes": 9,
+    "mnemonic": "Batu asah (石) meratakan dua batang besi (开) hingga tajam seperti riset mendalam.",
+    "jukugo": [
+      {
+        "word": "研究",
+        "reading": "けんきゅう",
+        "romaji": "kenkyuu",
+        "meaning": "penelitian"
+      },
+      {
+        "word": "研究室",
+        "reading": "けんきゅうしつ",
+        "romaji": "kenkyuushitsu",
+        "meaning": "ruang riset"
+      },
+      {
+        "word": "研修",
+        "reading": "けんしゅう",
+        "romaji": "kenshuu",
+        "meaning": "pelatihan kerja"
+      }
+    ],
+    "example": {
+      "jp": "大学[だいがく]で日本[にほん]の文化[ぶんか]について研究[けんきゅう]しています。",
+      "romaji": "Daigaku de Nihon no bunka ni tsuite kenkyuu shite imasu.",
+      "meaning": "Di universitas saya meneliti tentang budaya Jepang."
+    }
+  },
+  {
+    "id": "kanji-n4-171",
+    "kanji": "究",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 48,
+    "meaning": "mendalami; menyelidiki",
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "きわ.める"
+    ],
+    "romaji": "kyuu / kiwameru",
+    "strokes": 7,
+    "mnemonic": "Masuk sampai ke dalam gua (穴) sembilan (九) kali untuk menyelidiki hingga tuntas.",
+    "jukugo": [
+      {
+        "word": "研究",
+        "reading": "けんきゅう",
+        "romaji": "kenkyuu",
+        "meaning": "penelitian"
+      },
+      {
+        "word": "研究者",
+        "reading": "けんきゅうしゃ",
+        "romaji": "kenkyuusha",
+        "meaning": "peneliti"
+      },
+      {
+        "word": "究明",
+        "reading": "きゅうめい",
+        "romaji": "kyuumei",
+        "meaning": "penyelidikan mendalam"
+      }
+    ],
+    "example": {
+      "jp": "研究者[けんきゅうしゃ]は新[あたら]しい薬[くすり]を作[つく]るために頑張[がんば]っています。",
+      "romaji": "Kenkyuusha wa atarashii kusuri o tsukuru tame ni ganbatte imasu.",
+      "meaning": "Para peneliti bekerja keras untuk membuat obat baru."
+    }
+  },
+  {
+    "id": "kanji-n4-172",
+    "kanji": "題",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 48,
+    "meaning": "topik; judul; soal",
+    "onyomi": [
+      "ダイ"
+    ],
+    "kunyomi": [],
+    "romaji": "dai",
+    "strokes": 18,
+    "mnemonic": "Melihat apa yang benar (是) langsung di depan kepala (頁) menjadi judul dan soal utama.",
+    "jukugo": [
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "romaji": "mondai",
+        "meaning": "masalah; soal"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "romaji": "shukudai",
+        "meaning": "pekerjaan rumah (PR)"
+      },
+      {
+        "word": "話題",
+        "reading": "わだい",
+        "romaji": "wadai",
+        "meaning": "topik pembicaraan"
+      }
+    ],
+    "example": {
+      "jp": "今日[きょう]の宿題[しゅくだい]はもう全部[ぜんぶ]終[お]わりました。",
+      "romaji": "Kyou no shukudai wa mou zenbu owarimashita.",
+      "meaning": "PR hari ini sudah selesai semuanya."
+    }
+  },
+  {
+    "id": "kanji-n4-173",
+    "kanji": "計",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 49,
+    "meaning": "mengukur; merencanakan",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "はか.る"
+    ],
+    "romaji": "kei / hakaru",
+    "strokes": 9,
+    "mnemonic": "Menyebutkan kata (言) sampai hitungan sepuluh (十) saat merencanakan dan mengukur.",
+    "jukugo": [
+      {
+        "word": "時計",
+        "reading": "とけい",
+        "romaji": "tokei",
+        "meaning": "jam"
+      },
+      {
+        "word": "計画",
+        "reading": "けいかく",
+        "romaji": "keikaku",
+        "meaning": "rencana"
+      },
+      {
+        "word": "合計",
+        "reading": "ごうけい",
+        "romaji": "goukei",
+        "meaning": "total jumlah"
+      }
+    ],
+    "example": {
+      "jp": "夏休[なつやす]みの旅行[りょこう]の計画[けいかく]を立[た]てています。",
+      "romaji": "Natsuyasumi no ryokou no keikaku o tatete imasu.",
+      "meaning": "Saya sedang menyusun rencana liburan musim panas."
+    }
+  },
+  {
+    "id": "kanji-n4-174",
+    "kanji": "度",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 49,
+    "meaning": "kali; derajat; tingkat",
+    "onyomi": [
+      "ド",
+      "ト"
+    ],
+    "kunyomi": [
+      "たび"
+    ],
+    "romaji": "do / tabi",
+    "strokes": 9,
+    "mnemonic": "Di bawah atap (广), tangan (又) mengukur ukuran panjang dan derajat secara tepat.",
+    "jukugo": [
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "romaji": "kondo",
+        "meaning": "kali ini; lain kali"
+      },
+      {
+        "word": "一度",
+        "reading": "いちど",
+        "romaji": "ichido",
+        "meaning": "satu kali"
+      },
+      {
+        "word": "温度",
+        "reading": "おんど",
+        "romaji": "ondo",
+        "meaning": "suhu"
+      }
+    ],
+    "example": {
+      "jp": "一度[いちど]日本[にほん]の春[はる]を見[み]に行[い]きたいです。",
+      "romaji": "Ichido Nihon no haru o mi ni ikitai desu.",
+      "meaning": "Saya ingin pergi melihat musim semi Jepang sekali saja."
+    }
+  },
+  {
+    "id": "kanji-n4-175",
+    "kanji": "回",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 49,
+    "meaning": "kali (frekuensi); berputar",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "まわ.る",
+      "まわ.す"
+    ],
+    "romaji": "kai / mawaru",
+    "strokes": 6,
+    "mnemonic": "Kotak di dalam kotak (囗 + 口) menggambarkan pusaran air yang terus berputar kembali.",
+    "jukugo": [
+      {
+        "word": "何回",
+        "reading": "なんかい",
+        "romaji": "nankai",
+        "meaning": "berapa kali"
+      },
+      {
+        "word": "今回",
+        "reading": "こんかい",
+        "romaji": "konkai",
+        "meaning": "kali ini"
+      },
+      {
+        "word": "回る",
+        "reading": "まわる",
+        "romaji": "mawaru",
+        "meaning": "berputar; berkeliling"
+      }
+    ],
+    "example": {
+      "jp": "週[しゅう]に二回[にかい]プールで泳[およ]いでいます。",
+      "romaji": "Shuu ni nikai puuru de oyoide imasu.",
+      "meaning": "Saya berenang di kolam renang dua kali seminggu."
+    }
+  },
+  {
+    "id": "kanji-n4-176",
+    "kanji": "部",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 49,
+    "meaning": "bagian; departemen; klub",
+    "onyomi": [
+      "ブ"
+    ],
+    "kunyomi": [],
+    "romaji": "bu",
+    "strokes": 11,
+    "mnemonic": "Di satu wilayah (阝) berdiri kelompok (立 + 口) terpisah menjadi bagian atau departemen.",
+    "jukugo": [
+      {
+        "word": "部屋",
+        "reading": "へや",
+        "romaji": "heya",
+        "meaning": "kamar"
+      },
+      {
+        "word": "全部",
+        "reading": "ぜんぶ",
+        "romaji": "zenbu",
+        "meaning": "semuanya"
+      },
+      {
+        "word": "部長",
+        "reading": "ぶちょう",
+        "romaji": "buchou",
+        "meaning": "kepala departemen"
+      }
+    ],
+    "example": {
+      "jp": "お皿[さら]の料理[りょうり]を全部[ぜんぶ]食[た]べてしまいました。",
+      "romaji": "Osara no ryouri o zenbu tabete shimaimashita.",
+      "meaning": "Semua masakan di piring sudah habis saya makan."
+    }
+  },
+  {
+    "id": "kanji-n4-177",
+    "kanji": "全",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 49,
+    "meaning": "seluruh; semua",
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まった.く",
+      "すべ.て"
+    ],
+    "romaji": "zen / subete",
+    "strokes": 6,
+    "mnemonic": "Di bawah satu atap (人), semua batu permata (王) terjaga lengkap seluruhnya.",
+    "jukugo": [
+      {
+        "word": "全部",
+        "reading": "ぜんぶ",
+        "romaji": "zenbu",
+        "meaning": "semuanya"
+      },
+      {
+        "word": "安全",
+        "reading": "あんぜん",
+        "romaji": "anzen",
+        "meaning": "aman"
+      },
+      {
+        "word": "全然",
+        "reading": "ぜんぜん",
+        "romaji": "zenzen",
+        "meaning": "sama sekali (tidak)"
+      }
+    ],
+    "example": {
+      "jp": "この町[まち]は夜[よる]でも安全[あんぜん]ですから、安心[あんしん]してください。",
+      "romaji": "Kono machi wa yoru demo anzen desu kara, anshin shite kudasai.",
+      "meaning": "Kota ini aman bahkan di malam hari, jadi tenang saja."
+    }
+  },
+  {
+    "id": "kanji-n4-178",
+    "kanji": "同",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 49,
+    "meaning": "sama",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "おな.じ"
+    ],
+    "romaji": "onaji / dou",
+    "strokes": 6,
+    "mnemonic": "Satu suara (一 + 口) bersama di bawah satu penutup (冂) berarti sama.",
+    "jukugo": [
+      {
+        "word": "同じ",
+        "reading": "おなじ",
+        "romaji": "onaji",
+        "meaning": "sama"
+      },
+      {
+        "word": "同時",
+        "reading": "どうじ",
+        "romaji": "douji",
+        "meaning": "waktu bersamaan"
+      },
+      {
+        "word": "同僚",
+        "reading": "どうりょう",
+        "romaji": "douryou",
+        "meaning": "rekan kerja"
+      }
+    ],
+    "example": {
+      "jp": "私[わたし]と友達[ともだち]は同[おな]じ大学[だいがく]で勉強[べんきょう]しています。",
+      "romaji": "Watashi to tomodachi wa onaji daigaku de benkyou shite imasu.",
+      "meaning": "Saya dan teman belajar di universitas yang sama."
+    }
+  },
+  {
+    "id": "kanji-n4-179",
+    "kanji": "別",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 50,
+    "meaning": "berbeda; terpisah",
+    "onyomi": [
+      "ベツ"
+    ],
+    "kunyomi": [
+      "わか.れる"
+    ],
+    "romaji": "betsu / wakareru",
+    "strokes": 7,
+    "mnemonic": "Pisau tajam (刂) memotong dan memisahkan dua bagian hingga berbeda.",
+    "jukugo": [
+      {
+        "word": "特別",
+        "reading": "とくべつ",
+        "romaji": "tokubetsu",
+        "meaning": "istimewa"
+      },
+      {
+        "word": "別々",
+        "reading": "べつべつ",
+        "romaji": "betsubetsu",
+        "meaning": "masing-masing terpisah"
+      },
+      {
+        "word": "別れる",
+        "reading": "わかれる",
+        "romaji": "wakareru",
+        "meaning": "berpisah"
+      }
+    ],
+    "example": {
+      "jp": "お支払[しはら]いは一緒[いっしょ]ですか、別々[べつべつ]にしますか。",
+      "romaji": "Oshiharai wa issho desu ka, betsubetsu ni shimasu ka.",
+      "meaning": "Pembayarannya digabung atau masing-masing terpisah?"
+    }
+  },
+  {
+    "id": "kanji-n4-180",
+    "kanji": "要",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 50,
+    "meaning": "perlu; penting",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "い.る"
+    ],
+    "romaji": "you / iru",
+    "strokes": 9,
+    "mnemonic": "Perempuan (女) memegang kedua sisi dengan rapi (覀) melambangkan hal yang penting dan diperlukan.",
+    "jukugo": [
+      {
+        "word": "必要",
+        "reading": "ひつよう",
+        "romaji": "hitsuyou",
+        "meaning": "perlu; dibutuhkan"
+      },
+      {
+        "word": "重要",
+        "reading": "じゅうよう",
+        "romaji": "juuyou",
+        "meaning": "penting"
+      },
+      {
+        "word": "要る",
+        "reading": "いる",
+        "romaji": "iru",
+        "meaning": "memerlukan"
+      }
+    ],
+    "example": {
+      "jp": "空港[くうこう]へ行[い]く前[まえ]に、パスポートが必要[ひつよう]です。",
+      "romaji": "Kuukou e iku mae ni, pasupooto ga hitsuyou desu.",
+      "meaning": "Sebelum pergi ke bandara, paspor sangat diperlukan."
+    }
+  },
+  {
+    "id": "kanji-n4-181",
+    "kanji": "難",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 50,
+    "meaning": "sulit; susah",
+    "onyomi": [
+      "ナン"
+    ],
+    "kunyomi": [
+      "むずか.しい"
+    ],
+    "romaji": "muzukashii / nan",
+    "strokes": 18,
+    "mnemonic": "Burung (隹) terjebak di semak liat yang sulit dilepaskan — menggambarkan hal yang sulit.",
+    "jukugo": [
+      {
+        "word": "難しい",
+        "reading": "むずかしい",
+        "romaji": "muzukashii",
+        "meaning": "sulit"
+      },
+      {
+        "word": "困難",
+        "reading": "こんなん",
+        "romaji": "konnan",
+        "meaning": "kesulitan"
+      },
+      {
+        "word": "避難",
+        "reading": "ひなん",
+        "romaji": "hinan",
+        "meaning": "evakuasi"
+      }
+    ],
+    "example": {
+      "jp": "漢字[かんじ]は少[すこ]し難[むずか]しいですが、毎日[まいにち]書[か]くと覚[おぼ]えられます。",
+      "romaji": "Kanji wa sukoshi muzukashii desu ga, mainichi kaku to oboeraremasu.",
+      "meaning": "Kanji agak sulit, tetapi jika ditulis setiap hari pasti bisa dihafal."
+    }
+  },
+  {
+    "id": "kanji-n4-182",
+    "kanji": "易",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 50,
+    "meaning": "mudah; gampang",
+    "onyomi": [
+      "イ",
+      "エキ"
+    ],
+    "kunyomi": [
+      "やさ.しい"
+    ],
+    "romaji": "yasashii / i",
+    "strokes": 8,
+    "mnemonic": "Matahari (日) memancarkan cahaya (勿) yang berganti-ganti dengan mudah.",
+    "jukugo": [
+      {
+        "word": "易しい",
+        "reading": "やさしい",
+        "romaji": "yasashii",
+        "meaning": "mudah"
+      },
+      {
+        "word": "貿易",
+        "reading": "ぼうえき",
+        "romaji": "boueki",
+        "meaning": "perdagangan luar negeri"
+      },
+      {
+        "word": "容易",
+        "reading": "ようい",
+        "romaji": "youi",
+        "meaning": "gampang; mudah"
+      }
+    ],
+    "example": {
+      "jp": "この本[ほん]は易[やさ]しい日本語[にほんご]で書[か]いてあるので読[よ]みやすいです。",
+      "romaji": "Kono hon wa yasashii nihongo de kaite aru node yomiyasui desu.",
+      "meaning": "Buku ini ditulis dengan bahasa Jepang yang mudah sehingga enak dibaca."
+    }
+  },
+  {
+    "id": "kanji-n4-183",
+    "kanji": "初",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 50,
+    "meaning": "pertama; awal",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "はじ.め",
+      "はつ"
+    ],
+    "romaji": "hajime / hatsu / sho",
+    "strokes": 7,
+    "mnemonic": "Langkah awal membuat pakaian adalah memotong kain (衤) dengan pisau (刀).",
+    "jukugo": [
+      {
+        "word": "初めて",
+        "reading": "はじめて",
+        "romaji": "hajimete",
+        "meaning": "untuk pertama kalinya"
+      },
+      {
+        "word": "最初",
+        "reading": "さいしょ",
+        "romaji": "saisho",
+        "meaning": "paling awal; pertama"
+      },
+      {
+        "word": "初級",
+        "reading": "しょきゅう",
+        "romaji": "shokyuu",
+        "meaning": "tingkat dasar"
+      }
+    ],
+    "example": {
+      "jp": "今日[きょう]初[はじ]めて新幹線[しんかんせん]に乗[の]りました。",
+      "romaji": "Kyou hajimete shinkansen ni norimashita.",
+      "meaning": "Hari ini untuk pertama kalinya saya naik shinkansen."
+    }
+  },
+  {
+    "id": "kanji-n4-184",
+    "kanji": "次",
+    "level": "N4",
+    "category": "Pekerjaan & Abstrak",
+    "lessonNumber": 50,
+    "meaning": "berikutnya; selanjutnya",
+    "onyomi": [
+      "ジ",
+      "シ"
+    ],
+    "kunyomi": [
+      "つぎ",
+      "つ.ぐ"
+    ],
+    "romaji": "tsugi / ji",
+    "strokes": 6,
+    "mnemonic": "Seseorang (欠) menghela napas dua kali (冫) menantikan giliran berikutnya.",
+    "jukugo": [
+      {
+        "word": "次",
+        "reading": "つぎ",
+        "romaji": "tsugi",
+        "meaning": "berikutnya"
+      },
+      {
+        "word": "次第",
+        "reading": "しだい",
+        "romaji": "shidai",
+        "meaning": "tergantung; segera setelah"
+      },
+      {
+        "word": "目次",
+        "reading": "もくじ",
+        "romaji": "mokuji",
+        "meaning": "daftar isi"
+      }
+    ],
+    "example": {
+      "jp": "次[つぎ]の駅[えき]で降[お]りて、バスに乗[の]り換[か]えてください。",
+      "romaji": "Tsugi no eki de orite, basu ni norikaete kudasai.",
+      "meaning": "Silakan turun di stasiun berikutnya, lalu ganti naik bus."
+    }
+  }
+]

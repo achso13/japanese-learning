@@ -1,0 +1,518 @@
+{
+  "id": "bab-05",
+  "number": 5,
+  "level": "N5",
+  "title": "Pergi, Datang, Pulang",
+  "titleJp": "行きます・来ます・帰ります",
+  "summary": "Belajar menggunakan kata kerja perpindahan (行きます/来ます/帰ります) dengan partikel arah へ/に, sarana transportasi で, teman bersama と, dan kata tanya いつ.",
+  "estimatedMinutes": 24,
+  "vocab": [
+    {
+      "id": "bab-05-v01",
+      "jp": "行きます",
+      "reading": "いきます",
+      "romaji": "ikimasu",
+      "meaning": "pergi",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "明日[あした]京都[きょうと]へ行[い]きます。",
+        "romaji": "Ashita Kyouto e ikimasu.",
+        "meaning": "Besok saya pergi ke Kyoto."
+      }
+    },
+    {
+      "id": "bab-05-v02",
+      "jp": "来ます",
+      "reading": "きます",
+      "romaji": "kimasu",
+      "meaning": "datang",
+      "pos": "Kata kerja (G3)",
+      "example": {
+        "jp": "先月[せんげつ]日本[にほん]へ来[き]ました。",
+        "romaji": "Sengetsu Nihon e kimashita.",
+        "meaning": "Bulan lalu saya datang ke Jepang."
+      }
+    },
+    {
+      "id": "bab-05-v03",
+      "jp": "帰ります",
+      "reading": "かえります",
+      "romaji": "kaerimasu",
+      "meaning": "pulang",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "来年[らいねん]インドネシアへ帰[かえ]ります。",
+        "romaji": "Rainen Indoneshia e kaerimasu.",
+        "meaning": "Tahun depan saya pulang ke Indonesia."
+      }
+    },
+    {
+      "id": "bab-05-v04",
+      "jp": "学校",
+      "reading": "がっこう",
+      "romaji": "gakkou",
+      "meaning": "sekolah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "自転車[じてんしゃ]で学校[がっこう]へ行[い]きます。",
+        "romaji": "Jitensha de gakkou e ikimasu.",
+        "meaning": "Saya pergi ke sekolah naik sepeda."
+      }
+    },
+    {
+      "id": "bab-05-v05",
+      "jp": "駅",
+      "reading": "えき",
+      "romaji": "eki",
+      "meaning": "stasiun",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "駅[えき]まで歩[ある]いて行[い]きます。",
+        "romaji": "Eki made aruite ikimasu.",
+        "meaning": "Saya berjalan kaki sampai stasiun."
+      }
+    },
+    {
+      "id": "bab-05-v06",
+      "jp": "スーパー",
+      "reading": "すーぱー",
+      "romaji": "suupaa",
+      "meaning": "supermarket",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "母[はは]とスーパーへ行[い]きました。",
+        "romaji": "Haha to suupaa e ikimashita.",
+        "meaning": "Saya pergi ke supermarket bersama ibu."
+      }
+    },
+    {
+      "id": "bab-05-v07",
+      "jp": "飛行機",
+      "reading": "ひこうき",
+      "romaji": "hikouki",
+      "meaning": "pesawat terbang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "飛行機[ひこうき]でバリへ行[い]きます。",
+        "romaji": "Hikouki de Bari e ikimasu.",
+        "meaning": "Saya pergi ke Bali naik pesawat."
+      }
+    },
+    {
+      "id": "bab-05-v08",
+      "jp": "電車",
+      "reading": "でんしゃ",
+      "romaji": "densha",
+      "meaning": "kereta listrik",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "電車[でんしゃ]で会社[かいしゃ]へ行[い]きます。",
+        "romaji": "Densha de kaisha e ikimasu.",
+        "meaning": "Saya pergi ke kantor naik kereta."
+      }
+    },
+    {
+      "id": "bab-05-v09",
+      "jp": "地下鉄",
+      "reading": "ちかてつ",
+      "romaji": "chikatetsu",
+      "meaning": "kereta bawah tanah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "地下鉄[ちかてつ]で新宿[しんじゅく]へ行[い]きました。",
+        "romaji": "Chikatetsu de Shinjuku e ikimashita.",
+        "meaning": "Saya pergi ke Shinjuku naik kereta bawah tanah."
+      }
+    },
+    {
+      "id": "bab-05-v10",
+      "jp": "新幹線",
+      "reading": "しんかんせん",
+      "romaji": "shinkansen",
+      "meaning": "kereta cepat shinkansen",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "新幹線[しんかんせん]で大阪[おおさか]へ行[い]きます。",
+        "romaji": "Shinkansen de Oosaka e ikimasu.",
+        "meaning": "Saya pergi ke Osaka naik shinkansen."
+      }
+    },
+    {
+      "id": "bab-05-v11",
+      "jp": "自転車",
+      "reading": "じてんしゃ",
+      "romaji": "jitensha",
+      "meaning": "sepeda",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "自転車[じてんしゃ]で公園[こうえん]へ行[い]きます。",
+        "romaji": "Jitensha de kouen e ikimasu.",
+        "meaning": "Saya pergi ke taman naik sepeda."
+      }
+    },
+    {
+      "id": "bab-05-v12",
+      "jp": "歩いて",
+      "reading": "あるいて",
+      "romaji": "aruite",
+      "meaning": "berjalan kaki",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "うちから駅[えき]まで歩[ある]いて帰[かえ]ります。",
+        "romaji": "Uchi kara eki made aruite kaerimasu.",
+        "meaning": "Saya pulang dengan berjalan kaki dari stasiun ke rumah."
+      }
+    },
+    {
+      "id": "bab-05-v13",
+      "jp": "友達",
+      "reading": "ともだち",
+      "romaji": "tomodachi",
+      "meaning": "teman",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "友達[ともだち]と映画[えいが]へ行[い]きます。",
+        "romaji": "Tomodachi to eiga e ikimasu.",
+        "meaning": "Saya pergi menonton film bersama teman."
+      }
+    },
+    {
+      "id": "bab-05-v14",
+      "jp": "家族",
+      "reading": "かぞく",
+      "romaji": "kazoku",
+      "meaning": "keluarga",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "家族[かぞく]と国[くに]へ帰[かえ]りました。",
+        "romaji": "Kazoku to kuni e kaerimashita.",
+        "meaning": "Saya pulang ke negara asal bersama keluarga."
+      }
+    },
+    {
+      "id": "bab-05-v15",
+      "jp": "一人で",
+      "reading": "ひとりで",
+      "romaji": "hitori de",
+      "meaning": "sendirian",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "一人[ひとり]で美術館[びじゅつかん]へ行[い]きます。",
+        "romaji": "Hitori de bijutsukan e ikimasu.",
+        "meaning": "Saya pergi ke museum seni sendirian."
+      }
+    },
+    {
+      "id": "bab-05-v16",
+      "jp": "いつ",
+      "reading": "いつ",
+      "romaji": "itsu",
+      "meaning": "kapan",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "いつ日本[にほん]へ来[き]ましたか。",
+        "romaji": "Itsu Nihon e kimashita ka.",
+        "meaning": "Kapan Anda datang ke Jepang?"
+      }
+    },
+    {
+      "id": "bab-05-v17",
+      "jp": "先週",
+      "reading": "せんしゅう",
+      "romaji": "senshuu",
+      "meaning": "minggu lalu",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "先週[せんしゅう]どこへも行[い]きませんでした。",
+        "romaji": "Senshuu doko e mo ikimasen deshita.",
+        "meaning": "Minggu lalu saya tidak pergi ke mana-mana."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-05-g1",
+      "title": "Arah dan Tujuan dengan へ / に",
+      "formula": "[Tempat] へ／に 行きます・来ます・帰ります",
+      "explanation": "Setelah tempat tujuan, pakai partikel へ (selalu dibaca 'e' sebagai partikel) atau に bersama kata kerja perpindahan 行きます (pergi), 来ます (datang), dan 帰ります (pulang).",
+      "nuanceOrTrap": "Partikel へ menekankan arah menuju tempat, sedangkan に lebih menekankan titik tujuan akhir. Keduanya benar untuk pola dasar N5; saat menyangkal 'tidak pergi ke mana-mana', gunakan どこへも + Vません.",
+      "examples": [
+        {
+          "jp": "明日[あした]学校[がっこう]{{へ}}行[い]きます。",
+          "romaji": "Ashita gakkou e ikimasu.",
+          "meaning": "Besok saya pergi ke sekolah."
+        },
+        {
+          "jp": "夜[よる]7時[しちじ]に家[いえ]{{に}}帰[かえ]ります。",
+          "romaji": "Yoru shichi-ji ni ie ni kaerimasu.",
+          "meaning": "Malam pukul 7 saya pulang ke rumah."
+        },
+        {
+          "jp": "日曜日[にちようび]は{{どこへも}}行[い]きません。",
+          "romaji": "Nichiyoubi wa doko e mo ikimasen.",
+          "meaning": "Hari Minggu saya tidak pergi ke mana-mana."
+        }
+      ]
+    },
+    {
+      "id": "bab-05-g2",
+      "title": "Sarana Transportasi dengan で",
+      "formula": "[Kendaraan] で 行きます・来ます・帰ります",
+      "explanation": "Partikel で setelah nama kendaraan menunjukkan alat transportasi yang digunakan untuk berpindah tempat.",
+      "nuanceOrTrap": "Pengecualian penting: untuk 'berjalan kaki', jangan tambahkan で. Cukup katakan 歩いて行きます (aruite ikimasu).",
+      "examples": [
+        {
+          "jp": "電車[でんしゃ]{{で}}駅[えき]へ行[い]きます。",
+          "romaji": "Densha de eki e ikimasu.",
+          "meaning": "Saya pergi ke stasiun naik kereta listrik."
+        },
+        {
+          "jp": "飛行機[ひこうき]{{で}}日本[にほん]へ来[き]ました。",
+          "romaji": "Hikouki de Nihon e kimashita.",
+          "meaning": "Saya datang ke Jepang naik pesawat."
+        },
+        {
+          "jp": "うちから学校[がっこう]まで{{歩[ある]いて}}行[い]きます。",
+          "romaji": "Uchi kara gakkou made aruite ikimasu.",
+          "meaning": "Saya pergi berjalan kaki dari rumah ke sekolah."
+        }
+      ]
+    },
+    {
+      "id": "bab-05-g3",
+      "title": "Melakukan Bersama Orang Lain dengan と",
+      "formula": "[Orang/Hewan] と Vます",
+      "explanation": "Partikel と setelah kata benda orang (atau hewan) berarti 'bersama'. Jika melakukan sesuatu sendirian, gunakan 一人で tanpa partikel と.",
+      "nuanceOrTrap": "Jangan katakan 一人と行きます. Bentuk yang benar selalu 一人で行きます (sendirian).",
+      "examples": [
+        {
+          "jp": "家族[かぞく]{{と}}京都[きょうと]へ行[い]きました。",
+          "romaji": "Kazoku to Kyouto e ikimashita.",
+          "meaning": "Saya pergi ke Kyoto bersama keluarga."
+        },
+        {
+          "jp": "友達[ともだち]{{と}}スーパーへ行[い]きます。",
+          "romaji": "Tomodachi to suupaa e ikimasu.",
+          "meaning": "Saya pergi ke supermarket bersama teman."
+        },
+        {
+          "jp": "明日[あした]は{{一人[ひとり]で}}行[い]きます。",
+          "romaji": "Ashita wa hitori de ikimasu.",
+          "meaning": "Besok saya pergi sendirian."
+        }
+      ]
+    },
+    {
+      "id": "bab-05-g4",
+      "title": "Menanyakan Waktu dengan いつ",
+      "formula": "いつ [Aksi] ますか／ましたか",
+      "explanation": "Gunakan いつ untuk menanyakan 'kapan' suatu kejadian berlangsung atau telah terjadi. Tidak perlu menambahkan partikel に setelah いつ.",
+      "nuanceOrTrap": "Berbeda dengan 何時に (jam berapa) atau 何月何日に (tanggal berapa), kata tanya いつ tidak pernah diikuti に.",
+      "examples": [
+        {
+          "jp": "{{いつ}}インドネシアへ帰[かえ]りますか。",
+          "romaji": "Itsu Indoneshia e kaerimasu ka.",
+          "meaning": "Kapan Anda pulang ke Indonesia?"
+        },
+        {
+          "jp": "リナさんは{{いつ}}来[き]ましたか。— 先週[せんしゅう]来[き]ました。",
+          "romaji": "Rina-san wa itsu kimashita ka. — Senshuu kimashita.",
+          "meaning": "Kapan Rina datang? — Datang minggu lalu."
+        },
+        {
+          "jp": "誕生日[たんじょうび]は{{いつ}}ですか。— 5月[ごがつ]10日[とおか]です。",
+          "romaji": "Tanjoubi wa itsu desu ka. — Gogatsu tooka desu.",
+          "meaning": "Ulang tahunmu kapan? — Tanggal 10 Mei."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Rencana Perjalanan Akhir Pekan",
+    "context": "Budi dan Nakamura berbincang di kantin perusahaan mengenai rencana liburan mereka.",
+    "lines": [
+      {
+        "speaker": "Nakamura",
+        "jp": "ブディさん、週末[しゅうまつ]どこへ行[い]きますか。",
+        "romaji": "Budi-san, shuumatsu doko e ikimasu ka.",
+        "meaning": "Budi, akhir pekan ini mau pergi ke mana?"
+      },
+      {
+        "speaker": "Budi",
+        "jp": "京都[きょうと]へ行[い]きます。",
+        "romaji": "Kyouto e ikimasu.",
+        "meaning": "Saya mau pergi ke Kyoto."
+      },
+      {
+        "speaker": "Nakamura",
+        "jp": "いいですね。何[なん]で行[い]きますか。",
+        "romaji": "Ii desu ne. Nan de ikimasu ka.",
+        "meaning": "Asyik sekali ya. Naik apa ke sana?"
+      },
+      {
+        "speaker": "Budi",
+        "jp": "新幹線[しんかんせん]で行[い]きます。友達[ともだち]と行[い]きます。",
+        "romaji": "Shinkansen de ikimasu. Tomodachi to ikimasu.",
+        "meaning": "Naik shinkansen. Saya pergi bersama teman."
+      },
+      {
+        "speaker": "Nakamura",
+        "jp": "いつ東京[とうきょう]へ帰[かえ]りますか。",
+        "romaji": "Itsu Toukyou e kaerimasu ka.",
+        "meaning": "Kapan pulang ke Tokyo?"
+      },
+      {
+        "speaker": "Budi",
+        "jp": "日曜日[にちようび]の夜[よる]に帰[かえ]ります。",
+        "romaji": "Nichiyoubi no yoru ni kaerimasu.",
+        "meaning": "Pulang hari Minggu malam."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-05-mc1",
+      "question": "Pilih kalimat yang benar untuk 'Saya pergi ke stasiun berjalan kaki':",
+      "options": [
+        "駅へ歩いてで行きます。",
+        "駅へ歩いて行きます。",
+        "駅で歩いて行きます。",
+        "駅と歩いて行きます。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Khusus 歩いて (berjalan kaki), partikel で tidak digunakan."
+    },
+    {
+      "id": "bab-05-mc2",
+      "question": "Partikel yang benar untuk 'Kapan datang ke Jepang?' adalah:",
+      "options": [
+        "いつに日本へ来ましたか。",
+        "いつで日本へ来ましたか。",
+        "いつ日本へ来ましたか。",
+        "いつを日本へ来ましたか。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata tanya いつ tidak diikuti partikel に."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-05-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "kosakata",
+      "prompt": "Apa arti dari 地下鉄?",
+      "options": [
+        "Sepeda",
+        "Kereta bawah tanah",
+        "Pesawat terbang",
+        "Stasiun"
+      ],
+      "answerIndex": 1,
+      "explanation": "地下鉄 (chikatetsu) berarti kereta bawah tanah."
+    },
+    {
+      "id": "bab-05-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "kanji",
+      "prompt": "Pilih cara membaca yang benar untuk kata kerja berikut.",
+      "promptJp": "来年[らいねん]インドネシアへ帰ります。",
+      "options": [
+        "いきます",
+        "きます",
+        "かえります",
+        "やすみます"
+      ],
+      "answerIndex": 2,
+      "explanation": "帰ります dibaca かえります (kaerimasu) yang berarti pulang."
+    },
+    {
+      "id": "bab-05-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat: 電車（　）会社へ行きます。",
+      "options": [
+        "で",
+        "に",
+        "と",
+        "の"
+      ],
+      "answerIndex": 0,
+      "explanation": "Partikel で digunakan setelah sarana transportasi seperti 電車 (kereta listrik)."
+    },
+    {
+      "id": "bab-05-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang berarti 'Saya pergi ke supermarket bersama keluarga'.",
+      "options": [
+        "家族でスーパーへ行きます。",
+        "家族へスーパーに行きます。",
+        "家族にスーパーへ行きます。",
+        "家族とスーパーへ行きます。"
+      ],
+      "answerIndex": 3,
+      "explanation": "Partikel と digunakan setelah orang yang menemani aktivitas (家族と = bersama keluarga)."
+    },
+    {
+      "id": "bab-05-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "kosakata",
+      "prompt": "Apa arti ungkapan 一人で?",
+      "options": [
+        "Bersama teman",
+        "Sendirian",
+        "Berjalan kaki",
+        "Minggu lalu"
+      ],
+      "answerIndex": 1,
+      "explanation": "一人で (hitori de) berarti sendirian."
+    },
+    {
+      "id": "bab-05-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang tepat.",
+      "meaningHint": "Saya pergi ke Osaka naik shinkansen.",
+      "tokens": [
+        "新幹線[しんかんせん]",
+        "で",
+        "大阪[おおさか]",
+        "へ",
+        "行[い]きます"
+      ],
+      "answerJp": "新幹線[しんかんせん]で大阪[おおさか]へ行[い]きます。",
+      "answerRomaji": "Shinkansen de Oosaka e ikimasu.",
+      "explanation": "Pola kalimat perpindahan: (transportasi) で (tujuan) へ Vます."
+    },
+    {
+      "id": "bab-05-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-05",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat negatif yang benar.",
+      "meaningHint": "Minggu lalu saya tidak pergi ke mana-mana.",
+      "tokens": [
+        "先週[せんしゅう]",
+        "どこへも",
+        "行[い]きません",
+        "でした"
+      ],
+      "answerJp": "先週[せんしゅう]どこへも行[い]きませんでした。",
+      "answerRomaji": "Senshuu doko e mo ikimasen deshita.",
+      "explanation": "Gunakan どこへも diikuti kata kerja negatif lampau 行きませんでした untuk 'tidak pergi ke mana-mana'."
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "id": "bab-01",
+  "number": 1,
+  "level": "N5",
+  "title": "Perkenalan Diri",
+  "titleJp": "自己紹介",
+  "summary": "Belajar memperkenalkan nama, asal negara, dan pekerjaan menggunakan pola kalimat dasar は, です, じゃありません, か, も, dan の.",
+  "estimatedMinutes": 20,
+  "vocab": [
+    {
+      "id": "bab-01-v01",
+      "jp": "私",
+      "reading": "わたし",
+      "romaji": "watashi",
+      "meaning": "saya",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "私[わたし]はリナです。",
+        "romaji": "Watashi wa Rina desu.",
+        "meaning": "Saya adalah Rina."
+      }
+    },
+    {
+      "id": "bab-01-v02",
+      "jp": "あなた",
+      "reading": "あなた",
+      "romaji": "anata",
+      "meaning": "Anda",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "あなたは学生[がくせい]ですか。",
+        "romaji": "Anata wa gakusei desu ka.",
+        "meaning": "Apakah Anda mahasiswa?"
+      }
+    },
+    {
+      "id": "bab-01-v03",
+      "jp": "あの人",
+      "reading": "あのひと",
+      "romaji": "ano hito",
+      "meaning": "orang itu",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "あの人[ひと]はブディさんです。",
+        "romaji": "Ano hito wa Budi-san desu.",
+        "meaning": "Orang itu adalah Budi."
+      }
+    },
+    {
+      "id": "bab-01-v04",
+      "jp": "先生",
+      "reading": "せんせい",
+      "romaji": "sensei",
+      "meaning": "guru / dosen (untuk orang lain)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "田中[たなか]さんは先生[せんせい]です。",
+        "romaji": "Tanaka-san wa sensei desu.",
+        "meaning": "Bapak/Ibu Tanaka adalah guru."
+      }
+    },
+    {
+      "id": "bab-01-v05",
+      "jp": "教師",
+      "reading": "きょうし",
+      "romaji": "kyoushi",
+      "meaning": "guru / pengajar (profesi sendiri)",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "私[わたし]は日本語[にほんご]の教師[きょうし]です。",
+        "romaji": "Watashi wa nihongo no kyoushi desu.",
+        "meaning": "Saya adalah pengajar bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-01-v06",
+      "jp": "学生",
+      "reading": "がくせい",
+      "romaji": "gakusei",
+      "meaning": "pelajar / mahasiswa",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "アンディさんは学生[がくせい]です。",
+        "romaji": "Andi-san wa gakusei desu.",
+        "meaning": "Andi adalah mahasiswa."
+      }
+    },
+    {
+      "id": "bab-01-v07",
+      "jp": "会社員",
+      "reading": "かいしゃいん",
+      "romaji": "kaishain",
+      "meaning": "karyawan perusahaan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "デウィさんは会社員[かいしゃいん]です。",
+        "romaji": "Dewi-san wa kaishain desu.",
+        "meaning": "Dewi adalah karyawan perusahaan."
+      }
+    },
+    {
+      "id": "bab-01-v08",
+      "jp": "銀行員",
+      "reading": "ぎんこういん",
+      "romaji": "ginkouin",
+      "meaning": "pegawai bank",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "父[ちち]は銀行員[ぎんこういん]です。",
+        "romaji": "Chichi wa ginkouin desu.",
+        "meaning": "Ayah saya pegawai bank."
+      }
+    },
+    {
+      "id": "bab-01-v09",
+      "jp": "医者",
+      "reading": "いしゃ",
+      "romaji": "isha",
+      "meaning": "dokter",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "佐藤[さとう]さんは医者[いしゃ]ですか。",
+        "romaji": "Satou-san wa isha desu ka.",
+        "meaning": "Apakah Bapak/Ibu Sato seorang dokter?"
+      }
+    },
+    {
+      "id": "bab-01-v10",
+      "jp": "研究者",
+      "reading": "けんきゅうしゃ",
+      "romaji": "kenkyuusha",
+      "meaning": "peneliti",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "兄[あに]は大学[だいがく]の研究者[けんきゅうしゃ]です。",
+        "romaji": "Ani wa daigaku no kenkyuusha desu.",
+        "meaning": "Kakak laki-laki saya peneliti di universitas."
+      }
+    },
+    {
+      "id": "bab-01-v11",
+      "jp": "エンジニア",
+      "reading": "えんじにあ",
+      "romaji": "enjinia",
+      "meaning": "insinyur / teknisi",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "ケンジさんはエンジニアです。",
+        "romaji": "Kenji-san wa enjinia desu.",
+        "meaning": "Kenji adalah seorang insinyur."
+      }
+    },
+    {
+      "id": "bab-01-v12",
+      "jp": "大学",
+      "reading": "だいがく",
+      "romaji": "daigaku",
+      "meaning": "universitas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "私[わたし]はジャカルタ大学[だいがく]の学生[がくせい]です。",
+        "romaji": "Watashi wa Jakaruta daigaku no gakusei desu.",
+        "meaning": "Saya adalah mahasiswa Universitas Jakarta."
+      }
+    },
+    {
+      "id": "bab-01-v13",
+      "jp": "病院",
+      "reading": "びょういん",
+      "romaji": "byouin",
+      "meaning": "rumah sakit",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "姉[あね]はさくら病院[びょういん]の医者[いしゃ]です。",
+        "romaji": "Ane wa Sakura byouin no isha desu.",
+        "meaning": "Kakak perempuan saya dokter di Rumah Sakit Sakura."
+      }
+    },
+    {
+      "id": "bab-01-v14",
+      "jp": "日本",
+      "reading": "にほん",
+      "romaji": "nihon",
+      "meaning": "Jepang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "山本[やまもと]さんは日本[にほん]人[じん]です。",
+        "romaji": "Yamamoto-san wa Nihon-jin desu.",
+        "meaning": "Yamamoto adalah orang Jepang."
+      }
+    },
+    {
+      "id": "bab-01-v15",
+      "jp": "名前",
+      "reading": "なまえ",
+      "romaji": "namae",
+      "meaning": "nama",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "お名前[なまえ]は何[なん]ですか。",
+        "romaji": "O-namae wa nan desu ka.",
+        "meaning": "Siapa nama Anda?"
+      }
+    },
+    {
+      "id": "bab-01-v16",
+      "jp": "歳",
+      "reading": "さい",
+      "romaji": "sai",
+      "meaning": "tahun (satuan umur)",
+      "pos": "Kata bantu bilangan",
+      "example": {
+        "jp": "私[わたし]は22歳[さい]です。",
+        "romaji": "Watashi wa nijuu-ni-sai desu.",
+        "meaning": "Saya berumur 22 tahun."
+      }
+    },
+    {
+      "id": "bab-01-v17",
+      "jp": "はじめまして",
+      "reading": "はじめまして",
+      "romaji": "hajimemashite",
+      "meaning": "senang berkenalan (pertama kali)",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "はじめまして。どうぞよろしくお願[ねが]いします。",
+        "romaji": "Hajimemashite. Douzo yoroshiku onegai shimasu.",
+        "meaning": "Perkenalkan. Mohon kerja sama dan bantuannya."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-01-g1",
+      "title": "Kalimat Pernyataan Positif (は ～ です)",
+      "formula": "KB1 は KB2 です",
+      "explanation": "Partikel は menandai topik pembicaraan (KB1), sedangkan です menutup kalimat dengan sopan (berfungsi mirip 'adalah'). Saat berperan sebagai partikel penanda topik, は selalu dibaca 'wa', bukan 'ha'.",
+      "nuanceOrTrap": "Saat menyebut profesi sendiri sebagai pengajar, gunakan 教師 (kyoushi), bukan 先生 (sensei), karena 先生 bernuansa penghormatan untuk orang lain.",
+      "examples": [
+        {
+          "jp": "私[わたし]{{は}}インドネシア人[じん]{{です}}。",
+          "romaji": "Watashi wa Indoneshia-jin desu.",
+          "meaning": "Saya adalah orang Indonesia."
+        },
+        {
+          "jp": "ブディさん{{は}}会社員[かいしゃいん]{{です}}。",
+          "romaji": "Budi-san wa kaishain desu.",
+          "meaning": "Budi adalah karyawan perusahaan."
+        },
+        {
+          "jp": "鈴木[すずき]さん{{は}}25歳[さい]{{です}}。",
+          "romaji": "Suzuki-san wa nijuu-go-sai desu.",
+          "meaning": "Suzuki berumur 25 tahun."
+        }
+      ]
+    },
+    {
+      "id": "bab-01-g2",
+      "title": "Kalimat Pernyataan Negatif (じゃありません)",
+      "formula": "KB1 は KB2 じゃありません",
+      "explanation": "Untuk menyangkal kalimat kata benda, ganti です menjadi じゃありません (tidak/bukan). Bentuk yang lebih formal dalam tulisan atau pidato adalah ではありません.",
+      "nuanceOrTrap": "Di percakapan sopan sehari-hari, じゃありません paling umum dipakai; untuk situasi sangat resmi, pilih ではありません.",
+      "examples": [
+        {
+          "jp": "私[わたし]{{は}}学生[がくせい]{{じゃありません}}。",
+          "romaji": "Watashi wa gakusei ja arimasen.",
+          "meaning": "Saya bukan mahasiswa."
+        },
+        {
+          "jp": "リナさん{{は}}医者[いしゃ]{{じゃありません}}。",
+          "romaji": "Rina-san wa isha ja arimasen.",
+          "meaning": "Rina bukan dokter."
+        },
+        {
+          "jp": "高橋[たかはし]さん{{は}}銀行員[ぎんこういん]{{ではありません}}。",
+          "romaji": "Takahashi-san wa ginkouin dewa arimasen.",
+          "meaning": "Bapak/Ibu Takahashi bukan pegawai bank."
+        }
+      ]
+    },
+    {
+      "id": "bab-01-g3",
+      "title": "Kalimat Tanya (～か) dan Partikel も",
+      "formula": "KB1 は KB2 ですか ／ KB1 も KB2 です",
+      "explanation": "Tambahkan partikel か di akhir kalimat sopan untuk mengubahnya menjadi pertanyaan tanpa perlu tanda tanya (tanda titik Jepang tetap boleh dipakai). Gunakan も menggantikan は untuk menyatakan 'juga' bila predikatnya sama dengan pernyataan sebelumnya.",
+      "nuanceOrTrap": "Jangan menggabungkan は dan も bersama-sama (salah: 私もは). Partikel も langsung menggantikan posisi は.",
+      "examples": [
+        {
+          "jp": "アンディさん{{は}}学生[がくせい]{{ですか}}。",
+          "romaji": "Andi-san wa gakusei desu ka.",
+          "meaning": "Apakah Andi seorang mahasiswa?"
+        },
+        {
+          "jp": "はい、学生[がくせい]です。デウィさん{{も}}学生[がくせい]です。",
+          "romaji": "Hai, gakusei desu. Dewi-san mo gakusei desu.",
+          "meaning": "Ya, mahasiswa. Dewi juga mahasiswa."
+        },
+        {
+          "jp": "あの人[ひと]{{も}}研究者[けんきゅうしゃ]{{ですか}}。",
+          "romaji": "Ano hito mo kenkyuusha desu ka.",
+          "meaning": "Apakah orang itu juga peneliti?"
+        }
+      ]
+    },
+    {
+      "id": "bab-01-g4",
+      "title": "Partikel の untuk Afiliasi dan Asal",
+      "formula": "KB1 の KB2",
+      "explanation": "Partikel の menghubungkan dua kata benda di mana KB1 menerangkan KB2, misalnya menunjukkan instansi, perusahaan, atau universitas tempat seseorang bernaung.",
+      "nuanceOrTrap": "Urutannya kebalikan dari bahasa Indonesia: 'mahasiswa Universitas Sakura' menjadi さくら大学の学生 (instansi dulu, baru peran).",
+      "examples": [
+        {
+          "jp": "私[わたし]はひかり会社[がいしゃ]{{の}}社員[しゃいん]です。",
+          "romaji": "Watashi wa Hikari-gaisha no shain desu.",
+          "meaning": "Saya karyawan perusahaan Hikari."
+        },
+        {
+          "jp": "林[はやし]さんはみどり病院[びょういん]{{の}}医者[いしゃ]です。",
+          "romaji": "Hayashi-san wa Midori byouin no isha desu.",
+          "meaning": "Bapak/Ibu Hayashi adalah dokter di Rumah Sakit Midori."
+        },
+        {
+          "jp": "ユミさんは東京[とうきょう]大学[だいがく]{{の}}学生[がくせい]です。",
+          "romaji": "Yumi-san wa Toukyou daigaku no gakusei desu.",
+          "meaning": "Yumi adalah mahasiswa Universitas Tokyo."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Pertemuan Pertama di Klub Bahasa",
+    "context": "Rina dari Indonesia baru bergabung dengan klub pertukaran budaya di Osaka dan berkenalan dengan Kenji.",
+    "lines": [
+      {
+        "speaker": "Rina",
+        "jp": "はじめまして。私[わたし]はリナです。インドネシアから来[き]ました。",
+        "romaji": "Hajimemashite. Watashi wa Rina desu. Indoneshia kara kimashita.",
+        "meaning": "Perkenalkan. Saya Rina. Saya datang dari Indonesia."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "はじめまして、ケンジです。リナさんは学生[がくせい]ですか。",
+        "romaji": "Hajimemashite, Kenji desu. Rina-san wa gakusei desu ka.",
+        "meaning": "Perkenalkan, saya Kenji. Apakah Rina seorang mahasiswa?"
+      },
+      {
+        "speaker": "Rina",
+        "jp": "いいえ、学生[がくせい]じゃありません。あおば会社[がいしゃ]のエンジニアです。",
+        "romaji": "Iie, gakusei ja arimasen. Aoba-gaisha no enjinia desu.",
+        "meaning": "Bukan, saya bukan mahasiswa. Saya insinyur di perusahaan Aoba."
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "そうですか。私[わたし]もエンジニアです。どうぞよろしくお願[ねが]いします。",
+        "romaji": "Sou desu ka. Watashi mo enjinia desu. Douzo yoroshiku onegai shimasu.",
+        "meaning": "Oh, begitu. Saya juga insinyur. Mohon kerja samanya."
+      },
+      {
+        "speaker": "Rina",
+        "jp": "こちらこそ、よろしくお願[ねが]いします。あちらの人[ひと]は佐藤[さとう]さんですか。",
+        "romaji": "Kochira koso, yoroshiku onegai shimasu. Achira no hito wa Satou-san desu ka.",
+        "meaning": "Sama-sama, mohon bantuannya juga. Apakah orang di sebelah sana Bapak/Ibu Sato?"
+      },
+      {
+        "speaker": "Kenji",
+        "jp": "はい、さくら病院[びょういん]の医者[いしゃ]です。",
+        "romaji": "Hai, Sakura byouin no isha desu.",
+        "meaning": "Ya, beliau dokter di Rumah Sakit Sakura."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-01-mc1",
+      "question": "Pilih kalimat yang benar untuk mengatakan 'Budi juga karyawan perusahaan':",
+      "options": [
+        "ブディさんはも会社員です。",
+        "ブディさんも会社員です。",
+        "ブディさんの会社員です。",
+        "ブディさんも会社員じゃありません。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Partikel も langsung menggantikan は untuk menyatakan 'juga', sehingga kalimat yang tepat adalah ブディさんも会社員です。"
+    },
+    {
+      "id": "bab-01-mc2",
+      "question": "Bagaimana cara sopan mengatakan 'Saya bukan dokter'?",
+      "options": [
+        "私は医者です。",
+        "私は医者ですか。",
+        "私は医者じゃありません。",
+        "私も医者です。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untuk menyangkal kalimat kata benda, ubah です menjadi じゃありません (atau bentuk lebih formal ではありません)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-01-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 銀行員 dalam bahasa Indonesia?",
+      "options": [
+        "Pegawai bank",
+        "Peneliti",
+        "Mahasiswa",
+        "Pengajar"
+      ],
+      "answerIndex": 0,
+      "explanation": "銀行員 (ginkouin) berarti pegawai bank."
+    },
+    {
+      "id": "bab-01-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang disorot di kalimat berikut?",
+      "promptJp": "私[わたし]は{{学生}}です。",
+      "options": [
+        "せんせい",
+        "がくせい",
+        "きょうし",
+        "いしゃ"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kanji 学生 dibaca がくせい (gakusei) dan artinya pelajar atau mahasiswa."
+    },
+    {
+      "id": "bab-01-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "tata-bahasa",
+      "prompt": "Partikel apa yang tepat untuk melengkapi kalimat 'Saya adalah dosen di Universitas Sakura'?",
+      "promptJp": "私[わたし]はさくら大学[だいがく]（　）教師[きょうし]です。",
+      "options": [
+        "は",
+        "も",
+        "か",
+        "の"
+      ],
+      "answerIndex": 3,
+      "explanation": "Partikel の menghubungkan dua kata benda untuk menyatakan afiliasi instansi (さくら大学の教師)."
+    },
+    {
+      "id": "bab-01-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "kosakata",
+      "prompt": "Manakah kata yang paling sopan dipakai untuk menyebut profesi guru milik diri sendiri?",
+      "options": [
+        "先生",
+        "名前",
+        "教師",
+        "あなた"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gunakan 教師 (kyoushi) saat menyebut profesi pengajar milik diri sendiri, karena 先生 dipakai untuk menghormati orang lain."
+    },
+    {
+      "id": "bab-01-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "tata-bahasa",
+      "prompt": "Jika ditanya 'アンディさんは学生ですか。' dan ternyata Andi adalah peneliti, jawaban yang tepat adalah:",
+      "options": [
+        "はい、研究者です。",
+        "いいえ、学生じゃありません。",
+        "はい、学生じゃありません。",
+        "いいえ、学生です。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Untuk jawaban negatif atas pertanyaan ya/tidak, awali dengan いいえ lalu sangkal dengan じゃありません."
+    },
+    {
+      "id": "bab-01-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat perkenalan yang benar.",
+      "meaningHint": "Dewi adalah karyawan perusahaan Jepang.",
+      "tokens": [
+        "デウィさんは",
+        "日本[にほん]の",
+        "会社員[かいしゃいん]",
+        "です"
+      ],
+      "answerJp": "デウィさんは日本[にほん]の会社員[かいしゃいん]です。",
+      "answerRomaji": "Dewi-san wa Nihon no kaishain desu.",
+      "explanation": "Struktur KB1 は (instansi/negara) の KB2 です menempatkan 日本の sebelum 会社員."
+    },
+    {
+      "id": "bab-01-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-01",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat negatif yang benar.",
+      "meaningHint": "Orang itu bukan mahasiswa.",
+      "tokens": [
+        "あの人[ひと]",
+        "は",
+        "学生[がくせい]",
+        "じゃ",
+        "ありません"
+      ],
+      "answerJp": "あの人[ひと]は学生[がくせい]じゃありません。",
+      "answerRomaji": "Ano hito wa gakusei ja arimasen.",
+      "explanation": "Untuk menyangkal kalimat kata benda, susun topik + は + kata benda + じゃありません."
+    }
+  ]
+}

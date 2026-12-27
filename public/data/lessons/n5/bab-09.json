@@ -1,0 +1,518 @@
+{
+  "id": "bab-09",
+  "number": 9,
+  "level": "N5",
+  "title": "Suka, Pandai & Alasan",
+  "titleJp": "好き・上手・から",
+  "summary": "Belajar menggunakan partikel が dengan 好き/きらい/上手/下手/わかります/あります, serta menyatakan dan menanyakan alasan dengan から dan どうして.",
+  "estimatedMinutes": 26,
+  "vocab": [
+    {
+      "id": "bab-09-v01",
+      "jp": "好き",
+      "reading": "すき",
+      "romaji": "suki",
+      "meaning": "suka",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "私[わたし]は日本[にほん]の音楽[おんがく]が好[す]きです。",
+        "romaji": "Watashi wa Nihon no ongaku ga suki desu.",
+        "meaning": "Saya suka musik Jepang."
+      }
+    },
+    {
+      "id": "bab-09-v02",
+      "jp": "嫌い",
+      "reading": "きらい",
+      "romaji": "kirai",
+      "meaning": "tidak suka / benci",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "寒[さむ]い天気[てんき]が嫌[きら]いです。",
+        "romaji": "Samui tenki ga kirai desu.",
+        "meaning": "Saya tidak suka cuaca dingin."
+      }
+    },
+    {
+      "id": "bab-09-v03",
+      "jp": "上手",
+      "reading": "じょうず",
+      "romaji": "jouzu",
+      "meaning": "pandai / mahir",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "デウィさんは絵[え]が上手[じょうず]ですね。",
+        "romaji": "Dewi-san wa e ga jouzu desu ne.",
+        "meaning": "Dewi pandai menggambar ya."
+      }
+    },
+    {
+      "id": "bab-09-v04",
+      "jp": "下手",
+      "reading": "へた",
+      "romaji": "heta",
+      "meaning": "kurang pandai / buruk",
+      "pos": "Kata sifat-na",
+      "example": {
+        "jp": "私[わたし]は歌[うた]が下手[へた]です。",
+        "romaji": "Watashi wa uta ga heta desu.",
+        "meaning": "Saya kurang pandai menyanyi."
+      }
+    },
+    {
+      "id": "bab-09-v05",
+      "jp": "わかります",
+      "reading": "わかります",
+      "romaji": "wakarimasu",
+      "meaning": "mengerti / paham",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "ひらがなが少[すこ]しわかります。",
+        "romaji": "Hiragana ga sukoshi wakarimasu.",
+        "meaning": "Saya sedikit mengerti hiragana."
+      }
+    },
+    {
+      "id": "bab-09-v06",
+      "jp": "あります",
+      "reading": "あります",
+      "romaji": "arimasu",
+      "meaning": "ada / memiliki",
+      "pos": "Kata kerja (G1)",
+      "example": {
+        "jp": "明日[あした]は用事[ようじ]があります。",
+        "romaji": "Ashita wa youji ga arimasu.",
+        "meaning": "Besok saya ada urusan."
+      }
+    },
+    {
+      "id": "bab-09-v07",
+      "jp": "料理",
+      "reading": "りょうり",
+      "romaji": "ryouri",
+      "meaning": "masakan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "タイ料理[りょうり]が好[す]きですか。",
+        "romaji": "Tai ryouri ga suki desu ka.",
+        "meaning": "Apakah suka masakan Thailand?"
+      }
+    },
+    {
+      "id": "bab-09-v08",
+      "jp": "スポーツ",
+      "reading": "すぽーつ",
+      "romaji": "supootsu",
+      "meaning": "olahraga",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "どんなスポーツが好[す]きですか。",
+        "romaji": "Donna supootsu ga suki desu ka.",
+        "meaning": "Olahraga apa yang kamu suka?"
+      }
+    },
+    {
+      "id": "bab-09-v09",
+      "jp": "時間",
+      "reading": "じかん",
+      "romaji": "jikan",
+      "meaning": "waktu",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今日[きょう]は時間[じかん]がありません。",
+        "romaji": "Kyou wa jikan ga arimasen.",
+        "meaning": "Hari ini saya tidak punya waktu."
+      }
+    },
+    {
+      "id": "bab-09-v10",
+      "jp": "用事",
+      "reading": "ようじ",
+      "romaji": "youji",
+      "meaning": "urusan / keperluan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "用事[ようじ]がありますから、先[さき]に帰[かえ]ります。",
+        "romaji": "Youji ga arimasu kara, saki ni kaerimasu.",
+        "meaning": "Karena ada urusan, saya pulang duluan."
+      }
+    },
+    {
+      "id": "bab-09-v11",
+      "jp": "お金",
+      "reading": "おかね",
+      "romaji": "okane",
+      "meaning": "uang",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "今[いま]お金[かね]があまりありません。",
+        "romaji": "Ima okane ga amari arimasen.",
+        "meaning": "Sekarang uang saya tidak begitu banyak."
+      }
+    },
+    {
+      "id": "bab-09-v12",
+      "jp": "漢字",
+      "reading": "かんじ",
+      "romaji": "kanji",
+      "meaning": "huruf kanji",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "漢字[かんじ]がぜんぜんわかりません。",
+        "romaji": "Kanji ga zenzen wakarimasen.",
+        "meaning": "Saya sama sekali tidak mengerti kanji."
+      }
+    },
+    {
+      "id": "bab-09-v13",
+      "jp": "よく",
+      "reading": "よく",
+      "romaji": "yoku",
+      "meaning": "dengan baik / sering",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "英語[えいご]がよくわかります。",
+        "romaji": "Eigo ga yoku wakarimasu.",
+        "meaning": "Saya paham bahasa Inggris dengan baik."
+      }
+    },
+    {
+      "id": "bab-09-v14",
+      "jp": "だいたい",
+      "reading": "だいたい",
+      "romaji": "daitai",
+      "meaning": "kira-kira / sebagian besar",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "説明[せつめい]がだいたいわかりました。",
+        "romaji": "Setsumei ga daitai wakarimashita.",
+        "meaning": "Penjelasannya sebagian besar sudah saya mengerti."
+      }
+    },
+    {
+      "id": "bab-09-v15",
+      "jp": "少し",
+      "reading": "すこし",
+      "romaji": "sukoshi",
+      "meaning": "sedikit",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "日本語[にほんご]が少[すこ]しわかります。",
+        "romaji": "Nihongo ga sukoshi wakarimasu.",
+        "meaning": "Saya mengerti sedikit bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-09-v16",
+      "jp": "ぜんぜん",
+      "reading": "ぜんぜん",
+      "romaji": "zenzen",
+      "meaning": "sama sekali tidak (dengan negatif)",
+      "pos": "Kata keterangan",
+      "example": {
+        "jp": "この問題[もんだい]はぜんぜんわかりません。",
+        "romaji": "Kono mondai wa zenzen wakarimasen.",
+        "meaning": "Soal ini sama sekali tidak saya mengerti."
+      }
+    },
+    {
+      "id": "bab-09-v17",
+      "jp": "どうして",
+      "reading": "どうして",
+      "romaji": "doushite",
+      "meaning": "mengapa / kenapa",
+      "pos": "Kata tanya",
+      "example": {
+        "jp": "どうして昨日[きのう]休[やす]みましたか。",
+        "romaji": "Doushite kinou yasumimashita ka.",
+        "meaning": "Mengapa kemarin tidak masuk?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-09-g1",
+      "title": "Partikel が dengan 好き / きらい / 上手 / 下手",
+      "formula": "[Orang] は [Objek] が 好き・きらい・上手・下手 です",
+      "explanation": "Dalam bahasa Jepang, kata sifat perasaan dan kemahiran seperti 好き (suka), きらい (tidak suka), 上手 (pandai), dan 下手 (kurang pandai) menandai objeknya dengan partikel が, bukan を.",
+      "nuanceOrTrap": "Keempat kata tersebut adalah kata sifat な (meski 嫌い berakhiran い). Selain itu, hindari memuji diri sendiri dengan 上手 (terdengar sombong); lebih halus mengatakan 好きです atau 少しできます.",
+      "examples": [
+        {
+          "jp": "私[わたし]はコーヒー{{が}}{{好[す]き}}です。",
+          "romaji": "Watashi wa koohii ga suki desu.",
+          "meaning": "Saya suka kopi."
+        },
+        {
+          "jp": "リナさんは料理[りょうり]{{が}}{{上手[じょうず]}}です。",
+          "romaji": "Rina-san wa ryouri ga jouzu desu.",
+          "meaning": "Rina pandai memasak."
+        },
+        {
+          "jp": "弟[おとうと]は魚[さかな]{{が}}{{嫌[きら]い}}です。",
+          "romaji": "Otouto wa sakana ga kirai desu.",
+          "meaning": "Adik laki-laki saya tidak suka ikan."
+        }
+      ]
+    },
+    {
+      "id": "bab-09-g2",
+      "title": "Partikel が dengan わかります dan あります",
+      "formula": "[Hal] が わかります ／ [Benda/Waktu/Urusan] が あります",
+      "explanation": "Kata kerja わかります (mengerti) dan あります (memiliki/ada) juga menggunakan partikel が. Tingkat pemahaman dapat dijelaskan dengan よく (sangat paham), だいたい (sebagian besar), 少し (sedikit), あまり + negatif (tidak begitu), dan ぜんぜん + negatif (sama sekali tidak).",
+      "nuanceOrTrap": "Sama seperti あまり, kata ぜんぜん dalam N5 wajib dipasangkan dengan kata kerja atau kata sifat bentuk negatif.",
+      "examples": [
+        {
+          "jp": "私[わたし]は日本語[にほんご]{{が}}少[すこ]し{{わかります}}。",
+          "romaji": "Watashi wa nihongo ga sukoshi wakarimasu.",
+          "meaning": "Saya mengerti sedikit bahasa Jepang."
+        },
+        {
+          "jp": "今日[きょう]は時間[じかん]{{が}}{{ありません}}。",
+          "romaji": "Kyou wa jikan ga arimasen.",
+          "meaning": "Hari ini saya tidak punya waktu."
+        },
+        {
+          "jp": "フランス語[ご]{{が}}ぜんぜん{{わかりません}}。",
+          "romaji": "Furansugo ga zenzen wakarimasen.",
+          "meaning": "Saya sama sekali tidak mengerti bahasa Prancis."
+        }
+      ]
+    },
+    {
+      "id": "bab-09-g3",
+      "title": "Menyatakan Alasan dengan から",
+      "formula": "[Kalimat Alasan] から、[Kalimat Hasil]",
+      "explanation": "Selain berarti 'dari' untuk waktu atau tempat, から yang diletakkan di akhir klausa pertama berarti 'karena', menghubungkan sebab dengan akibat.",
+      "nuanceOrTrap": "Urutannya selalu (sebab) + から, baru (akibat). Misalnya: 時間がない (tidak ada waktu) から、タクシーで行きます (pergi naik taksi).",
+      "examples": [
+        {
+          "jp": "用事[ようじ]があります{{から}}、早[はや]く帰[かえ]ります。",
+          "romaji": "Youji ga arimasu kara, hayaku kaerimasu.",
+          "meaning": "Karena ada urusan, saya pulang lebih awal."
+        },
+        {
+          "jp": "お金[かね]がありません{{から}}、買[か]いません。",
+          "romaji": "Okane ga arimasen kara, kaimasen.",
+          "meaning": "Karena tidak punya uang, saya tidak membelinya."
+        },
+        {
+          "jp": "雨[あめ]ですから、うち{{で}}映画[えいが]を見[み]ます。",
+          "romaji": "Ame desu kara, uchi de eiga o mimasu.",
+          "meaning": "Karena hujan, saya menonton film di rumah."
+        }
+      ]
+    },
+    {
+      "id": "bab-09-g4",
+      "title": "Menanyakan Alasan dengan どうして",
+      "formula": "どうして ～ ですか ／ [Alasan] からです",
+      "explanation": "Gunakan どうして di awal kalimat untuk bertanya 'mengapa/kenapa'. Saat menjawab secara ringkas dengan menyebutkan alasannya saja, akhiri kalimat dengan からです.",
+      "nuanceOrTrap": "Jangan lupa menambahkan から di akhir jawaban atas pertanyaan どうして.",
+      "examples": [
+        {
+          "jp": "{{どうして}}今日[きょう]休[やす]みますか。",
+          "romaji": "Doushite kyou yasumimasu ka.",
+          "meaning": "Mengapa hari ini libur?"
+        },
+        {
+          "jp": "病院[びょういん]へ行[い]きます{{からです}}。",
+          "romaji": "Byouin e ikimasu kara desu.",
+          "meaning": "Karena saya mau pergi ke rumah sakit."
+        },
+        {
+          "jp": "{{どうして}}その店[みせ]が好[す]きですか。— 安[やす]くておいしい{{からです}}。",
+          "romaji": "Doushite sono mise ga suki desu ka. — Yasukute oishii kara desu.",
+          "meaning": "Mengapa suka toko itu? — Karena murah dan enak."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Menolak Ajakan dengan Alasan Sopan",
+    "context": "Takahashi mengajak Sari menonton pertandingan olahraga malam ini, tetapi Sari sudah ada urusan.",
+    "lines": [
+      {
+        "speaker": "Takahashi",
+        "jp": "サリさん、スポーツが好[す]きですか。",
+        "romaji": "Sari-san, supootsu ga suki desu ka.",
+        "meaning": "Sari, apakah kamu suka olahraga?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "はい、好[す]きです。特[とく]にバドミントンが好[す]きです。",
+        "romaji": "Hai, suki desu. Tokuni badominton ga suki desu.",
+        "meaning": "Ya, saya suka. Terutama saya suka bulu tangkis."
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "じゃあ、今晩[こんばん]一緒[いっしょ]に試合[しあい]を見[み]ませんか。",
+        "romaji": "Jaa, konban issho ni shiai o mimasen ka.",
+        "meaning": "Kalau begitu, malam ini mau menonton pertandingan bersama?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "すみません、今日[きょう]はちょっと……。",
+        "romaji": "Sumimasen, kyou wa chotto...",
+        "meaning": "Maaf, hari ini agak kurang bisa..."
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "どうしてですか。",
+        "romaji": "Doushite desu ka.",
+        "meaning": "Kenapa?"
+      },
+      {
+        "speaker": "Sari",
+        "jp": "夜[よる]から家族[かぞく]と用事[ようじ]がありますから。",
+        "romaji": "Yoru kara kazoku to youji ga arimasu kara.",
+        "meaning": "Karena mulai malam ada urusan bersama keluarga."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-09-mc1",
+      "question": "Partikel apa yang benar untuk melengkapi kalimat 私は日本語（　）少しわかります。",
+      "options": [
+        "を",
+        "に",
+        "が",
+        "で"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kata kerja わかります memakai partikel が untuk menandai hal yang dimengerti."
+    },
+    {
+      "id": "bab-09-mc2",
+      "question": "Kata keterangan yang benar untuk melengkapi kalimat 時間が（　）ありません。 adalah:",
+      "options": [
+        "ぜんぜん",
+        "よく",
+        "だいたい",
+        "とても"
+      ],
+      "answerIndex": 0,
+      "explanation": "ぜんぜん selalu dipasangkan dengan bentuk negatif untuk menyatakan 'sama sekali tidak'."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-09-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada di kalimat berikut?",
+      "promptJp": "ブディさんは料理が上手です。",
+      "options": [
+        "へた",
+        "すき",
+        "きらい",
+        "じょうず"
+      ],
+      "answerIndex": 3,
+      "explanation": "上手 dibaca じょうず (jouzu) yang berarti pandai/mahir."
+    },
+    {
+      "id": "bab-09-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "kosakata",
+      "prompt": "Apa arti kata 用事 (youji)?",
+      "options": [
+        "Waktu",
+        "Uang",
+        "Urusan / keperluan",
+        "Olahraga"
+      ],
+      "answerIndex": 2,
+      "explanation": "用事 (youji) berarti urusan atau keperluan."
+    },
+    {
+      "id": "bab-09-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "tata-bahasa",
+      "prompt": "Pilih kalimat yang benar untuk 'Saya suka masakan Jepang'.",
+      "options": [
+        "私は日本料理を好きです。",
+        "私は日本料理が好きです。",
+        "私は日本料理に好きです。",
+        "私は日本料理で好きです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kata sifat 好き menandai objek yang disukai dengan partikel が, bukan を."
+    },
+    {
+      "id": "bab-09-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi jawaban atas pertanyaan 'どうして遅れましたか。': 電車が遅れました（　）。",
+      "options": [
+        "まで",
+        "からです",
+        "ですが",
+        "ですか"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jawaban singkat atas pertanyaan どうして diakhiri dengan からです."
+    },
+    {
+      "id": "bab-09-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "kosakata",
+      "prompt": "Manakah kata tanya yang berarti 'mengapa'?",
+      "options": [
+        "どうして",
+        "どんな",
+        "いくら",
+        "どちら"
+      ],
+      "answerIndex": 0,
+      "explanation": "どうして (doushite) berarti mengapa/kenapa."
+    },
+    {
+      "id": "bab-09-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat yang benar.",
+      "meaningHint": "Saya mengerti sedikit huruf kanji.",
+      "tokens": [
+        "漢字[かんじ]",
+        "が",
+        "少[すこ]し",
+        "わかります"
+      ],
+      "answerJp": "漢字[かんじ]が少[すこ]しわかります。",
+      "answerRomaji": "Kanji ga sukoshi wakarimasu.",
+      "explanation": "Objek dari わかります ditandai が, diikuti keterangan tingkat 少し sebelum kata kerja."
+    },
+    {
+      "id": "bab-09-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-09",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata berikut menjadi kalimat sebab-akibat.",
+      "meaningHint": "Karena tidak ada waktu, saya pulang duluan.",
+      "tokens": [
+        "時間[じかん]が",
+        "ありません",
+        "から、",
+        "先[さき]に",
+        "帰[かえ]ります"
+      ],
+      "answerJp": "時間[じかん]がありませんから、先[さき]に帰[かえ]ります。",
+      "answerRomaji": "Jikan ga arimasen kara, saki ni kaerimasu.",
+      "explanation": "Susun klausa alasan + から sebelum klausa akibat."
+    }
+  ]
+}

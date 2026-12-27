@@ -1,0 +1,520 @@
+{
+  "id": "bab-02",
+  "number": 2,
+  "level": "N5",
+  "title": "Benda di Sekitar",
+  "titleJp": "これ・それ・あれ",
+  "summary": "Mengenal kosakata benda sehari-hari dan cara menunjuk benda dengan これ/それ/あれ, この/その/あの, そうですか, serta partikel の kepemilikan.",
+  "estimatedMinutes": 20,
+  "vocab": [
+    {
+      "id": "bab-02-v01",
+      "jp": "これ",
+      "reading": "これ",
+      "romaji": "kore",
+      "meaning": "ini (benda dekat pembicara)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "これは私[わたし]のノートです。",
+        "romaji": "Kore wa watashi no nooto desu.",
+        "meaning": "Ini adalah buku catatan saya."
+      }
+    },
+    {
+      "id": "bab-02-v02",
+      "jp": "それ",
+      "reading": "それ",
+      "romaji": "sore",
+      "meaning": "itu (benda dekat lawan bicara)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "それは何[なん]ですか。",
+        "romaji": "Sore wa nan desu ka.",
+        "meaning": "Itu apa?"
+      }
+    },
+    {
+      "id": "bab-02-v03",
+      "jp": "あれ",
+      "reading": "あれ",
+      "romaji": "are",
+      "meaning": "itu di sana (jauh dari keduanya)",
+      "pos": "Kata ganti",
+      "example": {
+        "jp": "あれは辞書[じしょ]ですか。",
+        "romaji": "Are wa jisho desu ka.",
+        "meaning": "Apakah yang di sana itu kamus?"
+      }
+    },
+    {
+      "id": "bab-02-v04",
+      "jp": "本",
+      "reading": "ほん",
+      "romaji": "hon",
+      "meaning": "buku",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この本[ほん]はおもしろいです。",
+        "romaji": "Kono hon wa omoshiroi desu.",
+        "meaning": "Buku ini menarik."
+      }
+    },
+    {
+      "id": "bab-02-v05",
+      "jp": "辞書",
+      "reading": "じしょ",
+      "romaji": "jisho",
+      "meaning": "kamus",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "それは日本語[にほんご]の辞書[じしょ]です。",
+        "romaji": "Sore wa nihongo no jisho desu.",
+        "meaning": "Itu adalah kamus bahasa Jepang."
+      }
+    },
+    {
+      "id": "bab-02-v06",
+      "jp": "雑誌",
+      "reading": "ざっし",
+      "romaji": "zasshi",
+      "meaning": "majalah",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あの雑誌[ざっし]は車[くるま]の雑誌[ざっし]です。",
+        "romaji": "Ano zasshi wa kuruma no zasshi desu.",
+        "meaning": "Majalah itu adalah majalah tentang mobil."
+      }
+    },
+    {
+      "id": "bab-02-v07",
+      "jp": "新聞",
+      "reading": "しんぶん",
+      "romaji": "shinbun",
+      "meaning": "koran",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "これは日本[にほん]の新聞[しんぶん]です。",
+        "romaji": "Kore wa Nihon no shinbun desu.",
+        "meaning": "Ini adalah koran Jepang."
+      }
+    },
+    {
+      "id": "bab-02-v08",
+      "jp": "ノート",
+      "reading": "のーと",
+      "romaji": "nooto",
+      "meaning": "buku catatan",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "そのノートはサリさんのです。",
+        "romaji": "Sono nooto wa Sari-san no desu.",
+        "meaning": "Buku catatan itu milik Sari."
+      }
+    },
+    {
+      "id": "bab-02-v09",
+      "jp": "手帳",
+      "reading": "てちょう",
+      "romaji": "techou",
+      "meaning": "buku agenda / catatan saku",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "これは仕事[しごと]の手帳[てちょう]です。",
+        "romaji": "Kore wa shigoto no techou desu.",
+        "meaning": "Ini adalah buku agenda kerja."
+      }
+    },
+    {
+      "id": "bab-02-v10",
+      "jp": "名刺",
+      "reading": "めいし",
+      "romaji": "meishi",
+      "meaning": "kartu nama",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "これは山田[やまだ]さんの名刺[めいし]です。",
+        "romaji": "Kore wa Yamada-san no meishi desu.",
+        "meaning": "Ini adalah kartu nama Bapak/Ibu Yamada."
+      }
+    },
+    {
+      "id": "bab-02-v11",
+      "jp": "鉛筆",
+      "reading": "えんぴつ",
+      "romaji": "enpitsu",
+      "meaning": "pensil",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "それは鉛筆[えんぴつ]ですか、ボールペンですか。",
+        "romaji": "Sore wa enpitsu desu ka, boorupen desu ka.",
+        "meaning": "Itu pensil atau pulpen?"
+      }
+    },
+    {
+      "id": "bab-02-v12",
+      "jp": "鍵",
+      "reading": "かぎ",
+      "romaji": "kagi",
+      "meaning": "kunci",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この鍵[かぎ]は部屋[へや]の鍵[かぎ]です。",
+        "romaji": "Kono kagi wa heya no kagi desu.",
+        "meaning": "Kunci ini adalah kunci kamar."
+      }
+    },
+    {
+      "id": "bab-02-v13",
+      "jp": "時計",
+      "reading": "とけい",
+      "romaji": "tokei",
+      "meaning": "jam / arloji",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あの時計[とけい]はだれのですか。",
+        "romaji": "Ano tokei wa dare no desu ka.",
+        "meaning": "Jam itu milik siapa?"
+      }
+    },
+    {
+      "id": "bab-02-v14",
+      "jp": "傘",
+      "reading": "かさ",
+      "romaji": "kasa",
+      "meaning": "payung",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "この傘[かさ]は私[わたし]のじゃありません。",
+        "romaji": "Kono kasa wa watashi no ja arimasen.",
+        "meaning": "Payung ini bukan milik saya."
+      }
+    },
+    {
+      "id": "bab-02-v15",
+      "jp": "鞄",
+      "reading": "かばん",
+      "romaji": "kaban",
+      "meaning": "tas",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "それはデウィさんの鞄[かばん]ですか。",
+        "romaji": "Sore wa Dewi-san no kaban desu ka.",
+        "meaning": "Apakah itu tas milik Dewi?"
+      }
+    },
+    {
+      "id": "bab-02-v16",
+      "jp": "車",
+      "reading": "くるま",
+      "romaji": "kuruma",
+      "meaning": "mobil",
+      "pos": "Kata benda",
+      "example": {
+        "jp": "あれは先生[せんせい]の車[くるま]です。",
+        "romaji": "Are wa sensei no kuruma desu.",
+        "meaning": "Yang di sana itu mobil guru."
+      }
+    },
+    {
+      "id": "bab-02-v17",
+      "jp": "違います",
+      "reading": "ちがいます",
+      "romaji": "chigaimasu",
+      "meaning": "bukan / salah / berbeda",
+      "pos": "Ungkapan",
+      "example": {
+        "jp": "いいえ、違[ちが]います。それはノートです。",
+        "romaji": "Iie, chigaimasu. Sore wa nooto desu.",
+        "meaning": "Tidak, bukan. Itu buku catatan."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bab-02-g1",
+      "title": "Kata Tunjuk Benda: これ / それ / あれ",
+      "formula": "これ・それ・あれ は KB です",
+      "explanation": "Ketiga kata ini berdiri sendiri sebagai pengganti benda tanpa diikuti kata benda langsung: これ menunjuk benda dekat pembicara, それ dekat lawan bicara, dan あれ jauh dari keduanya.",
+      "nuanceOrTrap": "Saat lawan bicara bertanya dengan これ, biasanya Anda menjawab dengan それ (karena benda itu jauh dari Anda), dan sebaliknya.",
+      "examples": [
+        {
+          "jp": "{{これ}}は手帳[てちょう]です。",
+          "romaji": "Kore wa techou desu.",
+          "meaning": "Ini adalah buku agenda."
+        },
+        {
+          "jp": "{{それ}}は名刺[めいし]ですか。",
+          "romaji": "Sore wa meishi desu ka.",
+          "meaning": "Apakah itu kartu nama?"
+        },
+        {
+          "jp": "{{あれ}}は私[わたし]の傘[かさ]です。",
+          "romaji": "Are wa watashi no kasa desu.",
+          "meaning": "Yang di sana itu payung saya."
+        }
+      ]
+    },
+    {
+      "id": "bab-02-g2",
+      "title": "Kata Tunjuk Penjelas: この / その / あの",
+      "formula": "この・その・あの + KB は ～ です",
+      "explanation": "Berbeda dengan これ/それ/あれ, bentuk この/その/あの tidak bisa berdiri sendiri dan wajib langsung diikuti oleh kata benda yang ditunjuk.",
+      "nuanceOrTrap": "Jangan pernah menulis このは本です. Harus langsung menempel pada kata benda: この本は～.",
+      "examples": [
+        {
+          "jp": "{{この}}辞書[じしょ]はいい辞書[じしょ]です。",
+          "romaji": "Kono jisho wa ii jisho desu.",
+          "meaning": "Kamus ini kamus yang bagus."
+        },
+        {
+          "jp": "{{その}}鍵[かぎ]は車[くるま]の鍵[かぎ]です。",
+          "romaji": "Sono kagi wa kuruma no kagi desu.",
+          "meaning": "Kunci itu adalah kunci mobil."
+        },
+        {
+          "jp": "{{あの}}鞄[かばん]はだれのですか。",
+          "romaji": "Ano kaban wa dare no desu ka.",
+          "meaning": "Tas di sana itu milik siapa?"
+        }
+      ]
+    },
+    {
+      "id": "bab-02-g3",
+      "title": "Partikel の untuk Kepemilikan dan Isi",
+      "formula": "Pemilik の KB ／ Topik の KB ／ Pemilik の です",
+      "explanation": "Partikel の menyatakan kepemilikan (contoh: 私の本) sekaligus isi atau tema suatu benda (contoh: 日本語の本 = buku tentang bahasa Jepang). Bila benda sudah jelas dari konteks, kata benda di belakang の bisa dihilangkan sehingga cukup menjadi 私の (milik saya).",
+      "nuanceOrTrap": "Jangan memakai の untuk orang dalam pola penghilangan bila maksudnya benda, misalnya untuk menjawab 'milik siapa?': cukup katakan サリさんのです.",
+      "examples": [
+        {
+          "jp": "これはディマスさん{{の}}時計[とけい]です。",
+          "romaji": "Kore wa Dimas-san no tokei desu.",
+          "meaning": "Ini adalah jam milik Dimas."
+        },
+        {
+          "jp": "それは料理[りょうり]{{の}}雑誌[ざっし]です。",
+          "romaji": "Sore wa ryouri no zasshi desu.",
+          "meaning": "Itu adalah majalah tentang masakan."
+        },
+        {
+          "jp": "この鉛筆[えんぴつ]は私[わたし]{{の}}です。",
+          "romaji": "Kono enpitsu wa watashi no desu.",
+          "meaning": "Pensil ini milik saya."
+        }
+      ]
+    },
+    {
+      "id": "bab-02-g4",
+      "title": "Pertanyaan Pilihan dan Ungkapan そうですか",
+      "formula": "KB は A ですか、B ですか ／ そうです・違います・そうですか",
+      "explanation": "Untuk meminta lawan bicara memilih salah satu dari dua kemungkinan, susun dua klausa tanya berurutan. Saat menerima informasi baru yang baru kita ketahui, respon sopan yang sangat alami adalah そうですか (oh, begitu ya).",
+      "nuanceOrTrap": "Pertanyaan pilihan tidak dijawab dengan はい atau いいえ; langsung sebutkan pilihan yang benar.",
+      "examples": [
+        {
+          "jp": "これは新聞[しんぶん]{{ですか}}、雑誌[ざっし]{{ですか}}。",
+          "romaji": "Kore wa shinbun desu ka, zasshi desu ka.",
+          "meaning": "Ini koran atau majalah?"
+        },
+        {
+          "jp": "いいえ、{{違[ちが]います}}。手帳[てちょう]です。",
+          "romaji": "Iie, chigaimasu. Techou desu.",
+          "meaning": "Tidak, bukan. Ini buku agenda."
+        },
+        {
+          "jp": "あ、{{そうですか}}。どうもありがとうございます。",
+          "romaji": "A, sou desu ka. Doumo arigatou gozaimasu.",
+          "meaning": "Oh, begitu ya. Terima kasih banyak."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "title": "Barang Tertinggal di Ruang Rapat",
+    "context": "Seusai rapat, Andi dan Takahashi menemukan beberapa barang yang tertinggal di atas meja.",
+    "lines": [
+      {
+        "speaker": "Andi",
+        "jp": "高橋[たかはし]さん、これは高橋[たかはし]さんの手帳[てちょう]ですか。",
+        "romaji": "Takahashi-san, kore wa Takahashi-san no techou desu ka.",
+        "meaning": "Bapak Takahashi, apakah ini buku agenda Anda?"
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "いいえ、違[ちが]います。それは林[はやし]さんのです。",
+        "romaji": "Iie, chigaimasu. Sore wa Hayashi-san no desu.",
+        "meaning": "Bukan. Itu milik Ibu Hayashi."
+      },
+      {
+        "speaker": "Andi",
+        "jp": "そうですか。では、あの傘[かさ]はだれのですか。",
+        "romaji": "Sou desu ka. Dewa, ano kasa wa dare no desu ka.",
+        "meaning": "Oh, begitu. Kalau begitu, payung yang di sana itu milik siapa?"
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "あの傘[かさ]は私[わたし]のです。ありがとうございます。",
+        "romaji": "Ano kasa wa watashi no desu. Arigatou gozaimasu.",
+        "meaning": "Payung itu milik saya. Terima kasih."
+      },
+      {
+        "speaker": "Andi",
+        "jp": "それと、この鍵[かぎ]は車[くるま]の鍵[かぎ]ですか、部屋[へや]の鍵[かぎ]ですか。",
+        "romaji": "Soreto, kono kagi wa kuruma no kagi desu ka, heya no kagi desu ka.",
+        "meaning": "Dan satu lagi, kunci ini kunci mobil atau kunci kamar?"
+      },
+      {
+        "speaker": "Takahashi",
+        "jp": "車[くるま]の鍵[かぎ]です。あっ、それも私[わたし]のです。",
+        "romaji": "Kuruma no kagi desu. A, sore mo watashi no desu.",
+        "meaning": "Kunci mobil. Ah, itu juga milik saya."
+      }
+    ]
+  },
+  "miniChecks": [
+    {
+      "id": "bab-02-mc1",
+      "question": "Pilih kalimat yang tata bahasanya tepat untuk menunjuk 'jam ini':",
+      "options": [
+        "これ時計は私のです。",
+        "この時計は私のです。",
+        "このは時計私のです。",
+        "それ時計は私のです。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karena langsung diikuti kata benda 時計 (tokei), kita wajib memakai この, bukan これ."
+    },
+    {
+      "id": "bab-02-mc2",
+      "question": "Jika ditanya 'それは鉛筆ですか、ボールペンですか。', jawaban yang paling alami adalah:",
+      "options": [
+        "はい、ボールペンです。",
+        "いいえ、そうですか。",
+        "ボールペンです。",
+        "はい、違います。"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pertanyaan pilihan tidak dijawab dengan はい atau いいえ, melainkan langsung menyebut pilihannya."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bab-02-q1",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "kosakata",
+      "prompt": "Apa arti dari kata 名刺?",
+      "options": [
+        "Buku catatan",
+        "Kamus",
+        "Kartu nama",
+        "Kunci"
+      ],
+      "answerIndex": 2,
+      "explanation": "名刺 (meishi) berarti kartu nama."
+    },
+    {
+      "id": "bab-02-q2",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "kanji",
+      "prompt": "Bagaimana cara membaca kanji yang ada di kalimat berikut?",
+      "promptJp": "これは新聞です。",
+      "options": [
+        "しんぶん",
+        "ざっし",
+        "てちょう",
+        "じしょ"
+      ],
+      "answerIndex": 0,
+      "explanation": "新聞 dibaca しんぶん (shinbun) yang berarti koran."
+    },
+    {
+      "id": "bab-02-q3",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "tata-bahasa",
+      "prompt": "Benda berada di dekat lawan bicara. Kalimat tanya mana yang tepat?",
+      "options": [
+        "これは何ですか。",
+        "それは何ですか。",
+        "あれは何ですか。",
+        "どの何ですか。"
+      ],
+      "answerIndex": 1,
+      "explanation": "それ digunakan untuk menunjuk benda yang berada di dekat lawan bicara."
+    },
+    {
+      "id": "bab-02-q4",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "kosakata",
+      "prompt": "Kata Jepang untuk 'payung' adalah:",
+      "options": [
+        "かばん",
+        "とけい",
+        "かぎ",
+        "かさ"
+      ],
+      "answerIndex": 3,
+      "explanation": "傘 (かさ, kasa) berarti payung."
+    },
+    {
+      "id": "bab-02-q5",
+      "type": "mcq",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "tata-bahasa",
+      "prompt": "Lengkapi kalimat untuk menyatakan 'Tas ini milik Budi'.",
+      "promptJp": "この鞄[かばん]はブディさん（　）です。",
+      "options": [
+        "は",
+        "か",
+        "の",
+        "も"
+      ],
+      "answerIndex": 2,
+      "explanation": "Partikel の digunakan untuk menyatakan kepemilikan (ブディさんの = milik Budi)."
+    },
+    {
+      "id": "bab-02-q6",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata menjadi kalimat yang benar.",
+      "meaningHint": "Itu adalah kamus bahasa Jepang.",
+      "tokens": [
+        "それは",
+        "日本語[にほんご]",
+        "の",
+        "辞書[じしょ]",
+        "です"
+      ],
+      "answerJp": "それは日本語[にほんご]の辞書[じしょ]です。",
+      "answerRomaji": "Sore wa nihongo no jisho desu.",
+      "explanation": "Partikel の menghubungkan topik bahasa (日本語) dengan jenis bendanya (辞書)."
+    },
+    {
+      "id": "bab-02-q7",
+      "type": "order",
+      "level": "N5",
+      "lessonId": "bab-02",
+      "category": "tata-bahasa",
+      "prompt": "Susun potongan kata menjadi pertanyaan yang tepat.",
+      "meaningHint": "Kunci itu milik siapa?",
+      "tokens": [
+        "その",
+        "鍵[かぎ]は",
+        "だれ",
+        "の",
+        "ですか"
+      ],
+      "answerJp": "その鍵[かぎ]はだれのですか。",
+      "answerRomaji": "Sono kagi wa dare no desu ka.",
+      "explanation": "Gunakan その + kata benda lalu akhiri dengan だれのですか untuk menanyakan pemilik."
+    }
+  ]
+}
