@@ -233,8 +233,26 @@ export const AppStoreProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   useEffect(() => {
     const root = document.documentElement;
+    const palette = state.settings.colorPalette;
+    root.dataset.palette = palette;
+
+    const LIGHT_META: Record<string, string> = {
+      sakura: '#FFF7F9',
+      matcha: '#F6FBF6',
+      soda: '#F3FAFF',
+    };
+    const DARK_META: Record<string, string> = {
+      sakura: '#1C1619',
+      matcha: '#151B18',
+      soda: '#141922',
+    };
+
     const apply = (dark: boolean) => {
       root.classList.toggle('dark', dark);
+      const metas = document.querySelectorAll('meta[name="theme-color"]');
+      metas.forEach((m) => {
+        m.setAttribute('content', dark ? DARK_META[palette] : LIGHT_META[palette]);
+      });
     };
     apply(isDark);
 
@@ -245,7 +263,7 @@ export const AppStoreProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       return () => mql.removeEventListener('change', listener);
     }
     return undefined;
-  }, [isDark, state.settings.theme]);
+  }, [isDark, state.settings.theme, state.settings.colorPalette]);
 
   const value = useMemo<AppStoreValue>(
     () => ({

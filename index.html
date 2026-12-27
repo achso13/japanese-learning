@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-palette="sakura">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>NihonNote — Buku Saku Interaktif JLPT N5 &amp; N4</title>
     <meta
       name="description"
-      content="Buku belajar interaktif bahasa Jepang JLPT N5 & N4 dengan 50 bab ala Minna no Nihongo, katalog kanji lengkap, flashcard, quiz per bab, dan simulasi JLPT offline-ready."
+      content="Buku belajar interaktif bahasa Jepang JLPT N5 & N4 dengan 50 bab ala Minna no Nihongo, katalog kanji lengkap, flashcard 3D, maskot Mochi-Neko, dan simulasi JLPT offline-ready."
     />
-    <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FFF7F9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1C1619" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Nunito:wght@500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <script>
@@ -23,12 +23,21 @@
         try {
           var raw = localStorage.getItem('nihonnote_state_v1');
           var theme = 'system';
+          var palette = 'sakura';
           if (raw) {
             var parsed = JSON.parse(raw);
-            if (parsed && parsed.settings && parsed.settings.theme) {
-              theme = parsed.settings.theme;
+            if (parsed && parsed.settings) {
+              if (parsed.settings.theme) theme = parsed.settings.theme;
+              if (
+                parsed.settings.colorPalette === 'sakura' ||
+                parsed.settings.colorPalette === 'matcha' ||
+                parsed.settings.colorPalette === 'soda'
+              ) {
+                palette = parsed.settings.colorPalette;
+              }
             }
           }
+          document.documentElement.dataset.palette = palette;
           var isDark =
             theme === 'dark' ||
             (theme === 'system' &&

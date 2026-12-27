@@ -1,12 +1,11 @@
 import React, { useEffect, useState } from 'react';
+import { motion } from 'motion/react';
 import { useAppStore } from '../../store/useAppStore';
 
 interface MeaningTextProps {
   text: string;
   className?: string;
-  /** Reset local reveal state when item key changes */
   itemKey?: string;
-  /** Override global Mode Intip setting */
   forceReveal?: boolean;
 }
 
@@ -27,8 +26,11 @@ export const MeaningText: React.FC<MeaningTextProps> = ({
 
   if (!shouldBlur) {
     return (
-      <span
-        className={`meaning-revealed ${className}`}
+      <motion.span
+        initial={state.settings.hideMeaning && !forceReveal ? { opacity: 0.4, scale: 0.96, filter: 'blur(4px)' } : false}
+        animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
+        transition={{ duration: 0.22 }}
+        className={`inline-block meaning-revealed ${className}`}
         onClick={
           state.settings.hideMeaning && !forceReveal
             ? () => setRevealed(false)
@@ -37,13 +39,14 @@ export const MeaningText: React.FC<MeaningTextProps> = ({
         title={state.settings.hideMeaning && !forceReveal ? 'Ketuk untuk sembunyikan' : undefined}
       >
         {text}
-      </span>
+      </motion.span>
     );
   }
 
   return (
-    <button
+    <motion.button
       type="button"
+      whileTap={{ scale: 0.94 }}
       onClick={(e) => {
         e.stopPropagation();
         setRevealed(true);
@@ -53,6 +56,6 @@ export const MeaningText: React.FC<MeaningTextProps> = ({
       title="Ketuk untuk mengintip arti"
     >
       {text}
-    </button>
+    </motion.button>
   );
 };

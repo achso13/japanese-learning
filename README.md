@@ -23,10 +23,13 @@ Seluruh materi disimpan dalam file `.json` modular di folder `public/data/`, seh
    - **Quick Drill**: pilih level, jumlah soal (`10`/`20`/`30`), dan kategori.
    - **Simulasi Ujian JLPT**: 3 bagian terstruktur (*Moji-Goi*, *Bunpou*, *Dokkai* bacaan pendek), **timer opsional** yang bisa di-pause & disimpan, indikator lulus (≥60%), dan pembahasan lengkap di akhir.
    - **Ulangi Soal Salah**: latih ulang khusus soal yang pernah keliru hingga terjawab benar.
-5. **Alat & Referensi + Offline PWA**
+5. **Alat, Tema Cute & Animasi (Offline PWA)**
+   - **3 Palet Tema Warna Cute**: *Sakura Mochi* (default), *Matcha Latte*, dan *Cream Soda*, masing-masing lengkap dengan versi *Light* & *Cozy Night Pastel Dark Mode* serta maskot **Mochi-Neko**.
+   - **Animasi Interaktif 60fps** (Framer Motion): transisi menu/tab meluncur (`layoutId`), modal bottom-sheet membal, **Flashcard 3D** (`rotateY`), chip **Susun Kalimat** meluncur antar-slot, confetti kelopak sakura saat lulus quiz, dan percikan bintang saat menandai Hafal/Selesai.
+   - **Animasi Ringan (Hemat Baterai)**: toggle khusus di Pengaturan (sekaligus otomatis mengikuti `prefers-reduced-motion` HP).
    - **Tabel Konjugasi Interaktif** (kata kerja Kelompok I/II/III & kata sifat *i/na*, termasuk pengecualian `行く`, `ある`, `いい`).
-   - **Cheat-sheet Hiragana & Katakana** (Seion, Dakuten, Handakuten, Yoon) dengan audio saat diketuk.
-   - **PWA Offline-Ready** (Workbox precaching seluruh `.json` & aset), **Mode Terang/Gelap**, serta **Export/Import Backup Progres (.json)**.
+   - **Cheat-sheet Hiragana & Katakana** (Seion, Dakuten, Handakuten, Yoon) bergaya tuts stiker dengan audio saat diketuk.
+   - **PWA Offline-Ready** (Workbox precaching seluruh `.json` & aset) serta **Export/Import Backup Progres (.json)** (termasuk pilihan tema & preferensi animasi).
 
 ---
 

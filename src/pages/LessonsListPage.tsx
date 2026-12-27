@@ -1,11 +1,14 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { motion } from 'motion/react';
 import { CheckCircle2, Clock, Search } from 'lucide-react';
 import { loadLessonIndex } from '../lib/dataLoader';
 import { useAppStore } from '../store/useAppStore';
 import type { LessonIndexItem, Level } from '../types/content';
 import { JapaneseText } from '../components/japanese/JapaneseText';
 import { ErrorCard, LoadingCard } from '../components/common/StateViews';
+import { SlidingTabs } from '../components/motion/SlidingTabs';
+import { BOUNCY_SPRING, staggerDelay } from '../lib/motionPresets';
 
 export const LessonsListPage: React.FC = () => {
   const { state } = useAppStore();
@@ -66,48 +69,35 @@ export const LessonsListPage: React.FC = () => {
   return (
     <div className="space-y-5">
       <div className="space-y-1">
-        <h1 className="text-2xl font-extrabold tracking-tight text-[var(--text-primary)]">
+        <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)]">
           Materi Interaktif
         </h1>
-        <p className="text-sm text-[var(--text-secondary)]">
+        <p className="text-sm font-medium text-[var(--text-secondary)]">
           50 bab terstruktur mengikuti alur Minna no Nihongo (Bab 1–25 N5, Bab 26–50 N4).
         </p>
       </div>
 
-      {/* Level Segmented Control */}
-      <div className="grid grid-cols-2 gap-1.5 rounded-2xl border border-[var(--border)] bg-[var(--bg-subtle)] p-1">
-        {(['N5', 'N4'] as const).map((lvl) => {
-          const active = level === lvl;
-          return (
-            <button
-              key={lvl}
-              type="button"
-              onClick={() => handleLevelChange(lvl)}
-              className={`min-h-11 rounded-xl px-4 py-2 text-sm font-bold transition-colors cursor-pointer ${
-                active
-                  ? 'bg-[var(--bg-surface)] text-[var(--accent-beni)] shadow-sm'
-                  : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
-              }`}
-            >
-              JLPT {lvl}
-              <span className="ml-1.5 text-xs font-medium opacity-75">
-                ({lvl === 'N5' ? 'Bab 1–25' : 'Bab 26–50'})
-              </span>
-            </button>
-          );
-        })}
-      </div>
+      {/* Sliding Level Switch */}
+      <SlidingTabs
+        layoutId="lessons-level-tab"
+        value={level}
+        onChange={handleLevelChange}
+        tabs={[
+          { id: 'N5', label: 'JLPT N5 (Bab 1–25)' },
+          { id: 'N4', label: 'JLPT N4 (Bab 26–50)' },
+        ]}
+      />
 
       {/* Search + Status Filter */}
       <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
-        <div className="paper-card flex flex-1 items-center gap-2 rounded-xl px-3.5 py-2">
-          <Search className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
+        <div className="paper-card flex flex-1 items-center gap-2 rounded-2xl px-3.5 py-2">
+          <Search className="h-4 w-4 shrink-0 text-[var(--accent-beni)]" />
           <input
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Cari judul bab atau pola tata bahasa..."
-            className="w-full bg-transparent text-sm focus:outline-none placeholder:text-[var(--text-muted)]"
+            className="w-full bg-transparent text-sm font-medium focus:outline-none placeholder:text-[var(--text-muted)]"
           />
         </div>
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
@@ -118,23 +108,24 @@ export const LessonsListPage: React.FC = () => {
               { id: 'selesai', label: 'Selesai' },
             ] as const
           ).map((f) => (
-            <button
+            <motion.button
               key={f.id}
               type="button"
+              whileTap={{ scale: 0.92 }}
               onClick={() => setStatusFilter(f.id)}
-              className={`min-h-9 whitespace-nowrap rounded-full border px-3.5 text-xs font-semibold cursor-pointer ${
+              className={`min-h-9 whitespace-nowrap rounded-full border-[1.5px] px-3.5 text-xs font-bold cursor-pointer ${
                 statusFilter === f.id
                   ? 'border-[var(--accent-indigo)] bg-[var(--accent-indigo-soft)] text-[var(--accent-indigo)]'
                   : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)]'
               }`}
             >
               {f.label}
-            </button>
+            </motion.button>
           ))}
         </div>
       </div>
 
-      <div className="flex items-center justify-between text-xs text-[var(--text-muted)]">
+      <div className="flex items-center justify-between text-xs font-semibold text-[var(--text-muted)]">
         <span>
           Menampilkan <strong className="text-[var(--text-primary)]">{filtered.length}</strong> bab
         </span>
@@ -148,78 +139,87 @@ export const LessonsListPage: React.FC = () => {
 
       {!loading && !error && (
         <div className="grid gap-3">
-          {filtered.map((item) => {
+          {filtered.map((item, idx) => {
             const done = completedSet.has(item.id);
             return (
-              <Link
-                key={item.id}
-                to={`/materi/${item.id}`}
-                className={`paper-card group flex items-start gap-3.5 rounded-2xl p-4 transition-colors hover:border-[var(--accent-beni)] ${
-                  done ? 'border-[var(--accent-matcha)]/40' : ''
-                }`}
+              <motion.div
+                key={`${level}-${item.id}`}
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.22, delay: staggerDelay(idx, 12, 0.025) }}
+                whileHover={{ y: -2 }}
+                whileTap={{ scale: 0.985 }}
               >
-                {/* Hanko-style chapter badge */}
-                <div
-                  className={`flex h-13 w-13 shrink-0 flex-col items-center justify-center rounded-xl font-jp leading-tight ${
-                    done
-                      ? 'bg-[var(--accent-matcha-soft)] text-[var(--accent-matcha)]'
-                      : item.level === 'N5'
-                        ? 'bg-[var(--accent-beni-soft)] text-[var(--accent-beni)]'
-                        : 'bg-[var(--accent-indigo-soft)] text-[var(--accent-indigo)]'
+                <Link
+                  to={`/materi/${item.id}`}
+                  className={`paper-card group flex items-start gap-3.5 rounded-3xl p-4 transition-colors hover:border-[var(--accent-beni)] ${
+                    done ? 'border-[var(--accent-matcha)]/60' : ''
                   }`}
                 >
-                  <span className="text-[10px] font-semibold opacity-80">BAB</span>
-                  <span className="text-lg font-extrabold tabular-nums">
-                    {String(item.number).padStart(2, '0')}
-                  </span>
-                </div>
-
-                <div className="min-w-0 flex-1 space-y-1.5">
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <h2 className="text-base font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-beni)] transition-colors">
-                        {item.title}
-                      </h2>
-                      <p className="text-xs text-[var(--text-muted)]">
-                        <JapaneseText text={item.titleJp} />
-                      </p>
-                    </div>
-                    {done && (
-                      <CheckCircle2 className="h-5 w-5 shrink-0 text-[var(--accent-matcha)]" />
-                    )}
-                  </div>
-
-                  <p className="line-clamp-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-                    {item.summary}
-                  </p>
-
-                  <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-                    {item.grammarPoints.slice(0, 3).map((g, i) => (
-                      <span
-                        key={i}
-                        className="rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] font-medium text-[var(--text-secondary)]"
-                      >
-                        <JapaneseText text={g} />
-                      </span>
-                    ))}
-                  </div>
-
-                  <div className="flex items-center gap-3 pt-1 text-[11px] font-medium text-[var(--text-muted)]">
-                    <span>{item.vocabCount} kosakata</span>
-                    <span>•</span>
-                    <span>{item.quizCount} soal quiz</span>
-                    <span>•</span>
-                    <span className="inline-flex items-center gap-1">
-                      <Clock className="h-3 w-3" /> ±{item.estimatedMinutes} mnt
+                  <div
+                    className={`flex h-13 w-13 shrink-0 flex-col items-center justify-center rounded-2xl font-jp leading-tight border ${
+                      done
+                        ? 'bg-[var(--accent-matcha-soft)] text-[var(--accent-matcha)] border-[var(--accent-matcha)]/30'
+                        : item.level === 'N5'
+                          ? 'bg-[var(--accent-beni-soft)] text-[var(--accent-beni)] border-[var(--accent-beni)]/25'
+                          : 'bg-[var(--accent-indigo-soft)] text-[var(--accent-indigo)] border-[var(--accent-indigo)]/25'
+                    }`}
+                  >
+                    <span className="text-[10px] font-bold opacity-85">BAB</span>
+                    <span className="text-lg font-extrabold tabular-nums">
+                      {String(item.number).padStart(2, '0')}
                     </span>
                   </div>
-                </div>
-              </Link>
+
+                  <div className="min-w-0 flex-1 space-y-1.5">
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="min-w-0">
+                        <h2 className="text-base font-extrabold text-[var(--text-primary)] group-hover:text-[var(--accent-beni)] transition-colors">
+                          {item.title}
+                        </h2>
+                        <p className="text-xs font-medium text-[var(--text-muted)]">
+                          <JapaneseText text={item.titleJp} />
+                        </p>
+                      </div>
+                      {done && (
+                        <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} transition={BOUNCY_SPRING}>
+                          <CheckCircle2 className="h-5 w-5 shrink-0 text-[var(--accent-matcha)]" />
+                        </motion.span>
+                      )}
+                    </div>
+
+                    <p className="line-clamp-2 text-xs font-medium leading-relaxed text-[var(--text-secondary)]">
+                      {item.summary}
+                    </p>
+
+                    <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                      {item.grammarPoints.slice(0, 3).map((g, i) => (
+                        <span
+                          key={i}
+                          className="rounded-lg bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] font-semibold text-[var(--text-secondary)]"
+                        >
+                          <JapaneseText text={g} />
+                        </span>
+                      ))}
+                    </div>
+
+                    <div className="flex items-center gap-3 pt-1 text-[11px] font-semibold text-[var(--text-muted)]">
+                      <span>{item.vocabCount} kosakata</span>
+                      <span>•</span>
+                      <span>{item.quizCount} soal quiz</span>
+                      <span>•</span>
+                      <span className="inline-flex items-center gap-1">
+                        <Clock className="h-3 w-3" /> ±{item.estimatedMinutes} mnt
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              </motion.div>
             );
           })}
 
           {filtered.length === 0 && (
-            <div className="paper-card rounded-2xl p-8 text-center text-sm text-[var(--text-secondary)]">
+            <div className="paper-card rounded-3xl p-8 text-center text-sm font-semibold text-[var(--text-secondary)]">
               Tidak ada bab yang cocok dengan filter atau kata kunci pencarian.
             </div>
           )}

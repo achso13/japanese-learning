@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   ArrowRight,
   BookOpen,
@@ -15,6 +16,9 @@ import { useAppStore } from '../store/useAppStore';
 import type { KanjiEntry, LessonIndexItem } from '../types/content';
 import { JapaneseText } from '../components/japanese/JapaneseText';
 import { LoadingCard } from '../components/common/StateViews';
+import { MochiNeko } from '../components/cute/MochiNeko';
+import { AnimatedProgressBar } from '../components/motion/AnimatedPrimitives';
+import { BOUNCY_SPRING } from '../lib/motionPresets';
 
 function getGreeting(): string {
   const h = new Date().getHours();
@@ -126,109 +130,139 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      {/* Header Greeting */}
-      <section className="space-y-1">
-        <p className="font-jp text-xs font-semibold text-[var(--accent-beni)]">
-          {getGreeting()}
-        </p>
-        <h1 className="text-2xl font-extrabold tracking-tight text-[var(--text-primary)] md:text-3xl">
-          Buku Saku JLPT N5 &amp; N4
-        </h1>
-        <p className="text-sm text-[var(--text-secondary)]">
-          Belajar santai satu tangan di perjalanan — semua materi &amp; quiz siap dipakai offline.
-        </p>
+      {/* Cute Hero Card with Mochi-Neko Mascot */}
+      <section className="paper-card relative overflow-hidden rounded-3xl p-5 sm:p-6">
+        {/* Subtle decorative sakura blossom corner */}
+        <svg
+          width="88"
+          height="88"
+          viewBox="0 0 88 88"
+          className="pointer-events-none absolute -right-4 -top-4 opacity-20"
+          aria-hidden="true"
+        >
+          <circle cx="44" cy="20" r="14" fill="var(--accent-beni)" />
+          <circle cx="67" cy="37" r="14" fill="var(--accent-beni)" />
+          <circle cx="58" cy="64" r="14" fill="var(--accent-beni)" />
+          <circle cx="30" cy="64" r="14" fill="var(--accent-beni)" />
+          <circle cx="21" cy="37" r="14" fill="var(--accent-beni)" />
+          <circle cx="44" cy="44" r="9" fill="var(--accent-ochre)" />
+        </svg>
+
+        <div className="relative flex items-center justify-between gap-3">
+          <div className="min-w-0 space-y-1.5">
+            <p className="font-jp inline-block rounded-full bg-[var(--accent-beni-soft)] px-3 py-0.5 text-xs font-extrabold text-[var(--accent-beni)]">
+              {getGreeting()}
+            </p>
+            <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] md:text-3xl leading-tight">
+              Buku Saku JLPT N5 &amp; N4
+            </h1>
+            <p className="text-sm font-medium text-[var(--text-secondary)]">
+              Teman belajar santai di perjalanan bareng Mochi-Neko — siap offline kapan saja!
+            </p>
+          </div>
+          <MochiNeko mood="wave" size={88} className="hidden sm:block" />
+          <MochiNeko mood="wave" size={72} className="sm:hidden" />
+        </div>
       </section>
 
       {/* Inline Quick Search */}
       <section className="relative">
         <div className="paper-card flex items-center gap-2.5 rounded-2xl px-4 py-2.5">
-          <Search className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
+          <Search className="h-4 w-4 shrink-0 text-[var(--accent-beni)]" />
           <input
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Cari bab, pola tata bahasa, atau kanji..."
             aria-label="Pencarian cepat materi dan kanji"
-            className="w-full bg-transparent text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
+            className="w-full bg-transparent text-sm font-medium text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
           />
           {searchQuery && (
             <button
               type="button"
               onClick={() => setSearchQuery('')}
-              className="text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
+              className="text-xs font-bold text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
             >
               Hapus
             </button>
           )}
         </div>
 
-        {searchResults && (
-          <div className="paper-card mt-2 rounded-2xl p-3 space-y-3">
-            {searchResults.matchedLessons.length === 0 &&
-            searchResults.matchedKanji.length === 0 ? (
-              <p className="py-2 text-center text-xs text-[var(--text-muted)]">
-                Tidak ada hasil untuk &ldquo;{searchQuery}&rdquo;.
-              </p>
-            ) : (
-              <>
-                {searchResults.matchedLessons.length > 0 && (
-                  <div className="space-y-1">
-                    <div className="px-2 text-[11px] font-bold uppercase tracking-wide text-[var(--text-muted)]">
-                      Materi Bab
-                    </div>
-                    {searchResults.matchedLessons.map((l) => (
-                      <Link
-                        key={l.id}
-                        to={`/materi/${l.id}`}
-                        className="flex items-center justify-between rounded-xl px-2.5 py-2 hover:bg-[var(--bg-subtle)]"
-                      >
-                        <div className="min-w-0">
-                          <div className="truncate text-sm font-semibold text-[var(--text-primary)]">
-                            Bab {l.number}: {l.title}
-                          </div>
-                          <div className="truncate text-xs text-[var(--text-muted)]">
-                            {l.level} · {l.grammarPoints.slice(0, 2).join(' · ')}
-                          </div>
-                        </div>
-                        <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
-                      </Link>
-                    ))}
-                  </div>
-                )}
-
-                {searchResults.matchedKanji.length > 0 && (
-                  <div className="space-y-1.5">
-                    <div className="px-2 text-[11px] font-bold uppercase tracking-wide text-[var(--text-muted)]">
-                      Kanji
-                    </div>
-                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
-                      {searchResults.matchedKanji.map((k) => (
-                        <button
-                          key={k.id}
-                          type="button"
-                          onClick={() => navigate(`/kanji?q=${encodeURIComponent(k.kanji)}`)}
-                          className="flex items-center gap-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-2 text-left hover:border-[var(--accent-beni)] cursor-pointer"
+        <AnimatePresence>
+          {searchResults && (
+            <motion.div
+              initial={{ opacity: 0, y: -6, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -6, scale: 0.98 }}
+              transition={BOUNCY_SPRING}
+              className="paper-card mt-2 rounded-2xl p-3 space-y-3"
+            >
+              {searchResults.matchedLessons.length === 0 &&
+              searchResults.matchedKanji.length === 0 ? (
+                <p className="py-2 text-center text-xs font-medium text-[var(--text-muted)]">
+                  Tidak ada hasil untuk &ldquo;{searchQuery}&rdquo;.
+                </p>
+              ) : (
+                <>
+                  {searchResults.matchedLessons.length > 0 && (
+                    <div className="space-y-1">
+                      <div className="px-2 text-[11px] font-extrabold uppercase tracking-wide text-[var(--text-muted)]">
+                        Materi Bab
+                      </div>
+                      {searchResults.matchedLessons.map((l) => (
+                        <Link
+                          key={l.id}
+                          to={`/materi/${l.id}`}
+                          className="flex items-center justify-between rounded-xl px-2.5 py-2 hover:bg-[var(--bg-subtle)]"
                         >
-                          <span className="font-jp text-xl font-bold text-[var(--text-primary)]">
-                            {k.kanji}
-                          </span>
                           <div className="min-w-0">
-                            <div className="truncate text-xs font-semibold text-[var(--text-primary)]">
-                              {k.meaning}
+                            <div className="truncate text-sm font-bold text-[var(--text-primary)]">
+                              Bab {l.number}: {l.title}
                             </div>
-                            <div className="text-[11px] text-[var(--text-muted)]">
-                              {k.level} · {k.romaji.split(',')[0]}
+                            <div className="truncate text-xs text-[var(--text-muted)]">
+                              {l.level} · {l.grammarPoints.slice(0, 2).join(' · ')}
                             </div>
                           </div>
-                        </button>
+                          <ArrowRight className="h-4 w-4 shrink-0 text-[var(--text-muted)]" />
+                        </Link>
                       ))}
                     </div>
-                  </div>
-                )}
-              </>
-            )}
-          </div>
-        )}
+                  )}
+
+                  {searchResults.matchedKanji.length > 0 && (
+                    <div className="space-y-1.5">
+                      <div className="px-2 text-[11px] font-extrabold uppercase tracking-wide text-[var(--text-muted)]">
+                        Kanji
+                      </div>
+                      <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+                        {searchResults.matchedKanji.map((k) => (
+                          <button
+                            key={k.id}
+                            type="button"
+                            onClick={() => navigate(`/kanji?q=${encodeURIComponent(k.kanji)}`)}
+                            className="flex items-center gap-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-2 text-left hover:border-[var(--accent-beni)] cursor-pointer"
+                          >
+                            <span className="font-jp text-xl font-bold text-[var(--text-primary)]">
+                              {k.kanji}
+                            </span>
+                            <div className="min-w-0">
+                              <div className="truncate text-xs font-bold text-[var(--text-primary)]">
+                                {k.meaning}
+                              </div>
+                              <div className="text-[11px] text-[var(--text-muted)]">
+                                {k.level} · {k.romaji.split(',')[0]}
+                              </div>
+                            </div>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </>
+              )}
+            </motion.div>
+          )}
+        </AnimatePresence>
       </section>
 
       {loading ? (
@@ -237,37 +271,39 @@ export const HomePage: React.FC = () => {
         <>
           {/* Continue Reading Card */}
           {continueLesson && (
-            <Link
-              to={`/materi/${continueLesson.lesson.id}?tab=${continueLesson.tab}`}
-              className="paper-card group flex items-center justify-between gap-4 rounded-2xl p-5 transition-colors hover:border-[var(--accent-beni)]"
-            >
-              <div className="min-w-0 space-y-1.5">
-                <div className="flex items-center gap-2">
-                  <span className="rounded-md bg-[var(--accent-beni-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--accent-beni)]">
-                    {state.progress.lastVisitedLesson ? 'Lanjutkan Belajar' : 'Mulai Dari Sini'}
-                  </span>
-                  <span className="text-xs font-semibold text-[var(--text-muted)]">
-                    {continueLesson.lesson.level} · Bab {continueLesson.lesson.number}
-                  </span>
+            <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.985 }} transition={BOUNCY_SPRING}>
+              <Link
+                to={`/materi/${continueLesson.lesson.id}?tab=${continueLesson.tab}`}
+                className="paper-card group flex items-center justify-between gap-4 rounded-3xl p-5 transition-colors hover:border-[var(--accent-beni)]"
+              >
+                <div className="min-w-0 space-y-1.5">
+                  <div className="flex items-center gap-2">
+                    <span className="rounded-full bg-[var(--accent-beni-soft)] px-2.5 py-0.5 text-[11px] font-extrabold text-[var(--accent-beni)]">
+                      {state.progress.lastVisitedLesson ? 'Lanjutkan Belajar' : 'Mulai Dari Sini'}
+                    </span>
+                    <span className="text-xs font-bold text-[var(--text-muted)]">
+                      {continueLesson.lesson.level} · Bab {continueLesson.lesson.number}
+                    </span>
+                  </div>
+                  <h2 className="truncate text-lg font-black text-[var(--text-primary)]">
+                    {continueLesson.lesson.title}
+                  </h2>
+                  <p className="truncate text-xs font-medium text-[var(--text-secondary)]">
+                    <JapaneseText text={continueLesson.lesson.titleJp} /> ·{' '}
+                    {continueLesson.lesson.vocabCount} kosakata · ±
+                    {continueLesson.lesson.estimatedMinutes} menit
+                  </p>
                 </div>
-                <h2 className="truncate text-lg font-extrabold text-[var(--text-primary)]">
-                  {continueLesson.lesson.title}
-                </h2>
-                <p className="truncate text-xs text-[var(--text-secondary)]">
-                  <JapaneseText text={continueLesson.lesson.titleJp} /> ·{' '}
-                  {continueLesson.lesson.vocabCount} kosakata · ±
-                  {continueLesson.lesson.estimatedMinutes} menit
-                </p>
-              </div>
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-beni)] text-white transition-transform group-hover:translate-x-0.5">
-                <ArrowRight className="h-5 w-5" />
-              </div>
-            </Link>
+                <div className="btn-squishy-primary flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl transition-transform group-hover:translate-x-0.5">
+                  <ArrowRight className="h-5 w-5" />
+                </div>
+              </Link>
+            </motion.div>
           )}
 
           {/* Dual Level Progress Cards */}
           <section className="space-y-2.5">
-            <h2 className="text-sm font-bold text-[var(--text-secondary)]">
+            <h2 className="text-sm font-extrabold text-[var(--text-secondary)]">
               Progres Kurikulum (50 Bab)
             </h2>
             <div className="grid gap-3 sm:grid-cols-2">
@@ -281,6 +317,7 @@ export const HomePage: React.FC = () => {
                     kHafal: stats.n5KanjiHafal,
                     kTotal: stats.n5KanjiTotal,
                     accent: 'var(--accent-beni)',
+                    bar: 'var(--btn-primary-bg)',
                     soft: 'var(--accent-beni-soft)',
                   },
                   {
@@ -291,6 +328,7 @@ export const HomePage: React.FC = () => {
                     kHafal: stats.n4KanjiHafal,
                     kTotal: stats.n4KanjiTotal,
                     accent: 'var(--accent-indigo)',
+                    bar: 'var(--btn-indigo-bg)',
                     soft: 'var(--accent-indigo-soft)',
                   },
                 ] as const
@@ -298,60 +336,56 @@ export const HomePage: React.FC = () => {
                 const lessonPct = Math.round((item.done / item.total) * 100);
                 const kanjiPct = Math.round((item.kHafal / item.kTotal) * 100);
                 return (
-                  <Link
+                  <motion.div
                     key={item.level}
-                    to={`/materi?level=${item.level}`}
-                    className="paper-card rounded-2xl p-4 space-y-3 transition-colors hover:border-[var(--border-strong)]"
+                    whileHover={{ y: -2 }}
+                    whileTap={{ scale: 0.98 }}
+                    transition={BOUNCY_SPRING}
                   >
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-2.5">
-                        <span
-                          className="rounded-lg px-2.5 py-1 text-xs font-extrabold"
-                          style={{ backgroundColor: item.soft, color: item.accent }}
-                        >
-                          JLPT {item.level}
-                        </span>
-                        <span className="text-xs font-medium text-[var(--text-muted)]">
-                          {item.range}
-                        </span>
-                      </div>
-                      <span className="text-xs font-bold text-[var(--text-secondary)]">
-                        {lessonPct}%
-                      </span>
-                    </div>
-
-                    <div className="space-y-2">
-                      <div>
-                        <div className="mb-1 flex justify-between text-xs">
-                          <span className="text-[var(--text-secondary)]">Materi Bab</span>
-                          <span className="font-bold tabular-nums text-[var(--text-primary)]">
-                            {item.done}/{item.total}
+                    <Link
+                      to={`/materi?level=${item.level}`}
+                      className="paper-card block rounded-3xl p-4 space-y-3 transition-colors hover:border-[var(--border-strong)]"
+                    >
+                      <div className="flex items-center justify-between">
+                        <div className="flex items-center gap-2.5">
+                          <span
+                            className="rounded-xl px-2.5 py-1 text-xs font-black"
+                            style={{ backgroundColor: item.soft, color: item.accent }}
+                          >
+                            JLPT {item.level}
+                          </span>
+                          <span className="text-xs font-semibold text-[var(--text-muted)]">
+                            {item.range}
                           </span>
                         </div>
-                        <div className="h-1.5 overflow-hidden rounded-full bg-[var(--bg-subtle)]">
-                          <div
-                            className="h-full rounded-full transition-all"
-                            style={{ width: `${lessonPct}%`, backgroundColor: item.accent }}
-                          />
-                        </div>
+                        <span className="text-xs font-black text-[var(--text-secondary)]">
+                          {lessonPct}%
+                        </span>
                       </div>
 
-                      <div>
-                        <div className="mb-1 flex justify-between text-xs">
-                          <span className="text-[var(--text-secondary)]">Kanji Hafal</span>
-                          <span className="font-bold tabular-nums text-[var(--text-primary)]">
-                            {item.kHafal}/{item.kTotal}
-                          </span>
+                      <div className="space-y-2.5">
+                        <div>
+                          <div className="mb-1 flex justify-between text-xs">
+                            <span className="font-semibold text-[var(--text-secondary)]">Materi Bab</span>
+                            <span className="font-extrabold tabular-nums text-[var(--text-primary)]">
+                              {item.done}/{item.total}
+                            </span>
+                          </div>
+                          <AnimatedProgressBar percent={lessonPct} color={item.bar} />
                         </div>
-                        <div className="h-1.5 overflow-hidden rounded-full bg-[var(--bg-subtle)]">
-                          <div
-                            className="h-full rounded-full bg-[var(--accent-matcha)] transition-all"
-                            style={{ width: `${kanjiPct}%` }}
-                          />
+
+                        <div>
+                          <div className="mb-1 flex justify-between text-xs">
+                            <span className="font-semibold text-[var(--text-secondary)]">Kanji Hafal</span>
+                            <span className="font-extrabold tabular-nums text-[var(--text-primary)]">
+                              {item.kHafal}/{item.kTotal}
+                            </span>
+                          </div>
+                          <AnimatedProgressBar percent={kanjiPct} color="var(--btn-matcha-bg)" />
                         </div>
                       </div>
-                    </div>
-                  </Link>
+                    </Link>
+                  </motion.div>
                 );
               })}
             </div>
@@ -359,97 +393,103 @@ export const HomePage: React.FC = () => {
 
           {/* Commuter Quick Actions */}
           <section className="space-y-2.5">
-            <h2 className="text-sm font-bold text-[var(--text-secondary)]">
+            <h2 className="text-sm font-extrabold text-[var(--text-secondary)]">
               Aksi Cepat Transum
             </h2>
             <div className="grid gap-2.5 sm:grid-cols-3">
-              <Link
-                to="/quiz?tab=wrong"
-                className={`paper-card flex items-center gap-3 rounded-2xl p-4 transition-colors ${
-                  stats.wrongCount > 0
-                    ? 'border-[var(--accent-beni)] bg-[var(--accent-beni-soft)]/50'
-                    : 'hover:border-[var(--border-strong)]'
-                }`}
-              >
-                <div
-                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
+              <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.96 }} transition={BOUNCY_SPRING}>
+                <Link
+                  to="/quiz?tab=wrong"
+                  className={`paper-card flex items-center gap-3 rounded-3xl p-4 transition-colors ${
                     stats.wrongCount > 0
-                      ? 'bg-[var(--accent-beni)] text-white'
-                      : 'bg-[var(--bg-subtle)] text-[var(--text-secondary)]'
+                      ? 'border-[var(--accent-beni)] bg-[var(--accent-beni-soft)]/50'
+                      : 'hover:border-[var(--border-strong)]'
                   }`}
                 >
-                  <RotateCcw className="h-4.5 w-4.5" />
-                </div>
-                <div className="min-w-0">
-                  <div className="text-sm font-bold text-[var(--text-primary)]">
-                    Ulangi Soal Salah
+                  <div
+                    className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl ${
+                      stats.wrongCount > 0
+                        ? 'bg-[var(--btn-primary-bg)] text-white shadow-sm'
+                        : 'bg-[var(--bg-subtle)] text-[var(--text-secondary)]'
+                    }`}
+                  >
+                    <RotateCcw className="h-5 w-5" />
                   </div>
-                  <div className="text-xs text-[var(--text-secondary)]">
-                    {stats.wrongCount > 0 ? `${stats.wrongCount} soal menunggu` : 'Belum ada soal salah'}
+                  <div className="min-w-0">
+                    <div className="text-sm font-extrabold text-[var(--text-primary)]">
+                      Ulangi Soal Salah
+                    </div>
+                    <div className="text-xs font-medium text-[var(--text-secondary)]">
+                      {stats.wrongCount > 0 ? `${stats.wrongCount} soal menunggu` : 'Belum ada soal salah'}
+                    </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </motion.div>
 
-              <Link
-                to="/kanji?mode=flashcard&pool=belum-ragu"
-                className="paper-card flex items-center gap-3 rounded-2xl p-4 transition-colors hover:border-[var(--border-strong)]"
-              >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-indigo-soft)] text-[var(--accent-indigo)]">
-                  <Layers className="h-4.5 w-4.5" />
-                </div>
-                <div className="min-w-0">
-                  <div className="text-sm font-bold text-[var(--text-primary)]">
-                    Flashcard Kanji
+              <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.96 }} transition={BOUNCY_SPRING}>
+                <Link
+                  to="/kanji?mode=flashcard&pool=belum-ragu"
+                  className="paper-card flex items-center gap-3 rounded-3xl p-4 transition-colors hover:border-[var(--border-strong)]"
+                >
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--accent-indigo-soft)] text-[var(--accent-indigo)]">
+                    <Layers className="h-5 w-5" />
                   </div>
-                  <div className="text-xs text-[var(--text-secondary)]">
-                    {stats.raguBelumKanji} belum/ragu
+                  <div className="min-w-0">
+                    <div className="text-sm font-extrabold text-[var(--text-primary)]">
+                      Flashcard Kanji
+                    </div>
+                    <div className="text-xs font-medium text-[var(--text-secondary)]">
+                      {stats.raguBelumKanji} belum/ragu
+                    </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </motion.div>
 
-              <Link
-                to="/quiz?tab=level&quick=10"
-                className="paper-card flex items-center gap-3 rounded-2xl p-4 transition-colors hover:border-[var(--border-strong)]"
-              >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-matcha-soft)] text-[var(--accent-matcha)]">
-                  <Zap className="h-4.5 w-4.5" />
-                </div>
-                <div className="min-w-0">
-                  <div className="text-sm font-bold text-[var(--text-primary)]">
-                    Quick Drill 10
+              <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.96 }} transition={BOUNCY_SPRING}>
+                <Link
+                  to="/quiz?tab=level&quick=10"
+                  className="paper-card flex items-center gap-3 rounded-3xl p-4 transition-colors hover:border-[var(--border-strong)]"
+                >
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--accent-matcha-soft)] text-[var(--accent-matcha)]">
+                    <Zap className="h-5 w-5" />
                   </div>
-                  <div className="text-xs text-[var(--text-secondary)]">
-                    Latihan cepat N5/N4
+                  <div className="min-w-0">
+                    <div className="text-sm font-extrabold text-[var(--text-primary)]">
+                      Quick Drill 10
+                    </div>
+                    <div className="text-xs font-medium text-[var(--text-secondary)]">
+                      Latihan cepat N5/N4
+                    </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </motion.div>
             </div>
           </section>
 
           {/* Recent Quiz History */}
           <section className="space-y-2.5">
             <div className="flex items-center justify-between">
-              <h2 className="text-sm font-bold text-[var(--text-secondary)]">
+              <h2 className="text-sm font-extrabold text-[var(--text-secondary)]">
                 Riwayat Latihan Terakhir
               </h2>
               <Link
                 to="/quiz"
-                className="text-xs font-semibold text-[var(--accent-beni)] hover:underline"
+                className="text-xs font-extrabold text-[var(--accent-beni)] hover:underline"
               >
                 Buka Quiz
               </Link>
             </div>
             {recentHistory.length === 0 ? (
-              <div className="paper-card flex items-center gap-3 rounded-2xl p-4 text-sm text-[var(--text-secondary)]">
-                <BookOpen className="h-5 w-5 shrink-0 text-[var(--text-muted)]" />
+              <div className="paper-card flex items-center gap-3 rounded-3xl p-4 text-sm font-medium text-[var(--text-secondary)]">
+                <BookOpen className="h-5 w-5 shrink-0 text-[var(--accent-beni)]" />
                 <span>
-                  Belum ada riwayat quiz. Selesaikan bab pertamamu atau coba Quick Drill 10 soal.
+                  Belum ada riwayat quiz. Selesaikan bab pertamamu atau coba Quick Drill 10 soal!
                 </span>
               </div>
             ) : (
-              <div className="paper-card divide-y divide-[var(--border)] rounded-2xl">
+              <div className="paper-card divide-y divide-[var(--border)] rounded-3xl">
                 {recentHistory.map((item) => (
-                  <div key={item.id} className="flex items-center justify-between gap-3 px-4 py-3">
+                  <div key={item.id} className="flex items-center justify-between gap-3 px-4 py-3.5">
                     <div className="flex items-center gap-3 min-w-0">
                       {item.passed !== false ? (
                         <CheckCircle2 className="h-5 w-5 shrink-0 text-[var(--accent-matcha)]" />
@@ -457,10 +497,10 @@ export const HomePage: React.FC = () => {
                         <ClipboardList className="h-5 w-5 shrink-0 text-[var(--accent-beni)]" />
                       )}
                       <div className="min-w-0">
-                        <div className="truncate text-sm font-semibold text-[var(--text-primary)]">
+                        <div className="truncate text-sm font-bold text-[var(--text-primary)]">
                           {item.label}
                         </div>
-                        <div className="text-xs text-[var(--text-muted)]">
+                        <div className="text-xs font-medium text-[var(--text-muted)]">
                           {new Date(item.timestamp).toLocaleDateString('id-ID', {
                             day: 'numeric',
                             month: 'short',
@@ -470,7 +510,7 @@ export const HomePage: React.FC = () => {
                       </div>
                     </div>
                     <span
-                      className={`shrink-0 rounded-lg px-2.5 py-1 text-xs font-extrabold tabular-nums ${
+                      className={`shrink-0 rounded-xl px-2.5 py-1 text-xs font-black tabular-nums ${
                         item.percent >= 60
                           ? 'bg-[var(--accent-matcha-soft)] text-[var(--accent-matcha)]'
                           : 'bg-[var(--accent-beni-soft)] text-[var(--accent-beni)]'

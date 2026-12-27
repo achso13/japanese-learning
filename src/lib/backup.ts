@@ -1,9 +1,11 @@
-import type { AppSettings, AppState, KanjiMasteryStatus } from '../types/content';
+import type { AppSettings, AppState, ColorPalette, KanjiMasteryStatus } from '../types/content';
 
 export const STORAGE_KEY = 'nihonnote_state_v1';
 
 export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'system',
+  colorPalette: 'sakura',
+  reducedMotion: false,
   showFurigana: true,
   showRomaji: false,
   hideMeaning: false,
@@ -43,6 +45,7 @@ export type BackupParseResult =
   | { ok: false; error: string };
 
 const VALID_THEMES = new Set(['light', 'dark', 'system']);
+const VALID_PALETTES = new Set<ColorPalette>(['sakura', 'matcha', 'soda']);
 const VALID_KANJI_STATUS = new Set<KanjiMasteryStatus>(['belum', 'ragu', 'hafal']);
 
 export function parseAndValidateBackup(rawJson: string): BackupParseResult {
@@ -83,6 +86,17 @@ export function parseAndValidateBackup(rawJson: string): BackupParseResult {
     typeof rawSettings.theme === 'string' && VALID_THEMES.has(rawSettings.theme)
       ? (rawSettings.theme as AppSettings['theme'])
       : DEFAULT_SETTINGS.theme;
+
+  const colorPalette: ColorPalette =
+    typeof rawSettings.colorPalette === 'string' &&
+    VALID_PALETTES.has(rawSettings.colorPalette as ColorPalette)
+      ? (rawSettings.colorPalette as ColorPalette)
+      : DEFAULT_SETTINGS.colorPalette;
+
+  const reducedMotion =
+    typeof rawSettings.reducedMotion === 'boolean'
+      ? rawSettings.reducedMotion
+      : DEFAULT_SETTINGS.reducedMotion;
 
   const ttsRate: 1 | 0.75 = rawSettings.ttsRate === 0.75 ? 0.75 : 1;
 
@@ -131,6 +145,8 @@ export function parseAndValidateBackup(rawJson: string): BackupParseResult {
       version: 1,
       settings: {
         theme,
+        colorPalette,
+        reducedMotion,
         showFurigana:
           typeof rawSettings.showFurigana === 'boolean'
             ? rawSettings.showFurigana

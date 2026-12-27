@@ -1,7 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
-  <rect width="128" height="128" rx="28" fill="#FAF7F2"/>
-  <rect x="16" y="16" width="96" height="96" rx="20" fill="#C53D2F"/>
-  <rect x="24" y="24" width="80" height="80" rx="14" fill="none" stroke="#FAF7F2" stroke-width="3.5" stroke-opacity="0.88"/>
-  <path d="M46 42h36v44H46z" fill="none" stroke="#FAF7F2" stroke-width="7.5" stroke-linejoin="round"/>
-  <line x1="48" y1="64" x2="80" y2="64" stroke="#FAF7F2" stroke-width="7.5" stroke-linecap="round"/>
+  <rect width="128" height="128" rx="34" fill="#F26A97"/>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#FF8DB2" fill-opacity="0.32"/>
+  <!-- Cute Mochi-Neko Ears -->
+  <path d="M27 56 L33 24 Q35 19 40 23 L56 38 Z" fill="#FFFDFD"/>
+  <path d="M101 56 L95 24 Q93 19 88 23 L72 38 Z" fill="#FFFDFD"/>
+  <path d="M33 49 L36 30 L49 41 Z" fill="#FFA6C2"/>
+  <path d="M95 49 L92 30 L79 41 Z" fill="#FFA6C2"/>
+  <!-- Chubby Mochi Head -->
+  <ellipse cx="64" cy="70" rx="43" ry="35" fill="#FFFDFD"/>
+  <!-- Rosy Blush Cheeks -->
+  <ellipse cx="38" cy="77" rx="8" ry="5" fill="#FFB3CB" fill-opacity="0.85"/>
+  <ellipse cx="90" cy="77" rx="8" ry="5" fill="#FFB3CB" fill-opacity="0.85"/>
+  <!-- Eyes -->
+  <circle cx="47" cy="67" r="6" fill="#3B2630"/>
+  <circle cx="81" cy="67" r="6" fill="#3B2630"/>
+  <circle cx="49" cy="64.8" r="2.2" fill="#FFFFFF"/>
+  <circle cx="83" cy="64.8" r="2.2" fill="#FFFFFF"/>
+  <!-- Tiny Cat Mouth -->
+  <path d="M56 77 Q60 82 64 77 Q68 82 72 77" fill="none" stroke="#3B2630" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tiny Sakura Hairclip -->
+  <circle cx="84" cy="40" r="6.5" fill="#FFD1E1"/>
+  <circle cx="92" cy="45" r="6.5" fill="#FFD1E1"/>
+  <circle cx="88" cy="52" r="6.5" fill="#FFD1E1"/>
+  <circle cx="80" cy="50" r="6.5" fill="#FFD1E1"/>
+  <circle cx="80" cy="42" r="6.5" fill="#FFD1E1"/>
+  <circle cx="85" cy="46" r="4.2" fill="#FFE07D"/>
 </svg>

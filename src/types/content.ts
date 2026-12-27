@@ -205,8 +205,12 @@ export interface ConjugationData {
 
 export type ThemeMode = 'light' | 'dark' | 'system';
 
+export type ColorPalette = 'sakura' | 'matcha' | 'soda';
+
 export interface AppSettings {
   theme: ThemeMode;
+  colorPalette: ColorPalette;
+  reducedMotion: boolean;
   showFurigana: boolean;
   showRomaji: boolean;
   hideMeaning: boolean;
