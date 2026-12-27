@@ -173,7 +173,7 @@ export const HomePage: React.FC = () => {
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Cari bab, pola tata bahasa, atau kanji..."
+            placeholder="Cari bab, tata bahasa, atau kanji..."
             aria-label="Pencarian cepat materi dan kanji"
             className="w-full bg-transparent text-sm font-medium text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
           />

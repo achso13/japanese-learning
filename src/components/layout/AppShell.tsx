@@ -152,7 +152,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
       </aside>
 
       {/* Mobile Top Header */}
-      <header className="sticky top-0 z-30 flex items-center justify-between border-b-[1.5px] border-[var(--border)] bg-[var(--bg-surface)]/92 px-4 py-2 backdrop-blur-md md:hidden pt-safe">
+      <header className="sticky top-0 z-30 flex min-h-[calc(3.5rem+env(safe-area-inset-top))] items-center justify-between border-b-[1.5px] border-[var(--border)] bg-[var(--bg-surface)]/95 px-4 pb-2 backdrop-blur-md md:hidden pt-safe">
         <NavLink to="/" className="flex items-center gap-2.5">
           <motion.div
             whileTap={{ scale: 0.9, rotate: -6 }}

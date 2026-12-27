@@ -48,7 +48,11 @@ export function SlidingTabs<T extends string>({
             whileTap={{ scale: 0.94 }}
             onClick={() => onChange(tab.id)}
             className={`relative z-0 flex items-center justify-center rounded-xl font-bold whitespace-nowrap cursor-pointer transition-colors ${
-              size === 'sm' ? 'min-h-9 px-2 text-xs' : 'min-h-10 px-2.5 text-xs sm:text-sm'
+              size === 'sm'
+                ? tabs.length >= 4
+                  ? 'min-h-9 px-1 sm:px-2.5 text-[11px] sm:text-xs'
+                  : 'min-h-9 px-2 text-xs'
+                : 'min-h-10 px-2.5 text-xs sm:text-sm'
             } ${
               active
                 ? 'text-[var(--accent-beni)]'

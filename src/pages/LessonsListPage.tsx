@@ -203,12 +203,12 @@ export const LessonsListPage: React.FC = () => {
                       ))}
                     </div>
 
-                    <div className="flex items-center gap-3 pt-1 text-[11px] font-semibold text-[var(--text-muted)]">
-                      <span>{item.vocabCount} kosakata</span>
-                      <span>•</span>
-                      <span>{item.quizCount} soal quiz</span>
-                      <span>•</span>
-                      <span className="inline-flex items-center gap-1">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 pt-1 text-[11px] font-semibold text-[var(--text-muted)]">
+                      <span className="whitespace-nowrap">{item.vocabCount} kosakata</span>
+                      <span aria-hidden="true">•</span>
+                      <span className="whitespace-nowrap">{item.quizCount} soal quiz</span>
+                      <span aria-hidden="true">•</span>
+                      <span className="inline-flex items-center gap-1 whitespace-nowrap">
                         <Clock className="h-3 w-3" /> ±{item.estimatedMinutes} mnt
                       </span>
                     </div>

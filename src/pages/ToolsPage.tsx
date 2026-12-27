@@ -326,32 +326,39 @@ export const ToolsPage: React.FC = () => {
                   {conjugatedForms.map((f) => (
                     <div
                       key={f.id}
-                      className="flex items-center justify-between gap-3 py-3 first:pt-0 last:pb-0"
+                      className="flex flex-col gap-2 py-3.5 first:pt-0 last:pb-0 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
                     >
-                      <div className="min-w-0">
-                        <div className="flex items-center gap-2">
-                          <span className="text-xs font-extrabold text-[var(--text-primary)]">
-                            {f.label}
-                          </span>
-                          <span className="rounded-lg bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] font-bold text-[var(--text-muted)]">
-                            {f.levelTag}
-                          </span>
+                      <div className="flex items-start justify-between gap-2 sm:block min-w-0">
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="text-xs font-extrabold text-[var(--text-primary)]">
+                              {f.label}
+                            </span>
+                            <span className="rounded-lg bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] font-bold text-[var(--text-muted)]">
+                              {f.levelTag}
+                            </span>
+                          </div>
+                          <p className="text-[11px] font-medium text-[var(--text-muted)]">{f.shortHint}</p>
                         </div>
-                        <p className="text-[11px] font-medium text-[var(--text-muted)]">{f.shortHint}</p>
+                        <SpeakButton
+                          text={f.kanji}
+                          className="h-8 w-8 min-h-8 min-w-8 rounded-lg sm:hidden"
+                          onNotice={(msg) => setToast({ msg })}
+                        />
                       </div>
-                      <div className="flex items-center gap-2.5 shrink-0">
-                        <div className="text-right">
-                          <div className="font-jp text-base font-extrabold text-[var(--text-primary)]">
+                      <div className="flex items-center justify-between gap-2.5 sm:justify-end sm:min-w-0">
+                        <div className="min-w-0 flex-1 rounded-xl bg-[var(--bg-subtle)]/70 px-3 py-2 sm:flex-initial sm:bg-transparent sm:p-0 sm:text-right">
+                          <div className="font-jp text-base font-extrabold text-[var(--text-primary)] break-words">
                             <span>{f.stem}</span>
                             <span className="text-[var(--accent-beni)]">{f.ending}</span>
                           </div>
-                          <div className="text-[11px] font-medium text-[var(--text-muted)]">
+                          <div className="text-[11px] font-medium text-[var(--text-muted)] break-words leading-snug">
                             {state.settings.showFurigana ? f.kana : ''} {f.romaji}
                           </div>
                         </div>
                         <SpeakButton
                           text={f.kanji}
-                          className="h-8 w-8 min-h-8 min-w-8 rounded-lg"
+                          className="hidden sm:inline-flex h-8 w-8 min-h-8 min-w-8 rounded-lg"
                           onNotice={(msg) => setToast({ msg })}
                         />
                       </div>

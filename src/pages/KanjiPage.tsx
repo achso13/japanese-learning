@@ -314,7 +314,7 @@ export const KanjiPage: React.FC = () => {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Cari kanji, arti, on/kun, romaji, atau bab..."
+                placeholder="Cari kanji, arti, bacaan, atau bab..."
                 className="w-full bg-transparent text-sm font-medium focus:outline-none placeholder:text-[var(--text-muted)]"
               />
             </div>
@@ -590,7 +590,7 @@ export const KanjiPage: React.FC = () => {
                           setFlashFlipped(false);
                         }}
                         disabled={safeIdx === 0}
-                        className="btn-squishy-soft inline-flex min-h-10 items-center gap-1 rounded-2xl px-3 text-xs font-bold disabled:opacity-40 cursor-pointer"
+                        className="btn-squishy-soft inline-flex min-h-11 items-center gap-1 rounded-2xl px-3 text-xs font-bold disabled:opacity-40 cursor-pointer"
                       >
                         <ChevronLeft className="h-4 w-4" /> Sebelumnya
                       </motion.button>
@@ -604,7 +604,7 @@ export const KanjiPage: React.FC = () => {
                           setFlashFlipped(false);
                         }}
                         disabled={safeIdx >= flashPool.length - 1}
-                        className="btn-squishy-soft inline-flex min-h-10 items-center gap-1 rounded-2xl px-3 text-xs font-bold disabled:opacity-40 cursor-pointer"
+                        className="btn-squishy-soft inline-flex min-h-11 items-center gap-1 rounded-2xl px-3 text-xs font-bold disabled:opacity-40 cursor-pointer"
                       >
                         Lewati <ChevronRight className="h-4 w-4" />
                       </motion.button>

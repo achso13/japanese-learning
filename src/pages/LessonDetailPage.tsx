@@ -236,18 +236,18 @@ export const LessonDetailPage: React.FC = () => {
           </h1>
           <p className="text-sm font-medium text-[var(--text-secondary)]">{lesson.summary}</p>
         </div>
+      </div>
 
-        {/* Sticky Reading Controls + Sliding Tabs */}
-        <div className="sticky top-[53px] md:top-0 z-20 -mx-4 px-4 md:mx-0 md:px-0 py-2 bg-[var(--bg-page)]/95 backdrop-blur-sm border-b border-[var(--border)] space-y-2">
-          <ReadingControlsBar compact hideMeaningToggle={tab === 'quiz'} />
-          <SlidingTabs
-            layoutId={`lesson-tab-${lesson.id}`}
-            tabs={TABS}
-            value={tab}
-            onChange={switchTab}
-            size="sm"
-          />
-        </div>
+      {/* Sticky Reading Controls + Sliding Tabs */}
+      <div className="sticky top-[calc(3.5rem+env(safe-area-inset-top))] md:top-0 z-20 -mx-4 px-4 md:mx-0 md:px-0 py-2 bg-[var(--bg-page)]/95 backdrop-blur-sm border-b border-[var(--border)] space-y-2">
+        <ReadingControlsBar compact hideMeaningToggle={tab === 'quiz'} />
+        <SlidingTabs
+          layoutId={`lesson-tab-${lesson.id}`}
+          tabs={TABS}
+          value={tab}
+          onChange={switchTab}
+          size="sm"
+        />
       </div>
 
       <AnimatePresence mode="wait">
@@ -367,7 +367,7 @@ export const LessonDetailPage: React.FC = () => {
                         >
                           <ChevronLeft className="h-5 w-5" />
                         </motion.button>
-                        <SpeakButton text={card.jp} size="md" label="Dengar" onNotice={setToast} />
+                        <SpeakButton text={card.jp} size="md" label="Dengar" className="h-12" onNotice={setToast} />
                         <motion.button
                           type="button"
                           whileTap={{ scale: 0.94 }}

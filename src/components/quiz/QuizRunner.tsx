@@ -517,18 +517,20 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
     <div className="space-y-4">
       {/* Top Quiz Header */}
       <div className="paper-card rounded-3xl p-3.5 space-y-2.5">
-        <div className="text-[11px] font-extrabold leading-snug text-[var(--accent-indigo)]">
-          {activeSection ? activeSection.label : title}
+        <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+          <div className="text-[11px] font-extrabold leading-snug text-[var(--accent-indigo)]">
+            {activeSection ? activeSection.label : title}
+          </div>
+          <span className="shrink-0 rounded-lg bg-[var(--bg-subtle)] px-2 py-0.5 text-[10px] font-bold text-[var(--text-secondary)]">
+            {CATEGORY_LABELS[q.category] ?? q.category}
+          </span>
         </div>
-        <div className="flex items-center justify-between gap-2">
-          <div className="min-w-0 text-sm font-black text-[var(--text-primary)] whitespace-nowrap">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="shrink-0 text-sm font-black text-[var(--text-primary)] whitespace-nowrap">
             Soal {currentIndex + 1}/{questions.length}
-            <span className="ml-1.5 text-xs font-semibold text-[var(--text-muted)]">
-              · {CATEGORY_LABELS[q.category] ?? q.category}
-            </span>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-1.5">
             {mode === 'exam' && timerEnabled && (
               <motion.button
                 type="button"
