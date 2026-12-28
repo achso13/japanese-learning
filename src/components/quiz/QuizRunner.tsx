@@ -461,7 +461,9 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                     )}
                   </div>
                 </div>
-                <p className="text-sm font-bold text-[var(--text-primary)]">{q.prompt}</p>
+                <p className="text-sm font-bold text-[var(--text-primary)]">
+                  <JapaneseText text={q.prompt} forceHideFurigana={hidePromptFurigana} />
+                </p>
                 {q.type === 'mcq' && q.promptJp && (
                   <p className="text-base text-[var(--text-primary)]">
                     <JapaneseText text={q.promptJp} forceHideFurigana={hidePromptFurigana} />
@@ -489,7 +491,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                   </div>
                 )}
                 <p className="rounded-xl bg-[var(--bg-subtle)] p-3 text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {q.explanation}
+                  <JapaneseText text={q.explanation} />
                 </p>
               </motion.div>
             );
@@ -699,7 +701,9 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
           {/* Question Card */}
           <div className="paper-card rounded-3xl p-5 space-y-4">
             <div className="space-y-2">
-              <p className="text-sm font-bold text-[var(--text-secondary)]">{q.prompt}</p>
+              <p className="text-sm font-bold text-[var(--text-secondary)]">
+                <JapaneseText text={q.prompt} forceHideFurigana={hidePromptFurigana} />
+              </p>
               {q.type === 'mcq' && q.promptJp && (
                 <div className="flex items-start justify-between gap-3 rounded-2xl bg-[var(--bg-subtle)] p-3.5">
                   <div className="space-y-1">
@@ -936,7 +940,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                       <div className="text-xs font-bold text-[var(--text-muted)]">
                         Jawaban tepat:
                       </div>
-                      <div className="mt-0.5 text-base font-semibold text-[var(--text-primary)]">
+                      <div className="mt-0.5 text-base font-normal text-[var(--text-primary)]">
                         <JapaneseText text={q.answerJp} />
                       </div>
                       {(state.settings.showRomaji || showOrderTranslation[q.id]) && (
@@ -955,7 +959,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                   )}
 
                   <p className="text-sm font-medium leading-relaxed text-[var(--text-primary)]">
-                    {q.explanation}
+                    <JapaneseText text={q.explanation} />
                   </p>
                 </motion.div>
               )}

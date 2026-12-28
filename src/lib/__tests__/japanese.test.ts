@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   normalizeForCompare,
   parseJapaneseMarkup,
+  splitJapaneseSegments,
   stripMarkup,
   toReadingText,
 } from '../japanese';
@@ -43,5 +44,24 @@ describe('japanese markup utilities', () => {
 
   it('normalizes whitespace and punctuation for order comparison', () => {
     expect(normalizeForCompare('私[わたし]は 学生[がくせい] です。')).toBe('私は学生です');
+  });
+
+  it('splits Japanese and Latin/Indonesian segments cleanly', () => {
+    expect(splitJapaneseSegments('Pegawai bank')).toEqual([
+      { isJp: false, text: 'Pegawai bank' },
+    ]);
+    expect(splitJapaneseSegments('ひ・か・ニチ・ジツ')).toEqual([
+      { isJp: true, text: 'ひ・か・ニチ・ジツ' },
+    ]);
+    expect(splitJapaneseSegments('折れました (oremashita)')).toEqual([
+      { isJp: true, text: '折れました' },
+      { isJp: false, text: ' (oremashita)' },
+    ]);
+    expect(splitJapaneseSegments('KB1 は KB2 です')).toEqual([
+      { isJp: false, text: 'KB1 ' },
+      { isJp: true, text: 'は' },
+      { isJp: false, text: ' KB2 ' },
+      { isJp: true, text: 'です' },
+    ]);
   });
 });

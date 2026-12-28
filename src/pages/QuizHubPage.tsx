@@ -24,6 +24,7 @@ import type {
   QuizQuestion,
 } from '../types/content';
 import { QuizRunner } from '../components/quiz/QuizRunner';
+import { JapaneseText } from '../components/japanese/JapaneseText';
 import { ReadingControlsBar } from '../components/japanese/ReadingControlsBar';
 import { Toast } from '../components/common/Toast';
 import { MochiNeko } from '../components/cute/MochiNeko';
@@ -539,7 +540,7 @@ export const QuizHubPage: React.FC = () => {
                         </span>
                       </div>
                       <p className="text-sm font-semibold text-[var(--text-primary)] line-clamp-2">
-                        {rec.question.prompt}
+                        <JapaneseText text={rec.question.prompt} />
                       </p>
                     </div>
                   ))}

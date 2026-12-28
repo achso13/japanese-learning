@@ -527,7 +527,7 @@ export const KanjiPage: React.FC = () => {
                           </div>
 
                           <p className="rounded-2xl bg-[var(--accent-ochre-soft)] p-2.5 text-xs font-medium text-[var(--text-primary)]">
-                            <strong>Tips hafal:</strong> {k.mnemonic}
+                            <strong>Tips hafal:</strong> <JapaneseText text={k.mnemonic} />
                           </p>
 
                           <div className="space-y-1.5">
@@ -537,7 +537,7 @@ export const KanjiPage: React.FC = () => {
                                 className="flex items-center justify-between rounded-xl bg-[var(--bg-subtle)] px-3 py-2 text-xs"
                               >
                                 <div>
-                                  <span className="font-jp text-sm font-semibold text-[var(--text-primary)]">
+                                  <span className="font-jp text-sm font-normal text-[var(--text-primary)]">
                                     {j.word}
                                   </span>
                                   <span className="ml-2 font-jp text-[var(--text-muted)]">
@@ -865,7 +865,7 @@ export const KanjiPage: React.FC = () => {
                   <div className="text-[10px] font-extrabold uppercase tracking-wide text-[var(--text-muted)]">
                     Onyomi (音読み)
                   </div>
-                  <div className="mt-1 font-jp text-sm font-medium text-[var(--text-primary)]">
+                  <div className="mt-1 font-jp text-sm font-normal text-[var(--text-primary)]">
                     {selected.onyomi.length > 0 ? selected.onyomi.join('・') : '—'}
                   </div>
                 </div>
@@ -873,7 +873,7 @@ export const KanjiPage: React.FC = () => {
                   <div className="text-[10px] font-extrabold uppercase tracking-wide text-[var(--text-muted)]">
                     Kunyomi (訓読み)
                   </div>
-                  <div className="mt-1 font-jp text-sm font-medium text-[var(--text-primary)]">
+                  <div className="mt-1 font-jp text-sm font-normal text-[var(--text-primary)]">
                     {selected.kunyomi.length > 0 ? selected.kunyomi.join('・') : '—'}
                   </div>
                 </div>
@@ -882,7 +882,7 @@ export const KanjiPage: React.FC = () => {
               {/* Mnemonic */}
               <div className="rounded-2xl bg-[var(--accent-ochre-soft)] p-3.5 text-xs font-medium leading-relaxed text-[var(--text-primary)]">
                 <strong className="font-extrabold text-[var(--accent-ochre)]">Tips Ingat (Mnemonik): </strong>
-                {selected.mnemonic}
+                <JapaneseText text={selected.mnemonic} />
               </div>
 
               {/* Jukugo */}
@@ -895,7 +895,7 @@ export const KanjiPage: React.FC = () => {
                     <div key={i} className="flex items-center justify-between gap-2 px-3 py-2.5">
                       <div>
                         <div className="flex items-baseline gap-2">
-                          <span className="font-jp text-base font-semibold text-[var(--text-primary)]">
+                          <span className="font-jp text-base font-normal text-[var(--text-primary)]">
                             {j.word}
                           </span>
                           <span className="font-jp text-xs text-[var(--text-muted)]">

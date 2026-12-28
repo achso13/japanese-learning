@@ -1,5 +1,5 @@
 import React from 'react';
-import { parseJapaneseMarkup } from '../../lib/japanese';
+import { parseJapaneseMarkup, splitJapaneseSegments } from '../../lib/japanese';
 import { useAppStore } from '../../store/useAppStore';
 
 interface JapaneseTextProps {
@@ -25,22 +25,34 @@ export const JapaneseText: React.FC<JapaneseTextProps> = ({
       : state.settings.showFurigana;
 
   const runs = parseJapaneseMarkup(text);
+  const wrapperClass = `${showFurigana ? '' : 'furigana-hidden'} ${className}`.trim();
 
   return (
-    <span
-      className={`font-jp ${showFurigana ? '' : 'furigana-hidden'} ${className}`}
-    >
+    <span className={wrapperClass || undefined}>
       {runs.map((run, runIdx) => {
         const inner = run.atoms.map((atom, atomIdx) => {
           if (atom.kind === 'ruby') {
             return (
-              <ruby key={atomIdx} className="jp-ruby">
+              <ruby key={atomIdx} className="jp-ruby jp-script">
                 {atom.base}
                 <rt>{atom.rt}</rt>
               </ruby>
             );
           }
-          return <React.Fragment key={atomIdx}>{atom.text}</React.Fragment>;
+          const segments = splitJapaneseSegments(atom.text);
+          return (
+            <React.Fragment key={atomIdx}>
+              {segments.map((seg, segIdx) =>
+                seg.isJp ? (
+                  <span key={segIdx} className="jp-script">
+                    {seg.text}
+                  </span>
+                ) : (
+                  <React.Fragment key={segIdx}>{seg.text}</React.Fragment>
+                ),
+              )}
+            </React.Fragment>
+          );
         });
 
         if (run.highlight) {

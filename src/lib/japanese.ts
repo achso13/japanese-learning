@@ -99,3 +99,38 @@ export function normalizeForCompare(input: string): string {
     .replace(/[。、・!?！？,.]/g, '')
     .trim();
 }
+
+export interface ScriptSegment {
+  isJp: boolean;
+  text: string;
+}
+
+const JP_SCRIPT_RE =
+  /([\u3000-\u303F\u3040-\u309F\u30A0-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF01-\uFF60\uFFE0-\uFFE6]+)/g;
+
+/**
+ * Split plain text into contiguous Japanese-script and non-Japanese (Latin/Indonesian) segments
+ * so Japanese glyphs always render in the selected Japanese font at uniform weight while Latin
+ * text stays in Nunito.
+ */
+export function splitJapaneseSegments(input: string): ScriptSegment[] {
+  if (!input) return [];
+  const segments: ScriptSegment[] = [];
+  let lastIndex = 0;
+  JP_SCRIPT_RE.lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = JP_SCRIPT_RE.exec(input)) !== null) {
+    if (match.index > lastIndex) {
+      segments.push({ isJp: false, text: input.slice(lastIndex, match.index) });
+    }
+    segments.push({ isJp: true, text: match[1] });
+    lastIndex = JP_SCRIPT_RE.lastIndex;
+  }
+
+  if (lastIndex < input.length) {
+    segments.push({ isJp: false, text: input.slice(lastIndex) });
+  }
+
+  return segments;
+}

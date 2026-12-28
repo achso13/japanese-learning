@@ -26,6 +26,7 @@ import type {
   ThemeMode,
 } from '../types/content';
 import { SpeakButton } from '../components/japanese/SpeakButton';
+import { JapaneseText } from '../components/japanese/JapaneseText';
 import { ErrorCard, LoadingCard } from '../components/common/StateViews';
 import { Toast } from '../components/common/Toast';
 import { SlidingTabs } from '../components/motion/SlidingTabs';
@@ -304,7 +305,7 @@ export const ToolsPage: React.FC = () => {
                         : 'border-[var(--border)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)]'
                     }`}
                   >
-                    <div className="font-jp text-base font-medium text-[var(--text-primary)]">
+                    <div className="font-jp text-base font-normal text-[var(--text-primary)]">
                       {entry.item.dict}
                     </div>
                     <div className="text-[11px] font-medium text-[var(--text-muted)]">
@@ -381,7 +382,7 @@ export const ToolsPage: React.FC = () => {
                       </div>
                       <div className="flex items-center justify-between gap-2.5 sm:justify-end sm:min-w-0">
                         <div className="min-w-0 flex-1 rounded-xl bg-[var(--bg-subtle)]/70 px-3 py-2 sm:flex-initial sm:bg-transparent sm:p-0 sm:text-right">
-                          <div className="font-jp text-base font-semibold text-[var(--text-primary)] break-words">
+                          <div className="font-jp text-base font-normal text-[var(--text-primary)] break-words">
                             <span>{f.stem}</span>
                             <span className="text-[var(--accent-beni)]">{f.ending}</span>
                           </div>
@@ -416,10 +417,12 @@ export const ToolsPage: React.FC = () => {
                         </span>
                       </div>
                       <p className="text-xs font-medium text-[var(--text-secondary)]">{r.summary}</p>
-                      <p className="rounded-xl bg-[var(--bg-subtle)] px-2.5 py-1.5 font-jp text-xs font-medium text-[var(--accent-beni)]">
-                        {r.pattern}
+                      <p className="rounded-xl bg-[var(--bg-subtle)] px-2.5 py-1.5 text-xs font-medium text-[var(--accent-beni)]">
+                        <JapaneseText text={r.pattern} />
                       </p>
-                      <p className="font-jp text-xs text-[var(--text-muted)]">{r.example}</p>
+                      <p className="text-xs text-[var(--text-muted)]">
+                        <JapaneseText text={r.example} />
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -587,7 +590,7 @@ export const ToolsPage: React.FC = () => {
                   Font Huruf Jepang
                 </h2>
                 <p className="text-xs font-medium text-[var(--text-muted)]">
-                  Semua font memakai bobot ringan (400–600) supaya bentuk goresan kanji jelas &amp; tidak terlalu tebal.
+                  Semua font memakai bobot ringan (400) supaya bentuk goresan kanji konsisten, jelas, dan tidak terlalu tebal.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-2.5">

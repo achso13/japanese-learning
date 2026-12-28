@@ -331,7 +331,7 @@ export const LessonDetailPage: React.FC = () => {
                             <span className="inline-block rounded-full bg-[var(--accent-indigo-soft)] px-3 py-0.5 text-[11px] font-bold text-[var(--accent-indigo)]">
                               {card.pos}
                             </span>
-                            <p className="font-jp text-base font-medium text-[var(--text-secondary)]">
+                            <p className="font-jp text-base font-normal text-[var(--text-secondary)]">
                               {card.reading}
                               <span className="ml-2 font-sans text-xs font-semibold text-[var(--text-muted)]">
                                 ({card.romaji})
@@ -423,7 +423,7 @@ export const LessonDetailPage: React.FC = () => {
                             </motion.button>
                             <div className="min-w-0 space-y-0.5">
                               <div className="flex flex-wrap items-baseline gap-x-2">
-                                <span className="text-lg font-semibold text-[var(--text-primary)]">
+                                <span className="text-lg font-normal text-[var(--text-primary)]">
                                   <JapaneseText text={v.jp} />
                                 </span>
                                 <span className="rounded-lg bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] font-bold text-[var(--text-muted)]">
@@ -491,13 +491,13 @@ export const LessonDetailPage: React.FC = () => {
                     <h2 className="text-lg font-semibold text-[var(--text-primary)]">
                       <JapaneseText text={g.title} />
                     </h2>
-                    <div className="rounded-2xl border-[1.5px] border-[var(--border)] bg-[var(--bg-subtle)] px-3.5 py-2.5 font-jp text-sm font-semibold text-[var(--accent-beni)]">
-                      {g.formula}
+                    <div className="rounded-2xl border-[1.5px] border-[var(--border)] bg-[var(--bg-subtle)] px-3.5 py-2.5 text-sm font-semibold text-[var(--accent-beni)]">
+                      <JapaneseText text={g.formula} />
                     </div>
                   </div>
 
                   <p className="text-sm font-medium leading-relaxed text-[var(--text-secondary)] whitespace-pre-line">
-                    {g.explanation}
+                    <JapaneseText text={g.explanation} />
                   </p>
 
                   {g.nuanceOrTrap && (
@@ -505,7 +505,7 @@ export const LessonDetailPage: React.FC = () => {
                       <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-ochre)]" />
                       <div>
                         <strong className="font-extrabold text-[var(--accent-ochre)]">Catatan Penting: </strong>
-                        {g.nuanceOrTrap}
+                        <JapaneseText text={g.nuanceOrTrap} />
                       </div>
                     </div>
                   )}
@@ -553,7 +553,7 @@ export const LessonDetailPage: React.FC = () => {
                     return (
                       <div key={mc.id} className="paper-card rounded-3xl p-4 space-y-3">
                         <p className="text-sm font-bold text-[var(--text-primary)]">
-                          {mcIdx + 1}. {mc.question}
+                          {mcIdx + 1}. <JapaneseText text={mc.question} />
                         </p>
                         <div className="grid gap-2 sm:grid-cols-2">
                           {mc.options.map((opt, optIdx) => {
@@ -612,7 +612,8 @@ export const LessonDetailPage: React.FC = () => {
                                   : 'bg-[var(--accent-beni-soft)] text-[var(--text-primary)]'
                               }`}
                             >
-                              <strong>{correct ? 'Tepat!' : 'Belum tepat.'}</strong> {mc.explanation}
+                              <strong>{correct ? 'Tepat!' : 'Belum tepat.'}</strong>{' '}
+                              <JapaneseText text={mc.explanation} />
                             </motion.p>
                           )}
                         </AnimatePresence>

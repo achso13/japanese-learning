@@ -150,8 +150,8 @@ export const HomePage: React.FC = () => {
 
         <div className="relative flex items-center justify-between gap-3">
           <div className="min-w-0 space-y-1.5">
-            <p className="font-jp inline-block rounded-full bg-[var(--accent-beni-soft)] px-3 py-0.5 text-xs font-semibold text-[var(--accent-beni)]">
-              {getGreeting()}
+            <p className="inline-block rounded-full bg-[var(--accent-beni-soft)] px-3 py-0.5 text-xs font-semibold text-[var(--accent-beni)]">
+              <JapaneseText text={getGreeting()} />
             </p>
             <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] md:text-3xl leading-tight">
               Buku Saku JLPT N5 &amp; N4

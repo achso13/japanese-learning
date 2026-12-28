@@ -29,8 +29,8 @@ description: Panduan arsitektur, konvensi data/UI, verifikasi, dan efisiensi kuo
    - Gunakan `漢字[かんじ]` untuk furigana dan `{{...}}` untuk sorotan partikel/target.
    - Selalu render teks Jepang yang berpotensi memuat markup lewat `<JapaneseText />` (jangan tampilkan kurung `[...]` atau `{{...}}` mentah).
 2. **Tipografi Jepang**:
-   - Default font adalah `Klee One` (`data-jp-font="klee"`). Pertahankan `font-synthesis-weight: none` di `.font-jp`.
-   - Gunakan bobot ringan (`font-normal` `400` untuk tile kanji, contoh kalimat, dialog, tombol kana; `font-medium`/`font-semibold` `500–600` untuk judul kosakata, rumus, jukugo, opsi kuis) agar guratan kanji jelas.
+   - Default font adalah `Klee One` (`data-jp-font="klee"`). Semua 4 font Jepang dimuat dengan `wght@400` dan `font-synthesis-weight: none`.
+   - `<JapaneseText />` otomatis memisahkan segmen huruf Jepang ke `.jp-script` (`font-weight: 400`) agar guratan kanji konsisten dan tidak terlalu tebal, sementara teks Latin/Bahasa Indonesia tetap memakai `Nunito`.
 3. **Sinkronisasi `AppSettings`**:
    - Setiap perubahan field di `AppSettings` (`src/types/content.ts`) wajib diperbarui bersamaan di:
      1. Default & validasi backward-compatible di `src/lib/backup.ts`

@@ -157,7 +157,7 @@ export const LessonsListPage: React.FC = () => {
                   }`}
                 >
                   <div
-                    className={`flex h-13 w-13 shrink-0 flex-col items-center justify-center rounded-2xl font-jp leading-tight border ${
+                    className={`flex h-13 w-13 shrink-0 flex-col items-center justify-center rounded-2xl leading-tight border ${
                       done
                         ? 'bg-[var(--accent-matcha-soft)] text-[var(--accent-matcha)] border-[var(--accent-matcha)]/30'
                         : item.level === 'N5'
