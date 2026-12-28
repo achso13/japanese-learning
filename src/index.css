@@ -224,8 +224,26 @@
   }
 }
 
+:root,
+[data-jp-font="klee"] {
+  --font-jp: 'Klee One', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+}
+
+[data-jp-font="zen-maru"] {
+  --font-jp: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Yu Gothic', sans-serif;
+}
+
+[data-jp-font="biz-ud"] {
+  --font-jp: 'BIZ UDPGothic', 'Yu Gothic', 'Meiryo', sans-serif;
+}
+
+[data-jp-font="noto"] {
+  --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+}
+
 .font-jp {
-  font-family: 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', 'Yu Gothic', sans-serif;
+  font-family: var(--font-jp);
+  font-synthesis-weight: none;
 }
 
 .paper-card {
@@ -327,7 +345,7 @@
 .jp-ruby rt {
   font-size: 0.54em;
   line-height: 1.05;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--text-secondary);
   user-select: none;
 }
@@ -341,7 +359,7 @@
   color: var(--hl-text);
   border-radius: 0.45rem;
   padding: 0.06em 0.34em;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 /* Mode Intip (Blur-to-reveal Indonesian meaning) */

@@ -207,9 +207,12 @@ export type ThemeMode = 'light' | 'dark' | 'system';
 
 export type ColorPalette = 'sakura' | 'matcha' | 'soda';
 
+export type JapaneseFont = 'klee' | 'zen-maru' | 'biz-ud' | 'noto';
+
 export interface AppSettings {
   theme: ThemeMode;
   colorPalette: ColorPalette;
+  japaneseFont: JapaneseFont;
   reducedMotion: boolean;
   showFurigana: boolean;
   showRomaji: boolean;

@@ -20,6 +20,7 @@ import type {
   ConjugationAdjectivePreset,
   ConjugationData,
   ConjugationVerbPreset,
+  JapaneseFont,
   KanaCell,
   KanaData,
   ThemeMode,
@@ -55,6 +56,38 @@ const PALETTE_OPTIONS: Array<{
     name: 'Cream Soda',
     desc: 'Biru langit, berry & melon',
     swatches: ['#2D80DC', '#DF5288', '#23A294'],
+  },
+];
+
+const JP_FONT_OPTIONS: Array<{
+  id: JapaneseFont;
+  name: string;
+  desc: string;
+  family: string;
+}> = [
+  {
+    id: 'klee',
+    name: 'Klee One',
+    desc: 'Gaya buku pelajaran, goresan jelas',
+    family: "'Klee One', 'Hiragino Sans', 'Yu Gothic', sans-serif",
+  },
+  {
+    id: 'zen-maru',
+    name: 'Zen Maru Gothic',
+    desc: 'Bulat cute tapi ramping',
+    family: "'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Yu Gothic', sans-serif",
+  },
+  {
+    id: 'biz-ud',
+    name: 'BIZ UDPGothic',
+    desc: 'Tajam Universal Design',
+    family: "'BIZ UDPGothic', 'Yu Gothic', 'Meiryo', sans-serif",
+  },
+  {
+    id: 'noto',
+    name: 'Noto Sans JP',
+    desc: 'Standar modern bersih',
+    family: "'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif",
   },
 ];
 
@@ -271,7 +304,7 @@ export const ToolsPage: React.FC = () => {
                         : 'border-[var(--border)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)]'
                     }`}
                   >
-                    <div className="font-jp text-base font-extrabold text-[var(--text-primary)]">
+                    <div className="font-jp text-base font-medium text-[var(--text-primary)]">
                       {entry.item.dict}
                     </div>
                     <div className="text-[11px] font-medium text-[var(--text-muted)]">
@@ -305,10 +338,10 @@ export const ToolsPage: React.FC = () => {
                       </span>
                     </div>
                     <div className="mt-1 flex items-baseline gap-2.5">
-                      <h2 className="font-jp text-2xl font-black text-[var(--text-primary)]">
+                      <h2 className="font-jp text-2xl font-normal text-[var(--text-primary)]">
                         {selectedWord.item.dict}
                       </h2>
-                      <span className="font-jp text-sm font-semibold text-[var(--text-secondary)]">
+                      <span className="font-jp text-sm font-normal text-[var(--text-secondary)]">
                         {selectedWord.item.reading}
                       </span>
                     </div>
@@ -348,7 +381,7 @@ export const ToolsPage: React.FC = () => {
                       </div>
                       <div className="flex items-center justify-between gap-2.5 sm:justify-end sm:min-w-0">
                         <div className="min-w-0 flex-1 rounded-xl bg-[var(--bg-subtle)]/70 px-3 py-2 sm:flex-initial sm:bg-transparent sm:p-0 sm:text-right">
-                          <div className="font-jp text-base font-extrabold text-[var(--text-primary)] break-words">
+                          <div className="font-jp text-base font-semibold text-[var(--text-primary)] break-words">
                             <span>{f.stem}</span>
                             <span className="text-[var(--accent-beni)]">{f.ending}</span>
                           </div>
@@ -383,7 +416,7 @@ export const ToolsPage: React.FC = () => {
                         </span>
                       </div>
                       <p className="text-xs font-medium text-[var(--text-secondary)]">{r.summary}</p>
-                      <p className="rounded-xl bg-[var(--bg-subtle)] px-2.5 py-1.5 font-jp text-xs font-bold text-[var(--accent-beni)]">
+                      <p className="rounded-xl bg-[var(--bg-subtle)] px-2.5 py-1.5 font-jp text-xs font-medium text-[var(--accent-beni)]">
                         {r.pattern}
                       </p>
                       <p className="font-jp text-xs text-[var(--text-muted)]">{r.example}</p>
@@ -462,7 +495,7 @@ export const ToolsPage: React.FC = () => {
                         onClick={() => handleSpeakKana(cell)}
                         className="btn-squishy-soft flex min-h-16 flex-col items-center justify-center rounded-2xl hover:border-[var(--accent-beni)] hover:bg-[var(--accent-beni-soft)] cursor-pointer"
                       >
-                        <span className="font-jp text-2xl font-extrabold text-[var(--text-primary)]">
+                        <span className="font-jp text-2xl font-normal text-[var(--text-primary)]">
                           {cell.kana}
                         </span>
                         <span className="text-[11px] font-bold text-[var(--text-muted)]">
@@ -541,6 +574,63 @@ export const ToolsPage: React.FC = () => {
                           {p.desc}
                         </div>
                       </div>
+                    </motion.button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* 4 Japanese Font Alternatives with Live Preview */}
+            <div className="paper-card rounded-3xl p-5 space-y-3">
+              <div>
+                <h2 className="text-sm font-black text-[var(--text-primary)]">
+                  Font Huruf Jepang
+                </h2>
+                <p className="text-xs font-medium text-[var(--text-muted)]">
+                  Semua font memakai bobot ringan (400–600) supaya bentuk goresan kanji jelas &amp; tidak terlalu tebal.
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-2.5">
+                {JP_FONT_OPTIONS.map((opt) => {
+                  const active = state.settings.japaneseFont === opt.id;
+                  return (
+                    <motion.button
+                      key={opt.id}
+                      type="button"
+                      whileTap={{ scale: 0.95 }}
+                      onClick={() => {
+                        updateSettings({ japaneseFont: opt.id });
+                        setToast({ msg: `Font Jepang diganti ke ${opt.name}!`, tone: 'success' });
+                      }}
+                      className={`relative flex flex-col items-start gap-1.5 rounded-2xl border-2 p-3 text-left transition-colors cursor-pointer min-w-0 ${
+                        active
+                          ? 'border-[var(--accent-indigo)] bg-[var(--accent-indigo-soft)]/70'
+                          : 'border-[var(--border)] bg-[var(--bg-subtle)] hover:border-[var(--border-strong)]'
+                      }`}
+                    >
+                      <div className="flex w-full items-start justify-between gap-1">
+                        <span className="text-xs font-black text-[var(--text-primary)] leading-tight">
+                          {opt.name}
+                        </span>
+                        {active && (
+                          <span className="flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-full bg-[var(--btn-indigo-bg)] text-white">
+                            <Check className="h-3 w-3 stroke-[3]" />
+                          </span>
+                        )}
+                      </div>
+                      <span
+                        className="w-full text-[15px] text-[var(--text-primary)] leading-snug"
+                        style={{
+                          fontFamily: opt.family,
+                          fontWeight: 400,
+                          fontSynthesisWeight: 'none',
+                        }}
+                      >
+                        曜日 さくら
+                      </span>
+                      <span className="text-[10px] font-medium leading-tight text-[var(--text-secondary)]">
+                        {opt.desc}
+                      </span>
                     </motion.button>
                   );
                 })}

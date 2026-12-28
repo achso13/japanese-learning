@@ -235,6 +235,7 @@ export const AppStoreProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     const root = document.documentElement;
     const palette = state.settings.colorPalette;
     root.dataset.palette = palette;
+    root.dataset.jpFont = state.settings.japaneseFont;
 
     const LIGHT_META: Record<string, string> = {
       sakura: '#FFF7F9',
@@ -263,7 +264,7 @@ export const AppStoreProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       return () => mql.removeEventListener('change', listener);
     }
     return undefined;
-  }, [isDark, state.settings.theme, state.settings.colorPalette]);
+  }, [isDark, state.settings.theme, state.settings.colorPalette, state.settings.japaneseFont]);
 
   const value = useMemo<AppStoreValue>(
     () => ({

@@ -703,7 +703,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
               {q.type === 'mcq' && q.promptJp && (
                 <div className="flex items-start justify-between gap-3 rounded-2xl bg-[var(--bg-subtle)] p-3.5">
                   <div className="space-y-1">
-                    <p className="text-xl leading-relaxed font-semibold text-[var(--text-primary)]">
+                    <p className="text-xl leading-relaxed font-normal text-[var(--text-primary)]">
                       <JapaneseText
                         text={q.promptJp}
                         forceHideFurigana={hidePromptFurigana}
@@ -767,7 +767,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                       whileTap={isRevealed ? undefined : { scale: 0.97 }}
                       onClick={() => handleSelectMcq(optIdx)}
                       disabled={isRevealed}
-                      className={`relative flex min-h-13 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-sm font-bold transition-colors cursor-pointer disabled:cursor-default ${btnStyle}`}
+                      className={`relative flex min-h-13 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-sm font-medium transition-colors cursor-pointer disabled:cursor-default ${btnStyle}`}
                     >
                       <span
                         className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold ${
@@ -835,7 +835,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                               whileTap={isRevealed ? undefined : { scale: 0.92 }}
                               onClick={() => handleToggleOrderChip(chipIdx)}
                               disabled={isRevealed}
-                              className="min-h-10 rounded-xl border-[1.5px] border-[var(--accent-indigo)] bg-[var(--accent-indigo-soft)] px-3.5 py-1.5 text-base font-bold text-[var(--text-primary)] shadow-sm cursor-pointer disabled:cursor-default"
+                              className="min-h-10 rounded-xl border-[1.5px] border-[var(--accent-indigo)] bg-[var(--accent-indigo-soft)] px-3.5 py-1.5 text-base font-medium text-[var(--text-primary)] shadow-sm cursor-pointer disabled:cursor-default"
                             >
                               <JapaneseText text={pool[chipIdx]} />
                             </motion.button>
@@ -853,7 +853,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                             <div
                               key={`empty-${chipIdx}`}
                               aria-hidden="true"
-                              className="min-h-11 rounded-xl border border-dashed border-[var(--border)] bg-[var(--bg-inset)]/55 px-4 py-2 text-base font-bold select-none"
+                              className="min-h-11 rounded-xl border border-dashed border-[var(--border)] bg-[var(--bg-inset)]/55 px-4 py-2 text-base font-medium select-none"
                             >
                               <span className="invisible">
                                 <JapaneseText text={tok} />
@@ -870,7 +870,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                             whileTap={isRevealed ? undefined : { scale: 0.9 }}
                             onClick={() => handleToggleOrderChip(chipIdx)}
                             disabled={isRevealed}
-                            className="btn-squishy-soft min-h-11 rounded-xl px-4 py-2 text-base font-bold text-[var(--text-primary)] hover:border-[var(--accent-indigo)] hover:bg-[var(--accent-indigo-soft)] cursor-pointer disabled:opacity-60"
+                            className="btn-squishy-soft min-h-11 rounded-xl px-4 py-2 text-base font-medium text-[var(--text-primary)] hover:border-[var(--accent-indigo)] hover:bg-[var(--accent-indigo-soft)] cursor-pointer disabled:opacity-60"
                           >
                             <JapaneseText text={tok} />
                           </motion.button>
@@ -936,7 +936,7 @@ export const QuizRunner: React.FC<QuizRunnerProps> = ({
                       <div className="text-xs font-bold text-[var(--text-muted)]">
                         Jawaban tepat:
                       </div>
-                      <div className="mt-0.5 text-base font-extrabold text-[var(--text-primary)]">
+                      <div className="mt-0.5 text-base font-semibold text-[var(--text-primary)]">
                         <JapaneseText text={q.answerJp} />
                       </div>
                       {(state.settings.showRomaji || showOrderTranslation[q.id]) && (

@@ -318,7 +318,7 @@ export const LessonDetailPage: React.FC = () => {
                             <span className="inline-block rounded-full bg-[var(--accent-beni-soft)] px-3 py-0.5 text-[11px] font-bold text-[var(--accent-beni)]">
                               {card.pos}
                             </span>
-                            <div className="text-4xl sm:text-5xl font-extrabold text-[var(--text-primary)]">
+                            <div className="text-4xl sm:text-5xl font-normal text-[var(--text-primary)]">
                               <JapaneseText text={card.jp} />
                             </div>
                             <p className="pt-2 text-xs font-bold text-[var(--text-muted)]">
@@ -331,7 +331,7 @@ export const LessonDetailPage: React.FC = () => {
                             <span className="inline-block rounded-full bg-[var(--accent-indigo-soft)] px-3 py-0.5 text-[11px] font-bold text-[var(--accent-indigo)]">
                               {card.pos}
                             </span>
-                            <p className="font-jp text-base font-bold text-[var(--text-secondary)]">
+                            <p className="font-jp text-base font-medium text-[var(--text-secondary)]">
                               {card.reading}
                               <span className="ml-2 font-sans text-xs font-semibold text-[var(--text-muted)]">
                                 ({card.romaji})
@@ -342,7 +342,7 @@ export const LessonDetailPage: React.FC = () => {
                             </p>
                             {card.example && (
                               <div className="rounded-2xl bg-[var(--bg-subtle)] p-3 text-left text-xs space-y-0.5">
-                                <p className="text-sm font-medium text-[var(--text-primary)]">
+                                <p className="text-sm font-normal text-[var(--text-primary)]">
                                   <JapaneseText text={card.example.jp} />
                                 </p>
                                 <p className="text-[var(--text-secondary)]">{card.example.meaning}</p>
@@ -423,7 +423,7 @@ export const LessonDetailPage: React.FC = () => {
                             </motion.button>
                             <div className="min-w-0 space-y-0.5">
                               <div className="flex flex-wrap items-baseline gap-x-2">
-                                <span className="text-lg font-extrabold text-[var(--text-primary)]">
+                                <span className="text-lg font-semibold text-[var(--text-primary)]">
                                   <JapaneseText text={v.jp} />
                                 </span>
                                 <span className="rounded-lg bg-[var(--bg-subtle)] px-1.5 py-0.5 text-[10px] font-bold text-[var(--text-muted)]">
@@ -446,7 +446,7 @@ export const LessonDetailPage: React.FC = () => {
                         {v.example && (
                           <div className="ml-7.5 rounded-2xl bg-[var(--bg-subtle)] px-3 py-2 text-xs space-y-0.5">
                             <div className="flex items-center justify-between gap-2">
-                              <span className="text-sm font-medium text-[var(--text-primary)]">
+                              <span className="text-sm font-normal text-[var(--text-primary)]">
                                 <JapaneseText text={v.example.jp} />
                               </span>
                               <SpeakButton
@@ -488,10 +488,10 @@ export const LessonDetailPage: React.FC = () => {
                     <span className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-indigo)]">
                       Pola {idx + 1}
                     </span>
-                    <h2 className="text-lg font-black text-[var(--text-primary)]">
+                    <h2 className="text-lg font-semibold text-[var(--text-primary)]">
                       <JapaneseText text={g.title} />
                     </h2>
-                    <div className="rounded-2xl border-[1.5px] border-[var(--border)] bg-[var(--bg-subtle)] px-3.5 py-2.5 font-jp text-sm font-extrabold text-[var(--accent-beni)]">
+                    <div className="rounded-2xl border-[1.5px] border-[var(--border)] bg-[var(--bg-subtle)] px-3.5 py-2.5 font-jp text-sm font-semibold text-[var(--accent-beni)]">
                       {g.formula}
                     </div>
                   </div>
@@ -520,7 +520,7 @@ export const LessonDetailPage: React.FC = () => {
                         className="rounded-2xl border-[1.5px] border-[var(--border)] bg-[var(--bg-page)] p-3.5 space-y-1"
                       >
                         <div className="flex items-start justify-between gap-2">
-                          <p className="text-base leading-relaxed font-semibold text-[var(--text-primary)]">
+                          <p className="text-base leading-relaxed font-normal text-[var(--text-primary)]">
                             <JapaneseText text={ex.jp} />
                           </p>
                           <SpeakButton text={ex.jp} onNotice={setToast} />
@@ -586,7 +586,7 @@ export const LessonDetailPage: React.FC = () => {
                                 onClick={() =>
                                   setMiniAnswers((prev) => ({ ...prev, [mc.id]: optIdx }))
                                 }
-                                className={`flex min-h-11 items-center justify-between gap-2 rounded-2xl border-[1.5px] px-3.5 py-2 text-left text-sm font-bold cursor-pointer disabled:cursor-default ${cls}`}
+                                className={`flex min-h-11 items-center justify-between gap-2 rounded-2xl border-[1.5px] px-3.5 py-2 text-left text-sm font-medium cursor-pointer disabled:cursor-default ${cls}`}
                               >
                                 <span>
                                   <JapaneseText text={opt} />
@@ -700,7 +700,7 @@ export const LessonDetailPage: React.FC = () => {
                               onNotice={setToast}
                             />
                           </div>
-                          <p className="text-base leading-relaxed font-semibold text-[var(--text-primary)]">
+                          <p className="text-base leading-relaxed font-normal text-[var(--text-primary)]">
                             <JapaneseText text={line.jp} />
                           </p>
                           {state.settings.showRomaji && (

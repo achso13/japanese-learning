@@ -1,10 +1,17 @@
-import type { AppSettings, AppState, ColorPalette, KanjiMasteryStatus } from '../types/content';
+import type {
+  AppSettings,
+  AppState,
+  ColorPalette,
+  JapaneseFont,
+  KanjiMasteryStatus,
+} from '../types/content';
 
 export const STORAGE_KEY = 'nihonnote_state_v1';
 
 export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'system',
   colorPalette: 'sakura',
+  japaneseFont: 'klee',
   reducedMotion: false,
   showFurigana: true,
   showRomaji: false,
@@ -46,6 +53,7 @@ export type BackupParseResult =
 
 const VALID_THEMES = new Set(['light', 'dark', 'system']);
 const VALID_PALETTES = new Set<ColorPalette>(['sakura', 'matcha', 'soda']);
+const VALID_JP_FONTS = new Set<JapaneseFont>(['klee', 'zen-maru', 'biz-ud', 'noto']);
 const VALID_KANJI_STATUS = new Set<KanjiMasteryStatus>(['belum', 'ragu', 'hafal']);
 
 export function parseAndValidateBackup(rawJson: string): BackupParseResult {
@@ -92,6 +100,12 @@ export function parseAndValidateBackup(rawJson: string): BackupParseResult {
     VALID_PALETTES.has(rawSettings.colorPalette as ColorPalette)
       ? (rawSettings.colorPalette as ColorPalette)
       : DEFAULT_SETTINGS.colorPalette;
+
+  const japaneseFont: JapaneseFont =
+    typeof rawSettings.japaneseFont === 'string' &&
+    VALID_JP_FONTS.has(rawSettings.japaneseFont as JapaneseFont)
+      ? (rawSettings.japaneseFont as JapaneseFont)
+      : DEFAULT_SETTINGS.japaneseFont;
 
   const reducedMotion =
     typeof rawSettings.reducedMotion === 'boolean'
@@ -146,6 +160,7 @@ export function parseAndValidateBackup(rawJson: string): BackupParseResult {
       settings: {
         theme,
         colorPalette,
+        japaneseFont,
         reducedMotion,
         showFurigana:
           typeof rawSettings.showFurigana === 'boolean'

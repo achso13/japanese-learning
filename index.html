@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id" data-palette="sakura">
+<html lang="id" data-palette="sakura" data-jp-font="klee">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -15,7 +15,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Nunito:wght@500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Nunito:wght@500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
     <script>
@@ -24,6 +28,7 @@
           var raw = localStorage.getItem('nihonnote_state_v1');
           var theme = 'system';
           var palette = 'sakura';
+          var jpFont = 'klee';
           if (raw) {
             var parsed = JSON.parse(raw);
             if (parsed && parsed.settings) {
@@ -35,9 +40,18 @@
               ) {
                 palette = parsed.settings.colorPalette;
               }
+              if (
+                parsed.settings.japaneseFont === 'klee' ||
+                parsed.settings.japaneseFont === 'zen-maru' ||
+                parsed.settings.japaneseFont === 'biz-ud' ||
+                parsed.settings.japaneseFont === 'noto'
+              ) {
+                jpFont = parsed.settings.japaneseFont;
+              }
             }
           }
           document.documentElement.dataset.palette = palette;
+          document.documentElement.dataset.jpFont = jpFont;
           var isDark =
             theme === 'dark' ||
             (theme === 'system' &&

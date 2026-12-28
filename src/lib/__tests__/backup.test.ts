@@ -6,10 +6,11 @@ import {
 } from '../backup';
 
 describe('backup serialization and validation', () => {
-  it('round-trips a populated AppState including colorPalette and reducedMotion', () => {
+  it('round-trips a populated AppState including colorPalette, japaneseFont, and reducedMotion', () => {
     const state = createInitialState();
     state.settings.theme = 'dark';
     state.settings.colorPalette = 'matcha';
+    state.settings.japaneseFont = 'zen-maru';
     state.settings.reducedMotion = true;
     state.settings.showRomaji = true;
     state.settings.ttsRate = 0.75;
@@ -23,6 +24,7 @@ describe('backup serialization and validation', () => {
     if (res.ok) {
       expect(res.state.settings).toEqual(state.settings);
       expect(res.state.settings.colorPalette).toBe('matcha');
+      expect(res.state.settings.japaneseFont).toBe('zen-maru');
       expect(res.state.settings.reducedMotion).toBe(true);
       expect(res.state.progress.completedLessons).toEqual(['bab-01', 'bab-02']);
       expect(res.state.progress.kanjiStatus).toEqual({
@@ -32,7 +34,7 @@ describe('backup serialization and validation', () => {
     }
   });
 
-  it('defaults colorPalette to sakura and reducedMotion to false for older backups', () => {
+  it('defaults colorPalette, japaneseFont, and reducedMotion for older backups', () => {
     const legacyRaw = JSON.stringify({
       version: 1,
       settings: {
@@ -56,6 +58,7 @@ describe('backup serialization and validation', () => {
     expect(res.ok).toBe(true);
     if (res.ok) {
       expect(res.state.settings.colorPalette).toBe('sakura');
+      expect(res.state.settings.japaneseFont).toBe('klee');
       expect(res.state.settings.reducedMotion).toBe(false);
     }
   });
@@ -67,12 +70,13 @@ describe('backup serialization and validation', () => {
     expect(parseAndValidateBackup('{"version":2,"settings":{},"progress":{}}').ok).toBe(false);
   });
 
-  it('filters invalid palette and kanji status entries gracefully', () => {
+  it('filters invalid palette, font, and kanji status entries gracefully', () => {
     const raw = JSON.stringify({
       version: 1,
       settings: {
         theme: 'light',
         colorPalette: 'rainbow',
+        japaneseFont: 'comic-sans',
         reducedMotion: 'yes',
         showFurigana: true,
         showRomaji: false,
@@ -89,6 +93,7 @@ describe('backup serialization and validation', () => {
     expect(res.ok).toBe(true);
     if (res.ok) {
       expect(res.state.settings.colorPalette).toBe('sakura');
+      expect(res.state.settings.japaneseFont).toBe('klee');
       expect(res.state.settings.reducedMotion).toBe(false);
       expect(res.state.progress.completedLessons).toEqual(['bab-01']);
       expect(res.state.progress.kanjiStatus).toEqual({ 'kanji-n5-001': 'hafal' });

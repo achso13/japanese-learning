@@ -150,7 +150,7 @@ export const HomePage: React.FC = () => {
 
         <div className="relative flex items-center justify-between gap-3">
           <div className="min-w-0 space-y-1.5">
-            <p className="font-jp inline-block rounded-full bg-[var(--accent-beni-soft)] px-3 py-0.5 text-xs font-extrabold text-[var(--accent-beni)]">
+            <p className="font-jp inline-block rounded-full bg-[var(--accent-beni-soft)] px-3 py-0.5 text-xs font-semibold text-[var(--accent-beni)]">
               {getGreeting()}
             </p>
             <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] md:text-3xl leading-tight">
@@ -242,7 +242,7 @@ export const HomePage: React.FC = () => {
                             onClick={() => navigate(`/kanji?q=${encodeURIComponent(k.kanji)}`)}
                             className="flex items-center gap-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-2 text-left hover:border-[var(--accent-beni)] cursor-pointer"
                           >
-                            <span className="font-jp text-xl font-bold text-[var(--text-primary)]">
+                            <span className="font-jp text-xl font-normal text-[var(--text-primary)]">
                               {k.kanji}
                             </span>
                             <div className="min-w-0">

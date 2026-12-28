@@ -25,6 +25,7 @@ Seluruh materi disimpan dalam file `.json` modular di folder `public/data/`, seh
    - **Ulangi Soal Salah**: latih ulang khusus soal yang pernah keliru hingga terjawab benar.
 5. **Alat, Tema Cute & Animasi (Offline PWA)**
    - **3 Palet Tema Warna Cute**: *Sakura Mochi* (default), *Matcha Latte*, dan *Cream Soda*, masing-masing lengkap dengan versi *Light* & *Cozy Night Pastel Dark Mode* serta maskot **Mochi-Neko**.
+   - **4 Pilihan Font Huruf Jepang**: *Klee One* (default, gaya buku pelajaran dengan goresan jelas), *Zen Maru Gothic*, *BIZ UDPGothic*, dan *Noto Sans JP* — seluruhnya memakai bobot ringan (`400–600`) tanpa faux-bold agar bentuk kanji tajam di HP.
    - **Animasi Interaktif 60fps** (Framer Motion): transisi menu/tab meluncur (`layoutId`), modal bottom-sheet membal, **Flashcard 3D** (`rotateY`), chip **Susun Kalimat** meluncur antar-slot, confetti kelopak sakura saat lulus quiz, dan percikan bintang saat menandai Hafal/Selesai.
    - **Animasi Ringan (Hemat Baterai)**: toggle khusus di Pengaturan (sekaligus otomatis mengikuti `prefers-reduced-motion` HP).
    - **Tabel Konjugasi Interaktif** (kata kerja Kelompok I/II/III & kata sifat *i/na*, termasuk pengecualian `行く`, `ある`, `いい`).

@@ -196,7 +196,7 @@ export const LessonsListPage: React.FC = () => {
                       {item.grammarPoints.slice(0, 3).map((g, i) => (
                         <span
                           key={i}
-                          className="rounded-lg bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] font-semibold text-[var(--text-secondary)]"
+                          className="rounded-lg bg-[var(--bg-subtle)] px-2 py-0.5 text-[11px] font-normal text-[var(--text-secondary)]"
                         >
                           <JapaneseText text={g} />
                         </span>
