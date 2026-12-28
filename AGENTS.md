@@ -1,14 +1,18 @@
 ---
-description: Panduan arsitektur, konvensi data/UI, verifikasi, dan efisiensi kuota untuk project NihonNote.
+description: Panduan arsitektur, gaya jawaban hemat token, konvensi data/UI, verifikasi wajib, dan format commit untuk project NihonNote.
 ---
 
 # AGENTS.md — NihonNote (JLPT N5 & N4)
+
+## Gaya Jawaban & Hemat Token
+- Jawab dalam **Bahasa Indonesia** secara singkat, padat, dan *on-point* (hindari pengulangan atau penjelasan bertele-tele).
+- Ubah kode seminimal mungkin sesuai ruang lingkup; baca file target secara selektif berdasarkan peta direktori di bawah; gabungkan perintah verifikasi dalam satu batch.
+- Jangan spawn subagent paralel untuk tugas kecil (ubah teks, warna, spacing, typo, edit 1–2 file JSON).
 
 ## Ringkasan & Stack
 - **Produk**: **NihonNote** — web statis PWA buku belajar JLPT N5 & N4 (urutan Minna no Nihongo Bab 1–50), mobile-first untuk belajar di transportasi umum.
 - **Stack**: React 19, TypeScript (`~5.8`), Vite 6, Tailwind CSS v4 (`@tailwindcss/vite`), React Router v7, Framer Motion (`motion/react`), `vite-plugin-pwa`, Vitest. **Tanpa backend/database** — semua materi berasal dari file `.json` statis dan progres tersimpan di `localStorage`.
 - **Deploy & Git**: Branch `main` auto-deploy ke Vercel (`vercel.json`, domain kustom `achso.my.id`). Commit & push langsung ke `main` kecuali user meminta branch/PR terpisah.
-- **Bahasa**: Seluruh UI, konten materi/kuis, dan balasan ke user menggunakan **Bahasa Indonesia** yang ringkas.
 
 ## Peta Direktori Kunci (Hindari Scan Ulang Repo)
 - `public/data/lessons/n5/bab-01.json`..`bab-25.json` & `n4/bab-26.json`..`bab-50.json` — 50 bab materi + kuis per bab
@@ -49,10 +53,12 @@ description: Panduan arsitektur, konvensi data/UI, verifikasi, dan efisiensi kuo
    - Syarat per bab: `vocab` 15–22 item, `grammar` 3–6 poin (≥2 contoh/poin), `dialogue` ≥4 baris, `miniChecks` ≥2, `quiz` 6–10 soal (≥4 `mcq`, ≥2 `order`).
    - Jalankan `npm run build:index` setiap kali menambah bab atau mengubah metadata bab (`title`, `titleJp`, `summary`, `grammar`, jumlah `vocab`/`quiz`).
 
-## Perintah Verifikasi & Efisiensi Kuota
-- **Perubahan kode / UI / pengaturan**: jalankan `npm test && npm run build` (`build` sudah mencakup `tsc -b`, `validate-data.mjs`, dan `vite build` + PWA precache).
-- **Perubahan data JSON saja**: jalankan `npm run build:index` (jika metadata bab berubah) lalu `npm run validate:data`.
-- **Hemat kuota & credits**:
-  - Jangan spawn subagent paralel atau browser subagent untuk tugas kecil (ubah teks, warna, spacing, typo, edit 1–2 file JSON).
-  - Gunakan browser subagent hanya ketika user meminta pengujian visual atau saat mengubah layout/sticky/navigasi/animasi kompleks.
-  - Baca file target langsung berdasarkan peta direktori di atas daripada melakukan pencarian repo luas yang berulang.
+## Verifikasi Wajib Setiap Perubahan Kode (Mode Hemat Token)
+- **Sintaks, Tipe & Data**: cek file terdampak; untuk perubahan data JSON saja cukup `npm run build:index` (jika metadata bab berubah) + `npm run validate:data`.
+- **Unit Test & Build (Wajib)**: jalankan test tertarget saat iterasi (mis. `npx vitest run <file>`), lalu jalankan full suite + build (`npm test && npm run build`) cukup **1x di akhir** (atau saat mengubah kode shared/global). `npm run build` sudah mencakup `tsc -b`, `validate-data.mjs`, dan `vite build` + PWA precache.
+- **Browser Test (Wajib untuk perubahan web/UI/route/JS/CSS)**: jalankan cukup **1x batch di akhir** pada rute terdampak saja menggunakan model ringan (`flash`). Pastikan HTTP status normal, perilaku utama sesuai, `0` console error, `0` network error tak terduga, dan `0px` horizontal overflow.
+- **Perubahan non-UI murni** (dokumentasi `.md`, script internal, test-only) tidak perlu browser test.
+- Jika test belum ada atau server lokal belum aktif, laporkan apa adanya; jangan mengklaim lulus tanpa verifikasi nyata.
+
+## Pesan Commit (Wajib)
+- Di akhir setiap perubahan kode proyek, wajib sertakan saran pesan commit (dan gunakan format yang sama saat commit) dalam **Bahasa Indonesia** dengan format `<tipe>(<scope>): <ringkasan perubahan>` (contoh: `fix(quiz): perbaiki konsistensi bobot font Jepang`).
