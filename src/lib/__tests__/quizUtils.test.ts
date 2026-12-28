@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import type { LevelQuizBank, MultipleChoiceQuestion } from '../../types/content';
+import type { KanjiEntry, LevelQuizBank, MultipleChoiceQuestion } from '../../types/content';
 import {
   buildJlptSimulation,
   checkOrderAnswer,
+  filterKanjiByPool,
   shuffleOrderTokens,
 } from '../quizUtils';
 
@@ -91,5 +92,31 @@ describe('quizUtils', () => {
         prev = pid!;
       }
     }
+  });
+
+  it('filters kanji by mastery pool treating missing status as belum', () => {
+    const makeKanji = (id: string, kanji: string): KanjiEntry => ({
+      id,
+      kanji,
+      level: 'N5',
+      category: 'Dasar',
+      lessonNumber: 1,
+      meaning: id,
+      onyomi: [],
+      kunyomi: [],
+      romaji: id,
+      strokes: 1,
+      mnemonic: id,
+      jukugo: [],
+      example: { jp: kanji, romaji: id, meaning: id },
+    });
+
+    const list = [makeKanji('k1', '一'), makeKanji('k2', '二'), makeKanji('k3', '三')];
+    const status = { k1: 'hafal' as const, k2: 'ragu' as const };
+
+    expect(filterKanjiByPool(list, status, 'semua').map((k) => k.id)).toEqual(['k1', 'k2', 'k3']);
+    expect(filterKanjiByPool(list, status, 'hafal').map((k) => k.id)).toEqual(['k1']);
+    expect(filterKanjiByPool(list, status, 'belum-ragu').map((k) => k.id)).toEqual(['k2', 'k3']);
+    expect(filterKanjiByPool(list, {}, 'hafal')).toEqual([]);
   });
 });

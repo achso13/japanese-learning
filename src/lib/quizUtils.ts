@@ -1,10 +1,28 @@
 import type {
   ActiveJlptSession,
+  KanjiEntry,
+  KanjiMasteryStatus,
   LevelQuizBank,
   MultipleChoiceQuestion,
   QuizQuestion,
 } from '../types/content';
 import { normalizeForCompare } from './japanese';
+
+export type KanjiPoolFilter = 'semua' | 'belum-ragu' | 'hafal';
+
+export function filterKanjiByPool(
+  kanjiList: KanjiEntry[],
+  kanjiStatus: Record<string, KanjiMasteryStatus>,
+  poolType: KanjiPoolFilter,
+): KanjiEntry[] {
+  if (poolType === 'belum-ragu') {
+    return kanjiList.filter((k) => (kanjiStatus[k.id] ?? 'belum') !== 'hafal');
+  }
+  if (poolType === 'hafal') {
+    return kanjiList.filter((k) => (kanjiStatus[k.id] ?? 'belum') === 'hafal');
+  }
+  return kanjiList;
+}
 
 export function shuffleArray<T>(items: T[]): T[] {
   const arr = [...items];

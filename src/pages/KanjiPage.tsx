@@ -12,7 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import { loadKanjiList } from '../lib/dataLoader';
-import { shuffleArray } from '../lib/quizUtils';
+import { filterKanjiByPool, shuffleArray, type KanjiPoolFilter } from '../lib/quizUtils';
 import { useAppStore } from '../store/useAppStore';
 import type {
   KanjiEntry,
@@ -142,7 +142,7 @@ export const KanjiPage: React.FC = () => {
   const [flashSparkle, setFlashSparkle] = useState(0);
 
   // Quiz setup state
-  const [quizPoolType, setQuizPoolType] = useState<'semua' | 'belum-ragu'>('semua');
+  const [quizPoolType, setQuizPoolType] = useState<KanjiPoolFilter>('semua');
   const [quizKind, setQuizKind] = useState<KanjiQuizKind>('mixed');
   const [quizCount, setQuizCount] = useState<10 | 20>(10);
   const [activeQuiz, setActiveQuiz] = useState<MultipleChoiceQuestion[] | null>(null);
@@ -219,16 +219,23 @@ export const KanjiPage: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [kanjiList, state.progress.kanjiStatus]);
 
+  const quizPool = useMemo(
+    () => filterKanjiByPool(kanjiList, state.progress.kanjiStatus, quizPoolType),
+    [kanjiList, state.progress.kanjiStatus, quizPoolType],
+  );
+
   const startKanjiQuiz = () => {
-    const pool =
-      quizPoolType === 'belum-ragu'
-        ? kanjiList.filter((k) => getStatus(k.id) !== 'hafal')
-        : kanjiList;
-    if (pool.length === 0) {
-      setToast('Semua kanji di level ini sudah Hafal! Ubah filter ke Semua.');
+    if (quizPool.length === 0) {
+      if (quizPoolType === 'hafal') {
+        setToast(`Belum ada kanji ${level} berstatus Hafal. Tandai dulu di Daftar Kanji atau Flashcard.`);
+      } else if (quizPoolType === 'belum-ragu') {
+        setToast('Semua kanji di level ini sudah Hafal! Ubah filter ke Semua atau Hafal Saja.');
+      } else {
+        setToast('Tidak ada kanji yang tersedia untuk filter ini.');
+      }
       return;
     }
-    setActiveQuiz(buildKanjiQuizQuestions(pool, kanjiList, quizKind, quizCount));
+    setActiveQuiz(buildKanjiQuizQuestions(quizPool, kanjiList, quizKind, quizCount));
   };
 
   return (
@@ -637,11 +644,16 @@ export const KanjiPage: React.FC = () => {
 
             <div className="space-y-2">
               <label className="text-xs font-extrabold text-[var(--text-secondary)]">Sumber Kanji</label>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {(
                   [
-                    { id: 'semua', label: `Semua (${kanjiList.length})` },
-                    { id: 'belum-ragu', label: `Belum & Ragu (${counts.belum + counts.ragu})` },
+                    { id: 'semua', label: `Semua (${kanjiList.length})`, span: '' },
+                    { id: 'hafal', label: `Hafal Saja (${counts.hafal})`, span: '' },
+                    {
+                      id: 'belum-ragu',
+                      label: `Belum & Ragu (${counts.belum + counts.ragu})`,
+                      span: 'col-span-2 sm:col-span-1',
+                    },
                   ] as const
                 ).map((opt) => (
                   <motion.button
@@ -649,7 +661,7 @@ export const KanjiPage: React.FC = () => {
                     type="button"
                     whileTap={{ scale: 0.94 }}
                     onClick={() => setQuizPoolType(opt.id)}
-                    className={`min-h-11 rounded-2xl border-[1.5px] text-xs font-extrabold cursor-pointer ${
+                    className={`min-h-11 rounded-2xl border-[1.5px] px-2 text-xs font-extrabold cursor-pointer ${opt.span} ${
                       quizPoolType === opt.id
                         ? 'border-[var(--accent-beni)] bg-[var(--accent-beni-soft)] text-[var(--accent-beni)]'
                         : 'border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--text-secondary)]'
@@ -659,6 +671,19 @@ export const KanjiPage: React.FC = () => {
                   </motion.button>
                 ))}
               </div>
+              {quizPool.length === 0 && quizPoolType === 'hafal' ? (
+                <p className="text-[11px] font-semibold text-[var(--accent-ochre)]">
+                  Belum ada kanji {level} yang ditandai Hafal. Tandai dulu di Daftar Kanji atau Flashcard.
+                </p>
+              ) : quizPool.length === 0 && quizPoolType === 'belum-ragu' ? (
+                <p className="text-[11px] font-semibold text-[var(--accent-matcha)]">
+                  Semua kanji {level} sudah Hafal! Pilih &ldquo;Hafal Saja&rdquo; atau &ldquo;Semua&rdquo; untuk mengulang.
+                </p>
+              ) : quizPool.length > 0 && quizPool.length < quizCount ? (
+                <p className="text-[11px] font-semibold text-[var(--text-muted)]">
+                  Tersedia {quizPool.length} kanji sesuai filter — quiz akan berisi {quizPool.length} soal.
+                </p>
+              ) : null}
             </div>
 
             <div className="space-y-2">
@@ -724,7 +749,13 @@ export const KanjiPage: React.FC = () => {
 
       {mode === 'quiz' && activeQuiz && (
         <QuizRunner
-          title={`Quiz Kanji ${level}`}
+          title={
+            quizPoolType === 'hafal'
+              ? `Quiz Kanji ${level} (Hafal)`
+              : quizPoolType === 'belum-ragu'
+                ? `Quiz Kanji ${level} (Belum & Ragu)`
+                : `Quiz Kanji ${level}`
+          }
           kind="kanji"
           level={level}
           questions={activeQuiz}
